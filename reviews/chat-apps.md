@@ -145,26 +145,8 @@ A one-page Next.js app: a form builds a prompt, sends it to Together AI and stre
 
 <sub>TypeScript, together · Needs together-api-key · env example file · [Repo](https://github.com/nutlope/twitterbio) · [▶️ Demo ↗](https://www.twitterbio.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/twitterbio/)</sub>
 
-<a name="chatgpt-vue3-light-mvp"></a>
-### #&#8288;9 [chatgpt-vue3-light-mvp](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (14) · Freshness: active (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 586 · MIT · Jul 2026</sub>
-
-**Vue 3 front-end template for a single-turn streaming LLM chat page.**
-
-A front-end-only Vue 3, Vite 8, TypeScript and Naive UI prototype for a chat page that streams answers from LLM APIs with a typewriter effect. A model mapping table adapts DeepSeek, Spark, Moonshot, SiliconFlow, Ollama and a mock model, and output renders Markdown, highlighted code, KaTeX and Mermaid. It is single-turn only: each question is answered independently with no conversation context.
-
-- **+** Model mapping list isolates each provider's stream format; adding a model means one entry
-- **+** Renders Markdown, highlight.js code, KaTeX math, Mermaid diagrams and DeepSeek-R1 think blocks
-- **+** Mock model works without API keys, so UI development needs no network
-- **+** Ships Agent Skill docs describing the streaming and rendering design for reuse
-- **−** Single-turn only; no conversation history or context, and no multi-turn plan
-- **−** No backend: API keys sit in VITE_ env vars, exposed to the browser bundle
-- **−** Vite dev proxy for providers works only in development; production needs Nginx or CORS
-- **−** No auth, database or chat persistence included
-
-<sub>Vue, DeepSeek-V3, DeepSeek-R1, Spark, Moonshot Kimi · Needs Node >= 22.12, pnpm 10, LLM provider API key or local Ollama (localhost:11434) · [Repo](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) · [▶️ Demo ↗](https://pdsuwwz.github.io/chatgpt-vue3-light-mvp) · [🌐 Site ↗](https://botkit.likemashang.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chatgpt-vue3-light-mvp/)</sub>
-
 <a name="gemini-chatbot"></a>
-### #&#8288;10 [gemini-chatbot](https://github.com/vercel-labs/gemini-chatbot) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: known (41) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;9 [gemini-chatbot](https://github.com/vercel-labs/gemini-chatbot) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: known (41) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Oct 2026</sub>
 
 **Next.js chatbot template defaulting to Gemini with NextAuth and Postgres.**
 
@@ -181,7 +163,7 @@ An earlier cut of the Vercel chatbot template pinned to Google Gemini: Next.js A
 <sub>TypeScript, google, ai-sdk · Needs postgres, vercel-blob, google-api-key · GitHub template · env example file · sign-in: Auth.js · [Repo](https://github.com/vercel-labs/gemini-chatbot) · [▶️ Demo ↗](https://gemini.vercel.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gemini-chatbot/)</sub>
 
 <a name="nuxt-ui-chat"></a>
-### #&#8288;11 [chat](https://github.com/nuxt-ui-templates/chat) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 382 · MIT · Nov 2026</sub>
+### #&#8288;10 [chat](https://github.com/nuxt-ui-templates/chat) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 383 · MIT · Nov 2026</sub>
 
 **Nuxt chat app template with GitHub auth, SQLite history and AI SDK streaming.**
 
@@ -199,7 +181,7 @@ Nuxt application built on Nuxt UI components that streams chat responses through
 <sub>Vue, Claude Haiku 5.5, Gemini 3 Flash, GPT-5.6 Luna · Needs Vercel AI Gateway, SQLite / Turso, GitHub OAuth app, NuxtHub Blob · GitHub template · env example file · [Repo](https://github.com/nuxt-ui-templates/chat) · [▶️ Demo ↗](https://chat-template.nuxt.dev/) · [📖 Docs ↗](https://ui.nuxt.com/docs/getting-started/installation/nuxt) · [🌐 Site ↗](https://ui.nuxt.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nuxt-ui-chat/)</sub>
 
 <a name="bot-on-anything"></a>
-### #&#8288;12 [bot-on-anything](https://github.com/zhayujie/bot-on-anything) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (75) · Freshness: recent (56) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · MIT · Jul 2026</sub>
+### #&#8288;11 [bot-on-anything](https://github.com/zhayujie/bot-on-anything) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (75) · Freshness: recent (56) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · MIT · Jul 2026</sub>
 
 **Python framework connecting LLMs to chat channels like Telegram, Slack, Discord.**
 
@@ -215,6 +197,24 @@ Bot on Anything connects a chosen model (OpenAI-compatible API, LinkAI, ERNIE Bo
 - **−** QQ channel needs a separate go-cqhttp process
 
 <sub>Python, OpenAI-compatible API, LinkAI, ERNIE Bot, New Bing · Needs Python 3.7.1-3.10, openai<1.0.0, flask, flask_socketio, slack_bolt, pyTelegramBotAPI, werobot, go-cqhttp (QQ channel) · Docker · [Repo](https://github.com/zhayujie/bot-on-anything) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bot-on-anything/)</sub>
+
+<a name="chatgpt-vue3-light-mvp"></a>
+### #&#8288;12 [chatgpt-vue3-light-mvp](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (14) · Freshness: active (92) · Maintenance: weak (0) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 586 · MIT · Jul 2026</sub>
+
+**Vue 3 front-end template for a single-turn streaming LLM chat page.**
+
+A front-end-only Vue 3, Vite 8, TypeScript and Naive UI prototype for a chat page that streams answers from LLM APIs with a typewriter effect. A model mapping table adapts DeepSeek, Spark, Moonshot, SiliconFlow, Ollama and a mock model, and output renders Markdown, highlighted code, KaTeX and Mermaid. It is single-turn only: each question is answered independently with no conversation context.
+
+- **+** Model mapping list isolates each provider's stream format; adding a model means one entry
+- **+** Renders Markdown, highlight.js code, KaTeX math, Mermaid diagrams and DeepSeek-R1 think blocks
+- **+** Mock model works without API keys, so UI development needs no network
+- **+** Ships Agent Skill docs describing the streaming and rendering design for reuse
+- **−** Single-turn only; no conversation history or context, and no multi-turn plan
+- **−** No backend: API keys sit in VITE_ env vars, exposed to the browser bundle
+- **−** Vite dev proxy for providers works only in development; production needs Nginx or CORS
+- **−** No auth, database or chat persistence included
+
+<sub>Vue, DeepSeek-V3, DeepSeek-R1, Spark, Moonshot Kimi · Needs Node >= 22.12, pnpm 10, LLM provider API key or local Ollama (localhost:11434) · env example file · [Repo](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) · [▶️ Demo ↗](https://pdsuwwz.github.io/chatgpt-vue3-light-mvp) · [🌐 Site ↗](https://botkit.likemashang.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chatgpt-vue3-light-mvp/)</sub>
 
 <a name="openai-chatkit-advanced-samples"></a>
 ### #&#8288;13 [openai-chatkit-advanced-samples](https://github.com/openai/openai-chatkit-advanced-samples) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: niche (19) · Freshness: active (89) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 672 · MIT · Aug 2026</sub>
@@ -232,26 +232,8 @@ Four ChatKit scenarios, each a FastAPI backend on the ChatKit Python SDK plus a 
 
 <sub>openai, chatkit · Needs openai-api-key, uv · [Repo](https://github.com/openai/openai-chatkit-advanced-samples) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openai-chatkit-advanced-samples/)</sub>
 
-<a name="ai-chat"></a>
-### #&#8288;14 [ai-chat](https://github.com/pushpak1300/ai-chat) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: niche (9) · Freshness: recent (75) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 383 · MIT · Jun 2026</sub>
-
-**Laravel 12 chat starter streaming replies through Prism to eight providers.**
-
-A Laravel 12 application with Inertia and Vue 3 that streams model replies over server-sent events through the Prism PHP SDK. Sanctum auth, user management, chat sharing and SQLite persistence are in place (MySQL or Postgres is a config change), and models are listed in an enum per provider: OpenAI, Anthropic, Gemini, Ollama, Groq, Mistral, DeepSeek, xAI. For Laravel teams who want a chat base in their own stack.
-
-- **+** Installs with laravel new --using=pushpak1300/ai-chat
-- **+** Auth, chat sharing and SSE streaming already wired
-- **+** Adding a provider or model is one enum case
-- **+** Tests included
-- **−** No tool calling, multimodal input or image generation yet; all on the roadmap
-- **−** README model list is dated (gpt-4o, claude-3-5); update the enum
-- **−** No Docker files
-- **−** PHP 8.3+ and Composer required
-
-<sub>PHP, prism, openai, anthropic, google · Needs php-8.3, composer, sqlite-or-mysql-or-postgres, provider-api-keys · GitHub template · env example file · [Repo](https://github.com/pushpak1300/ai-chat) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-chat/)</sub>
-
 <a name="chatgpt-android"></a>
-### #&#8288;15 [chatgpt-android](https://github.com/skydoves/chatgpt-android) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: popular (71) · Freshness: quiet (9) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Jan 2026</sub>
+### #&#8288;14 [chatgpt-android](https://github.com/skydoves/chatgpt-android) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: popular (71) · Freshness: quiet (9) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Jan 2026</sub>
 
 **Android ChatGPT client sample built with Jetpack Compose and Stream Chat SDK.**
 
@@ -268,8 +250,26 @@ A Kotlin Android app that sends messages to the OpenAI Chat API and shows the co
 
 <sub>Kotlin, OpenAI Chat API · Needs OpenAI API key, Stream Chat account and API key, Android SDK (min API 21) · [Repo](https://github.com/skydoves/chatgpt-android) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chatgpt-android/)</sub>
 
+<a name="ai-chat"></a>
+### #&#8288;15 [ai-chat](https://github.com/pushpak1300/ai-chat) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (6) · Freshness: recent (75) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 383 · MIT · Jun 2026</sub>
+
+**Laravel 12 chat starter streaming replies through Prism to eight providers.**
+
+A Laravel 12 application with Inertia and Vue 3 that streams model replies over server-sent events through the Prism PHP SDK. Sanctum auth, user management, chat sharing and SQLite persistence are in place (MySQL or Postgres is a config change), and models are listed in an enum per provider: OpenAI, Anthropic, Gemini, Ollama, Groq, Mistral, DeepSeek, xAI. For Laravel teams who want a chat base in their own stack.
+
+- **+** Installs with laravel new --using=pushpak1300/ai-chat
+- **+** Auth, chat sharing and SSE streaming already wired
+- **+** Adding a provider or model is one enum case
+- **+** Tests included
+- **−** No tool calling, multimodal input or image generation yet; all on the roadmap
+- **−** README model list is dated (gpt-4o, claude-3-5); update the enum
+- **−** No Docker files
+- **−** PHP 8.3+ and Composer required
+
+<sub>PHP, prism, openai, anthropic, google · Needs php-8.3, composer, sqlite-or-mysql-or-postgres, provider-api-keys · GitHub template · env example file · [Repo](https://github.com/pushpak1300/ai-chat) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-chat/)</sub>
+
 <a name="openai-chatkit-starter-app"></a>
-### #&#8288;16 [openai-chatkit-starter-app](https://github.com/openai/openai-chatkit-starter-app) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: niche (28) · Freshness: slowing (43) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 900 · MIT · Mar 2026</sub>
+### #&#8288;16 [openai-chatkit-starter-app](https://github.com/openai/openai-chatkit-starter-app) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: niche (28) · Freshness: slowing (43) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 899 · MIT · Mar 2026</sub>
 
 **Minimal self-hosted and managed OpenAI ChatKit reference apps.**
 
