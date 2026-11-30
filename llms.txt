@@ -1,12 +1,12 @@
 # Best of Vibe Coding
 
-> Best of Vibe Coding is a ranked list of 2,631 open-source projects for building software with AI: starter templates and SaaS boilerplates, coding agents and assistants, editors, skills and plugins, MCP servers for developers, code review, design to code, and the backends and hosting you ship on. Each entry has strengths, weaknesses and a score from public GitHub signals. Updated 2026-11-30 (UTC); the page refreshes twice a day from GitHub data.
+> Best of Vibe Coding is a ranked list of 2,630 open-source projects for building software with AI: starter templates and SaaS boilerplates, coding agents and assistants, editors, skills and plugins, MCP servers for developers, code review, design to code, and the backends and hosting you ship on. Each entry has strengths, weaknesses and a score from public GitHub signals. Updated 2026-11-30 (UTC); the page refreshes twice a day from GitHub data.
 
 Every entry is written from the project README and checked facts: tagline, summary, 2 to 4 strengths, 2 to 4 weaknesses, specs (GPU, RAM when stated, external dependencies, web port, Docker and compose files, license), demo, docs and website links, and a score out of 100 from public GitHub signals (the weights are in the README under "How we rank"). Specs say "unknown" when the README does not state them. Paid placements never affect the order.
 
 ## Pages
 
-- [Leaderboard](https://github.com/archestack/best-of-vibe-coding/blob/main/README.md): all 2631 projects in 13 categories, ranked, one table per category
+- [Leaderboard](https://github.com/archestack/best-of-vibe-coding/blob/main/README.md): all 2630 projects in 13 categories, ranked, one table per category
 - [Chat apps reviews](https://github.com/archestack/best-of-vibe-coding/blob/main/reviews/chat-apps.md): Chat interfaces and single-feature text apps you fork as the base of a conversational product. 20 projects.
 - [RAG and search reviews](https://github.com/archestack/best-of-vibe-coding/blob/main/reviews/rag-search.md): Retrieval over your own documents or data, answer engines, and natural-language-to-SQL starters. 37 projects.
 - [Agent and MCP starters reviews](https://github.com/archestack/best-of-vibe-coding/blob/main/reviews/agents.md): Agent backends and UIs to fork (LangGraph, ADK, OpenAI Agents SDK, Cloudflare Agents) and templates for MCP servers and chat-host apps. 115 projects.
@@ -19,7 +19,7 @@ Every entry is written from the project README and checked facts: tagline, summa
 - [Skills, plugins and prompts reviews](https://github.com/archestack/best-of-vibe-coding/blob/main/reviews/skills-plugins.md): Add-ons that make coding agents better (skills, plugins, rules, hooks, memory) and prompt collections to learn from or reuse. 935 projects.
 - [MCP servers for developers reviews](https://github.com/archestack/best-of-vibe-coding/blob/main/reviews/dev-mcp.md): MCP servers that give coding agents tools: docs lookup, browsers, GitHub, databases and code navigation. 232 projects.
 - [Code review and testing reviews](https://github.com/archestack/best-of-vibe-coding/blob/main/reviews/code-review.md): AI tools that review pull requests, write tests or find bugs, run in your CI or on your machine. 78 projects.
-- [Backends, databases and hosting reviews](https://github.com/archestack/best-of-vibe-coding/blob/main/reviews/backends.md): Open-source backends you ship apps on (auth, database, storage, APIs) and self-hosted platforms that deploy them from Git or Docker. 403 projects.
+- [Backends, databases and hosting reviews](https://github.com/archestack/best-of-vibe-coding/blob/main/reviews/backends.md): Open-source backends you ship apps on (auth, database, storage, APIs) and self-hosted platforms that deploy them from Git or Docker. 402 projects.
 
 ## Data
 
