@@ -41,7 +41,7 @@ Coolify manages servers reached over SSH and deploys applications from GitHub, G
 <sub>no GPU · Docker + Compose · Needs SSH-accessible server · README: alternative to Vercel, Heroku · [Repo](https://github.com/coollabsio/coolify) · [📖 Docs ↗](https://coolify.io/docs) · [🌐 Site ↗](https://coolify.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/coolify/)</sub>
 
 <a name="meteor"></a>
-### 🥉 [meteor](https://github.com/meteor/meteor) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 45k · custom license · Nov 2026</sub>
+### 🥉 [meteor](https://github.com/meteor/meteor) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 45k · custom license · Nov 2026</sub>
 
 **Full-stack JavaScript framework for web, mobile and desktop apps.**
 
@@ -147,8 +147,26 @@ Appwrite is a backend platform that bundles Auth, Databases, Storage, Functions,
 
 <sub>no GPU · Docker + Compose · Needs Docker · port 80 · [Repo](https://github.com/appwrite/appwrite) · [▶️ Demo ↗](https://cloud.appwrite.io) · [📖 Docs ↗](https://appwrite.io/docs) · [🌐 Site ↗](https://appwrite.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/appwrite/)</sub>
 
+<a name="compose"></a>
+### #&#8288;9 [compose](https://github.com/docker/compose) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 39k · Apache-2.0 · Nov 2026</sub>
+
+**CLI plugin that runs multi-container apps from a compose.yaml file.**
+
+Docker Compose is a Go-based Docker CLI plugin that reads a compose.yaml, following the Compose specification, and starts the defined services with `docker compose up`. It is not AI-specific; it is the general tool many self-hosted AI projects use to run their stacks. It ships bundled with Docker Desktop on Windows and macOS, and as release binaries for Linux.
+
+- **+** One command, `docker compose up`, builds and starts all services in a file
+- **+** Implements the open Compose specification, so files are portable between tools
+- **+** Included in Docker Desktop; Linux install is a single binary in cli-plugins
+- **+** Written in Go, with CI, Codecov and OpenSSF Scorecard badges in the README
+- **−** Not an AI project; no model, GPU or LLM features described in the README
+- **−** Requires a Docker engine to run containers
+- **−** Some Compose features are unavailable to Docker Swarm users, per the README
+- **−** README gives little detail beyond install and a short example; features are in external docs
+
+<sub>no GPU · Docker · Needs Docker Engine or Docker Desktop · [Repo](https://github.com/docker/compose) · [📖 Docs ↗](https://compose-spec.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/compose/)</sub>
+
 <a name="dragonfly"></a>
-### #&#8288;9 [dragonfly](https://github.com/dragonflydb/dragonfly) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 32k · custom license · Nov 2026</sub>
+### #&#8288;10 [dragonfly](https://github.com/dragonflydb/dragonfly) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 32k · custom license · Nov 2026</sub>
 
 **Multi-threaded in-memory data store compatible with Redis and Memcached APIs.**
 
@@ -166,7 +184,7 @@ Dragonfly is an in-memory data store written in C++ that speaks the Redis and Me
 <sub>no GPU · port 6379 · [Repo](https://github.com/dragonflydb/dragonfly) · [📖 Docs ↗](https://dragonflydb.io/docs) · [🌐 Site ↗](https://www.dragonflydb.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dragonfly/)</sub>
 
 <a name="scalar"></a>
-### #&#8288;10 [scalar](https://github.com/scalar/scalar) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · MIT · Nov 2026</sub>
+### #&#8288;11 [scalar](https://github.com/scalar/scalar) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · MIT · Nov 2026</sub>
 
 **OpenAPI API reference renderer and offline-first API client.**
 
@@ -183,26 +201,8 @@ Scalar renders OpenAPI/Swagger documents as an interactive API reference with a 
 
 <sub>no GPU · [Repo](https://github.com/scalar/scalar) · [▶️ Demo ↗](https://docs.scalar.com/swagger-editor) · [📖 Docs ↗](https://scalar.com/products/api-references/getting-started) · [🌐 Site ↗](https://scalar.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/scalar/)</sub>
 
-<a name="compose"></a>
-### #&#8288;11 [compose](https://github.com/docker/compose) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 39k · Apache-2.0 · Nov 2026</sub>
-
-**CLI plugin that runs multi-container apps from a compose.yaml file.**
-
-Docker Compose is a Go-based Docker CLI plugin that reads a compose.yaml, following the Compose specification, and starts the defined services with `docker compose up`. It is not AI-specific; it is the general tool many self-hosted AI projects use to run their stacks. It ships bundled with Docker Desktop on Windows and macOS, and as release binaries for Linux.
-
-- **+** One command, `docker compose up`, builds and starts all services in a file
-- **+** Implements the open Compose specification, so files are portable between tools
-- **+** Included in Docker Desktop; Linux install is a single binary in cli-plugins
-- **+** Written in Go, with CI, Codecov and OpenSSF Scorecard badges in the README
-- **−** Not an AI project; no model, GPU or LLM features described in the README
-- **−** Requires a Docker engine to run containers
-- **−** Some Compose features are unavailable to Docker Swarm users, per the README
-- **−** README gives little detail beyond install and a short example; features are in external docs
-
-<sub>no GPU · Docker · Needs Docker Engine or Docker Desktop · [Repo](https://github.com/docker/compose) · [📖 Docs ↗](https://compose-spec.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/compose/)</sub>
-
 <a name="remix"></a>
-### #&#8288;12 [remix](https://github.com/remix-run/remix) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · MIT · Nov 2026</sub>
+### #&#8288;12 [remix](https://github.com/remix-run/remix) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · MIT · Nov 2026</sub>
 
 **Web framework built from composable Fetch API packages for any JS runtime.**
 
@@ -220,7 +220,7 @@ Remix 3 is a monorepo of single-purpose TypeScript packages (fetch-router, compo
 <sub>no GPU · Needs Node.js, Bun, Deno or Cloudflare Workers, Optional: MySQL, PostgreSQL, SQLite, S3, Redis, Memcache · [Repo](https://github.com/remix-run/remix) · [🌐 Site ↗](https://remix.run) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/remix/)</sub>
 
 <a name="kestra"></a>
-### #&#8288;13 [kestra](https://github.com/kestra-io/kestra) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;13 [kestra](https://github.com/kestra-io/kestra) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · Apache-2.0 · Nov 2026</sub>
 
 **Event-driven workflow orchestrator with YAML flows, a UI editor and AI tasks.**
 
@@ -237,8 +237,42 @@ Kestra is a Java workflow orchestrator where flows are declared in YAML and edit
 
 <sub>no GPU · Docker + Compose · Needs Docker, PostgreSQL (production deployments, per cloud templates), Maven Central (slim image plugin auto-install) · Models: OpenAI, Anthropic, Google Gemini, Amazon Bedrock, Ollama · port 8080 · [Repo](https://github.com/kestra-io/kestra) · [📖 Docs ↗](https://kestra.io/docs) · [🌐 Site ↗](https://kestra.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kestra/)</sub>
 
+<a name="nocobase"></a>
+### #&#8288;14 [nocobase](https://github.com/nocobase/nocobase) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · custom license · Nov 2026</sub>
+
+**Open-source application foundation for business systems built by coding agents.**
+
+NocoBase is a TypeScript framework that supplies the shared building blocks of business apps, such as permissions, workflows and files, so coding agents only write business-specific logic. It installs through an agent Skill or `pnpm create @nocobase/app`, and the quick start runs on SQLite. The wider ecosystem also lists NocoBase Studio, which coordinates Claude Code, Codex and OpenCode, and prebuilt Solutions.
+
+- **+** Permissions, workflows and files ship ready, so agents do not rebuild them per project
+- **+** Quick start uses SQLite, so no separate database server is needed
+- **+** Install through an agent Skill (nocobase-create-app) or a pnpm create command
+- **−** Quick start installs the beta tag (@beta), not a stable release
+- **−** Requires Node.js 24+ and pnpm 11; Windows users must use WSL
+- **−** No Docker or compose files detected in the repository
+
+<sub>no GPU · Needs Node.js 24+, pnpm 11 · Models: Claude Code, Codex, OpenCode · [Repo](https://github.com/nocobase/nocobase) · [📖 Docs ↗](https://docs.nocobase.com/) · [🌐 Site ↗](https://www.nocobase.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nocobase/)</sub>
+
+<a name="coder"></a>
+### #&#8288;15 [coder](https://github.com/coder/coder) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · AGPL-3.0 · Nov 2026</sub>
+
+**Self-hosted cloud dev environments defined in Terraform, with AI coding agents.**
+
+Coder provisions cloud development workspaces from Terraform templates (EC2 VMs, Kubernetes Pods, Docker containers), connects them over a WireGuard tunnel, and shuts them down when idle. Coder Agents runs an AI coding agent loop in the control plane, so workspaces hold no LLM API keys. It accepts Anthropic, OpenAI, Google, Bedrock or self-hosted models.
+
+- **+** Workspaces defined in Terraform, so any infrastructure Terraform supports can host them
+- **+** Agent loop runs in the control plane; no LLM credentials stored in workspaces
+- **+** Idle workspaces shut down automatically to cut compute cost
+- **+** Built-in database for evaluation; PostgreSQL 13+ for production
+- **−** Premium tier gates features aimed at large teams, plus dedicated support
+- **−** AGPL-3.0 license may be a problem for some organizations
+- **−** Production use needs PostgreSQL and an external access URL
+- **−** Templates require Terraform knowledge to write and maintain
+
+<sub>no GPU · Compose · Needs PostgreSQL 13+ (production), Terraform · Models: Anthropic, OpenAI, Google, Bedrock, self-hosted · port 3000 · [Repo](https://github.com/coder/coder) · [📖 Docs ↗](https://coder.com/docs) · [🌐 Site ↗](https://coder.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/coder/)</sub>
+
 <a name="duckdb"></a>
-### #&#8288;14 [duckdb](https://github.com/duckdb/duckdb) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 44k · MIT · Nov 2026</sub>
+### #&#8288;16 [duckdb](https://github.com/duckdb/duckdb) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 44k · MIT · Nov 2026</sub>
 
 **In-process analytical SQL database that queries CSV, Parquet and JSON files directly.**
 
@@ -256,7 +290,7 @@ DuckDB is an embedded analytical database written in C++ that runs inside the ho
 <sub>[Repo](https://github.com/duckdb/duckdb) · [📖 Docs ↗](https://duckdb.org/docs/current/) · [🌐 Site ↗](https://duckdb.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/duckdb/)</sub>
 
 <a name="nacos"></a>
-### #&#8288;15 [nacos](https://github.com/alibaba/nacos) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;17 [nacos](https://github.com/alibaba/nacos) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · Apache-2.0 · Nov 2026</sub>
 
 **Service discovery, health checking and dynamic config server for microservices.**
 
@@ -273,7 +307,7 @@ Nacos is a Java server that lets services register and discover each other over 
 <sub>no GPU · [Repo](https://github.com/alibaba/nacos) · [📖 Docs ↗](https://nacos.io/docs/latest/overview/) · [🌐 Site ↗](https://nacos.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nacos/)</sub>
 
 <a name="spacetimedb"></a>
-### #&#8288;16 [spacetimedb](https://github.com/clockworklabs/spacetimedb) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · custom license · Nov 2026</sub>
+### #&#8288;18 [spacetimedb](https://github.com/clockworklabs/spacetimedb) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · custom license · Nov 2026</sub>
 
 **Relational database that runs your server logic as modules and syncs clients live.**
 
@@ -289,40 +323,6 @@ SpacetimeDB is a relational database that hosts application logic written as mod
 - **−** Quick start publishes to Maincloud, which has pricing
 
 <sub>no GPU · Docker + Compose · port 3000 · [Repo](https://github.com/clockworklabs/spacetimedb) · [📖 Docs ↗](https://spacetimedb.com/docs) · [🌐 Site ↗](https://spacetimedb.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/spacetimedb/)</sub>
-
-<a name="nocobase"></a>
-### #&#8288;17 [nocobase](https://github.com/nocobase/nocobase) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · custom license · Nov 2026</sub>
-
-**Open-source application foundation for business systems built by coding agents.**
-
-NocoBase is a TypeScript framework that supplies the shared building blocks of business apps, such as permissions, workflows and files, so coding agents only write business-specific logic. It installs through an agent Skill or `pnpm create @nocobase/app`, and the quick start runs on SQLite. The wider ecosystem also lists NocoBase Studio, which coordinates Claude Code, Codex and OpenCode, and prebuilt Solutions.
-
-- **+** Permissions, workflows and files ship ready, so agents do not rebuild them per project
-- **+** Quick start uses SQLite, so no separate database server is needed
-- **+** Install through an agent Skill (nocobase-create-app) or a pnpm create command
-- **−** Quick start installs the beta tag (@beta), not a stable release
-- **−** Requires Node.js 24+ and pnpm 11; Windows users must use WSL
-- **−** No Docker or compose files detected in the repository
-
-<sub>no GPU · Needs Node.js 24+, pnpm 11 · Models: Claude Code, Codex, OpenCode · [Repo](https://github.com/nocobase/nocobase) · [📖 Docs ↗](https://docs.nocobase.com/) · [🌐 Site ↗](https://www.nocobase.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nocobase/)</sub>
-
-<a name="coder"></a>
-### #&#8288;18 [coder](https://github.com/coder/coder) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · AGPL-3.0 · Nov 2026</sub>
-
-**Self-hosted cloud dev environments defined in Terraform, with AI coding agents.**
-
-Coder provisions cloud development workspaces from Terraform templates (EC2 VMs, Kubernetes Pods, Docker containers), connects them over a WireGuard tunnel, and shuts them down when idle. Coder Agents runs an AI coding agent loop in the control plane, so workspaces hold no LLM API keys. It accepts Anthropic, OpenAI, Google, Bedrock or self-hosted models.
-
-- **+** Workspaces defined in Terraform, so any infrastructure Terraform supports can host them
-- **+** Agent loop runs in the control plane; no LLM credentials stored in workspaces
-- **+** Idle workspaces shut down automatically to cut compute cost
-- **+** Built-in database for evaluation; PostgreSQL 13+ for production
-- **−** Premium tier gates features aimed at large teams, plus dedicated support
-- **−** AGPL-3.0 license may be a problem for some organizations
-- **−** Production use needs PostgreSQL and an external access URL
-- **−** Templates require Terraform knowledge to write and maintain
-
-<sub>no GPU · Compose · Needs PostgreSQL 13+ (production), Terraform · Models: Anthropic, OpenAI, Google, Bedrock, self-hosted · port 3000 · [Repo](https://github.com/coder/coder) · [📖 Docs ↗](https://coder.com/docs) · [🌐 Site ↗](https://coder.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/coder/)</sub>
 
 <a name="ktor"></a>
 ### #&#8288;19 [ktor](https://github.com/ktorio/ktor) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Nov 2026</sub>
@@ -467,7 +467,7 @@ Turborepo is a build system distributed as the `turbo` npm package and implement
 <sub>no GPU · [Repo](https://github.com/vercel/turborepo) · [🌐 Site ↗](https://turborepo.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/turborepo/)</sub>
 
 <a name="nango"></a>
-### #&#8288;27 [nango](https://github.com/nangohq/nango) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · custom license · Nov 2026</sub>
+### #&#8288;27 [nango](https://github.com/nangohq/nango) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · custom license · Nov 2026</sub>
 
 **Managed OAuth, API proxy and TypeScript functions for agent integrations.**
 
@@ -483,8 +483,26 @@ Nango handles OAuth and API-key auth, token refresh and credential storage for 1
 
 <sub>no GPU · Docker + Compose · [Repo](https://github.com/nangohq/nango) · [📖 Docs ↗](https://nango.dev/docs/) · [🌐 Site ↗](https://nango.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nango/)</sub>
 
+<a name="node-mongodb-native"></a>
+### #&#8288;28 [node-mongodb-native](https://github.com/mongodb/node-mongodb-native) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Nov 2026</sub>
+
+**Official MongoDB driver for Node.js with TypeScript types.**
+
+The official MongoDB client library for Node.js, installed with `npm install mongodb`. It provides MongoClient, CRUD operations, indexing and a typed error hierarchy, and supports MongoDB servers 4.4+. Optional add-on packages cover zstd and snappy compression, field-level and queryable encryption, and Kerberos and AWS authentication.
+
+- **+** Maintained by MongoDB; releases are GPG-signed and carry npm provenance attestations
+- **+** Ships TypeScript types, checked against typescript 5.6.0 and later
+- **+** Semantic versioning with a documented error class tree safe for instanceof checks
+- **+** Optional packages for field-level encryption, Kerberos and zstd compression
+- **−** Works only with MongoDB; not a general database abstraction or ODM
+- **−** Native add-ons (kerberos, encryption, zstd) can hit C++ compilation problems
+- **−** Non-Node runtimes are still in progress; SCRAM-SHA-1 needs Node.js
+- **−** Experimental features are excluded from semver and may break in any release
+
+<sub>no GPU · Needs MongoDB server 4.4+, Node.js · [Repo](https://github.com/mongodb/node-mongodb-native) · [📖 Docs ↗](https://mongodb.github.io/node-mongodb-native) · [🌐 Site ↗](https://www.mongodb.com/docs/drivers/node) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/node-mongodb-native/)</sub>
+
 <a name="mongo-go-driver"></a>
-### #&#8288;28 [mongo-go-driver](https://github.com/mongodb/mongo-go-driver) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.5k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;29 [mongo-go-driver](https://github.com/mongodb/mongo-go-driver) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.5k · Apache-2.0 · Nov 2026</sub>
 
 **Official MongoDB driver for Go, with a BSON package.**
 
@@ -502,7 +520,7 @@ Go client library for MongoDB, installed as a Go module (go.mongodb.org/mongo-dr
 <sub>no GPU · Docker · Needs MongoDB 4.4+ · [Repo](https://github.com/mongodb/mongo-go-driver) · [📖 Docs ↗](https://www.mongodb.com/docs/drivers/go/current/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mongo-go-driver/)</sub>
 
 <a name="nest"></a>
-### #&#8288;29 [nest](https://github.com/nestjs/nest) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 77k · MIT · Nov 2026</sub>
+### #&#8288;30 [nest](https://github.com/nestjs/nest) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 77k · MIT · Nov 2026</sub>
 
 **TypeScript framework for structured Node.js backends with dependency injection.**
 
@@ -520,7 +538,7 @@ Nest is a TypeScript backend framework for Node.js that provides modules, depend
 <sub>no GPU · Needs Node.js · port 3000 · [Repo](https://github.com/nestjs/nest) · [📖 Docs ↗](https://docs.nestjs.com) · [🌐 Site ↗](https://nestjs.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nest/)</sub>
 
 <a name="rails"></a>
-### #&#8288;30 [rails](https://github.com/rails/rails) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 59k · MIT · Nov 2026</sub>
+### #&#8288;31 [rails](https://github.com/rails/rails) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 59k · MIT · Nov 2026</sub>
 
 **Ruby MVC web framework with ORM, mailers, jobs, WebSockets and file storage.**
 
@@ -538,7 +556,7 @@ Rails is a Ruby web framework for database-backed applications built on the Mode
 <sub>no GPU · Needs Ruby · port 3000 · [Repo](https://github.com/rails/rails) · [📖 Docs ↗](https://guides.rubyonrails.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rails/)</sub>
 
 <a name="orm"></a>
-### #&#8288;31 [prisma/orm](https://github.com/prisma/orm) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 48k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;32 [prisma/orm](https://github.com/prisma/orm) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 48k · Apache-2.0 · Nov 2026</sub>
 
 **TypeScript ORM for PostgreSQL and MongoDB with a plugin SPI and agent skills.**
 
@@ -556,7 +574,7 @@ Prisma 8 is a TypeScript rewrite of Prisma ORM that targets PostgreSQL and Mongo
 <sub>no GPU · Compose · Needs Node.js 24+, PostgreSQL or MongoDB · [Repo](https://github.com/prisma/orm) · [📖 Docs ↗](https://www.prisma.io/docs/orm) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/orm/)</sub>
 
 <a name="tidb"></a>
-### #&#8288;32 [tidb](https://github.com/pingcap/tidb) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: ready (100) (each out of 100, weighted). Click for how we rank.") · ⭐ 41k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;33 [tidb](https://github.com/pingcap/tidb) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: ready (100) (each out of 100, weighted). Click for how we rank.") · ⭐ 41k · Apache-2.0 · Nov 2026</sub>
 
 **Distributed MySQL-compatible SQL database with row and columnar storage.**
 
@@ -574,7 +592,7 @@ TiDB is a distributed SQL database written in Go that speaks the MySQL 8.0 proto
 <sub>no GPU · Docker · Needs TiKV, PD, TiFlash (optional) · [Repo](https://github.com/pingcap/tidb) · [▶️ Demo ↗](https://play.tidbcloud.com/?utm_source=github&utm_medium=tidb_readme) · [📖 Docs ↗](https://docs.pingcap.com/tidb/stable?utm_source=github&utm_medium=tidb) · [🌐 Site ↗](https://www.pingcap.com/?utm_source=github&utm_medium=tidb) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tidb/)</sub>
 
 <a name="novu"></a>
-### #&#8288;33 [novu](https://github.com/novuhq/novu) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 40k · custom license · Nov 2026</sub>
+### #&#8288;34 [novu](https://github.com/novuhq/novu) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 40k · custom license · Nov 2026</sub>
 
 **Notification API and agent messaging layer for Inbox, email, SMS, push and chat.**
 
@@ -592,7 +610,7 @@ Novu exposes one API for sending notifications through Inbox, email, SMS, push a
 <sub>no GPU · Compose · [Repo](https://github.com/novuhq/novu) · [📖 Docs ↗](https://docs.novu.co) · [🌐 Site ↗](https://novu.co) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/novu/)</sub>
 
 <a name="surrealdb"></a>
-### #&#8288;34 [surrealdb](https://github.com/surrealdb/surrealdb) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 33k · custom license · Nov 2026</sub>
+### #&#8288;35 [surrealdb](https://github.com/surrealdb/surrealdb) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 33k · custom license · Nov 2026</sub>
 
 **Multi-model database in one Rust binary with built-in auth and live queries.**
 
@@ -610,7 +628,7 @@ SurrealDB is a database written in Rust that stores document, graph, relational,
 <sub>no GPU · Docker · port 8000 · [Repo](https://github.com/surrealdb/surrealdb) · [📖 Docs ↗](https://surrealdb.com/docs) · [🌐 Site ↗](https://surrealdb.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/surrealdb/)</sub>
 
 <a name="saleor"></a>
-### #&#8288;35 [saleor](https://github.com/saleor/saleor) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · BSD-3-Clause · Nov 2026</sub>
+### #&#8288;36 [saleor](https://github.com/saleor/saleor) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · BSD-3-Clause · Nov 2026</sub>
 
 **Headless, GraphQL-only commerce backend for composable storefronts.**
 
@@ -627,26 +645,26 @@ Saleor is a Python e-commerce backend that exposes catalog, orders, payments and
 
 <sub>no GPU · Docker · [Repo](https://github.com/saleor/saleor) · [▶️ Demo ↗](https://storefront.saleor.io/) · [📖 Docs ↗](https://docs.saleor.io/) · [🌐 Site ↗](https://saleor.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/saleor/)</sub>
 
-<a name="node-mongodb-native"></a>
-### #&#8288;36 [node-mongodb-native](https://github.com/mongodb/node-mongodb-native) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Nov 2026</sub>
+<a name="casdoor"></a>
+### #&#8288;37 [casdoor](https://github.com/casdoor/casdoor) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Nov 2026</sub>
 
-**Official MongoDB driver for Node.js with TypeScript types.**
+**Self-hosted SSO and identity provider with web console.**
 
-The official MongoDB client library for Node.js, installed with `npm install mongodb`. It provides MongoClient, CRUD operations, indexing and a typed error hierarchy, and supports MongoDB servers 4.4+. Optional add-on packages cover zstd and snappy compression, field-level and queryable encryption, and Kerberos and AWS authentication.
+Casdoor is a Go identity and access management server that stores users, issues tokens and provides a web console. It supports OAuth 2.0, OIDC, SAML 2.0, CAS, LDAP, SCIM 2.0, WebAuthn and TOTP/MFA, with social login via Google, GitHub and Entra ID. It also includes an MCP gateway and A2A support, and authorization uses Casbin models.
 
-- **+** Maintained by MongoDB; releases are GPG-signed and carry npm provenance attestations
-- **+** Ships TypeScript types, checked against typescript 5.6.0 and later
-- **+** Semantic versioning with a documented error class tree safe for instanceof checks
-- **+** Optional packages for field-level encryption, Kerberos and zstd compression
-- **−** Works only with MongoDB; not a general database abstraction or ODM
-- **−** Native add-ons (kerberos, encryption, zstd) can hit C++ compilation problems
-- **−** Non-Node runtimes are still in progress; SCRAM-SHA-1 needs Node.js
-- **−** Experimental features are excluded from semver and may break in any release
+- **+** Many protocols on one user directory: OAuth, OIDC, SAML, CAS, LDAP, SCIM
+- **+** Organizations, applications and providers editable in the UI without redeploy
+- **+** Config as code via init data file and an official Terraform provider
+- **+** SDKs for Go, Java, Python, Node.js, .NET, PHP and Rust, plus app Marketplace
+- **−** All-in-one Docker image keeps SQLite data in the container; not for production
+- **−** Compose file builds from source, so first start takes several minutes
+- **−** Running more than one replica requires Redis
+- **−** Old Ant Design console is no longer built; upgrading from v3 to v4 needs a guide
 
-<sub>no GPU · Needs MongoDB server 4.4+, Node.js · [Repo](https://github.com/mongodb/node-mongodb-native) · [📖 Docs ↗](https://mongodb.github.io/node-mongodb-native) · [🌐 Site ↗](https://www.mongodb.com/docs/drivers/node) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/node-mongodb-native/)</sub>
+<sub>no GPU · Docker + Compose · Needs MySQL, PostgreSQL, SQLite or SQL Server, Redis (optional, needed for multiple replicas) · port 8000 · [Repo](https://github.com/casdoor/casdoor) · [▶️ Demo ↗](https://demo.casdoor.com) · [📖 Docs ↗](https://casdoor.ai/docs/overview) · [🌐 Site ↗](https://casdoor.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/casdoor/)</sub>
 
 <a name="clickhouse"></a>
-### #&#8288;37 [clickhouse](https://github.com/clickhouse/clickhouse) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 51k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;38 [clickhouse](https://github.com/clickhouse/clickhouse) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 51k · Apache-2.0 · Nov 2026</sub>
 
 **Column-oriented database for real-time analytical reports.**
 
@@ -663,7 +681,7 @@ ClickHouse is an open-source column-oriented database management system written 
 <sub>Docker · [Repo](https://github.com/clickhouse/clickhouse) · [📖 Docs ↗](https://clickhouse.com/docs/) · [🌐 Site ↗](https://clickhouse.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/clickhouse/)</sub>
 
 <a name="seaweedfs"></a>
-### #&#8288;38 [seaweedfs](https://github.com/seaweedfs/seaweedfs) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 36k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;39 [seaweedfs](https://github.com/seaweedfs/seaweedfs) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 36k · Apache-2.0 · Nov 2026</sub>
 
 **Distributed object store and file system with S3 API and Iceberg catalog.**
 
@@ -681,7 +699,7 @@ SeaweedFS is a Go distributed storage system built from master, volume and filer
 <sub>no GPU · Docker + Compose · Needs Optional filer metadata store (PostgreSQL, MySQL, Redis, etc.), weed-vector binary for S3 Vectors · port 8333 · [Repo](https://github.com/seaweedfs/seaweedfs) · [📖 Docs ↗](https://github.com/seaweedfs/seaweedfs/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/seaweedfs/)</sub>
 
 <a name="graphql-engine"></a>
-### #&#8288;39 [graphql-engine](https://github.com/hasura/graphql-engine) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 32k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;40 [graphql-engine](https://github.com/hasura/graphql-engine) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 32k · Apache-2.0 · Nov 2026</sub>
 
 **GraphQL API layer over Postgres, MongoDB, ClickHouse and SQL Server.**
 
@@ -699,7 +717,7 @@ Hasura GraphQL Engine exposes data from PostgreSQL and its flavors, MongoDB, Cli
 <sub>no GPU · Compose · Needs PostgreSQL, MongoDB, ClickHouse, MS SQL Server · [Repo](https://github.com/hasura/graphql-engine) · [📖 Docs ↗](https://hasura.io/docs/3.0/) · [🌐 Site ↗](https://hasura.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/graphql-engine/)</sub>
 
 <a name="pulumi"></a>
-### #&#8288;40 [pulumi](https://github.com/pulumi/pulumi) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;41 [pulumi](https://github.com/pulumi/pulumi) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · Apache-2.0 · Nov 2026</sub>
 
 **Infrastructure as code CLI and engine using general-purpose programming languages.**
 
@@ -717,7 +735,7 @@ Pulumi is a CLI, engine and set of language SDKs that provision cloud resources 
 <sub>Needs Cloud provider account (AWS, Azure, GCP, Kubernetes, etc.), Language runtime: Node.js, Python, Go, .NET or JDK 11+ · [Repo](https://github.com/pulumi/pulumi) · [📖 Docs ↗](https://www.pulumi.com/docs/) · [🌐 Site ↗](https://www.pulumi.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pulumi/)</sub>
 
 <a name="temporal"></a>
-### #&#8288;41 [temporal](https://github.com/temporalio/temporal) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · MIT · Nov 2026</sub>
+### #&#8288;42 [temporal](https://github.com/temporalio/temporal) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · MIT · Nov 2026</sub>
 
 **Durable execution server that runs workflows and retries failed steps.**
 
@@ -735,7 +753,7 @@ Temporal is the server side of a durable execution platform, written in Go. It r
 <sub>Docker · port 8233 · [Repo](https://github.com/temporalio/temporal) · [📖 Docs ↗](https://docs.temporal.io/) · [🌐 Site ↗](https://temporal.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/temporal/)</sub>
 
 <a name="rxdb"></a>
-### #&#8288;42 [rxdb](https://github.com/pubkey/rxdb) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;43 [rxdb](https://github.com/pubkey/rxdb) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Nov 2026</sub>
 
 **Local-first reactive NoSQL database for JavaScript apps with sync.**
 
@@ -753,7 +771,7 @@ RxDB is a NoSQL database that runs inside JavaScript clients: browsers, Node.js,
 <sub>no GPU · Needs rxjs · [Repo](https://github.com/pubkey/rxdb) · [📖 Docs ↗](https://rxdb.info/quickstart.html) · [🌐 Site ↗](https://rxdb.info/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rxdb/)</sub>
 
 <a name="onedev"></a>
-### #&#8288;43 [onedev](https://github.com/theonedev/onedev) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Nov 2026</sub>
+### #&#8288;44 [onedev](https://github.com/theonedev/onedev) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Nov 2026</sub>
 
 **Self-hosted Git server with CI/CD, issues, packages and AI agents.**
 
@@ -771,7 +789,7 @@ OneDev is a Java-based self-hosted Git platform that combines code hosting, pull
 <sub>RAM ≥ 2 GB · no GPU · Models: OpenCode, Claude Code, Codex · [Repo](https://github.com/theonedev/onedev) · [▶️ Demo ↗](https://code.onedev.io) · [📖 Docs ↗](https://docs.onedev.io) · [🌐 Site ↗](https://onedev.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/onedev/)</sub>
 
 <a name="caprover"></a>
-### #&#8288;44 [caprover](https://github.com/caprover/caprover) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · custom license · Nov 2026</sub>
+### #&#8288;45 [caprover](https://github.com/caprover/caprover) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · custom license · Nov 2026</sub>
 
 **Self-hosted app and database deployment manager with CLI and web GUI.**
 
@@ -788,26 +806,26 @@ CapRover is a self-hosted deployment platform that runs apps and databases on yo
 
 <sub>no GPU · Needs Docker, Docker Swarm, nginx, Let's Encrypt, NetData · [Repo](https://github.com/caprover/caprover) · [📖 Docs ↗](https://caprover.com/) · [🌐 Site ↗](https://caprover.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/caprover/)</sub>
 
-<a name="casdoor"></a>
-### #&#8288;45 [casdoor](https://github.com/casdoor/casdoor) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Nov 2026</sub>
+<a name="emdash-cms-emdash"></a>
+### #&#8288;46 [emdash-cms/emdash](https://github.com/emdash-cms/emdash) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Nov 2026</sub>
 
-**Self-hosted SSO and identity provider with web console.**
+**TypeScript CMS on Astro with sandboxed plugins and a built-in MCP server.**
 
-Casdoor is a Go identity and access management server that stores users, issues tokens and provides a web console. It supports OAuth 2.0, OIDC, SAML 2.0, CAS, LDAP, SCIM 2.0, WebAuthn and TOTP/MFA, with social login via Google, GitHub and Entra ID. It also includes an MCP gateway and A2A support, and authorization uses Casbin models.
+EmDash is an Astro integration that adds an admin panel, REST API, passkey-first auth, media library and plugin system to an Astro site. Content types are defined in the database through the admin UI, with each collection backed by a real SQL table and rich text stored as Portable Text. It runs on Cloudflare (D1, R2, Workers) or on Node.js with SQLite, and includes a WordPress import wizard.
 
-- **+** Many protocols on one user directory: OAuth, OIDC, SAML, CAS, LDAP, SCIM
-- **+** Organizations, applications and providers editable in the UI without redeploy
-- **+** Config as code via init data file and an official Terraform provider
-- **+** SDKs for Go, Java, Python, Node.js, .NET, PHP and Rust, plus app Marketplace
-- **−** All-in-one Docker image keeps SQLite data in the container; not for production
-- **−** Compose file builds from source, so first start takes several minutes
-- **−** Running more than one replica requires Redis
-- **−** Old Ant Design console is no longer built; upgrading from v3 to v4 needs a guide
+- **+** Plugins run in sandboxed Worker isolates with declared capability manifests
+- **+** Portable storage layers: SQLite, D1, Turso, PostgreSQL; R2, S3 or local files
+- **+** Imports WordPress content from WXR exports, REST API or WordPress.com
+- **+** Ships a CLI, agent skills and a built-in MCP server for AI tools
+- **−** Tied to Astro; the CMS is an integration, not a standalone service
+- **−** First-party plugins and plugin tooling are still on 0.x and may change
+- **−** Plugin sandboxing needs Worker Loaders on Cloudflare or a workerd child process on Node
+- **−** Three starter templates only: blog, marketing and portfolio
 
-<sub>no GPU · Docker + Compose · Needs MySQL, PostgreSQL, SQLite or SQL Server, Redis (optional, needed for multiple replicas) · port 8000 · [Repo](https://github.com/casdoor/casdoor) · [▶️ Demo ↗](https://demo.casdoor.com) · [📖 Docs ↗](https://casdoor.ai/docs/overview) · [🌐 Site ↗](https://casdoor.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/casdoor/)</sub>
+<sub>no GPU · Docker + Compose · Needs Astro, Cloudflare D1/R2/Workers or Node.js with SQLite, Optional: PostgreSQL, Turso/libSQL, S3, Redis · port 4321 · [Repo](https://github.com/emdash-cms/emdash) · [📖 Docs ↗](https://docs.emdashcms.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/emdash-cms-emdash/)</sub>
 
 <a name="starrocks"></a>
-### #&#8288;46 [starrocks](https://github.com/starrocks/starrocks) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;47 [starrocks](https://github.com/starrocks/starrocks) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Nov 2026</sub>
 
 **Distributed vectorized SQL engine for real-time and data lake analytics.**
 
@@ -824,7 +842,7 @@ StarRocks is an MySQL-protocol-compatible analytical database with a cost-based 
 <sub>Compose · [Repo](https://github.com/starrocks/starrocks) · [▶️ Demo ↗](https://github.com/StarRocks/demo) · [📖 Docs ↗](https://docs.starrocks.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/starrocks/)</sub>
 
 <a name="frappe"></a>
-### #&#8288;47 [frappe](https://github.com/frappe/frappe) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Nov 2026</sub>
+### #&#8288;48 [frappe](https://github.com/frappe/frappe) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Nov 2026</sub>
 
 **Full-stack Python and JavaScript framework with metadata-driven admin UI and REST API.**
 
@@ -842,7 +860,7 @@ Frappe Framework is a full-stack web framework using Python and MariaDB on the s
 <sub>no GPU · Needs MariaDB, bench, Docker (optional) · port 8000 · [Repo](https://github.com/frappe/frappe) · [📖 Docs ↗](https://docs.frappe.io/framework) · [🌐 Site ↗](https://frappe.io/framework) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/frappe/)</sub>
 
 <a name="flexprice"></a>
-### #&#8288;48 [flexprice](https://github.com/flexprice/flexprice) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;49 [flexprice](https://github.com/flexprice/flexprice) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · AGPL-3.0 · Nov 2026</sub>
 
 **Usage-based billing and metering API with credits, plans and invoicing.**
 
@@ -860,7 +878,7 @@ Flexprice is a Go billing backend that ingests usage events through an API or SD
 <sub>no GPU · Docker + Compose · Needs PostgreSQL, Kafka, ClickHouse, Temporal, Redis, Docker Compose · port 8080 · [Repo](https://github.com/flexprice/flexprice) · [▶️ Demo ↗](https://www.loom.com/share/60d8308781254fe0bc5be341501f9fd5) · [📖 Docs ↗](https://docs.flexprice.io) · [🌐 Site ↗](https://flexprice.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/flexprice/)</sub>
 
 <a name="nocodb"></a>
-### #&#8288;49 [nocodb](https://github.com/nocodb/nocodb) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 66k · custom license · Nov 2026</sub>
+### #&#8288;50 [nocodb](https://github.com/nocodb/nocodb) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 66k · custom license · Nov 2026</sub>
 
 **Spreadsheet-style web UI and REST API on top of SQL databases.**
 
@@ -878,7 +896,7 @@ NocoDB provides an Airtable-like interface for creating and editing tables, with
 <sub>no GPU · Compose · Needs SQLite or PostgreSQL, Redis (auto-upstall setup), Traefik (auto-upstall setup) · port 8080 · [Repo](https://github.com/nocodb/nocodb) · [📖 Docs ↗](https://docs.nocodb.com/) · [🌐 Site ↗](https://www.nocodb.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nocodb/)</sub>
 
 <a name="payload"></a>
-### #&#8288;50 [payload](https://github.com/payloadcms/payload) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 46k · MIT · Nov 2026</sub>
+### #&#8288;51 [payload](https://github.com/payloadcms/payload) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 46k · MIT · Nov 2026</sub>
 
 **Next.js-native headless CMS and app framework with a React admin panel.**
 
@@ -895,7 +913,7 @@ Payload installs into an existing Next.js /app folder and provides a TypeScript 
 <sub>no GPU · Needs Next.js, Database (Neon Postgres or Cloudflare D1 in one-click deploys) · [Repo](https://github.com/payloadcms/payload) · [📖 Docs ↗](https://payloadcms.com/docs/getting-started/what-is-payload) · [🌐 Site ↗](https://payloadcms.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/payload/)</sub>
 
 <a name="dokku"></a>
-### #&#8288;51 [dokku](https://github.com/dokku/dokku) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 32k · MIT · Nov 2026</sub>
+### #&#8288;52 [dokku](https://github.com/dokku/dokku) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 32k · MIT · Nov 2026</sub>
 
 **Self-hosted Heroku-style PaaS that deploys apps with git push.**
 
@@ -913,7 +931,7 @@ Dokku is a small platform-as-a-service written in Go that runs on a single Ubunt
 <sub>no GPU · Docker · Needs Docker, SSH keypair, Ubuntu or Debian VM · [Repo](https://github.com/dokku/dokku) · [📖 Docs ↗](https://dokku.com/docs/getting-started/installation/) · [🌐 Site ↗](https://dokku.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dokku/)</sub>
 
 <a name="symfony"></a>
-### #&#8288;52 [symfony](https://github.com/symfony/symfony) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 31k · MIT · Nov 2026</sub>
+### #&#8288;53 [symfony](https://github.com/symfony/symfony) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 31k · MIT · Nov 2026</sub>
 
 **PHP web and console framework with a set of reusable components.**
 
@@ -931,7 +949,7 @@ Symfony is a PHP framework for web and console applications, and it also ships i
 <sub>Needs PHP, Composer · [Repo](https://github.com/symfony/symfony) · [📖 Docs ↗](https://symfony.com/doc/current/index.html) · [🌐 Site ↗](https://symfony.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/symfony/)</sub>
 
 <a name="rqlite"></a>
-### #&#8288;53 [rqlite](https://github.com/rqlite/rqlite) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Nov 2026</sub>
+### #&#8288;54 [rqlite](https://github.com/rqlite/rqlite) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Nov 2026</sub>
 
 **Distributed, fault-tolerant relational database built on SQLite.**
 
@@ -948,7 +966,7 @@ rqlite replicates a SQLite database across a cluster of nodes and exposes it thr
 <sub>no GPU · Docker · port 4001 · [Repo](https://github.com/rqlite/rqlite) · [📖 Docs ↗](https://rqlite.io/docs/quick-start/) · [🌐 Site ↗](https://rqlite.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rqlite/)</sub>
 
 <a name="mybatis-plus"></a>
-### #&#8288;54 [mybatis-plus](https://github.com/baomidou/mybatis-plus) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;55 [mybatis-plus](https://github.com/baomidou/mybatis-plus) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Nov 2026</sub>
 
 **MyBatis extension adding CRUD mappers, query wrappers and pagination for Java.**
 
@@ -966,7 +984,7 @@ MyBatis-Plus is a Java library layered on MyBatis. Extending BaseMapper gives a 
 <sub>no GPU · Needs MyBatis, Spring Boot (optional starters), JSqlParser (optional), Relational database · [Repo](https://github.com/baomidou/mybatis-plus) · [📖 Docs ↗](https://baomidou.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mybatis-plus/)</sub>
 
 <a name="bytebase"></a>
-### #&#8288;55 [bytebase](https://github.com/bytebase/bytebase) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · custom license · Nov 2026</sub>
+### #&#8288;56 [bytebase](https://github.com/bytebase/bytebase) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · custom license · Nov 2026</sub>
 
 **Database change review, access control and audit platform for SQL and NoSQL.**
 
@@ -982,24 +1000,6 @@ Bytebase sits between users, including AI agents, and databases such as PostgreS
 - **−** AI features are secondary and need extra integration to be useful
 
 <sub>no GPU · port 8080 · [Repo](https://github.com/bytebase/bytebase) · [📖 Docs ↗](https://docs.bytebase.com) · [🌐 Site ↗](https://www.bytebase.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bytebase/)</sub>
-
-<a name="emdash-cms-emdash"></a>
-### #&#8288;56 [emdash-cms/emdash](https://github.com/emdash-cms/emdash) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Nov 2026</sub>
-
-**TypeScript CMS on Astro with sandboxed plugins and a built-in MCP server.**
-
-EmDash is an Astro integration that adds an admin panel, REST API, passkey-first auth, media library and plugin system to an Astro site. Content types are defined in the database through the admin UI, with each collection backed by a real SQL table and rich text stored as Portable Text. It runs on Cloudflare (D1, R2, Workers) or on Node.js with SQLite, and includes a WordPress import wizard.
-
-- **+** Plugins run in sandboxed Worker isolates with declared capability manifests
-- **+** Portable storage layers: SQLite, D1, Turso, PostgreSQL; R2, S3 or local files
-- **+** Imports WordPress content from WXR exports, REST API or WordPress.com
-- **+** Ships a CLI, agent skills and a built-in MCP server for AI tools
-- **−** Tied to Astro; the CMS is an integration, not a standalone service
-- **−** First-party plugins and plugin tooling are still on 0.x and may change
-- **−** Plugin sandboxing needs Worker Loaders on Cloudflare or a workerd child process on Node
-- **−** Three starter templates only: blog, marketing and portfolio
-
-<sub>no GPU · Docker + Compose · Needs Astro, Cloudflare D1/R2/Workers or Node.js with SQLite, Optional: PostgreSQL, Turso/libSQL, S3, Redis · port 4321 · [Repo](https://github.com/emdash-cms/emdash) · [📖 Docs ↗](https://docs.emdashcms.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/emdash-cms-emdash/)</sub>
 
 <a name="supabase"></a>
 ### #&#8288;57 [supabase](https://github.com/supabase/supabase) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 116k · Apache-2.0 · Nov 2026</sub>
@@ -1074,7 +1074,7 @@ TDengine is a time-series database with built-in caching, stream processing and 
 <sub>RAM ≥ 4 GB · no GPU · Needs CMake 3.21+, Python 3 (tests), Go 1.23+ (taosAdapter, taosKeeper) · [Repo](https://github.com/taosdata/tdengine) · [▶️ Demo ↗](https://cloud.tdengine.com) · [📖 Docs ↗](https://docs.tdengine.com) · [🌐 Site ↗](https://tdengine.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tdengine/)</sub>
 
 <a name="spree"></a>
-### #&#8288;61 [spree](https://github.com/spree/spree) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · BSD-3-Clause · Nov 2026</sub>
+### #&#8288;61 [spree](https://github.com/spree/spree) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · BSD-3-Clause · Nov 2026</sub>
 
 **Headless Ruby commerce backend with REST APIs, React admin, marketplace and B2B.**
 
@@ -1091,8 +1091,25 @@ Spree is a Ruby headless ecommerce backend exposing REST APIs with TypeScript SD
 
 <sub>no GPU · Needs Docker, Node.js 24+, Git, MeiliSearch (optional), Stripe (optional) · [Repo](https://github.com/spree/spree) · [▶️ Demo ↗](https://demo.spreecommerce.org/) · [📖 Docs ↗](https://spreecommerce.org/docs/) · [🌐 Site ↗](https://spreecommerce.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/spree/)</sub>
 
+<a name="logto"></a>
+### #&#8288;62 [logto](https://github.com/logto-io/logto) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MPL-2.0 · Nov 2026</sub>
+
+**Self-hostable OIDC, OAuth 2.1 and SAML auth service with multi-tenancy and RBAC.**
+
+Logto is an identity and auth server written in TypeScript that handles sign-in, social login, MFA, enterprise SSO, and organization-level RBAC. It ships pre-built sign-in flows and SDKs for 30+ frameworks, and the README says it also fits Model Context Protocol and agent-based setups. It can be self-hosted with Docker Compose or Node.js on PostgreSQL, or used as the managed Logto Cloud.
+
+- **+** Supports OIDC, OAuth 2.1 and SAML, with enterprise SSO and multi-tenancy built in
+- **+** SDKs for 30+ frameworks including React, Next.js, Angular, Vue, Flutter, Go, Python
+- **+** Docker Compose one-liner for self-hosting; also installable via npm init @logto
+- **+** Organization RBAC, member invites and just-in-time provisioning
+- **−** Node.js install path requires a separately managed PostgreSQL database
+- **−** MPL-2.0 has file-level copyleft, which may matter if you modify and ship it
+- **−** Self-hosting means you operate and patch your own auth service
+
+<sub>no GPU · Docker + Compose · Needs PostgreSQL, Docker (optional), Node.js (optional) · port 3002 · [Repo](https://github.com/logto-io/logto) · [📖 Docs ↗](https://docs.logto.io) · [🌐 Site ↗](https://logto.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/logto/)</sub>
+
 <a name="kysely"></a>
-### #&#8288;62 [kysely](https://github.com/kysely-org/kysely) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Nov 2026</sub>
+### #&#8288;63 [kysely](https://github.com/kysely-org/kysely) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Nov 2026</sub>
 
 **Type-safe SQL query builder for TypeScript with autocompletion.**
 
@@ -1109,7 +1126,7 @@ Kysely is a TypeScript SQL query builder inspired by Knex.js. It checks table an
 <sub>no GPU · Compose · Needs PostgreSQL, MySQL, MSSQL, SQLite or PGlite database · [Repo](https://github.com/kysely-org/kysely) · [▶️ Demo ↗](https://kyse.link) · [📖 Docs ↗](https://kysely-org.github.io/kysely-apidoc/) · [🌐 Site ↗](https://kysely.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kysely/)</sub>
 
 <a name="valkey"></a>
-### #&#8288;63 [valkey](https://github.com/valkey-io/valkey) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · BSD-3-Clause · Nov 2026</sub>
+### #&#8288;64 [valkey](https://github.com/valkey-io/valkey) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · BSD-3-Clause · Nov 2026</sub>
 
 **Key/value data structure server forked from Redis, with modules and clustering.**
 
@@ -1126,25 +1143,26 @@ Valkey is a C data structure server for key/value workloads, forked from Redis b
 
 <sub>no GPU · Needs C compiler and make, OpenSSL (optional, for TLS), Zstandard 1.4.7+ (optional) · [Repo](https://github.com/valkey-io/valkey) · [🌐 Site ↗](https://valkey.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/valkey/)</sub>
 
-<a name="logto"></a>
-### #&#8288;64 [logto](https://github.com/logto-io/logto) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MPL-2.0 · Nov 2026</sub>
+<a name="openship"></a>
+### #&#8288;65 [openship](https://github.com/oblien/openship) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Nov 2026</sub>
 
-**Self-hostable OIDC, OAuth 2.1 and SAML auth service with multi-tenancy and RBAC.**
+**Self-hostable deployment platform that builds and routes apps from Git.**
 
-Logto is an identity and auth server written in TypeScript that handles sign-in, social login, MFA, enterprise SSO, and organization-level RBAC. It ships pre-built sign-in flows and SDKs for 30+ frameworks, and the README says it also fits Model Context Protocol and agent-based setups. It can be self-hosted with Docker Compose or Node.js on PostgreSQL, or used as the managed Logto Cloud.
+Openship detects the stack of a GitHub repo, local folder or prebuilt artifact, builds it into a Docker image or bare release, runs it, and configures an OpenResty edge with Let's Encrypt certificates. It can be driven from a desktop app, web dashboard, CLI or JS/TS SDK, and exposes an MCP endpoint and REST API.
 
-- **+** Supports OIDC, OAuth 2.1 and SAML, with enterprise SSO and multi-tenancy built in
-- **+** SDKs for 30+ frameworks including React, Next.js, Angular, Vue, Flutter, Go, Python
-- **+** Docker Compose one-liner for self-hosting; also installable via npm init @logto
-- **+** Organization RBAC, member invites and just-in-time provisioning
-- **−** Node.js install path requires a separately managed PostgreSQL database
-- **−** MPL-2.0 has file-level copyleft, which may matter if you modify and ship it
-- **−** Self-hosting means you operate and patch your own auth service
+- **+** Auto-detects stack, build commands and port; openship.json is optional for overrides
+- **+** Push-to-deploy via GitHub webhook, with rollbacks and monorepo-aware rebuilds
+- **+** Manages databases, domains, TLS, backups and a built-in SMTP mail server
+- **+** Desktop app, dashboard, CLI, SDK and MCP endpoint all work against one instance
+- **−** Hosting apps on the same box needs Linux with Docker; macOS and Windows deploy over SSH
+- **−** API container mounts the host Docker socket, so it should run only on a trusted host
+- **−** Bundles a GPL-licensed iRedMail engine in several distributions despite the Apache-2.0 core
+- **−** Multi-node clusters, load-balancing UI and private networking are still listed as upcoming
 
-<sub>no GPU · Docker + Compose · Needs PostgreSQL, Docker (optional), Node.js (optional) · port 3002 · [Repo](https://github.com/logto-io/logto) · [📖 Docs ↗](https://docs.logto.io) · [🌐 Site ↗](https://logto.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/logto/)</sub>
+<sub>no GPU · Compose · Needs Docker (Compose mode), Postgres, Redis, OpenResty, Node 22+ (npm install) · [Repo](https://github.com/oblien/openship) · [📖 Docs ↗](https://openship.io/docs) · [🌐 Site ↗](https://openship.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openship/)</sub>
 
 <a name="webiny-js"></a>
-### #&#8288;65 [webiny-js](https://github.com/webiny/webiny-js) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.1k · custom license · Nov 2026</sub>
+### #&#8288;66 [webiny-js](https://github.com/webiny/webiny-js) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.1k · custom license · Nov 2026</sub>
 
 **TypeScript headless CMS and website builder deployed to your AWS account.**
 
@@ -1162,7 +1180,7 @@ Webiny is a self-hosted headless CMS with a GraphQL API, a drag-and-drop Website
 <sub>no GPU · Needs AWS account, AWS Lambda, DynamoDB, S3, CloudFront, Pulumi, Node.js 22+, Yarn, OpenSearch (optional) · port 3001 · [Repo](https://github.com/webiny/webiny-js) · [📖 Docs ↗](https://www.webiny.com/docs) · [🌐 Site ↗](https://www.webiny.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/webiny-js/)</sub>
 
 <a name="registry"></a>
-### #&#8288;66 [registry](https://github.com/modelcontextprotocol/registry) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · custom license · Nov 2026</sub>
+### #&#8288;67 [registry](https://github.com/modelcontextprotocol/registry) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · custom license · Nov 2026</sub>
 
 **Official registry server and publisher CLI for listing MCP servers.**
 
@@ -1180,7 +1198,7 @@ Go implementation of the MCP Registry, an HTTP API that gives MCP clients a cata
 <sub>no GPU · Compose · Needs PostgreSQL, Docker, ko · port 8080 · [Repo](https://github.com/modelcontextprotocol/registry) · [📖 Docs ↗](https://registry.modelcontextprotocol.io/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/registry/)</sub>
 
 <a name="greptimedb"></a>
-### #&#8288;67 [greptimedb](https://github.com/greptimeteam/greptimedb) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;68 [greptimedb](https://github.com/greptimeteam/greptimedb) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · Apache-2.0 · Nov 2026</sub>
 
 **Observability database storing metrics, logs and traces, queried with SQL and PromQL.**
 
@@ -1198,7 +1216,7 @@ GreptimeDB is a Rust columnar database that keeps metrics, logs and traces in on
 <sub>no GPU · Docker · Needs etcd or RDS (distributed mode metasrv), S3, GCS or Azure Blob object storage (cluster deployments) · port 4000 · [Repo](https://github.com/greptimeteam/greptimedb) · [▶️ Demo ↗](https://live.greptime.cloud/dashboard/?info=eyJ1c2VybmFtZSI6ImdyZXB0aW1lIiwicGFzc3dvcmQiOiJkZW1vc2Vzc2lvbiJ9&query_guide=1&utm_source=github&utm_medium=readme&utm_campaign=greptimedb#/dashboard/explore) · [📖 Docs ↗](https://docs.greptime.com/user-guide/overview/) · [🌐 Site ↗](https://greptime.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/greptimedb/)</sub>
 
 <a name="redis"></a>
-### #&#8288;68 [redis](https://github.com/redis/redis) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 78k · custom license · Nov 2026</sub>
+### #&#8288;69 [redis](https://github.com/redis/redis) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 78k · custom license · Nov 2026</sub>
 
 **In-memory data structure server used as cache, database and message broker.**
 
@@ -1216,7 +1234,7 @@ Redis is a C server that keeps data primarily in memory and exposes strings, has
 <sub>no GPU · Docker · Needs LLVM 21 (module build), CMake 3.25-3.31.6 (module build), Rust 1.94 (module build), OpenSSL · port 6379 · [Repo](https://github.com/redis/redis) · [📖 Docs ↗](https://redis.io/docs/) · [🌐 Site ↗](https://redis.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/redis/)</sub>
 
 <a name="mongoose"></a>
-### #&#8288;69 [mongoose](https://github.com/automattic/mongoose) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · MIT · Nov 2026</sub>
+### #&#8288;70 [mongoose](https://github.com/automattic/mongoose) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · MIT · Nov 2026</sub>
 
 **MongoDB object modeling library for Node.js with schemas, validation and middleware.**
 
@@ -1234,7 +1252,7 @@ Mongoose is an ODM for MongoDB built on the official Node.js driver. Schemas def
 <sub>no GPU · Needs MongoDB, Node.js · [Repo](https://github.com/automattic/mongoose) · [📖 Docs ↗](https://mongoosejs.com/docs/api/mongoose.html) · [🌐 Site ↗](https://mongoosejs.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mongoose/)</sub>
 
 <a name="phoenix"></a>
-### #&#8288;70 [phoenixframework/phoenix](https://github.com/phoenixframework/phoenix) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Nov 2026</sub>
+### #&#8288;71 [phoenixframework/phoenix](https://github.com/phoenixframework/phoenix) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Nov 2026</sub>
 
 **Elixir web framework for HTTP, WebSocket channels and server-rendered apps.**
 
@@ -1251,7 +1269,7 @@ Phoenix is a web framework written in Elixir. It includes a `phx.new` Mix task t
 <sub>no GPU · Needs Elixir, Mix · [Repo](https://github.com/phoenixframework/phoenix) · [📖 Docs ↗](https://phoenix.hexdocs.pm) · [🌐 Site ↗](https://www.phoenixframework.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/phoenix/)</sub>
 
 <a name="electric-pglite"></a>
-### #&#8288;71 [electric-pglite](https://github.com/neondatabase/electric-pglite) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;72 [electric-pglite](https://github.com/neondatabase/electric-pglite) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Nov 2026</sub>
 
 **Postgres compiled to WASM, run in browser, Node, Bun and Deno.**
 
@@ -1268,26 +1286,26 @@ PGlite packages Postgres built to WebAssembly as a TypeScript library, so it run
 
 <sub>no GPU · [Repo](https://github.com/neondatabase/electric-pglite) · [📖 Docs ↗](https://pglite.dev) · [🌐 Site ↗](https://pglite.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/electric-pglite/)</sub>
 
-<a name="openship"></a>
-### #&#8288;72 [openship](https://github.com/oblien/openship) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Nov 2026</sub>
+<a name="doris"></a>
+### #&#8288;73 [doris](https://github.com/apache/doris) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Nov 2026</sub>
 
-**Self-hostable deployment platform that builds and routes apps from Git.**
+**MPP analytics database for real-time SQL, lakehouse queries and hybrid search.**
 
-Openship detects the stack of a GitHub repo, local folder or prebuilt artifact, builds it into a Docker image or bare release, runs it, and configures an OpenResty edge with Let's Encrypt certificates. It can be driven from a desktop app, web dashboard, CLI or JS/TS SDK, and exposes an MCP endpoint and REST API.
+Apache Doris is an MPP analytics database that serves sub-second SQL queries under high concurrency, with streaming ingestion. It also queries Iceberg, Delta Lake and Hudi tables and supports full-text, JSON and vector search in SQL. It runs in compute-storage coupled mode or in a decoupled mode with stateless compute groups over shared object storage.
 
-- **+** Auto-detects stack, build commands and port; openship.json is optional for overrides
-- **+** Push-to-deploy via GitHub webhook, with rollbacks and monorepo-aware rebuilds
-- **+** Manages databases, domains, TLS, backups and a built-in SMTP mail server
-- **+** Desktop app, dashboard, CLI, SDK and MCP endpoint all work against one instance
-- **−** Hosting apps on the same box needs Linux with Docker; macOS and Windows deploy over SSH
-- **−** API container mounts the host Docker socket, so it should run only on a trusted host
-- **−** Bundles a GPL-licensed iRedMail engine in several distributions despite the Apache-2.0 core
-- **−** Multi-node clusters, load-balancing UI and private networking are still listed as upcoming
+- **+** Queries Iceberg, Delta Lake and Hudi tables directly, without a separate engine
+- **+** Decoupled mode scales stateless compute groups over shared object storage
+- **+** Official Flink, Spark, Kafka connectors, Stream Loader and Kubernetes operator
+- **+** Apache top-level project since June 2022, with regular releases
+- **−** Analytics database, not an app backend with auth, storage or APIs
+- **−** Some third-party dependencies conflict with Apache 2.0; features must be disabled to comply
+- **−** Cluster deployment is more involved than a single-node database
+- **−** README gives no hardware sizing; no Docker or compose files detected
 
-<sub>no GPU · Compose · Needs Docker (Compose mode), Postgres, Redis, OpenResty, Node 22+ (npm install) · [Repo](https://github.com/oblien/openship) · [📖 Docs ↗](https://openship.io/docs) · [🌐 Site ↗](https://openship.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openship/)</sub>
+<sub>Docker · Needs Object storage (decoupled mode) · [Repo](https://github.com/apache/doris) · [📖 Docs ↗](https://doris.apache.org/docs/dev/getting-started/what-is-apache-doris) · [🌐 Site ↗](https://doris.apache.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/doris/)</sub>
 
 <a name="go-admin"></a>
-### #&#8288;73 [go-admin](https://github.com/go-admin-team/go-admin) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Oct 2026</sub>
+### #&#8288;74 [go-admin](https://github.com/go-admin-team/go-admin) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Oct 2026</sub>
 
 **Go admin-panel backend with RBAC, code generation and Vue front ends.**
 
@@ -1305,7 +1323,7 @@ go-admin is a Gin + GORM backend for admin panels, paired with a separate Vue fr
 <sub>no GPU · Docker + Compose · Needs MySQL, PostgreSQL, SQL Server or SQLite, go-admin-ui front end, Node.js 22+ and pnpm 9+ for the UI · port 8000 · [Repo](https://github.com/go-admin-team/go-admin) · [▶️ Demo ↗](https://vue.go-admin.pro/#/login) · [📖 Docs ↗](https://www.go-admin.pro) · [🌐 Site ↗](https://www.go-admin.pro) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/go-admin/)</sub>
 
 <a name="react-native-firebase"></a>
-### #&#8288;74 [react-native-firebase](https://github.com/invertase/react-native-firebase) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · custom license · Nov 2026</sub>
+### #&#8288;75 [react-native-firebase](https://github.com/invertase/react-native-firebase) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · custom license · Nov 2026</sub>
 
 **Official React Native modules wrapping the native Firebase iOS and Android SDKs.**
 
@@ -1323,7 +1341,7 @@ A Lerna monorepo of npm packages, each a thin JavaScript layer over the native F
 <sub>no GPU · Needs Firebase project, Native Firebase iOS SDK, Native Firebase Android SDK · [Repo](https://github.com/invertase/react-native-firebase) · [🌐 Site ↗](https://rnfirebase.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/react-native-firebase/)</sub>
 
 <a name="falkordb"></a>
-### #&#8288;75 [falkordb](https://github.com/falkordb/falkordb) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · custom license · Nov 2026</sub>
+### #&#8288;76 [falkordb](https://github.com/falkordb/falkordb) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · custom license · Nov 2026</sub>
 
 **Graph database on sparse matrices, queried with OpenCypher over Redis protocol.**
 
@@ -1341,7 +1359,7 @@ FalkorDB is a property graph database that stores adjacency matrices as sparse m
 <sub>no GPU · Needs GraphBLAS, LAGraph, RediSearch, OpenMP · port 3000 · [Repo](https://github.com/falkordb/falkordb) · [📖 Docs ↗](https://docs.falkordb.com/) · [🌐 Site ↗](https://www.falkordb.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/falkordb/)</sub>
 
 <a name="harlequin"></a>
-### #&#8288;76 [harlequin](https://github.com/tconbeer/harlequin) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Nov 2026</sub>
+### #&#8288;77 [harlequin](https://github.com/tconbeer/harlequin) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Nov 2026</sub>
 
 **Terminal SQL IDE with adapters for DuckDB, SQLite, Postgres and other databases.**
 
@@ -1359,7 +1377,7 @@ Harlequin is a Python terminal application for writing and running SQL, browsing
 <sub>no GPU · Needs Python 3.9+, uv (recommended installer) · [Repo](https://github.com/tconbeer/harlequin) · [📖 Docs ↗](https://harlequin.sh/docs/getting-started/index) · [🌐 Site ↗](https://harlequin.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/harlequin/)</sub>
 
 <a name="baserow"></a>
-### #&#8288;77 [baserow](https://github.com/baserow/baserow) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · custom license · Nov 2026</sub>
+### #&#8288;78 [baserow](https://github.com/baserow/baserow) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · custom license · Nov 2026</sub>
 
 **No-code database and app builder, positioned as an Airtable alternative.**
 
@@ -1376,7 +1394,7 @@ Baserow is a spreadsheet-style database built on Django, Vue.js and PostgreSQL. 
 <sub>no GPU · Docker + Compose · Needs PostgreSQL · port 80 · [Repo](https://github.com/baserow/baserow) · [📖 Docs ↗](https://baserow.io/docs/index) · [🌐 Site ↗](https://baserow.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/baserow/)</sub>
 
 <a name="pinot"></a>
-### #&#8288;78 [pinot](https://github.com/apache/pinot) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;79 [pinot](https://github.com/apache/pinot) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · Apache-2.0 · Nov 2026</sub>
 
 **Distributed real-time OLAP datastore with SQL queries over streaming and batch data.**
 
@@ -1394,7 +1412,7 @@ Apache Pinot is a column-oriented distributed datastore for low-latency analytic
 <sub>RAM ≥ 6 GB · no GPU · Needs Apache Kafka (optional, for streaming ingest), Kubernetes/Helm (optional, for cluster deployment), JDK 25+ (to build) · port 9000 · [Repo](https://github.com/apache/pinot) · [📖 Docs ↗](https://docs.pinot.apache.org) · [🌐 Site ↗](https://pinot.apache.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pinot/)</sub>
 
 <a name="vike"></a>
-### #&#8288;79 [vike](https://github.com/vikejs/vike) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Nov 2026</sub>
+### #&#8288;80 [vike](https://github.com/vikejs/vike) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Nov 2026</sub>
 
 **Web framework for React, Vue or Solid apps, positioned as a Next.js/Nuxt replacement.**
 
@@ -1412,7 +1430,7 @@ Vike is a TypeScript web framework presented as a replacement for Next.js and Nu
 <sub>no GPU · [Repo](https://github.com/vikejs/vike) · [📖 Docs ↗](https://vike.dev) · [🌐 Site ↗](https://vike.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vike/)</sub>
 
 <a name="etcd"></a>
-### #&#8288;80 [etcd](https://github.com/etcd-io/etcd) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 53k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;81 [etcd](https://github.com/etcd-io/etcd) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 53k · Apache-2.0 · Nov 2026</sub>
 
 **Distributed key-value store using Raft, with a gRPC API.**
 
@@ -1430,7 +1448,7 @@ etcd is a replicated key-value store written in Go that uses the Raft consensus 
 <sub>no GPU · Docker · Needs goreman (optional, for local example cluster) · port 2379 · [Repo](https://github.com/etcd-io/etcd) · [▶️ Demo ↗](https://etcd.io/docs/latest/demo) · [📖 Docs ↗](https://etcd.io/docs/latest) · [🌐 Site ↗](https://etcd.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/etcd/)</sub>
 
 <a name="postgrest"></a>
-### #&#8288;81 [postgrest](https://github.com/postgrest/postgrest) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · MIT · Nov 2026</sub>
+### #&#8288;82 [postgrest](https://github.com/postgrest/postgrest) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · MIT · Nov 2026</sub>
 
 **REST API server generated directly from an existing PostgreSQL schema.**
 
@@ -1448,7 +1466,7 @@ PostgREST is a Haskell server, built on Warp and Hasql, that exposes tables and 
 <sub>no GPU · Needs PostgreSQL · [Repo](https://github.com/postgrest/postgrest) · [📖 Docs ↗](https://docs.postgrest.org/en/stable/explanations/install.html) · [🌐 Site ↗](http://postgrest.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/postgrest/)</sub>
 
 <a name="sqlmodel"></a>
-### #&#8288;82 [sqlmodel](https://github.com/fastapi/sqlmodel) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Nov 2026</sub>
+### #&#8288;83 [sqlmodel](https://github.com/fastapi/sqlmodel) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Nov 2026</sub>
 
 **Python library that defines SQL tables and Pydantic models in one class.**
 
@@ -1466,7 +1484,7 @@ SQLModel is a Python library that defines SQL tables and Pydantic data models wi
 <sub>no GPU · Compose · Needs Pydantic, SQLAlchemy · [Repo](https://github.com/fastapi/sqlmodel) · [📖 Docs ↗](https://sqlmodel.tiangolo.com) · [🌐 Site ↗](https://sqlmodel.tiangolo.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sqlmodel/)</sub>
 
 <a name="questdb"></a>
-### #&#8288;83 [questdb](https://github.com/questdb/questdb) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;84 [questdb](https://github.com/questdb/questdb) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Nov 2026</sub>
 
 **Time-series SQL database for high-rate ingestion and queries over live and historical data.**
 
@@ -1484,7 +1502,7 @@ QuestDB is a time-series database written in zero-GC Java with C++ and Rust on t
 <sub>no GPU · port 9000 · [Repo](https://github.com/questdb/questdb) · [▶️ Demo ↗](https://demo.questdb.io/) · [📖 Docs ↗](https://questdb.com/docs/) · [🌐 Site ↗](https://questdb.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/questdb/)</sub>
 
 <a name="foundationdb"></a>
-### #&#8288;84 [foundationdb](https://github.com/apple/foundationdb) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;85 [foundationdb](https://github.com/apple/foundationdb) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Nov 2026</sub>
 
 **Distributed ordered key-value store with ACID transactions.**
 
@@ -1500,24 +1518,6 @@ FoundationDB is a distributed database that stores structured data as an ordered
 - **−** Windows builds support only Visual Studio with ClangCl
 
 <sub>RAM ≥ 8 GB · no GPU · Needs CMake 3.24.2+, Ninja, Mono, Boost 1.89 · [Repo](https://github.com/apple/foundationdb) · [📖 Docs ↗](https://apple.github.io/foundationdb/) · [🌐 Site ↗](https://www.foundationdb.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/foundationdb/)</sub>
-
-<a name="doris"></a>
-### #&#8288;85 [doris](https://github.com/apache/doris) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Nov 2026</sub>
-
-**MPP analytics database for real-time SQL, lakehouse queries and hybrid search.**
-
-Apache Doris is an MPP analytics database that serves sub-second SQL queries under high concurrency, with streaming ingestion. It also queries Iceberg, Delta Lake and Hudi tables and supports full-text, JSON and vector search in SQL. It runs in compute-storage coupled mode or in a decoupled mode with stateless compute groups over shared object storage.
-
-- **+** Queries Iceberg, Delta Lake and Hudi tables directly, without a separate engine
-- **+** Decoupled mode scales stateless compute groups over shared object storage
-- **+** Official Flink, Spark, Kafka connectors, Stream Loader and Kubernetes operator
-- **+** Apache top-level project since June 2022, with regular releases
-- **−** Analytics database, not an app backend with auth, storage or APIs
-- **−** Some third-party dependencies conflict with Apache 2.0; features must be disabled to comply
-- **−** Cluster deployment is more involved than a single-node database
-- **−** README gives no hardware sizing; no Docker or compose files detected
-
-<sub>Docker · Needs Object storage (decoupled mode) · [Repo](https://github.com/apache/doris) · [📖 Docs ↗](https://doris.apache.org/docs/dev/getting-started/what-is-apache-doris) · [🌐 Site ↗](https://doris.apache.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/doris/)</sub>
 
 <a name="citus"></a>
 ### #&#8288;86 [citus](https://github.com/citusdata/citus) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · AGPL-3.0 · Nov 2026</sub>
@@ -1538,7 +1538,7 @@ Citus is a C-based PostgreSQL extension that adds distributed tables, replicated
 <sub>no GPU · Needs PostgreSQL 18 · [Repo](https://github.com/citusdata/citus) · [📖 Docs ↗](https://docs.citusdata.com/) · [🌐 Site ↗](https://www.citusdata.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/citus/)</sub>
 
 <a name="peewee"></a>
-### #&#8288;87 [peewee](https://github.com/coleifer/peewee) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Nov 2026</sub>
+### #&#8288;87 [peewee](https://github.com/coleifer/peewee) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Nov 2026</sub>
 
 **Small Python ORM and query builder for SQLite, MySQL, MariaDB and PostgreSQL.**
 
@@ -1574,7 +1574,7 @@ SeaORM is a Rust ORM built on SQLx and SeaQuery. It maps tables to entities with
 <sub>no GPU · Needs SQLx, SeaQuery, Tokio (runtime feature), Postgres, MySQL or SQLite · [Repo](https://github.com/seaql/sea-orm) · [📖 Docs ↗](https://www.sea-ql.org/SeaORM) · [🌐 Site ↗](https://www.sea-ql.org/SeaORM) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sea-orm/)</sub>
 
 <a name="mongo-python-driver"></a>
-### #&#8288;89 [mongo-python-driver](https://github.com/mongodb/mongo-python-driver) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;89 [mongo-python-driver](https://github.com/mongodb/mongo-python-driver) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · Apache-2.0 · Nov 2026</sub>
 
 **Official Python driver for MongoDB with sync and async APIs.**
 
@@ -1592,7 +1592,7 @@ PyMongo is the native Python driver for MongoDB. It ships three packages: `pymon
 <sub>no GPU · Needs MongoDB server 4.4-9.0, dnspython (for mongodb+srv URIs) · [Repo](https://github.com/mongodb/mongo-python-driver) · [📖 Docs ↗](https://www.mongodb.com/docs/languages/python/pymongo-driver/current/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mongo-python-driver/)</sub>
 
 <a name="erupt"></a>
-### #&#8288;90 [erupt](https://github.com/erupts/erupt) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;90 [erupt](https://github.com/erupts/erupt) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: known (50) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · Apache-2.0 · Nov 2026</sub>
 
 **Annotation-driven Java admin framework where one JPA entity becomes one admin page.**
 
@@ -1646,7 +1646,7 @@ Dolt is a SQL database that versions tables the way Git versions files. It runs 
 <sub>no GPU · Docker · port 3306 · [Repo](https://github.com/dolthub/dolt) · [📖 Docs ↗](https://dolthub.com/docs/introduction/installation/windows) · [🌐 Site ↗](https://www.dolthub.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dolt/)</sub>
 
 <a name="actix-web"></a>
-### #&#8288;93 [actix-web](https://github.com/actix/actix-web) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;93 [actix-web](https://github.com/actix/actix-web) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · Apache-2.0 · Nov 2026</sub>
 
 **Rust web framework for HTTP/1.x and HTTP/2 servers on Tokio.**
 
@@ -1699,241 +1699,8 @@ Nakama is a Go server that provides user accounts, storage, friends and groups, 
 
 <sub>no GPU · Compose · Needs CockroachDB or Postgres wire-compatible database · port 7351 · [Repo](https://github.com/heroiclabs/nakama) · [📖 Docs ↗](https://heroiclabs.com/docs) · [🌐 Site ↗](https://heroiclabs.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nakama/)</sub>
 
-<a name="yugabyte-db"></a>
-### #&#8288;96 [yugabyte-db](https://github.com/yugabyte/yugabyte-db) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · custom license · Nov 2026</sub>
-
-**PostgreSQL-compatible distributed SQL database with Raft replication.**
-
-YugabyteDB is a distributed SQL database that reuses the PostgreSQL query layer (YSQL) and also offers a Cassandra-style API (YCQL). Writes are replicated with Raft and use distributed ACID transactions based on the Spanner design, with snapshot, serializable and read committed isolation. Clusters scale by adding nodes and can span zones, regions and clouds, with xCluster asynchronous replication between regions.
-
-- **+** Reuses the PostgreSQL query layer; PostgreSQL 15 fork in the v2025.1 stable release
-- **+** Raft replication with distributed ACID transactions; README cites RPO 0 and RTO of 3 seconds
-- **+** Core includes backups, TLS, encryption at rest, CDC and read replicas under Apache 2.0
-- **+** pgvector with HNSW indexing supports vector similarity search
-- **−** Repo mixes licenses: core is Apache 2.0, managed/ (YugabyteDB Anywhere) is Polyform Free Trial
-- **−** Not a drop-in PostgreSQL: several features, such as parallel query and CBO, are still on the roadmap
-- **−** Multi-node distributed deployment adds operational complexity compared with a single PostgreSQL instance
-- **−** Existing universes keep old defaults after upgrade, so new features may need manual enabling
-
-<sub>[Repo](https://github.com/yugabyte/yugabyte-db) · [📖 Docs ↗](https://docs.yugabyte.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yugabyte-db/)</sub>
-
-<a name="vendure"></a>
-### #&#8288;97 [vendure](https://github.com/vendurehq/vendure) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · custom license · Nov 2026</sub>
-
-**TypeScript headless commerce backend with GraphQL APIs and a plugin system.**
-
-Vendure is a Node.js, NestJS and GraphQL commerce backend covering catalog, orders, stock, promotions, payments, tax, shipping and multi-channel sales. It ships a React admin dashboard, a worker process and a CLI, and is extended through plugins and service overrides rather than forks. It is not an AI project; the README only notes that the introspectable schema can feed LLM tool-calling or MCP servers.
-
-- **+** Typed Shop and Admin GraphQL APIs that can be extended with custom schema
-- **+** Plugin contracts and service overrides change core behavior without forking
-- **+** Built-in multi-channel, multi-currency, multi-language and multi-location stock
-- **+** One npx command scaffolds server, worker and admin dashboard
-- **−** GPLv3 core; a commercial license comes only with paid plans
-- **−** B2B features (company accounts, quotes, SSO, audit logs) are in paid plans only
-- **−** Needs an external SQL database: PostgreSQL, MySQL, MariaDB or SQLite
-- **−** No AI features built in; MCP or agent integration is left to you
-
-<sub>no GPU · Compose · Needs Node.js 22.12+, PostgreSQL, MySQL, MariaDB or SQLite · [Repo](https://github.com/vendurehq/vendure) · [📖 Docs ↗](https://docs.vendure.io) · [🌐 Site ↗](https://vendure.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vendure/)</sub>
-
-<a name="hatchet"></a>
-### #&#8288;98 [hatchet](https://github.com/hatchet-dev/hatchet) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · MIT · Nov 2026</sub>
-
-**Task queue and durable workflow engine for background jobs and AI agents.**
-
-Hatchet runs background tasks, DAGs and durable workflows from Python, TypeScript, Go and Ruby SDKs. It stores task state and observability data in Postgres, and adds retries, cron, rate limits, priorities and a web UI with alerting. It can be self-hosted or used through Hatchet Cloud.
-
-- **+** Postgres is the durability layer for both tasks and observability, so self-hosting needs no broker
-- **+** Durable tasks, DAGs, cron, event triggers and webhooks in one engine
-- **+** Concurrency keys, dynamic rate limits, priorities and worker slots for fair scheduling
-- **+** OpenTelemetry, Prometheus metrics, multi-tenancy, users and roles included
-- **−** README says it was load-tested to 10k tasks/second, below Redis or RabbitMQ queues
-- **−** Uses more resources than Redis- or RabbitMQ-based queues because of durable history
-- **−** SSO, autoscaling and multi-region are listed as Hatchet Cloud features
-- **−** Local setup via the CLI requires Docker
-
-<sub>no GPU · Compose · Needs Postgres, Docker (for local CLI setup) · [Repo](https://github.com/hatchet-dev/hatchet) · [📖 Docs ↗](https://docs.hatchet.run) · [🌐 Site ↗](https://hatchet.run) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hatchet/)</sub>
-
-<a name="hexclave"></a>
-### #&#8288;99 [hexclave](https://github.com/hexclave/hexclave) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · custom license · Nov 2026</sub>
-
-**Auth, teams, payments, emails and analytics service for app users.**
-
-Hexclave is a hosted or self-hosted service that handles user-related features for an app: authentication (passkeys, OAuth, CLI auth), teams with RBAC, API keys, payments, emails, analytics, webhooks and a data vault. It integrates through SDKs for Next.js, React and JS, and setup is done by pasting a prompt into a coding agent that reads skill.hexclave.com.
-
-- **+** Auth, teams, RBAC, payments and emails share one user model
-- **+** Auth methods and roles toggle from a dashboard without code changes
-- **+** Available as hosted cloud or self-hosted
-- **+** Agent-driven setup via a single prompt pointing at skill.hexclave.com
-- **−** SDKs listed only for Next.js, React and JS
-- **−** README badge says MIT / AGPLv3, but detected license is NOASSERTION
-- **−** No self-hosting steps or Docker files in the README
-- **−** Setup instructions are fetched from an external URL rather than the repo
-
-<sub>no GPU · Docker · [Repo](https://github.com/hexclave/hexclave) · [📖 Docs ↗](https://docs.hexclave.com) · [🌐 Site ↗](https://hexclave.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hexclave/)</sub>
-
-<a name="orpc"></a>
-### #&#8288;100 [orpc](https://github.com/middleapi/orpc) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Nov 2026</sub>
-
-**TypeScript framework for typesafe APIs with OpenAPI output and MCP tools.**
-
-oRPC lets you define API procedures as plain TypeScript functions with Zod, Valibot or ArkType input schemas. It gives you a typed client without code generation, an OpenAPI-compatible REST handler, and a package that exposes procedures as MCP tools. It runs on Node.js, Bun, Deno and Cloudflare Workers, with add-ons for Next.js, NestJS, TanStack Query, tRPC and OpenTelemetry.
-
-- **+** Typed client inferred from the router, no code generation step
-- **+** Same procedures serve RPC, OpenAPI REST and MCP tools
-- **+** Runs on Node.js, Bun, Deno and Cloudflare Workers
-- **+** Optional Redis and Upstash adapters for pub/sub, rate limiting and locking
-- **−** TypeScript only; non-TS clients must go through the OpenAPI output
-- **−** A library, not a starter app: no auth, billing or database included
-- **−** Locking package is published as experimental (@orpc/experimental-lock)
-- **−** Many separate npm packages to learn and keep in sync
-
-<sub>no GPU · Needs Redis (optional), Upstash (optional) · Models: Zod, Valibot, ArkType · [Repo](https://github.com/middleapi/orpc) · [📖 Docs ↗](https://orpc.dev/docs/getting-started) · [🌐 Site ↗](https://orpc.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/orpc/)</sub>
-
-<a name="mongoid"></a>
-### #&#8288;101 [mongoid](https://github.com/mongodb/mongoid) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · Nov 2026</sub>
-
-**Ruby object-document mapper for MongoDB, built on the official Ruby driver.**
-
-Mongoid is an ODM that maps Ruby objects to MongoDB documents. It is built on the official MongoDB Ruby driver and maintained by MongoDB Inc. The README lists tested support for MRI 2.7 to 4.0, JRuby 9.4 and 10.0, and MongoDB server 3.6 to 8.2. It has no AI features.
-
-- **+** Maintained by MongoDB Inc.; latest release dated 2026-11-12
-- **+** Tested against MRI 2.7-4.0 and JRuby 9.4 and 10.0
-- **+** Supports a wide MongoDB server range, 3.6 through 8.2
-- **+** MIT license, with user and API docs hosted on mongodb.com
-- **−** Ruby only, and works only with MongoDB, not other databases
-- **−** Issues are tracked in MongoDB JIRA, not on GitHub
-- **−** Not an AI project; README shows no model or LLM features
-- **−** Library only: provides no auth, storage or hosting
-
-<sub>no GPU · Needs MongoDB server 3.6 - 8.2, Ruby (MRI 2.7 - 4.0 or JRuby 9.4/10.0), MongoDB Ruby driver · [Repo](https://github.com/mongodb/mongoid) · [📖 Docs ↗](https://www.mongodb.com/docs/mongoid/current/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mongoid/)</sub>
-
-<a name="typeorm"></a>
-### #&#8288;102 [typeorm/typeorm](https://github.com/typeorm/typeorm) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 37k · MIT · Nov 2026</sub>
-
-**TypeScript and JavaScript ORM with decorators, migrations and many database drivers.**
-
-TypeORM maps TypeScript and JavaScript classes to database tables using decorators, and supports both Active Record and Data Mapper patterns. It works with Postgres, MySQL/MariaDB, SQL Server, Oracle, SAP HANA, Google Spanner, SQLite and MongoDB. It runs in Node.js, browsers, React Native, Electron and other platforms, and includes a QueryBuilder, generated migrations and a CLI.
-
-- **+** Supports Postgres, MySQL/MariaDB, SQL Server, Oracle, SAP HANA, Spanner, SQLite and MongoDB
-- **+** Offers both Active Record and Data Mapper patterns
-- **+** Migrations can be generated automatically; CLI included
-- **+** Runs in Node.js, React Native, Electron, Cordova, Expo and browsers
-- **−** A library, not a backend service: no auth, storage or hosting included
-- **−** Decorator-based entity model ties schemas to class definitions
-- **−** Not an AI project; fits this list only as general backend infrastructure
-- **−** Fixtures, ER diagrams and seeding come from third-party extensions
-
-<sub>no GPU · Compose · Needs A supported database (Postgres, MySQL/MariaDB, SQL Server, Oracle, SAP HANA, Spanner, SQLite or MongoDB) · [Repo](https://github.com/typeorm/typeorm) · [🌐 Site ↗](http://typeorm.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/typeorm/)</sub>
-
-<a name="timescaledb"></a>
-### #&#8288;103 [timescaledb](https://github.com/timescale/timescaledb) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · custom license · Nov 2026</sub>
-
-**PostgreSQL extension for time-series and event data with columnar storage.**
-
-TimescaleDB adds hypertables to PostgreSQL, which partition data into time-based chunks, plus a columnstore that accepts direct inserts for analytical queries. It also provides incrementally refreshed continuous aggregates, time_bucket(), and SkipScan for DISTINCT ON queries. It is used through standard SQL and any PostgreSQL client.
-
-- **+** Runs inside PostgreSQL, so existing SQL, clients and extensions keep working
-- **+** Continuous aggregates refresh incrementally, unlike plain materialized views
-- **+** Columnstore compression, README cites 90%+ typical, with direct insert into columnar format
-- **+** Quickstart includes a local start script and worked examples with sample datasets
-- **−** Not an AI project; it is a general time-series database extension
-- **−** License is detected as NOASSERTION; check the license terms before commercial use
-- **−** Some features, such as tiering to S3, are described under hosted Tiger Cloud
-- **−** One-line install script is for local development only, not production
-
-<sub>RAM ≥ 8 GB · no GPU · Needs PostgreSQL, Docker (quickstart), psql · [Repo](https://github.com/timescale/timescaledb) · [📖 Docs ↗](https://docs.tigerdata.com/) · [🌐 Site ↗](https://www.tigerdata.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/timescaledb/)</sub>
-
-<a name="adonisjs-core"></a>
-### #&#8288;104 [adonisjs/core](https://github.com/adonisjs/core) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Nov 2026</sub>
-
-**TypeScript MVC web framework for Node.js apps and APIs.**
-
-AdonisJS core is the main package of a fullstack MVC web framework for Node.js, written in TypeScript. The README describes it as a framework for building web apps and micro services behind a stable API. It has no AI features of its own, so it works only as a backend base that you add model calls to.
-
-- **+** Written in TypeScript, published on npm as @adonisjs/core
-- **+** MIT license, with a release on 2026-10-05 and recent commits
-- **+** Covers both server-rendered web apps and micro services
-- **+** Separate guides site at docs.adonisjs.com
-- **−** No built-in AI, LLM or agent features in this package
-- **−** README has no install steps, feature list or version requirements
-- **−** Not an AI starter, so model wiring and billing are yours to add
-- **−** No Dockerfile or compose file in the repo
-
-<sub>no GPU · Needs Node.js · [Repo](https://github.com/adonisjs/core) · [📖 Docs ↗](https://docs.adonisjs.com) · [🌐 Site ↗](https://adonisjs.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/adonisjs-core/)</sub>
-
-<a name="apijson"></a>
-### #&#8288;105 [apijson](https://github.com/apijson/apijson) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · custom license · Nov 2026</sub>
-
-**Java ORM serving JSON-defined CRUD APIs over many databases without endpoint code.**
-
-APIJSON is a Java library and JSON-based protocol where clients describe the data shape they want in the request body and the server turns it into queries, so backend developers do not write per-endpoint CRUD code. It supports reads and writes, fuzzy search, remote function calls and multi-table queries in one request, and generates API docs. The README lists many database targets (MySQL, PostgreSQL, Oracle, ClickHouse, Redis, Kafka and others) and community ports in Go, C#, PHP, Node.js, Python and Rust.
-
-- **+** Clients shape responses and join related tables in a single request
-- **+** Wide database coverage: MySQL, PostgreSQL, Oracle, SQL Server, ClickHouse, Redis, Kafka and more
-- **+** Generated API docs and the APIAuto test UI cut backend documentation work
-- **+** Published via JitPack for Maven and Gradle, with Spring Boot demos
-- **−** License is detected as NOASSERTION, so terms need manual checking
-- **−** Core is Java; Go, C#, PHP and Rust ports are separate third-party repos
-- **−** Documentation and community material lean Chinese-first
-- **−** Library rather than a deployable service; no Docker or compose files in the repo
-
-<sub>no GPU · Needs Java 1.8+, A supported database such as MySQL or PostgreSQL · [Repo](https://github.com/apijson/apijson) · [▶️ Demo ↗](http://apijson.cn/api) · [📖 Docs ↗](https://github.com/APIJSON/APIJSON/blob/master/Document.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/apijson/)</sub>
-
-<a name="zitadel"></a>
-### #&#8288;106 [zitadel](https://github.com/zitadel/zitadel) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · AGPL-3.0 · Nov 2026</sub>
-
-**Identity and access management server with multi-tenancy, SSO and passkeys.**
-
-ZITADEL is an identity and access management server written in Go. It provides OIDC, SAML 2.0, SCIM 2.0, passkeys, MFA and LDAP or social IdP login, with instances and organizations for B2B multi-tenancy. Every change is stored as an event that backs the audit trail, and all resources are exposed over gRPC, connectRPC and REST. It stores data in PostgreSQL 14 or later.
-
-- **+** OpenID Connect certified, with SAML 2.0, SCIM 2.0 and device authorization
-- **+** Event-sourced core gives an API-accessible audit trail of every mutation
-- **+** Instances, organizations and projects model B2B multi-tenancy natively
-- **+** Every resource available over gRPC, connectRPC and HTTP/JSON APIs
-- **−** AGPL-3.0 license, with Apache 2.0 and MIT exceptions only for some directories
-- **−** Requires a PostgreSQL 14+ database to run
-- **−** Not an AI project; it fits this list only as an auth backend
-- **−** Wide feature surface (instances, actions, SCIM) adds operational and learning overhead
-
-<sub>no GPU · Compose · Needs PostgreSQL >= 14 · [Repo](https://github.com/zitadel/zitadel) · [📖 Docs ↗](https://zitadel.com/docs/) · [🌐 Site ↗](https://zitadel.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/zitadel/)</sub>
-
-<a name="router"></a>
-### #&#8288;107 [tanstack/router](https://github.com/tanstack/router) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Nov 2026</sub>
-
-**Type-safe client router for React, with a full-stack SSR framework built on it.**
-
-TanStack Router is a TypeScript routing library with typed routes, params and loaders, and schema-validated search params. It includes caching, prefetching, invalidation, nested layouts and error boundaries. TanStack Start builds on it and adds full-document SSR, streaming and server functions. The README describes no AI features, so this is a general web framework, not an AI project.
-
-- **+** End-to-end type safety across routes, params and loaders
-- **+** Search params are schema-driven and validated
-- **+** Built-in caching, prefetching and invalidation for route data
-- **+** Start adds SSR, streaming and server functions on the same router
-- **−** No AI, LLM or agent functionality; a poor fit for this list's themes
-- **−** Not a backend or database; Start only covers server rendering and functions
-- **−** README gives no install steps or code examples; it defers to the docs site
-
-<sub>no GPU · [Repo](https://github.com/tanstack/router) · [📖 Docs ↗](https://tanstack.com/router) · [🌐 Site ↗](https://tanstack.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/router/)</sub>
-
-<a name="dexie-js"></a>
-### #&#8288;108 [dexie.js](https://github.com/dexie/dexie.js) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Nov 2026</sub>
-
-**Typed IndexedDB wrapper with chainable queries, bulk ops and React hooks.**
-
-Dexie.js wraps the browser's IndexedDB with a declarative schema, chainable where/collection queries and promise-based CRUD and bulk methods. It runs in browsers, Electron, Capacitor and PWAs, and dexie-react-hooks adds a useLiveQuery hook. Sync, auth and access control come from the separate Dexie Cloud addon, hosted or self-hosted.
-
-- **+** Bulk methods skip per-item onsuccess handling, which speeds up large writes
-- **+** Works around IndexedDB bugs across browser engines, per the README
-- **+** Chainable queries like where('age').below(30) with TypeScript entity typing
-- **+** Runs in browsers, Electron and Capacitor; installs from npm or a script tag
-- **−** Client-side storage only; sync needs the separate Dexie Cloud addon and service
-- **−** Legacy sync packages dexie-observable and dexie-syncable are deprecated and unmaintained
-- **−** Not an AI project; no model or LLM features in the library
-- **−** Queries rely on declared indexes and IndexedDB semantics, not SQL
-
-<sub>no GPU · Needs IndexedDB (browser) · [Repo](https://github.com/dexie/dexie.js) · [▶️ Demo ↗](https://dexie.github.io/Dexie.js/dexie-cloud-todo-app/) · [📖 Docs ↗](https://dexie.org/docs/) · [🌐 Site ↗](https://dexie.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dexie-js/)</sub>
-
 <a name="frankenphp"></a>
-### #&#8288;109 [frankenphp](https://github.com/php/frankenphp) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Nov 2026</sub>
+### #&#8288;96 [frankenphp](https://github.com/php/frankenphp) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Nov 2026</sub>
 
 **PHP application server built on Caddy, with worker mode and HTTP/3.**
 
@@ -1950,26 +1717,26 @@ FrankenPHP is a PHP application server written in Go on top of Caddy. It serves 
 
 <sub>no GPU · Docker · Needs Caddy (bundled), PHP 8.2-8.5 (bundled in binaries) · port 443 · [Repo](https://github.com/php/frankenphp) · [📖 Docs ↗](https://frankenphp.dev/docs/config/) · [🌐 Site ↗](https://frankenphp.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/frankenphp/)</sub>
 
-<a name="databend"></a>
-### #&#8288;110 [databend](https://github.com/databendlabs/databend) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.5k · Apache-2.0 · Nov 2026</sub>
+<a name="yugabyte-db"></a>
+### #&#8288;97 [yugabyte-db](https://github.com/yugabyte/yugabyte-db) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · custom license · Nov 2026</sub>
 
-**Rust data warehouse with SQL analytics, vector and full-text search on object storage.**
+**PostgreSQL-compatible distributed SQL database with Raft replication.**
 
-Databend is a data warehouse written in Rust that stores tables on object storage (S3, Azure, GCS). It runs SQL analytics, vector search via VECTOR INDEX, and full-text search via INVERTED INDEX on the same tables. It also supports Python UDFs run in sandbox workers and Git-like data branching, so agent workloads can run from SQL.
+YugabyteDB is a distributed SQL database that reuses the PostgreSQL query layer (YSQL) and also offers a Cassandra-style API (YCQL). Writes are replicated with Raft and use distributed ACID transactions based on the Spanner design, with snapshot, serializable and read committed isolation. Clusters scale by adding nodes and can span zones, regions and clouds, with xCluster asynchronous replication between regions.
 
-- **+** Vector, full-text and analytic queries run on the same table without a second system
-- **+** Compute is separate from storage on S3, Azure Blob or GCS
-- **+** Python UDFs run in sandbox workers and are called from plain SQL
-- **+** Published TPC-H and search benchmarks, each with SQL to reproduce
-- **−** Published benchmarks were run on Databend Cloud, not on self-hosted clusters
-- **−** Some enterprise features are under Elastic 2.0, not Apache 2.0
-- **−** Sandbox UDF needs separate sandbox workers; self-hosted setup is not covered in the README
-- **−** Branching is mentioned but has no usage example in the README
+- **+** Reuses the PostgreSQL query layer; PostgreSQL 15 fork in the v2025.1 stable release
+- **+** Raft replication with distributed ACID transactions; README cites RPO 0 and RTO of 3 seconds
+- **+** Core includes backups, TLS, encryption at rest, CDC and read replicas under Apache 2.0
+- **+** pgvector with HNSW indexing supports vector similarity search
+- **−** Repo mixes licenses: core is Apache 2.0, managed/ (YugabyteDB Anywhere) is Polyform Free Trial
+- **−** Not a drop-in PostgreSQL: several features, such as parallel query and CBO, are still on the roadmap
+- **−** Multi-node distributed deployment adds operational complexity compared with a single PostgreSQL instance
+- **−** Existing universes keep old defaults after upgrade, so new features may need manual enabling
 
-<sub>Docker + Compose · Needs Object storage (S3, Azure Blob, GCS), BendSQL client · port 8000 · [Repo](https://github.com/databendlabs/databend) · [📖 Docs ↗](https://docs.databend.com/) · [🌐 Site ↗](https://databend.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/databend/)</sub>
+<sub>[Repo](https://github.com/yugabyte/yugabyte-db) · [📖 Docs ↗](https://docs.yugabyte.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yugabyte-db/)</sub>
 
 <a name="mikro-orm"></a>
-### #&#8288;111 [mikro-orm](https://github.com/mikro-orm/mikro-orm) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Nov 2026</sub>
+### #&#8288;98 [mikro-orm](https://github.com/mikro-orm/mikro-orm) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Nov 2026</sub>
 
 **TypeScript ORM for Node.js with Unit of Work and Identity Map.**
 
@@ -1987,7 +1754,7 @@ MikroORM is a Data Mapper ORM for TypeScript and Node.js that tracks entity chan
 <sub>no GPU · Compose · Needs Node.js, PostgreSQL, MySQL, MariaDB, SQLite, libSQL, MongoDB, MSSQL or Oracle · [Repo](https://github.com/mikro-orm/mikro-orm) · [📖 Docs ↗](https://mikro-orm.io/docs/quick-start) · [🌐 Site ↗](https://mikro-orm.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mikro-orm/)</sub>
 
 <a name="server"></a>
-### #&#8288;112 [server](https://github.com/mariadb/server) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · GPL-2.0 · Nov 2026</sub>
+### #&#8288;99 [server](https://github.com/mariadb/server) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · GPL-2.0 · Nov 2026</sub>
 
 **MySQL-compatible relational database server with built-in vector search.**
 
@@ -2004,25 +1771,44 @@ MariaDB Server is a relational database forked from MySQL that keeps wire-protoc
 
 <sub>no GPU · [Repo](https://github.com/mariadb/server) · [📖 Docs ↗](https://mariadb.com/docs/) · [🌐 Site ↗](https://mariadb.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/server/)</sub>
 
-<a name="che"></a>
-### #&#8288;113 [che](https://github.com/eclipse-che/che) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · EPL-2.0 · Nov 2026</sub>
+<a name="vendure"></a>
+### #&#8288;100 [vendure](https://github.com/vendurehq/vendure) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · custom license · Nov 2026</sub>
 
-**Kubernetes-hosted cloud development workspaces with a web IDE, defined by devfiles.**
+**TypeScript headless commerce backend with GraphQL APIs and a plugin system.**
 
-Eclipse Che runs developer workspaces as pods on a Kubernetes cluster, bundling dependencies, containerized runtimes, a web IDE and project code. A workspace starts from a Git URL or a devfile.yaml, either through the browser factory URL or the chectl CLI. The instance is configured through the CheCluster custom resource. It has no AI features described in the README.
+Vendure is a Node.js, NestJS and GraphQL commerce backend covering catalog, orders, stock, promotions, payments, tax, shipping and multi-channel sales. It ships a React admin dashboard, a worker process and a CLI, and is extended through plugins and service overrides rather than forks. It is not an AI project; the README only notes that the introspectable schema can feed LLM tool-calling or MCP servers.
 
-- **+** Opens any Git repository as a workspace via a factory URL
-- **+** Devfile (schemaVersion 2.3.0) defines tools, images, memory limits and commands per project
-- **+** Runs on any Kubernetes cluster; configured through the CheCluster custom resource
-- **+** Embedded Open VSX extension registry and swappable editor definitions
-- **−** Requires a Kubernetes cluster; no single-host or Docker Compose install in the README
-- **−** No AI or coding-agent features, so it is a loose fit for this list
-- **−** Operator-based administration adds overhead for small teams
+- **+** Typed Shop and Admin GraphQL APIs that can be extended with custom schema
+- **+** Plugin contracts and service overrides change core behavior without forking
+- **+** Built-in multi-channel, multi-currency, multi-language and multi-location stock
+- **+** One npx command scaffolds server, worker and admin dashboard
+- **−** GPLv3 core; a commercial license comes only with paid plans
+- **−** B2B features (company accounts, quotes, SSO, audit logs) are in paid plans only
+- **−** Needs an external SQL database: PostgreSQL, MySQL, MariaDB or SQLite
+- **−** No AI features built in; MCP or agent integration is left to you
 
-<sub>Needs Kubernetes · [Repo](https://github.com/eclipse-che/che) · [📖 Docs ↗](https://eclipse.dev/che/docs) · [🌐 Site ↗](https://eclipse.dev/che/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/che/)</sub>
+<sub>no GPU · Compose · Needs Node.js 22.12+, PostgreSQL, MySQL, MariaDB or SQLite · [Repo](https://github.com/vendurehq/vendure) · [📖 Docs ↗](https://docs.vendure.io) · [🌐 Site ↗](https://vendure.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vendure/)</sub>
+
+<a name="hatchet"></a>
+### #&#8288;101 [hatchet](https://github.com/hatchet-dev/hatchet) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · MIT · Nov 2026</sub>
+
+**Task queue and durable workflow engine for background jobs and AI agents.**
+
+Hatchet runs background tasks, DAGs and durable workflows from Python, TypeScript, Go and Ruby SDKs. It stores task state and observability data in Postgres, and adds retries, cron, rate limits, priorities and a web UI with alerting. It can be self-hosted or used through Hatchet Cloud.
+
+- **+** Postgres is the durability layer for both tasks and observability, so self-hosting needs no broker
+- **+** Durable tasks, DAGs, cron, event triggers and webhooks in one engine
+- **+** Concurrency keys, dynamic rate limits, priorities and worker slots for fair scheduling
+- **+** OpenTelemetry, Prometheus metrics, multi-tenancy, users and roles included
+- **−** README says it was load-tested to 10k tasks/second, below Redis or RabbitMQ queues
+- **−** Uses more resources than Redis- or RabbitMQ-based queues because of durable history
+- **−** SSO, autoscaling and multi-region are listed as Hatchet Cloud features
+- **−** Local setup via the CLI requires Docker
+
+<sub>no GPU · Compose · Needs Postgres, Docker (for local CLI setup) · [Repo](https://github.com/hatchet-dev/hatchet) · [📖 Docs ↗](https://docs.hatchet.run) · [🌐 Site ↗](https://hatchet.run) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hatchet/)</sub>
 
 <a name="laravel-mongodb"></a>
-### #&#8288;114 [laravel-mongodb](https://github.com/mongodb/laravel-mongodb) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · MIT · Nov 2026</sub>
+### #&#8288;102 [laravel-mongodb](https://github.com/mongodb/laravel-mongodb) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · MIT · Nov 2026</sub>
 
 **Eloquent model and query builder extensions for MongoDB in Laravel.**
 
@@ -2039,80 +1825,187 @@ Official MongoDB package that extends Laravel's Eloquent models and query builde
 
 <sub>no GPU · Docker + Compose · Needs MongoDB, Laravel, PHP · [Repo](https://github.com/mongodb/laravel-mongodb) · [📖 Docs ↗](https://www.mongodb.com/docs/drivers/php/laravel-mongodb/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/laravel-mongodb/)</sub>
 
-<a name="inngest"></a>
-### #&#8288;115 [inngest](https://github.com/inngest/inngest) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · custom license · Nov 2026</sub>
+<a name="hexclave"></a>
+### #&#8288;103 [hexclave](https://github.com/hexclave/hexclave) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · custom license · Nov 2026</sub>
 
-**Durable step functions and event-driven job queue with a local dev server.**
+**Auth, teams, payments, emails and analytics service for app users.**
 
-Inngest runs background jobs and multi-step workflows by invoking your functions over HTTPS when events, cron schedules or webhooks fire. Each step is retried and its output persisted, so runs can last months. The Go server includes an event API, queue, executor and dashboard, and can be self-hosted or used through the hosted platform.
+Hexclave is a hosted or self-hosted service that handles user-related features for an app: authentication (passkeys, OAuth, CLI auth), teams with RBAC, API keys, payments, emails, analytics, webhooks and a data vault. It integrates through SDKs for Next.js, React and JS, and setup is done by pasting a prompt into a coding agent that reads skill.hexclave.com.
 
-- **+** Per-step retries with persisted state, plus waitForEvent and cancelOn for long-running workflows
-- **+** Flow control built in: concurrency keys, throttling, debouncing, rate limiting, prioritization, batching
-- **+** SDKs for TypeScript, Python, Go and Kotlin/Java; SDKs are Apache 2.0
-- **+** Local dev server starts with one npx command and serves a dashboard
-- **−** Server and CLI use SSPL, converting to Apache 2.0 only after a delay
-- **−** Not AI-specific; no model or agent tooling in the README
-- **−** Self-hosting storage and queue requirements are not detailed in the README
-- **−** Cloud sandboxes are experimental and need a paid hosted plan
+- **+** Auth, teams, RBAC, payments and emails share one user model
+- **+** Auth methods and roles toggle from a dashboard without code changes
+- **+** Available as hosted cloud or self-hosted
+- **+** Agent-driven setup via a single prompt pointing at skill.hexclave.com
+- **−** SDKs listed only for Next.js, React and JS
+- **−** README badge says MIT / AGPLv3, but detected license is NOASSERTION
+- **−** No self-hosting steps or Docker files in the README
+- **−** Setup instructions are fetched from an external URL rather than the repo
 
-<sub>no GPU · Docker · port 8288 · [Repo](https://github.com/inngest/inngest) · [📖 Docs ↗](https://www.inngest.com/docs) · [🌐 Site ↗](https://www.inngest.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/inngest/)</sub>
+<sub>no GPU · Docker · [Repo](https://github.com/hexclave/hexclave) · [📖 Docs ↗](https://docs.hexclave.com) · [🌐 Site ↗](https://hexclave.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hexclave/)</sub>
 
-<a name="mongo-csharp-driver"></a>
-### #&#8288;116 [mongo-csharp-driver](https://github.com/mongodb/mongo-csharp-driver) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · Apache-2.0 · Nov 2026</sub>
+<a name="orpc"></a>
+### #&#8288;104 [orpc](https://github.com/middleapi/orpc) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Nov 2026</sub>
 
-**Official MongoDB driver for .NET and C#, with typed and BSON document APIs.**
+**TypeScript framework for typesafe APIs with OpenAPI output and MCP tools.**
 
-The official MongoDB client library for .NET/C#, distributed on NuGet as MongoDB.Driver. It connects through MongoClient and exposes async insert and find operations on collections, using either untyped BsonDocument or typed classes with lambda filters. It follows semantic versioning since v3.0.0. It is a database driver rather than an AI project, so it fits this list only loosely.
+oRPC lets you define API procedures as plain TypeScript functions with Zod, Valibot or ArkType input schemas. It gives you a typed client without code generation, an OpenAPI-compatible REST handler, and a package that exposes procedures as MCP tools. It runs on Node.js, Bun, Deno and Cloudflare Workers, with add-ons for Next.js, NestJS, TanStack Query, tRPC and OpenTelemetry.
 
-- **+** Maintained by MongoDB, with a release four days before the last commit
-- **+** Supports both untyped BsonDocument and typed class collections with lambda filters
-- **+** Async API for insert and find operations
-- **+** Semantic versioning since v3.0.0 makes upgrades predictable
-- **−** Client library only; needs a separate MongoDB server to be useful
-- **−** No AI, LLM or vector search features described in the README
-- **−** Bug reports go to Jira rather than GitHub issues
-- **−** Works only with MongoDB, not other databases
+- **+** Typed client inferred from the router, no code generation step
+- **+** Same procedures serve RPC, OpenAPI REST and MCP tools
+- **+** Runs on Node.js, Bun, Deno and Cloudflare Workers
+- **+** Optional Redis and Upstash adapters for pub/sub, rate limiting and locking
+- **−** TypeScript only; non-TS clients must go through the OpenAPI output
+- **−** A library, not a starter app: no auth, billing or database included
+- **−** Locking package is published as experimental (@orpc/experimental-lock)
+- **−** Many separate npm packages to learn and keep in sync
 
-<sub>no GPU · Compose · Needs MongoDB server · [Repo](https://github.com/mongodb/mongo-csharp-driver) · [📖 Docs ↗](https://www.mongodb.com/docs/drivers/csharp/current/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mongo-csharp-driver/)</sub>
+<sub>no GPU · Needs Redis (optional), Upstash (optional) · Models: Zod, Valibot, ArkType · [Repo](https://github.com/middleapi/orpc) · [📖 Docs ↗](https://orpc.dev/docs/getting-started) · [🌐 Site ↗](https://orpc.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/orpc/)</sub>
 
-<a name="parse-server"></a>
-### #&#8288;117 [parse-server](https://github.com/parse-community/parse-server) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · Apache-2.0 · Nov 2026</sub>
+<a name="mongoid"></a>
+### #&#8288;105 [mongoid](https://github.com/mongodb/mongoid) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · Nov 2026</sub>
 
-**Node.js backend with REST, GraphQL, Live Query and Cloud Code.**
+**Ruby object-document mapper for MongoDB, built on the official Ruby driver.**
 
-Parse Server is a Node.js backend that stores objects in MongoDB or PostgreSQL (with PostGIS) and exposes them through a REST API, GraphQL and Live Query. It runs standalone via the parse-server CLI or mounts on an existing Express app. Cloud Code, push notifications, file adapters and Parse SDKs cover server logic and client access.
+Mongoid is an ODM that maps Ruby objects to MongoDB documents. It is built on the official MongoDB Ruby driver and maintained by MongoDB Inc. The README lists tested support for MRI 2.7 to 4.0, JRuby 9.4 and 10.0, and MongoDB server 3.6 to 8.2. It has no AI features.
 
-- **+** Runs standalone via CLI or mounts into an existing Express app
-- **+** Supports MongoDB 7 and 8 and PostgreSQL 16 to 18 with PostGIS
-- **+** Access scopes via master, read-only master and session keys, plus CLP and ACL
-- **+** Compatibility tables for Node.js, MongoDB and Postgres, plus an LTS branch
-- **−** You must run and manage your own database
-- **−** LTS branch only covers the previous major version, with limited security fixes
-- **−** README has you build the Docker image locally; no compose file is provided
-- **−** Dashboard is a separate project, not included in this repo
+- **+** Maintained by MongoDB Inc.; latest release dated 2026-11-12
+- **+** Tested against MRI 2.7-4.0 and JRuby 9.4 and 10.0
+- **+** Supports a wide MongoDB server range, 3.6 through 8.2
+- **+** MIT license, with user and API docs hosted on mongodb.com
+- **−** Ruby only, and works only with MongoDB, not other databases
+- **−** Issues are tracked in MongoDB JIRA, not on GitHub
+- **−** Not an AI project; README shows no model or LLM features
+- **−** Library only: provides no auth, storage or hosting
 
-<sub>no GPU · Docker · Needs Node.js, MongoDB or PostgreSQL with PostGIS · port 1337 · [Repo](https://github.com/parse-community/parse-server) · [📖 Docs ↗](http://docs.parseplatform.org/parse-server/guide/) · [🌐 Site ↗](http://parseplatform.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/parse-server/)</sub>
+<sub>no GPU · Needs MongoDB server 3.6 - 8.2, Ruby (MRI 2.7 - 4.0 or JRuby 9.4/10.0), MongoDB Ruby driver · [Repo](https://github.com/mongodb/mongoid) · [📖 Docs ↗](https://www.mongodb.com/docs/mongoid/current/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mongoid/)</sub>
 
-<a name="efcore"></a>
-### #&#8288;118 [efcore](https://github.com/dotnet/efcore) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Nov 2026</sub>
+<a name="typeorm"></a>
+### #&#8288;106 [typeorm/typeorm](https://github.com/typeorm/typeorm) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 37k · MIT · Nov 2026</sub>
 
-**Object-database mapper for .NET with LINQ queries, change tracking and migrations.**
+**TypeScript and JavaScript ORM with decorators, migrations and many database drivers.**
 
-Entity Framework Core is Microsoft's ORM for .NET. It maps C# classes to tables, translates LINQ to SQL, tracks changes and manages schema migrations. Database support comes from provider packages (SQL Server, SQLite, Cosmos DB, and others). The repo also ships Microsoft.Data.Sqlite, an ADO.NET provider. It is not an AI project and fits this list only loosely.
+TypeORM maps TypeScript and JavaScript classes to database tables using decorators, and supports both Active Record and Data Mapper patterns. It works with Postgres, MySQL/MariaDB, SQL Server, Oracle, SAP HANA, Google Spanner, SQLite and MongoDB. It runs in Node.js, browsers, React Native, Electron and other platforms, and includes a QueryBuilder, generated migrations and a CLI.
 
-- **+** LINQ queries, change tracking and schema migrations in one library
-- **+** Provider plugin API covers SQL Server, SQLite, Cosmos DB, MySQL, PostgreSQL and more
-- **+** Installed as NuGet packages; no server component to run
-- **+** Includes Microsoft.Data.Sqlite, usable standalone as an ADO.NET provider
-- **−** No AI, LLM or agent functionality; off-topic for this list
-- **−** Library only: no auth, storage or API layer, so not a full backend
-- **−** Tied to the .NET ecosystem and C#
-- **−** README says official releases lag well behind daily builds
+- **+** Supports Postgres, MySQL/MariaDB, SQL Server, Oracle, SAP HANA, Spanner, SQLite and MongoDB
+- **+** Offers both Active Record and Data Mapper patterns
+- **+** Migrations can be generated automatically; CLI included
+- **+** Runs in Node.js, React Native, Electron, Cordova, Expo and browsers
+- **−** A library, not a backend service: no auth, storage or hosting included
+- **−** Decorator-based entity model ties schemas to class definitions
+- **−** Not an AI project; fits this list only as general backend infrastructure
+- **−** Fixtures, ER diagrams and seeding come from third-party extensions
 
-<sub>no GPU · Needs a .NET SDK, a database provider package such as SQL Server, SQLite or Cosmos DB · [Repo](https://github.com/dotnet/efcore) · [📖 Docs ↗](https://docs.microsoft.com/ef/core/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/efcore/)</sub>
+<sub>no GPU · Compose · Needs A supported database (Postgres, MySQL/MariaDB, SQL Server, Oracle, SAP HANA, Spanner, SQLite or MongoDB) · [Repo](https://github.com/typeorm/typeorm) · [🌐 Site ↗](http://typeorm.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/typeorm/)</sub>
+
+<a name="timescaledb"></a>
+### #&#8288;107 [timescaledb](https://github.com/timescale/timescaledb) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · custom license · Nov 2026</sub>
+
+**PostgreSQL extension for time-series and event data with columnar storage.**
+
+TimescaleDB adds hypertables to PostgreSQL, which partition data into time-based chunks, plus a columnstore that accepts direct inserts for analytical queries. It also provides incrementally refreshed continuous aggregates, time_bucket(), and SkipScan for DISTINCT ON queries. It is used through standard SQL and any PostgreSQL client.
+
+- **+** Runs inside PostgreSQL, so existing SQL, clients and extensions keep working
+- **+** Continuous aggregates refresh incrementally, unlike plain materialized views
+- **+** Columnstore compression, README cites 90%+ typical, with direct insert into columnar format
+- **+** Quickstart includes a local start script and worked examples with sample datasets
+- **−** Not an AI project; it is a general time-series database extension
+- **−** License is detected as NOASSERTION; check the license terms before commercial use
+- **−** Some features, such as tiering to S3, are described under hosted Tiger Cloud
+- **−** One-line install script is for local development only, not production
+
+<sub>RAM ≥ 8 GB · no GPU · Needs PostgreSQL, Docker (quickstart), psql · [Repo](https://github.com/timescale/timescaledb) · [📖 Docs ↗](https://docs.tigerdata.com/) · [🌐 Site ↗](https://www.tigerdata.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/timescaledb/)</sub>
+
+<a name="adonisjs-core"></a>
+### #&#8288;108 [adonisjs/core](https://github.com/adonisjs/core) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Nov 2026</sub>
+
+**TypeScript MVC web framework for Node.js apps and APIs.**
+
+AdonisJS core is the main package of a fullstack MVC web framework for Node.js, written in TypeScript. The README describes it as a framework for building web apps and micro services behind a stable API. It has no AI features of its own, so it works only as a backend base that you add model calls to.
+
+- **+** Written in TypeScript, published on npm as @adonisjs/core
+- **+** MIT license, with a release on 2026-10-05 and recent commits
+- **+** Covers both server-rendered web apps and micro services
+- **+** Separate guides site at docs.adonisjs.com
+- **−** No built-in AI, LLM or agent features in this package
+- **−** README has no install steps, feature list or version requirements
+- **−** Not an AI starter, so model wiring and billing are yours to add
+- **−** No Dockerfile or compose file in the repo
+
+<sub>no GPU · Needs Node.js · [Repo](https://github.com/adonisjs/core) · [📖 Docs ↗](https://docs.adonisjs.com) · [🌐 Site ↗](https://adonisjs.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/adonisjs-core/)</sub>
+
+<a name="apijson"></a>
+### #&#8288;109 [apijson](https://github.com/apijson/apijson) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · custom license · Nov 2026</sub>
+
+**Java ORM serving JSON-defined CRUD APIs over many databases without endpoint code.**
+
+APIJSON is a Java library and JSON-based protocol where clients describe the data shape they want in the request body and the server turns it into queries, so backend developers do not write per-endpoint CRUD code. It supports reads and writes, fuzzy search, remote function calls and multi-table queries in one request, and generates API docs. The README lists many database targets (MySQL, PostgreSQL, Oracle, ClickHouse, Redis, Kafka and others) and community ports in Go, C#, PHP, Node.js, Python and Rust.
+
+- **+** Clients shape responses and join related tables in a single request
+- **+** Wide database coverage: MySQL, PostgreSQL, Oracle, SQL Server, ClickHouse, Redis, Kafka and more
+- **+** Generated API docs and the APIAuto test UI cut backend documentation work
+- **+** Published via JitPack for Maven and Gradle, with Spring Boot demos
+- **−** License is detected as NOASSERTION, so terms need manual checking
+- **−** Core is Java; Go, C#, PHP and Rust ports are separate third-party repos
+- **−** Documentation and community material lean Chinese-first
+- **−** Library rather than a deployable service; no Docker or compose files in the repo
+
+<sub>no GPU · Needs Java 1.8+, A supported database such as MySQL or PostgreSQL · [Repo](https://github.com/apijson/apijson) · [▶️ Demo ↗](http://apijson.cn/api) · [📖 Docs ↗](https://github.com/APIJSON/APIJSON/blob/master/Document.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/apijson/)</sub>
+
+<a name="zitadel"></a>
+### #&#8288;110 [zitadel](https://github.com/zitadel/zitadel) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · AGPL-3.0 · Nov 2026</sub>
+
+**Identity and access management server with multi-tenancy, SSO and passkeys.**
+
+ZITADEL is an identity and access management server written in Go. It provides OIDC, SAML 2.0, SCIM 2.0, passkeys, MFA and LDAP or social IdP login, with instances and organizations for B2B multi-tenancy. Every change is stored as an event that backs the audit trail, and all resources are exposed over gRPC, connectRPC and REST. It stores data in PostgreSQL 14 or later.
+
+- **+** OpenID Connect certified, with SAML 2.0, SCIM 2.0 and device authorization
+- **+** Event-sourced core gives an API-accessible audit trail of every mutation
+- **+** Instances, organizations and projects model B2B multi-tenancy natively
+- **+** Every resource available over gRPC, connectRPC and HTTP/JSON APIs
+- **−** AGPL-3.0 license, with Apache 2.0 and MIT exceptions only for some directories
+- **−** Requires a PostgreSQL 14+ database to run
+- **−** Not an AI project; it fits this list only as an auth backend
+- **−** Wide feature surface (instances, actions, SCIM) adds operational and learning overhead
+
+<sub>no GPU · Compose · Needs PostgreSQL >= 14 · [Repo](https://github.com/zitadel/zitadel) · [📖 Docs ↗](https://zitadel.com/docs/) · [🌐 Site ↗](https://zitadel.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/zitadel/)</sub>
+
+<a name="router"></a>
+### #&#8288;111 [tanstack/router](https://github.com/tanstack/router) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Nov 2026</sub>
+
+**Type-safe client router for React, with a full-stack SSR framework built on it.**
+
+TanStack Router is a TypeScript routing library with typed routes, params and loaders, and schema-validated search params. It includes caching, prefetching, invalidation, nested layouts and error boundaries. TanStack Start builds on it and adds full-document SSR, streaming and server functions. The README describes no AI features, so this is a general web framework, not an AI project.
+
+- **+** End-to-end type safety across routes, params and loaders
+- **+** Search params are schema-driven and validated
+- **+** Built-in caching, prefetching and invalidation for route data
+- **+** Start adds SSR, streaming and server functions on the same router
+- **−** No AI, LLM or agent functionality; a poor fit for this list's themes
+- **−** Not a backend or database; Start only covers server rendering and functions
+- **−** README gives no install steps or code examples; it defers to the docs site
+
+<sub>no GPU · [Repo](https://github.com/tanstack/router) · [📖 Docs ↗](https://tanstack.com/router) · [🌐 Site ↗](https://tanstack.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/router/)</sub>
+
+<a name="dexie-js"></a>
+### #&#8288;112 [dexie.js](https://github.com/dexie/dexie.js) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Nov 2026</sub>
+
+**Typed IndexedDB wrapper with chainable queries, bulk ops and React hooks.**
+
+Dexie.js wraps the browser's IndexedDB with a declarative schema, chainable where/collection queries and promise-based CRUD and bulk methods. It runs in browsers, Electron, Capacitor and PWAs, and dexie-react-hooks adds a useLiveQuery hook. Sync, auth and access control come from the separate Dexie Cloud addon, hosted or self-hosted.
+
+- **+** Bulk methods skip per-item onsuccess handling, which speeds up large writes
+- **+** Works around IndexedDB bugs across browser engines, per the README
+- **+** Chainable queries like where('age').below(30) with TypeScript entity typing
+- **+** Runs in browsers, Electron and Capacitor; installs from npm or a script tag
+- **−** Client-side storage only; sync needs the separate Dexie Cloud addon and service
+- **−** Legacy sync packages dexie-observable and dexie-syncable are deprecated and unmaintained
+- **−** Not an AI project; no model or LLM features in the library
+- **−** Queries rely on declared indexes and IndexedDB semantics, not SQL
+
+<sub>no GPU · Needs IndexedDB (browser) · [Repo](https://github.com/dexie/dexie.js) · [▶️ Demo ↗](https://dexie.github.io/Dexie.js/dexie-cloud-todo-app/) · [📖 Docs ↗](https://dexie.org/docs/) · [🌐 Site ↗](https://dexie.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dexie-js/)</sub>
 
 <a name="pressly-goose"></a>
-### #&#8288;119 [pressly/goose](https://github.com/pressly/goose) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · custom license · Nov 2026</sub>
+### #&#8288;113 [pressly/goose](https://github.com/pressly/goose) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · custom license · Nov 2026</sub>
 
 **Database schema migration tool for Go, as CLI and library.**
 
@@ -2129,98 +2022,61 @@ Goose applies versioned schema changes written as SQL files or Go functions, tra
 
 <sub>no GPU · Docker · Needs A supported database (Postgres, MySQL, SQLite, etc.) · [Repo](https://github.com/pressly/goose) · [📖 Docs ↗](https://pressly.github.io/goose/installation/) · [🌐 Site ↗](https://pressly.github.io/goose/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pressly-goose/)</sub>
 
-<a name="lago"></a>
-### #&#8288;120 [lago](https://github.com/getlago/lago) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · AGPL-3.0 · Nov 2026</sub>
+<a name="databend"></a>
+### #&#8288;114 [databend](https://github.com/databendlabs/databend) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.5k · Apache-2.0 · Nov 2026</sub>
 
-**Usage-based billing engine: metering, pricing, invoicing and payments API.**
+**Rust data warehouse with SQL analytics, vector and full-text search on object storage.**
 
-Lago ingests usage events from your app, turns them into billable metrics, applies pricing, credits and entitlements, then generates invoices and syncs payments through providers such as Stripe, Adyen and GoCardless. It is API-first with SDKs for Node.js, Python, Ruby and Go, plus a web UI and webhooks. The CLI, MCP server and LLM-usage Agent SDKs are separate MIT repos. Self-host with Docker Compose or Helm, or use paid Lago Cloud.
+Databend is a data warehouse written in Rust that stores tables on object storage (S3, Azure, GCS). It runs SQL analytics, vector search via VECTOR INDEX, and full-text search via INVERTED INDEX on the same tables. It also supports Python UDFs run in sandbox workers and Git-like data branching, so agent workloads can run from SQL.
 
-- **+** Events deduplicated by transaction_id, so retried usage events are not billed twice
-- **+** Supports graduated, volume, package, prepaid and minimum-commitment charges, plus wallets and top-ups
-- **+** Separate MIT-licensed MCP server, CLI and Python/JS SDKs for metering LLM token usage
-- **+** Prometheus metrics and dedicated workers let you scale event, billing and webhook queues separately
-- **−** AGPL-3.0 license may be a problem for embedding in closed-source products
-- **−** Billing Assistant and some enterprise integrations are Premium only
-- **−** Production self-hosting means operating stateful services and workers yourself
-- **−** Self-hosted instances send product analytics by default unless you opt out
+- **+** Vector, full-text and analytic queries run on the same table without a second system
+- **+** Compute is separate from storage on S3, Azure Blob or GCS
+- **+** Python UDFs run in sandbox workers and are called from plain SQL
+- **+** Published TPC-H and search benchmarks, each with SQL to reproduce
+- **−** Published benchmarks were run on Databend Cloud, not on self-hosted clusters
+- **−** Some enterprise features are under Elastic 2.0, not Apache 2.0
+- **−** Sandbox UDF needs separate sandbox workers; self-hosted setup is not covered in the README
+- **−** Branching is mentioned but has no usage example in the README
 
-<sub>no GPU · Docker + Compose · Needs Docker Compose, Redis, Stripe, Adyen, GoCardless · port 80 · [Repo](https://github.com/getlago/lago) · [📖 Docs ↗](https://getlago.com/docs/welcome) · [🌐 Site ↗](https://getlago.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lago/)</sub>
+<sub>Docker + Compose · Needs Object storage (S3, Azure Blob, GCS), BendSQL client · port 8000 · [Repo](https://github.com/databendlabs/databend) · [📖 Docs ↗](https://docs.databend.com/) · [🌐 Site ↗](https://databend.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/databend/)</sub>
 
-<a name="nhost"></a>
-### #&#8288;121 [nhost](https://github.com/nhost/nhost) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.4k · MIT · Nov 2026</sub>
+<a name="che"></a>
+### #&#8288;115 [che](https://github.com/eclipse-che/che) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · EPL-2.0 · Nov 2026</sub>
 
-**Firebase alternative on Postgres, Hasura GraphQL, auth, storage and functions.**
+**Kubernetes-hosted cloud development workspaces with a web IDE, defined by devfiles.**
 
-Nhost is a backend stack combining PostgreSQL, a Hasura-generated GraphQL API, an auth service, file storage and Node.js serverless functions. A CLI runs it locally with tracked migrations and Hasura metadata, and a JavaScript client (@nhost/nhost-js) handles sign-in and GraphQL requests. The CLI also includes an MCP server so coding assistants can read the schema and manage metadata.
+Eclipse Che runs developer workspaces as pods on a Kubernetes cluster, bundling dependencies, containerized runtimes, a web IDE and project code. A workspace starts from a Git URL or a devfile.yaml, either through the browser factory URL or the chectl CLI. The instance is configured through the CheCluster custom resource. It has no AI features described in the README.
 
-- **+** Full stack in one repo: Postgres, Hasura GraphQL, auth, storage, functions
-- **+** CLI tracks database migrations and Hasura metadata for local development
-- **+** Built-in MCP server in the CLI for AI coding assistants
-- **+** MIT licensed, with an example docker-compose file for self-hosting
-- **−** GraphQL-first through Hasura; no REST-first data API is described
-- **−** Self-hosting is documented only as an example docker-compose file
-- **−** Functions limited to Node.js (JavaScript and TypeScript)
-- **−** Official clients cover JavaScript/TypeScript, plus a separate Dart and Flutter repo
+- **+** Opens any Git repository as a workspace via a factory URL
+- **+** Devfile (schemaVersion 2.3.0) defines tools, images, memory limits and commands per project
+- **+** Runs on any Kubernetes cluster; configured through the CheCluster custom resource
+- **+** Embedded Open VSX extension registry and swappable editor definitions
+- **−** Requires a Kubernetes cluster; no single-host or Docker Compose install in the README
+- **−** No AI or coding-agent features, so it is a loose fit for this list
+- **−** Operator-based administration adds overhead for small teams
 
-<sub>no GPU · Needs PostgreSQL, Hasura · README: alternative to Firebase · [Repo](https://github.com/nhost/nhost) · [📖 Docs ↗](https://docs.nhost.io) · [🌐 Site ↗](https://nhost.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nhost/)</sub>
+<sub>Needs Kubernetes · [Repo](https://github.com/eclipse-che/che) · [📖 Docs ↗](https://eclipse.dev/che/docs) · [🌐 Site ↗](https://eclipse.dev/che/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/che/)</sub>
 
-<a name="angularfire"></a>
-### #&#8288;122 [angularfire](https://github.com/angular/angularfire) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.8k · MIT · Nov 2026</sub>
+<a name="inngest"></a>
+### #&#8288;116 [inngest](https://github.com/inngest/inngest) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · custom license · Nov 2026</sub>
 
-**Angular library wrapping the Firebase JS SDK with DI and RxJS observables.**
+**Durable step functions and event-driven job queue with a local dev server.**
 
-AngularFire is an Angular library that wraps the Firebase JS SDK so Firebase services are provided through dependency injection and real-time data is exposed as RxJS observables. It covers Firestore, Realtime Database, Auth, Storage, Functions, Messaging, Analytics, App Check, AI Logic, Data Connect, Performance Monitoring and Remote Config. It installs with `ng add @angular/fire`.
+Inngest runs background jobs and multi-step workflows by invoking your functions over HTTPS when events, cron schedules or webhooks fire. Each step is retried and its output persisted, so runs can last months. The Go server includes an event API, queue, executor and dashboard, and can be self-hosted or used through the hosted platform.
 
-- **+** Covers twelve Firebase products, each under its own @angular/fire/* import path
-- **+** Zone.js wrappers aimed at SSR, pre-rendering and service worker compatibility
-- **+** Firestore reads return typed observables via collectionData and data converters
-- **+** Route guards for Firebase Authentication and Angular Router-aware Google Analytics
-- **−** Only useful with Angular and a Firebase project; it is a client library, not a backend
-- **−** Depends on the Firebase JS SDK, so SDK issues must be reported upstream
-- **−** Issues and mailing list questions are answered on an as-available basis
-- **−** Major version upgrades need migration guides (v7, v21, v22)
+- **+** Per-step retries with persisted state, plus waitForEvent and cancelOn for long-running workflows
+- **+** Flow control built in: concurrency keys, throttling, debouncing, rate limiting, prioritization, batching
+- **+** SDKs for TypeScript, Python, Go and Kotlin/Java; SDKs are Apache 2.0
+- **+** Local dev server starts with one npx command and serves a dashboard
+- **−** Server and CLI use SSPL, converting to Apache 2.0 only after a delay
+- **−** Not AI-specific; no model or agent tooling in the README
+- **−** Self-hosting storage and queue requirements are not detailed in the README
+- **−** Cloud sandboxes are experimental and need a paid hosted plan
 
-<sub>no GPU · Needs Angular, Firebase JS SDK, RxJS, Firebase project · [Repo](https://github.com/angular/angularfire) · [▶️ Demo ↗](https://stackblitz.com/edit/angular-fire-start) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/angularfire/)</sub>
-
-<a name="openfga"></a>
-### #&#8288;123 [openfga](https://github.com/openfga/openfga) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · Apache-2.0 · Nov 2026</sub>
-
-**Fine-grained authorization server modeled on Google Zanzibar.**
-
-OpenFGA is a Go authorization service that stores relationship tuples and evaluates permission checks against a user-defined authorization model. It exposes HTTP and gRPC APIs, and can also be embedded as a Go library. Storage is in-memory, PostgreSQL 14+, MySQL 8 or SQLite (beta).
-
-- **+** HTTP and gRPC APIs with SDKs for Java, Node.js, Go, Python and .NET
-- **+** Runs as one binary with in-memory storage, or on Postgres or MySQL
-- **+** Local playground to model and test authorization; CLI for model tests
-- **+** Used in production by Auth0 FGA since December 2021
-- **−** Not an AI project; it only covers authorization, not auth or user management
-- **−** In-memory storage loses data on stop and is for development only
-- **−** MySQL backend has stricter length limits on tuple properties
-- **−** Playground only connects to a server on localhost
-
-<sub>no GPU · Docker + Compose · Needs PostgreSQL 14+ or MySQL 8 (optional, for persistent storage) · port 8080 · [Repo](https://github.com/openfga/openfga) · [📖 Docs ↗](https://openfga.dev/docs) · [🌐 Site ↗](https://openfga.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openfga/)</sub>
-
-<a name="uncloud"></a>
-### #&#8288;124 [uncloud](https://github.com/psviderski/uncloud) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · Apache-2.0 · Nov 2026</sub>
-
-**Multi-machine container orchestrator over a WireGuard mesh, with no control plane.**
-
-Uncloud connects Docker hosts (cloud VMs or bare metal) into a WireGuard mesh and deploys Compose-format services across them. Cluster state is shared peer-to-peer via Corrosion (CRDT-backed SQLite), so there is no central control plane or quorum. It includes DNS-based service discovery, a Caddy reverse proxy with Let's Encrypt HTTPS, and a Docker-like `uc` CLI that works over SSH.
-
-- **+** No control plane or quorum; any machine holds full cluster state
-- **+** Uses Compose files and a Docker-like CLI, no new DSL
-- **+** Built-in Caddy ingress with automatic HTTPS and rolling updates
-- **+** Pushes images directly to machines via Unregistry, sending only missing layers
-- **−** Pre-1.0; README warns of occasional breaking changes between releases
-- **−** Automatic rollback on failed deploys is not implemented yet
-- **−** Imperative model, no state reconciliation like Kubernetes
-- **−** Targets Docker hosts reached over SSH; non-root users need sudo
-
-<sub>no GPU · Docker · Needs Docker, WireGuard, Caddy, Corrosion, SSH access to machines, Systemd · [Repo](https://github.com/psviderski/uncloud) · [▶️ Demo ↗](https://labs.iximiuz.com/playgrounds/uncloud-cluster-64523f7c) · [📖 Docs ↗](https://uncloud.run/docs) · [🌐 Site ↗](https://uncloud.run) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/uncloud/)</sub>
+<sub>no GPU · Docker · port 8288 · [Repo](https://github.com/inngest/inngest) · [📖 Docs ↗](https://www.inngest.com/docs) · [🌐 Site ↗](https://www.inngest.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/inngest/)</sub>
 
 <a name="ministack"></a>
-### #&#8288;125 [ministack](https://github.com/ministackorg/ministack) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · MIT · Nov 2026</sub>
+### #&#8288;117 [ministack](https://github.com/ministackorg/ministack) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · MIT · Nov 2026</sub>
 
 **Local AWS emulator exposing 60+ services on one port for dev and CI.**
 
@@ -2238,7 +2094,7 @@ MiniStack emulates more than 60 AWS services (S3, SQS, DynamoDB, Lambda, Step Fu
 <sub>RAM ≥ 0.03 GB · no GPU · Docker + Compose · Needs Docker (optional, for RDS, ElastiCache, ECS, Lambda containers), Ollama, llama.cpp or vLLM (optional, for Bedrock proxy) · Models: Amazon Bedrock Converse/InvokeModel API, Ollama, llama.cpp, vLLM · port 4566 · [Repo](https://github.com/ministackorg/ministack) · [🌐 Site ↗](https://ministack.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ministack/)</sub>
 
 <a name="easyadminbundle"></a>
-### #&#8288;126 [easyadminbundle](https://github.com/easycorp/easyadminbundle) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Nov 2026</sub>
+### #&#8288;118 [easyadminbundle](https://github.com/easycorp/easyadminbundle) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Nov 2026</sub>
 
 **Admin panel generator for Symfony apps built on Doctrine entities.**
 
@@ -2254,6 +2110,150 @@ EasyAdmin is a Symfony bundle that generates CRUD backends from Doctrine ORM ent
 - **−** Versions 3.x and earlier are no longer maintained
 
 <sub>no GPU · Compose · Needs PHP 8.2+, Symfony 6.4+, Doctrine ORM, Composer · [Repo](https://github.com/easycorp/easyadminbundle) · [📖 Docs ↗](https://symfony.com/bundles/EasyAdminBundle/current/index.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/easyadminbundle/)</sub>
+
+<a name="mongo-csharp-driver"></a>
+### #&#8288;119 [mongo-csharp-driver](https://github.com/mongodb/mongo-csharp-driver) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · Apache-2.0 · Nov 2026</sub>
+
+**Official MongoDB driver for .NET and C#, with typed and BSON document APIs.**
+
+The official MongoDB client library for .NET/C#, distributed on NuGet as MongoDB.Driver. It connects through MongoClient and exposes async insert and find operations on collections, using either untyped BsonDocument or typed classes with lambda filters. It follows semantic versioning since v3.0.0. It is a database driver rather than an AI project, so it fits this list only loosely.
+
+- **+** Maintained by MongoDB, with a release four days before the last commit
+- **+** Supports both untyped BsonDocument and typed class collections with lambda filters
+- **+** Async API for insert and find operations
+- **+** Semantic versioning since v3.0.0 makes upgrades predictable
+- **−** Client library only; needs a separate MongoDB server to be useful
+- **−** No AI, LLM or vector search features described in the README
+- **−** Bug reports go to Jira rather than GitHub issues
+- **−** Works only with MongoDB, not other databases
+
+<sub>no GPU · Compose · Needs MongoDB server · [Repo](https://github.com/mongodb/mongo-csharp-driver) · [📖 Docs ↗](https://www.mongodb.com/docs/drivers/csharp/current/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mongo-csharp-driver/)</sub>
+
+<a name="parse-server"></a>
+### #&#8288;120 [parse-server](https://github.com/parse-community/parse-server) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · Apache-2.0 · Nov 2026</sub>
+
+**Node.js backend with REST, GraphQL, Live Query and Cloud Code.**
+
+Parse Server is a Node.js backend that stores objects in MongoDB or PostgreSQL (with PostGIS) and exposes them through a REST API, GraphQL and Live Query. It runs standalone via the parse-server CLI or mounts on an existing Express app. Cloud Code, push notifications, file adapters and Parse SDKs cover server logic and client access.
+
+- **+** Runs standalone via CLI or mounts into an existing Express app
+- **+** Supports MongoDB 7 and 8 and PostgreSQL 16 to 18 with PostGIS
+- **+** Access scopes via master, read-only master and session keys, plus CLP and ACL
+- **+** Compatibility tables for Node.js, MongoDB and Postgres, plus an LTS branch
+- **−** You must run and manage your own database
+- **−** LTS branch only covers the previous major version, with limited security fixes
+- **−** README has you build the Docker image locally; no compose file is provided
+- **−** Dashboard is a separate project, not included in this repo
+
+<sub>no GPU · Docker · Needs Node.js, MongoDB or PostgreSQL with PostGIS · port 1337 · [Repo](https://github.com/parse-community/parse-server) · [📖 Docs ↗](http://docs.parseplatform.org/parse-server/guide/) · [🌐 Site ↗](http://parseplatform.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/parse-server/)</sub>
+
+<a name="efcore"></a>
+### #&#8288;121 [efcore](https://github.com/dotnet/efcore) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Nov 2026</sub>
+
+**Object-database mapper for .NET with LINQ queries, change tracking and migrations.**
+
+Entity Framework Core is Microsoft's ORM for .NET. It maps C# classes to tables, translates LINQ to SQL, tracks changes and manages schema migrations. Database support comes from provider packages (SQL Server, SQLite, Cosmos DB, and others). The repo also ships Microsoft.Data.Sqlite, an ADO.NET provider. It is not an AI project and fits this list only loosely.
+
+- **+** LINQ queries, change tracking and schema migrations in one library
+- **+** Provider plugin API covers SQL Server, SQLite, Cosmos DB, MySQL, PostgreSQL and more
+- **+** Installed as NuGet packages; no server component to run
+- **+** Includes Microsoft.Data.Sqlite, usable standalone as an ADO.NET provider
+- **−** No AI, LLM or agent functionality; off-topic for this list
+- **−** Library only: no auth, storage or API layer, so not a full backend
+- **−** Tied to the .NET ecosystem and C#
+- **−** README says official releases lag well behind daily builds
+
+<sub>no GPU · Needs a .NET SDK, a database provider package such as SQL Server, SQLite or Cosmos DB · [Repo](https://github.com/dotnet/efcore) · [📖 Docs ↗](https://docs.microsoft.com/ef/core/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/efcore/)</sub>
+
+<a name="lago"></a>
+### #&#8288;122 [lago](https://github.com/getlago/lago) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · AGPL-3.0 · Nov 2026</sub>
+
+**Usage-based billing engine: metering, pricing, invoicing and payments API.**
+
+Lago ingests usage events from your app, turns them into billable metrics, applies pricing, credits and entitlements, then generates invoices and syncs payments through providers such as Stripe, Adyen and GoCardless. It is API-first with SDKs for Node.js, Python, Ruby and Go, plus a web UI and webhooks. The CLI, MCP server and LLM-usage Agent SDKs are separate MIT repos. Self-host with Docker Compose or Helm, or use paid Lago Cloud.
+
+- **+** Events deduplicated by transaction_id, so retried usage events are not billed twice
+- **+** Supports graduated, volume, package, prepaid and minimum-commitment charges, plus wallets and top-ups
+- **+** Separate MIT-licensed MCP server, CLI and Python/JS SDKs for metering LLM token usage
+- **+** Prometheus metrics and dedicated workers let you scale event, billing and webhook queues separately
+- **−** AGPL-3.0 license may be a problem for embedding in closed-source products
+- **−** Billing Assistant and some enterprise integrations are Premium only
+- **−** Production self-hosting means operating stateful services and workers yourself
+- **−** Self-hosted instances send product analytics by default unless you opt out
+
+<sub>no GPU · Docker + Compose · Needs Docker Compose, Redis, Stripe, Adyen, GoCardless · port 80 · [Repo](https://github.com/getlago/lago) · [📖 Docs ↗](https://getlago.com/docs/welcome) · [🌐 Site ↗](https://getlago.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lago/)</sub>
+
+<a name="nhost"></a>
+### #&#8288;123 [nhost](https://github.com/nhost/nhost) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.4k · MIT · Nov 2026</sub>
+
+**Firebase alternative on Postgres, Hasura GraphQL, auth, storage and functions.**
+
+Nhost is a backend stack combining PostgreSQL, a Hasura-generated GraphQL API, an auth service, file storage and Node.js serverless functions. A CLI runs it locally with tracked migrations and Hasura metadata, and a JavaScript client (@nhost/nhost-js) handles sign-in and GraphQL requests. The CLI also includes an MCP server so coding assistants can read the schema and manage metadata.
+
+- **+** Full stack in one repo: Postgres, Hasura GraphQL, auth, storage, functions
+- **+** CLI tracks database migrations and Hasura metadata for local development
+- **+** Built-in MCP server in the CLI for AI coding assistants
+- **+** MIT licensed, with an example docker-compose file for self-hosting
+- **−** GraphQL-first through Hasura; no REST-first data API is described
+- **−** Self-hosting is documented only as an example docker-compose file
+- **−** Functions limited to Node.js (JavaScript and TypeScript)
+- **−** Official clients cover JavaScript/TypeScript, plus a separate Dart and Flutter repo
+
+<sub>no GPU · Needs PostgreSQL, Hasura · README: alternative to Firebase · [Repo](https://github.com/nhost/nhost) · [📖 Docs ↗](https://docs.nhost.io) · [🌐 Site ↗](https://nhost.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nhost/)</sub>
+
+<a name="angularfire"></a>
+### #&#8288;124 [angularfire](https://github.com/angular/angularfire) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.8k · MIT · Nov 2026</sub>
+
+**Angular library wrapping the Firebase JS SDK with DI and RxJS observables.**
+
+AngularFire is an Angular library that wraps the Firebase JS SDK so Firebase services are provided through dependency injection and real-time data is exposed as RxJS observables. It covers Firestore, Realtime Database, Auth, Storage, Functions, Messaging, Analytics, App Check, AI Logic, Data Connect, Performance Monitoring and Remote Config. It installs with `ng add @angular/fire`.
+
+- **+** Covers twelve Firebase products, each under its own @angular/fire/* import path
+- **+** Zone.js wrappers aimed at SSR, pre-rendering and service worker compatibility
+- **+** Firestore reads return typed observables via collectionData and data converters
+- **+** Route guards for Firebase Authentication and Angular Router-aware Google Analytics
+- **−** Only useful with Angular and a Firebase project; it is a client library, not a backend
+- **−** Depends on the Firebase JS SDK, so SDK issues must be reported upstream
+- **−** Issues and mailing list questions are answered on an as-available basis
+- **−** Major version upgrades need migration guides (v7, v21, v22)
+
+<sub>no GPU · Needs Angular, Firebase JS SDK, RxJS, Firebase project · [Repo](https://github.com/angular/angularfire) · [▶️ Demo ↗](https://stackblitz.com/edit/angular-fire-start) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/angularfire/)</sub>
+
+<a name="openfga"></a>
+### #&#8288;125 [openfga](https://github.com/openfga/openfga) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · Apache-2.0 · Nov 2026</sub>
+
+**Fine-grained authorization server modeled on Google Zanzibar.**
+
+OpenFGA is a Go authorization service that stores relationship tuples and evaluates permission checks against a user-defined authorization model. It exposes HTTP and gRPC APIs, and can also be embedded as a Go library. Storage is in-memory, PostgreSQL 14+, MySQL 8 or SQLite (beta).
+
+- **+** HTTP and gRPC APIs with SDKs for Java, Node.js, Go, Python and .NET
+- **+** Runs as one binary with in-memory storage, or on Postgres or MySQL
+- **+** Local playground to model and test authorization; CLI for model tests
+- **+** Used in production by Auth0 FGA since December 2021
+- **−** Not an AI project; it only covers authorization, not auth or user management
+- **−** In-memory storage loses data on stop and is for development only
+- **−** MySQL backend has stricter length limits on tuple properties
+- **−** Playground only connects to a server on localhost
+
+<sub>no GPU · Docker + Compose · Needs PostgreSQL 14+ or MySQL 8 (optional, for persistent storage) · port 8080 · [Repo](https://github.com/openfga/openfga) · [📖 Docs ↗](https://openfga.dev/docs) · [🌐 Site ↗](https://openfga.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openfga/)</sub>
+
+<a name="uncloud"></a>
+### #&#8288;126 [uncloud](https://github.com/psviderski/uncloud) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · Apache-2.0 · Nov 2026</sub>
+
+**Multi-machine container orchestrator over a WireGuard mesh, with no control plane.**
+
+Uncloud connects Docker hosts (cloud VMs or bare metal) into a WireGuard mesh and deploys Compose-format services across them. Cluster state is shared peer-to-peer via Corrosion (CRDT-backed SQLite), so there is no central control plane or quorum. It includes DNS-based service discovery, a Caddy reverse proxy with Let's Encrypt HTTPS, and a Docker-like `uc` CLI that works over SSH.
+
+- **+** No control plane or quorum; any machine holds full cluster state
+- **+** Uses Compose files and a Docker-like CLI, no new DSL
+- **+** Built-in Caddy ingress with automatic HTTPS and rolling updates
+- **+** Pushes images directly to machines via Unregistry, sending only missing layers
+- **−** Pre-1.0; README warns of occasional breaking changes between releases
+- **−** Automatic rollback on failed deploys is not implemented yet
+- **−** Imperative model, no state reconciliation like Kubernetes
+- **−** Targets Docker hosts reached over SSH; non-root users need sudo
+
+<sub>no GPU · Docker · Needs Docker, WireGuard, Caddy, Corrosion, SSH access to machines, Systemd · [Repo](https://github.com/psviderski/uncloud) · [▶️ Demo ↗](https://labs.iximiuz.com/playgrounds/uncloud-cluster-64523f7c) · [📖 Docs ↗](https://uncloud.run/docs) · [🌐 Site ↗](https://uncloud.run) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/uncloud/)</sub>
 
 <a name="kong"></a>
 ### #&#8288;127 [kong](https://github.com/kong/kong) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 44k · Apache-2.0 · Nov 2026</sub>
@@ -2327,7 +2327,7 @@ GraphQL Yoga is a TypeScript GraphQL server built on the WHATWG Fetch API, so th
 <sub>no GPU · Needs graphql · port 4000 · [Repo](https://github.com/graphql-hive/graphql-yoga) · [📖 Docs ↗](https://www.the-guild.dev/graphql/yoga-server/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/graphql-yoga/)</sub>
 
 <a name="roadrunner"></a>
-### #&#8288;131 [roadrunner](https://github.com/roadrunner-server/roadrunner) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.5k · MIT · Nov 2026</sub>
+### #&#8288;131 [roadrunner](https://github.com/roadrunner-server/roadrunner) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.5k · MIT · Nov 2026</sub>
 
 **PHP application server and process manager written in Go.**
 
@@ -2345,7 +2345,7 @@ RoadRunner is a Go application server that keeps PHP worker processes alive and 
 <sub>no GPU · Docker · Needs PHP, php-sockets · port 8080 · [Repo](https://github.com/roadrunner-server/roadrunner) · [📖 Docs ↗](https://docs.roadrunner.dev) · [🌐 Site ↗](https://roadrunner.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/roadrunner/)</sub>
 
 <a name="aspire"></a>
-### #&#8288;132 [aspire](https://github.com/microsoft/aspire) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Nov 2026</sub>
+### #&#8288;132 [aspire](https://github.com/microsoft/aspire) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Nov 2026</sub>
 
 **Code-first toolchain to define, run and deploy distributed apps.**
 
@@ -2363,7 +2363,7 @@ Aspire lets you describe services, frontends, containers, databases and caches i
 <sub>[Repo](https://github.com/microsoft/aspire) · [📖 Docs ↗](https://aspire.dev/docs/) · [🌐 Site ↗](https://aspire.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aspire/)</sub>
 
 <a name="rainbond"></a>
-### #&#8288;133 [rainbond](https://github.com/goodrain/rainbond) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · custom license · Nov 2026</sub>
+### #&#8288;133 [rainbond](https://github.com/goodrain/rainbond) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · custom license · Nov 2026</sub>
 
 **Self-hosted platform that deploys apps to Kubernetes through a web console.**
 
@@ -2380,8 +2380,26 @@ Rainbond is a Go container platform that builds and deploys applications on Kube
 
 <sub>RAM ≥ 8 GB · no GPU · Docker · Needs Kubernetes · port 7070 · [Repo](https://github.com/goodrain/rainbond) · [▶️ Demo ↗](https://run.rainbond.com) · [📖 Docs ↗](https://www.rainbond.com/docs/) · [🌐 Site ↗](https://www.rainbond.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rainbond/)</sub>
 
+<a name="servicestack"></a>
+### #&#8288;134 [servicestack](https://github.com/servicestack/servicestack) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · custom license · Nov 2026</sub>
+
+**.NET web services framework with message-based DTO APIs and typed clients.**
+
+ServiceStack is a C# framework for building web services from typed request DTOs. It serves JSON, XML, CSV, ProtoBuf, MsgPack and SOAP, and adds Auto Query over OrmLite-supported databases, plus RabbitMQ, Redis and SQS message hosts. Typed clients for C#, TypeScript, Swift, Java, Kotlin and Dart come from the server DTOs. The README describes no AI features.
+
+- **+** Auto Query builds queryable APIs from a single request DTO across major RDBMS
+- **+** Typed clients for C#, TypeScript, Swift, Java, Kotlin and Dart from server DTOs
+- **+** Many wire formats built in: JSON, XML, CSV, JSV, ProtoBuf, MsgPack, SOAP
+- **+** Message queue hosts for RabbitMQ, Redis and Amazon SQS
+- **−** Source is AGPL with FOSS exception; v4+ NuGet packages are commercial with free quotas
+- **−** No AI, LLM or agent functionality described in the README
+- **−** README is dated: references Silverlight, Xamarin Studio and Google+
+- **−** Server side is C#/.NET only
+
+<sub>no GPU · Docker + Compose · Needs NuGet, RDBMS via OrmLite (optional), RabbitMQ (optional), Redis (optional), Amazon SQS (optional) · [Repo](https://github.com/servicestack/servicestack) · [📖 Docs ↗](https://docs.servicestack.net) · [🌐 Site ↗](https://servicestack.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/servicestack/)</sub>
+
 <a name="go-whatsapp-web-multidevice"></a>
-### #&#8288;134 [go-whatsapp-web-multidevice](https://github.com/aldinokemal/go-whatsapp-web-multidevice) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · MIT · Nov 2026</sub>
+### #&#8288;135 [go-whatsapp-web-multidevice](https://github.com/aldinokemal/go-whatsapp-web-multidevice) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · MIT · Nov 2026</sub>
 
 **Go server exposing WhatsApp multi-device over REST, webhooks and MCP.**
 
@@ -2399,7 +2417,7 @@ GoWA is a Go service built on whatsmeow that links one or more WhatsApp accounts
 <sub>no GPU · Docker + Compose · Needs WhatsApp account, PostgreSQL (optional, e.g. Neon) · port 3000 · [Repo](https://github.com/aldinokemal/go-whatsapp-web-multidevice) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/go-whatsapp-web-multidevice/)</sub>
 
 <a name="restate"></a>
-### #&#8288;135 [restate](https://github.com/restatedev/restate) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · custom license · Nov 2026</sub>
+### #&#8288;136 [restate](https://github.com/restatedev/restate) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · custom license · Nov 2026</sub>
 
 **Durable execution engine for workflows, services and AI agents.**
 
@@ -2417,7 +2435,7 @@ Restate is a server written in Rust that persists the execution progress of your
 <sub>no GPU · Docker · port 9070 · [Repo](https://github.com/restatedev/restate) · [📖 Docs ↗](https://docs.restate.dev) · [🌐 Site ↗](https://restate.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/restate/)</sub>
 
 <a name="open-compute"></a>
-### #&#8288;136 [open-compute](https://github.com/elliothux/open-compute) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;137 [open-compute](https://github.com/elliothux/open-compute) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Nov 2026</sub>
 
 **Self-hosted Cloudflare Workers-compatible platform that runs on a single machine.**
 
@@ -2435,7 +2453,7 @@ open-compute is a Rust daemon (ocd) that wraps a pinned workerd fork with ingres
 <sub>Needs Node.js 22.18+ (for cf CLI), S3-compatible storage (optional) · [Repo](https://github.com/elliothux/open-compute) · [📖 Docs ↗](https://open-compute.dev/docs/) · [🌐 Site ↗](https://open-compute.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-compute/)</sub>
 
 <a name="ravendb"></a>
-### #&#8288;137 [ravendb](https://github.com/ravendb/ravendb) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · custom license · Nov 2026</sub>
+### #&#8288;138 [ravendb](https://github.com/ravendb/ravendb) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · custom license · Nov 2026</sub>
 
 **ACID-compliant NoSQL document database with a built-in web studio.**
 
@@ -2453,7 +2471,7 @@ RavenDB is a document-oriented NoSQL database written in C# with fully ACID tran
 <sub>no GPU · Docker · port 8080 · [Repo](https://github.com/ravendb/ravendb) · [▶️ Demo ↗](http://live-test.ravendb.net/) · [📖 Docs ↗](https://ravendb.net/docs) · [🌐 Site ↗](https://ravendb.net/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ravendb/)</sub>
 
 <a name="cal-diy"></a>
-### #&#8288;138 [cal.diy](https://github.com/calcom/cal.diy) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (96) · Freshness: active (92) · Maintenance: patchy (40) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 50k · MIT · Nov 2026</sub>
+### #&#8288;139 [cal.diy](https://github.com/calcom/cal.diy) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (96) · Freshness: active (92) · Maintenance: patchy (40) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 50k · MIT · Nov 2026</sub>
 
 **Self-hosted scheduling app, MIT fork of Cal.com without enterprise features.**
 
@@ -2471,7 +2489,7 @@ Cal.diy is a booking and scheduling web app built on Next.js, tRPC, Prisma and P
 <sub>no GPU · Docker + Compose · Needs PostgreSQL >=13, Node.js >=18, Docker Compose, Daily.co (video) · port 3000 · [Repo](https://github.com/calcom/cal.diy) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cal-diy/)</sub>
 
 <a name="teable"></a>
-### #&#8288;139 [teable](https://github.com/teableio/teable) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · custom license · Nov 2026</sub>
+### #&#8288;140 [teable](https://github.com/teableio/teable) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · custom license · Nov 2026</sub>
 
 **Airtable-style collaborative database on PostgreSQL with AI chat and app builder.**
 
@@ -2489,7 +2507,7 @@ Teable is a spreadsheet-style database UI over PostgreSQL, with grid, form, kanb
 <sub>Needs PostgreSQL · [Repo](https://github.com/teableio/teable) · [▶️ Demo ↗](https://teable.ai) · [📖 Docs ↗](https://help.teable.ai) · [🌐 Site ↗](https://teable.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/teable/)</sub>
 
 <a name="dgraph"></a>
-### #&#8288;140 [dgraph](https://github.com/dgraph-io/dgraph) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;141 [dgraph](https://github.com/dgraph-io/dgraph) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · Apache-2.0 · Nov 2026</sub>
 
 **Distributed graph database with a GraphQL-inspired query language.**
 
@@ -2507,7 +2525,7 @@ Dgraph is a sharded, distributed graph database written in Go. It provides distr
 <sub>no GPU · Docker · port 8080 · [Repo](https://github.com/dgraph-io/dgraph) · [📖 Docs ↗](https://docs.dgraph.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dgraph/)</sub>
 
 <a name="diesel"></a>
-### #&#8288;141 [diesel](https://github.com/diesel-rs/diesel) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;142 [diesel](https://github.com/diesel-rs/diesel) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Nov 2026</sub>
 
 **Type-checked ORM and query builder for Rust.**
 
@@ -2525,7 +2543,7 @@ Diesel is a Rust crate that builds SQL queries through the type system, so malfo
 <sub>no GPU · Compose · Needs PostgreSQL, MySQL, MariaDB or SQLite · [Repo](https://github.com/diesel-rs/diesel) · [📖 Docs ↗](https://docs.diesel.rs/main/diesel/index.html) · [🌐 Site ↗](https://diesel.rs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/diesel/)</sub>
 
 <a name="keystone"></a>
-### #&#8288;142 [keystone](https://github.com/keystonejs/keystone) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10.0k · MIT · Nov 2026</sub>
+### #&#8288;143 [keystone](https://github.com/keystonejs/keystone) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10.0k · MIT · Nov 2026</sub>
 
 **Schema-first headless CMS that generates a GraphQL API and admin UI.**
 
@@ -2543,7 +2561,7 @@ Keystone 6 is a Node.js CMS and app framework published on npm as @keystone-6/*.
 <sub>no GPU · Needs Node.js (Maintenance or Active LTS) · [Repo](https://github.com/keystonejs/keystone) · [📖 Docs ↗](https://keystonejs.com/docs) · [🌐 Site ↗](https://keystonejs.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/keystone/)</sub>
 
 <a name="cloudnative-pg"></a>
-### #&#8288;143 [cloudnative-pg](https://github.com/cloudnative-pg/cloudnative-pg) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.7k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;144 [cloudnative-pg](https://github.com/cloudnative-pg/cloudnative-pg) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.7k · Apache-2.0 · Nov 2026</sub>
 
 **Kubernetes operator that runs and manages PostgreSQL primary/standby clusters.**
 
@@ -2561,7 +2579,7 @@ CloudNativePG is a Go Kubernetes operator that manages the lifecycle of vanilla 
 <sub>no GPU · Docker · Needs Kubernetes, PostgreSQL · [Repo](https://github.com/cloudnative-pg/cloudnative-pg) · [📖 Docs ↗](https://cloudnative-pg.io/docs) · [🌐 Site ↗](https://cloudnative-pg.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cloudnative-pg/)</sub>
 
 <a name="trailbase"></a>
-### #&#8288;144 [trailbase](https://github.com/trailbaseio/trailbase) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · OSL-3.0 · Nov 2026</sub>
+### #&#8288;145 [trailbase](https://github.com/trailbaseio/trailbase) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · OSL-3.0 · Nov 2026</sub>
 
 **Single-executable Firebase alternative on Rust and SQLite with REST and realtime APIs.**
 
@@ -2577,24 +2595,6 @@ TrailBase is a backend server written in Rust that bundles type-safe REST and re
 - **−** Contributions beyond bug fixes require signing a CLA
 
 <sub>no GPU · Docker + Compose · Needs SQLite (bundled), Postgres (optional, experimental) · port 4000 · README: alternative to Firebase · [Repo](https://github.com/trailbaseio/trailbase) · [▶️ Demo ↗](https://demo.trailbase.io/_/admin?loginMessage=E-mail:%20admin@localhost%20%E2%80%A2%20Password:%20secret) · [🌐 Site ↗](https://trailbase.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/trailbase/)</sub>
-
-<a name="servicestack"></a>
-### #&#8288;145 [servicestack](https://github.com/servicestack/servicestack) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · custom license · Nov 2026</sub>
-
-**.NET web services framework with message-based DTO APIs and typed clients.**
-
-ServiceStack is a C# framework for building web services from typed request DTOs. It serves JSON, XML, CSV, ProtoBuf, MsgPack and SOAP, and adds Auto Query over OrmLite-supported databases, plus RabbitMQ, Redis and SQS message hosts. Typed clients for C#, TypeScript, Swift, Java, Kotlin and Dart come from the server DTOs. The README describes no AI features.
-
-- **+** Auto Query builds queryable APIs from a single request DTO across major RDBMS
-- **+** Typed clients for C#, TypeScript, Swift, Java, Kotlin and Dart from server DTOs
-- **+** Many wire formats built in: JSON, XML, CSV, JSV, ProtoBuf, MsgPack, SOAP
-- **+** Message queue hosts for RabbitMQ, Redis and Amazon SQS
-- **−** Source is AGPL with FOSS exception; v4+ NuGet packages are commercial with free quotas
-- **−** No AI, LLM or agent functionality described in the README
-- **−** README is dated: references Silverlight, Xamarin Studio and Google+
-- **−** Server side is C#/.NET only
-
-<sub>no GPU · Docker + Compose · Needs NuGet, RDBMS via OrmLite (optional), RabbitMQ (optional), Redis (optional), Amazon SQS (optional) · [Repo](https://github.com/servicestack/servicestack) · [📖 Docs ↗](https://docs.servicestack.net) · [🌐 Site ↗](https://servicestack.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/servicestack/)</sub>
 
 <a name="opennextjs-aws"></a>
 ### #&#8288;146 [opennextjs-aws](https://github.com/opennextjs/opennextjs-aws) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · MIT · Nov 2026</sub>
@@ -2615,7 +2615,7 @@ OpenNext takes the Next.js build output and converts it into packages deployable
 <sub>no GPU · Needs Next.js, AWS Lambda, Node.js · [Repo](https://github.com/opennextjs/opennextjs-aws) · [📖 Docs ↗](https://opennext.js.org/aws) · [🌐 Site ↗](https://opennext.js.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opennextjs-aws/)</sub>
 
 <a name="devpush"></a>
-### #&#8288;147 [devpush](https://github.com/hunvreus/devpush) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Nov 2026</sub>
+### #&#8288;147 [devpush](https://github.com/hunvreus/devpush) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Nov 2026</sub>
 
 **Self-hosted deploy platform for Docker Compose apps, triggered by GitHub pushes.**
 
@@ -2632,8 +2632,26 @@ devpush deploys Docker Compose apps from a connected GitHub repository to your o
 
 <sub>no GPU · Docker + Compose · Needs Docker Compose, GitHub, Cloudflare Workers or Node.js · port 7429 · [Repo](https://github.com/hunvreus/devpush) · [▶️ Demo ↗](https://devpu.sh/videos/devpush-demo.mp4) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/devpush/)</sub>
 
+<a name="pg-boss"></a>
+### #&#8288;148 [pg-boss](https://github.com/timgit/pg-boss) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · MIT · Nov 2026</sub>
+
+**Postgres-backed job queue for Node.js using SKIP LOCKED.**
+
+pg-boss is a Node.js library that stores background jobs in PostgreSQL and uses SKIP LOCKED so concurrent workers claim jobs without blocking each other. It supports retries with backoff, priority and dead letter queues, cron and RRULE scheduling, job dependencies, and enqueueing inside an existing database transaction. It is a general job queue with no AI-specific features, so it fits as infrastructure under an AI app.
+
+- **+** No separate broker: jobs live in the Postgres you already run
+- **+** Can enqueue jobs in an existing transaction; adapters for Drizzle, Knex, Kysely, Prisma
+- **+** Retries with exponential backoff, dead letter queues with redrive, cron and RRULE scheduling
+- **+** Optional CLI for migrations, web dashboard, HTTP proxy and OpenTelemetry traces and metrics
+- **−** Requires PostgreSQL 13+ and Node 22.12+ or Bun
+- **−** Maintained by a single person, per the README
+- **−** Throughput is bounded by Postgres; no numbers given
+- **−** Not an AI tool; no model, agent or LLM integration
+
+<sub>no GPU · Compose · Needs PostgreSQL 13+, Node.js 22.12+ or Bun · [Repo](https://github.com/timgit/pg-boss) · [📖 Docs ↗](https://pgboss.io/) · [🌐 Site ↗](https://pgboss.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pg-boss/)</sub>
+
 <a name="graphjin"></a>
-### #&#8288;148 [graphjin](https://github.com/dosco/graphjin) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;149 [graphjin](https://github.com/dosco/graphjin) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · Apache-2.0 · Nov 2026</sub>
 
 **GraphQL-to-SQL compiler that exposes databases to AI agents over MCP.**
 
@@ -2651,7 +2669,7 @@ GraphJin compiles GraphQL queries into single SQL statements and serves them as 
 <sub>no GPU · Docker · Needs PostgreSQL, MySQL, MongoDB, SQLite or other supported database, Model API key for built-in agent (optional) · Models: OpenAI, Anthropic, Google · port 8080 · [Repo](https://github.com/dosco/graphjin) · [📖 Docs ↗](https://graphjin.com/agentic/server-agent/) · [🌐 Site ↗](https://graphjin.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/graphjin/)</sub>
 
 <a name="encore"></a>
-### #&#8288;149 [encore](https://github.com/encoredev/encore) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MPL-2.0 · Nov 2026</sub>
+### #&#8288;150 [encore](https://github.com/encoredev/encore) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MPL-2.0 · Nov 2026</sub>
 
 **Backend framework that provisions AWS or GCP infrastructure from Go and TypeScript code.**
 
@@ -2669,7 +2687,7 @@ Encore is an SDK and CLI for Go and TypeScript backends where databases, Pub/Sub
 <sub>no GPU · Needs Postgres, NSQ, Redis, AWS or Google Cloud (for platform deploys) · port 9400 · [Repo](https://github.com/encoredev/encore) · [📖 Docs ↗](https://encore.dev/docs) · [🌐 Site ↗](https://encore.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/encore/)</sub>
 
 <a name="sqlite-swift"></a>
-### #&#8288;150 [sqlite.swift](https://github.com/stephencelis/sqlite.swift) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Oct 2026</sub>
+### #&#8288;151 [sqlite.swift](https://github.com/stephencelis/sqlite.swift) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Oct 2026</sub>
 
 **Type-safe Swift query builder and wrapper over the SQLite3 C API.**
 
@@ -2687,7 +2705,7 @@ SQLite.swift is a pure-Swift library that wraps SQLite3 with a typed, optional-a
 <sub>no GPU · Needs SQLite3, Swift · [Repo](https://github.com/stephencelis/sqlite.swift) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sqlite-swift/)</sub>
 
 <a name="bullmq"></a>
-### #&#8288;151 [bullmq](https://github.com/taskforcesh/bullmq) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.6k · MIT · Nov 2026</sub>
+### #&#8288;152 [bullmq](https://github.com/taskforcesh/bullmq) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.6k · MIT · Nov 2026</sub>
 
 **Redis-based job queue library for Node.js with clients in several languages.**
 
@@ -2705,7 +2723,7 @@ BullMQ is a TypeScript library for background job processing on Redis. It provid
 <sub>no GPU · Compose · Needs Redis, Dragonfly (optional Redis replacement) · [Repo](https://github.com/taskforcesh/bullmq) · [📖 Docs ↗](https://docs.bullmq.io) · [🌐 Site ↗](https://bullmq.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bullmq/)</sub>
 
 <a name="cakephp"></a>
-### #&#8288;152 [cakephp](https://github.com/cakephp/cakephp) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.8k · MIT · Nov 2026</sub>
+### #&#8288;153 [cakephp](https://github.com/cakephp/cakephp) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.8k · MIT · Nov 2026</sub>
 
 **MVC web application framework for PHP with data mapping and front controller.**
 
@@ -2722,7 +2740,7 @@ CakePHP is a PHP web framework built on MVC, Front Controller and associative da
 <sub>no GPU · Docker · Needs PHP, Composer · [Repo](https://github.com/cakephp/cakephp) · [📖 Docs ↗](https://book.cakephp.org) · [🌐 Site ↗](https://cakephp.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cakephp/)</sub>
 
 <a name="hanami"></a>
-### #&#8288;153 [hanami](https://github.com/hanami/hanami) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Nov 2026</sub>
+### #&#8288;154 [hanami](https://github.com/hanami/hanami) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Nov 2026</sub>
 
 **Full-stack Ruby web framework built from small, separable libraries.**
 
@@ -2738,26 +2756,8 @@ Hanami is a Ruby web framework that combines a Rack-compatible router, actions, 
 
 <sub>no GPU · Needs Ruby, Bundler · port 2300 · [Repo](https://github.com/hanami/hanami) · [📖 Docs ↗](https://guides.hanamirb.org/getting-started/) · [🌐 Site ↗](https://hanamirb.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hanami/)</sub>
 
-<a name="pg-boss"></a>
-### #&#8288;154 [pg-boss](https://github.com/timgit/pg-boss) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (50) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · MIT · Nov 2026</sub>
-
-**Postgres-backed job queue for Node.js using SKIP LOCKED.**
-
-pg-boss is a Node.js library that stores background jobs in PostgreSQL and uses SKIP LOCKED so concurrent workers claim jobs without blocking each other. It supports retries with backoff, priority and dead letter queues, cron and RRULE scheduling, job dependencies, and enqueueing inside an existing database transaction. It is a general job queue with no AI-specific features, so it fits as infrastructure under an AI app.
-
-- **+** No separate broker: jobs live in the Postgres you already run
-- **+** Can enqueue jobs in an existing transaction; adapters for Drizzle, Knex, Kysely, Prisma
-- **+** Retries with exponential backoff, dead letter queues with redrive, cron and RRULE scheduling
-- **+** Optional CLI for migrations, web dashboard, HTTP proxy and OpenTelemetry traces and metrics
-- **−** Requires PostgreSQL 13+ and Node 22.12+ or Bun
-- **−** Maintained by a single person, per the README
-- **−** Throughput is bounded by Postgres; no numbers given
-- **−** Not an AI tool; no model, agent or LLM integration
-
-<sub>no GPU · Compose · Needs PostgreSQL 13+, Node.js 22.12+ or Bun · [Repo](https://github.com/timgit/pg-boss) · [📖 Docs ↗](https://pgboss.io/) · [🌐 Site ↗](https://pgboss.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pg-boss/)</sub>
-
 <a name="slatedb"></a>
-### #&#8288;155 [slatedb](https://github.com/slatedb/slatedb) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;155 [slatedb](https://github.com/slatedb/slatedb) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · Apache-2.0 · Nov 2026</sub>
 
 **Embedded LSM-tree key-value store in Rust that persists to object storage.**
 
@@ -2774,8 +2774,26 @@ SlateDB is an embedded storage engine written in Rust, built as a log-structured
 
 <sub>no GPU · Needs Object storage (S3, GCS, ABS, MinIO, Tigris or other object_store backend) · [Repo](https://github.com/slatedb/slatedb) · [📖 Docs ↗](https://docs.rs/slatedb/latest/slatedb/) · [🌐 Site ↗](https://slatedb.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/slatedb/)</sub>
 
+<a name="terminusdb"></a>
+### #&#8288;156 [terminusdb](https://github.com/terminusdb/terminusdb) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (46) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Nov 2026</sub>
+
+**Knowledge graph database with git-style branch, diff and merge for JSON.**
+
+TerminusDB stores linked JSON and JSON-LD documents as a knowledge graph and records a commit for every update. It supports branch, merge, diff, patch, push/pull/clone and time-travel queries, and exposes a document REST API, GraphQL and WOQL, a datalog query language. The 12.1 release candidate adds built-in vector search.
+
+- **+** Commit per update, with diff and patch between commits and queries at any historical commit
+- **+** Three query interfaces: REST document API, GraphQL and WOQL datalog with path queries
+- **+** Schema constraints and arbitrary-precision xsd:decimal for data-quality-sensitive use
+- **+** Official Python and JavaScript clients; docker-compose.yml included
+- **−** Written in Prolog, which makes contributing harder for most teams
+- **−** Full JSON-LD, Turtle and RDF/XML, clustering and faster writes are Enterprise-only
+- **−** Built-in vector search is only in the 12.1 release candidate, not a final release
+- **−** WOQL is a niche query language with its own learning curve
+
+<sub>no GPU · Docker + Compose · Needs Docker · port 6363 · [Repo](https://github.com/terminusdb/terminusdb) · [📖 Docs ↗](https://terminusdb.com/docs) · [🌐 Site ↗](https://terminusdb.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/terminusdb/)</sub>
+
 <a name="omnigraph"></a>
-### #&#8288;156 [omnigraph](https://github.com/modernrelay/omnigraph) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (45) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Nov 2026</sub>
+### #&#8288;157 [omnigraph](https://github.com/modernrelay/omnigraph) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (45) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Nov 2026</sub>
 
 **Graph database on object storage with branching, typed schemas and hybrid retrieval.**
 
@@ -2793,7 +2811,7 @@ Omnigraph is a Rust graph database that stores data in the Lance format on local
 <sub>Docker · Needs S3-compatible object storage (optional), protobuf-compiler (build/CI only) · Models: Embedding providers declared in cluster.yaml · [Repo](https://github.com/modernrelay/omnigraph) · [📖 Docs ↗](https://www.omnigraph.dev/llms.txt) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/omnigraph/)</sub>
 
 <a name="lakesoul"></a>
-### #&#8288;157 [lakesoul](https://github.com/lakesoul-io/lakesoul) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;158 [lakesoul](https://github.com/lakesoul-io/lakesoul) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · Apache-2.0 · Nov 2026</sub>
 
 **Lakehouse on object storage with a PostgreSQL wire endpoint and vector search.**
 
@@ -2811,7 +2829,7 @@ LakeSoul is a Rust lakehouse engine that stores Parquet or Vortex files in S3, O
 <sub>Docker + Compose · Needs PostgreSQL (metadata), Object storage (S3/OSS/HDFS) · [Repo](https://github.com/lakesoul-io/lakesoul) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lakesoul/)</sub>
 
 <a name="django"></a>
-### #&#8288;158 [django](https://github.com/django/django) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 92k · BSD-3-Clause · Nov 2026</sub>
+### #&#8288;159 [django](https://github.com/django/django) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 92k · BSD-3-Clause · Nov 2026</sub>
 
 **High-level Python web framework for building web backends.**
 
@@ -2829,7 +2847,7 @@ Django is a general-purpose Python web framework. The README points to the docs:
 <sub>[Repo](https://github.com/django/django) · [📖 Docs ↗](https://docs.djangoproject.com/en/stable/) · [🌐 Site ↗](https://www.djangoproject.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/django/)</sub>
 
 <a name="cockroach"></a>
-### #&#8288;159 [cockroach](https://github.com/cockroachdb/cockroach) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 33k · custom license · Sep 2026</sub>
+### #&#8288;160 [cockroach](https://github.com/cockroachdb/cockroach) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 33k · custom license · Sep 2026</sub>
 
 **Distributed SQL database with horizontal scaling and Postgres wire support.**
 
@@ -2847,7 +2865,7 @@ CockroachDB is a distributed SQL database written in Go, built on a transactiona
 <sub>no GPU · [Repo](https://github.com/cockroachdb/cockroach) · [📖 Docs ↗](https://cockroachlabs.com/docs/stable/) · [🌐 Site ↗](https://www.cockroachlabs.com/product/overview/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cockroach/)</sub>
 
 <a name="influxdb"></a>
-### #&#8288;160 [influxdb](https://github.com/influxdata/influxdb) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 32k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;161 [influxdb](https://github.com/influxdata/influxdb) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 32k · Apache-2.0 · Oct 2026</sub>
 
 **Time series database for real-time ingest and SQL queries over Parquet.**
 
@@ -2865,7 +2883,7 @@ InfluxDB 3 Core is a time series database written in Rust on Apache Arrow and Da
 <sub>no GPU · Docker · port 8181 · [Repo](https://github.com/influxdata/influxdb) · [📖 Docs ↗](https://docs.influxdata.com/influxdb3/core/) · [🌐 Site ↗](https://www.influxdata.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/influxdb/)</sub>
 
 <a name="shardingsphere"></a>
-### #&#8288;161 [shardingsphere](https://github.com/apache/shardingsphere) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (85) · Freshness: active (92) · Maintenance: fair (51) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;162 [shardingsphere](https://github.com/apache/shardingsphere) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (85) · Freshness: active (92) · Maintenance: fair (51) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · Apache-2.0 · Nov 2026</sub>
 
 **Sharding, read/write splitting and encryption layer over existing SQL databases.**
 
@@ -2883,7 +2901,7 @@ ShardingSphere adds data sharding, read/write splitting, distributed transaction
 <sub>no GPU · Needs Java, MySQL, PostgreSQL, Oracle, SQL Server or other supported database, ZooKeeper or ETCD (registry center, optional) · [Repo](https://github.com/apache/shardingsphere) · [📖 Docs ↗](https://shardingsphere.apache.org/document/current/en/overview/) · [🌐 Site ↗](https://shardingsphere.apache.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shardingsphere/)</sub>
 
 <a name="scylladb"></a>
-### #&#8288;162 [scylladb](https://github.com/scylladb/scylladb) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · custom license · Nov 2026</sub>
+### #&#8288;163 [scylladb](https://github.com/scylladb/scylladb) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · custom license · Nov 2026</sub>
 
 **Cassandra- and DynamoDB-compatible distributed database written in C++ on Seastar.**
 
@@ -2901,7 +2919,7 @@ ScyllaDB is a distributed NoSQL database that speaks CQL (the Apache Cassandra A
 <sub>no GPU · Needs Docker or Podman (frozen build toolchain), C++23 compiler, ninja · [Repo](https://github.com/scylladb/scylladb) · [📖 Docs ↗](https://docs.scylladb.com/) · [🌐 Site ↗](https://www.scylladb.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/scylladb/)</sub>
 
 <a name="insforge"></a>
-### #&#8288;163 [insforge](https://github.com/insforge/insforge) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;164 [insforge](https://github.com/insforge/insforge) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Nov 2026</sub>
 
 **Postgres-based backend platform that coding agents operate through an MCP server.**
 
@@ -2918,7 +2936,7 @@ InsForge bundles Postgres, auth, S3-compatible storage, edge functions, an OpenA
 <sub>no GPU · Docker + Compose · Needs Docker with Compose v2, Postgres, S3-compatible store (optional) · Models: OpenAI-compatible gateway across multiple LLM providers · port 7130 · [Repo](https://github.com/insforge/insforge) · [📖 Docs ↗](https://docs.insforge.dev/introduction) · [🌐 Site ↗](https://insforge.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/insforge/)</sub>
 
 <a name="cassandra"></a>
-### #&#8288;164 [cassandra](https://github.com/apache/cassandra) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;165 [cassandra](https://github.com/apache/cassandra) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Nov 2026</sub>
 
 **Distributed partitioned row-store database queried with CQL.**
 
@@ -2936,7 +2954,7 @@ Apache Cassandra is a partitioned row-store database written in Java. Tables req
 <sub>no GPU · Needs Java, Python (for cqlsh) · [Repo](https://github.com/apache/cassandra) · [📖 Docs ↗](https://cassandra.apache.org/doc/latest/cassandra/getting-started/index.html) · [🌐 Site ↗](https://cassandra.apache.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cassandra/)</sub>
 
 <a name="kubevela"></a>
-### #&#8288;165 [kubevela](https://github.com/kubevela/kubevela) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.9k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;166 [kubevela](https://github.com/kubevela/kubevela) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.9k · Apache-2.0 · Nov 2026</sub>
 
 **Kubernetes app delivery control plane with CUE workflows and multi-cluster rollout.**
 
@@ -2954,7 +2972,7 @@ KubeVela is a Go application delivery platform built on the Open Application Mod
 <sub>RAM ≥ 1 GB · no GPU · Docker · Needs Kubernetes · [Repo](https://github.com/kubevela/kubevela) · [📖 Docs ↗](https://kubevela.io/docs) · [🌐 Site ↗](https://kubevela.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kubevela/)</sub>
 
 <a name="pig"></a>
-### #&#8288;166 [pig-mesh/pig](https://github.com/pig-mesh/pig) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;167 [pig-mesh/pig](https://github.com/pig-mesh/pig) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · Apache-2.0 · Nov 2026</sub>
 
 **Spring Cloud RBAC admin platform with OAuth2 auth, gateway and code generation.**
 
@@ -2970,24 +2988,6 @@ Pig is a Java 17 admin backend built on Spring Boot 4.1 and Spring Cloud, with a
 - **−** Frontend lives in a separate repo and needs Node.js 20.19+
 
 <sub>no GPU · Compose · Needs MySQL, Redis, Nacos, JDK 17+, Maven 3.9+, Docker Compose · port 9999 · [Repo](https://github.com/pig-mesh/pig) · [📖 Docs ↗](https://docs.pig4cloud.com/open) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pig/)</sub>
-
-<a name="terminusdb"></a>
-### #&#8288;167 [terminusdb](https://github.com/terminusdb/terminusdb) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (45) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Nov 2026</sub>
-
-**Knowledge graph database with git-style branch, diff and merge for JSON.**
-
-TerminusDB stores linked JSON and JSON-LD documents as a knowledge graph and records a commit for every update. It supports branch, merge, diff, patch, push/pull/clone and time-travel queries, and exposes a document REST API, GraphQL and WOQL, a datalog query language. The 12.1 release candidate adds built-in vector search.
-
-- **+** Commit per update, with diff and patch between commits and queries at any historical commit
-- **+** Three query interfaces: REST document API, GraphQL and WOQL datalog with path queries
-- **+** Schema constraints and arbitrary-precision xsd:decimal for data-quality-sensitive use
-- **+** Official Python and JavaScript clients; docker-compose.yml included
-- **−** Written in Prolog, which makes contributing harder for most teams
-- **−** Full JSON-LD, Turtle and RDF/XML, clustering and faster writes are Enterprise-only
-- **−** Built-in vector search is only in the 12.1 release candidate, not a final release
-- **−** WOQL is a niche query language with its own learning curve
-
-<sub>no GPU · Docker + Compose · Needs Docker · port 6363 · [Repo](https://github.com/terminusdb/terminusdb) · [📖 Docs ↗](https://terminusdb.com/docs) · [🌐 Site ↗](https://terminusdb.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/terminusdb/)</sub>
 
 <a name="supabase-py"></a>
 ### #&#8288;168 [supabase-py](https://github.com/supabase/supabase-py) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Nov 2026</sub>
@@ -3007,8 +3007,26 @@ Monorepo of the official Python SDKs for Supabase services: supabase, supabase_a
 
 <sub>no GPU · Needs Supabase project or self-hosted Supabase services, Python 3.12+ · [Repo](https://github.com/supabase/supabase-py) · [📖 Docs ↗](https://supabase.com/docs/reference/python/introduction) · [🌐 Site ↗](https://supabase.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/supabase-py/)</sub>
 
+<a name="openmeter"></a>
+### #&#8288;169 [openmeter](https://github.com/openmeterio/openmeter) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (38) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Nov 2026</sub>
+
+**Usage metering, entitlements and usage-based billing API for AI and API products.**
+
+OpenMeter ingests CloudEvents, aggregates them into per-customer meters in real time, and exposes the results through a REST API with JavaScript, Python and Go SDKs. On top of metering it provides a product catalog (plans, features, add-ons, tiered and package pricing), entitlements for access and usage limits, and an invoice lifecycle with credits. Releases are described as beta and can include breaking changes.
+
+- **+** Covers metering, plans, entitlements, credits and invoicing behind one API, and parts can be used alone
+- **+** Ingests CloudEvents and queries usage by time window or dimension, backed by ClickHouse
+- **+** Official JavaScript and Go SDKs plus a preview Python SDK; webhooks and external invoicing providers supported
+- **+** Compose quickstart ships a ready api_requests_total meter for trying event ingestion
+- **−** Runtime needs Kafka, ClickHouse and PostgreSQL, with Redis and Svix optional; heavy to self-host
+- **−** Releases are beta and may include breaking changes between versions
+- **−** Official Helm chart is for development only, and the Compose stack is not a production topology
+- **−** No operator UI, payment processor or tax engine; Python SDK is preview
+
+<sub>no GPU · Docker + Compose · Needs Kafka, ClickHouse, PostgreSQL, Redis (optional), Svix (optional, webhooks) · port 48888 · [Repo](https://github.com/openmeterio/openmeter) · [📖 Docs ↗](https://openmeter.io/docs) · [🌐 Site ↗](https://openmeter.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openmeter/)</sub>
+
 <a name="soul"></a>
-### #&#8288;169 [soul](https://github.com/thevahidal/soul) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
+### #&#8288;170 [soul](https://github.com/thevahidal/soul) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
 
 **SQLite database server exposing REST and WebSocket APIs.**
 
@@ -3026,7 +3044,7 @@ Soul is a Node.js command line tool that serves a SQLite file or :memory: databa
 <sub>no GPU · Needs Node.js 22/24/26, better-sqlite3 · port 8000 · [Repo](https://github.com/thevahidal/soul) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/soul/)</sub>
 
 <a name="harness-harness"></a>
-### #&#8288;170 [harness/harness](https://github.com/harness/harness) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 39k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;171 [harness/harness](https://github.com/harness/harness) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 39k · Apache-2.0 · Nov 2026</sub>
 
 **Self-hosted Git hosting with CI pipelines, Gitspaces and artifact registries.**
 
@@ -3044,7 +3062,7 @@ Harness Open Source is a Go server that combines Git repository hosting, Docker-
 <sub>no GPU · Docker · Needs Docker · port 3000 · [Repo](https://github.com/harness/harness) · [📖 Docs ↗](https://developer.harness.io/docs/open-source) · [🌐 Site ↗](https://developer.harness.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/harness-harness/)</sub>
 
 <a name="apollo-server"></a>
-### #&#8288;171 [apollo-server](https://github.com/apollographql/apollo-server) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Nov 2026</sub>
+### #&#8288;172 [apollo-server](https://github.com/apollographql/apollo-server) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Nov 2026</sub>
 
 **TypeScript GraphQL server library for Node.js, standalone or federated.**
 
@@ -3062,7 +3080,7 @@ Harness Open Source is a Go server that combines Git repository hosting, Docker-
 <sub>no GPU · Needs Node.js, graphql · port 4000 · [Repo](https://github.com/apollographql/apollo-server) · [📖 Docs ↗](https://www.apollographql.com/docs/apollo-server/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/apollo-server/)</sub>
 
 <a name="convex-backend"></a>
-### #&#8288;172 [convex-backend](https://github.com/convex/convex-backend) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · custom license · Nov 2026</sub>
+### #&#8288;173 [convex-backend](https://github.com/convex/convex-backend) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · custom license · Nov 2026</sub>
 
 **Reactive database with TypeScript server functions and live-updating clients.**
 
@@ -3079,8 +3097,26 @@ Convex is a reactive database where queries and mutations are written as TypeScr
 
 <sub>no GPU · Needs Docker or prebuilt binary (self-hosting) · [Repo](https://github.com/convex/convex-backend) · [📖 Docs ↗](https://docs.convex.dev/) · [🌐 Site ↗](https://convex.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/convex-backend/)</sub>
 
+<a name="spicedb"></a>
+### #&#8288;174 [spicedb](https://github.com/authzed/spicedb) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · Apache-2.0 · Nov 2026</sub>
+
+**Zanzibar-style authorization database with relationship-based permission checks.**
+
+SpiceDB is an authorization service inspired by Google's Zanzibar paper. You define a schema, write relationships, and call gRPC or HTTP APIs to check whether a subject can perform an action on a resource. It also answers reverse queries, supports caveats (ABAC plus ReBAC), and stores data in Spanner, CockroachDB, MySQL or PostgreSQL.
+
+- **+** Per-request consistency settings, following the Zanzibar design
+- **+** Multiple datastores: Spanner, CockroachDB, MySQL, PostgreSQL
+- **+** gRPC and HTTP APIs, client libraries, zed CLI and a browser playground
+- **+** Caveated relationships combine ReBAC and ABAC; reverse lookups supported
+- **−** Authorization only; authentication and identity providers must come from elsewhere
+- **−** Production deployment is recommended on Kubernetes, with an operator to manage
+- **−** Anonymous telemetry is on by default and must be disabled by flag
+- **−** Requires learning a custom schema language and relationship modeling
+
+<sub>no GPU · Docker + Compose · Needs PostgreSQL, MySQL, CockroachDB or Google Cloud Spanner (production) · port 8443 · [Repo](https://github.com/authzed/spicedb) · [▶️ Demo ↗](https://play.authzed.com) · [📖 Docs ↗](https://authzed.com/docs) · [🌐 Site ↗](https://authzed.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/spicedb/)</sub>
+
 <a name="readyset"></a>
-### #&#8288;173 [readyset](https://github.com/readysettech/readyset) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · custom license · Nov 2026</sub>
+### #&#8288;175 [readyset](https://github.com/readysettech/readyset) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · custom license · Nov 2026</sub>
 
 **Wire-compatible caching proxy for Postgres and MySQL reads.**
 
@@ -3098,7 +3134,7 @@ Readyset sits between an application and a Postgres or MySQL database and serves
 <sub>no GPU · Compose · Needs Postgres or MySQL with replication enabled · [Repo](https://github.com/readysettech/readyset) · [▶️ Demo ↗](https://readyset.io/docs/) · [📖 Docs ↗](https://docs.readyset.io) · [🌐 Site ↗](https://readyset.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/readyset/)</sub>
 
 <a name="luban"></a>
-### #&#8288;174 [luban](https://github.com/focus-creative-games/luban) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Oct 2026</sub>
+### #&#8288;176 [luban](https://github.com/focus-creative-games/luban) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Oct 2026</sub>
 
 **Game config pipeline that turns Excel, JSON and XML tables into typed code and data.**
 
@@ -3115,97 +3151,8 @@ Luban is a C# tool that reads game configuration tables (csv, xls/xlsx, json, xm
 
 <sub>no GPU · [Repo](https://github.com/focus-creative-games/luban) · [📖 Docs ↗](https://www.datable.cn/docs/intro) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/luban/)</sub>
 
-<a name="crate"></a>
-### #&#8288;175 [crate](https://github.com/crate/crate) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Nov 2026</sub>
-
-**Distributed SQL database for real-time analytics, time-series and full-text search.**
-
-CrateDB is a distributed SQL database written in Java that speaks the PostgreSQL wire protocol and an HTTP API. It combines relational tables with dynamic schemas and queryable objects, and adds time-series, full-text and geospatial querying. Clusters auto-shard, auto-replicate and rebalance, and run on Kubernetes, cloud VMs or a single node.
-
-- **+** Standard SQL over PostgreSQL wire protocol or HTTP API, so existing clients work
-- **+** Auto-partitioning, sharding, replication and rebalancing with shared-nothing architecture
-- **+** Full-text, geospatial and time-series support in one engine
-- **+** Ships an Admin UI with SQL console, plus a CLI shell
-- **−** No AI, vector or LLM features described in the README; a general database
-- **−** Managed hosting is a paid product (CrateDB Cloud)
-- **−** Single-node run needs an explicit discovery.type=single-node flag and heap setting
-- **−** Not a drop-in PostgreSQL replacement; it has its own SQL dialect and features
-
-<sub>no GPU · port 4200 · [Repo](https://github.com/crate/crate) · [📖 Docs ↗](https://cratedb.com/docs/crate/reference/en/latest/) · [🌐 Site ↗](https://cratedb.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/crate/)</sub>
-
-<a name="openmeter"></a>
-### #&#8288;176 [openmeter](https://github.com/openmeterio/openmeter) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (37) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Nov 2026</sub>
-
-**Usage metering, entitlements and usage-based billing API for AI and API products.**
-
-OpenMeter ingests CloudEvents, aggregates them into per-customer meters in real time, and exposes the results through a REST API with JavaScript, Python and Go SDKs. On top of metering it provides a product catalog (plans, features, add-ons, tiered and package pricing), entitlements for access and usage limits, and an invoice lifecycle with credits. Releases are described as beta and can include breaking changes.
-
-- **+** Covers metering, plans, entitlements, credits and invoicing behind one API, and parts can be used alone
-- **+** Ingests CloudEvents and queries usage by time window or dimension, backed by ClickHouse
-- **+** Official JavaScript and Go SDKs plus a preview Python SDK; webhooks and external invoicing providers supported
-- **+** Compose quickstart ships a ready api_requests_total meter for trying event ingestion
-- **−** Runtime needs Kafka, ClickHouse and PostgreSQL, with Redis and Svix optional; heavy to self-host
-- **−** Releases are beta and may include breaking changes between versions
-- **−** Official Helm chart is for development only, and the Compose stack is not a production topology
-- **−** No operator UI, payment processor or tax engine; Python SDK is preview
-
-<sub>no GPU · Docker + Compose · Needs Kafka, ClickHouse, PostgreSQL, Redis (optional), Svix (optional, webhooks) · port 48888 · [Repo](https://github.com/openmeterio/openmeter) · [📖 Docs ↗](https://openmeter.io/docs) · [🌐 Site ↗](https://openmeter.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openmeter/)</sub>
-
-<a name="openstatus"></a>
-### #&#8288;177 [openstatus](https://github.com/openstatushq/openstatus) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · AGPL-3.0 · Nov 2026</sub>
-
-**Status pages, uptime monitoring and incident response, configured as code.**
-
-openstatus combines public status pages, uptime checks from 28 regions and incident management in one platform. Monitors, pages and notification channels are declared in YAML or Terraform and applied from a CLI or CI, and an MCP server and Slack agent can operate incidents. The stack is a Next.js dashboard, a Hono API, a Go checker, Turso for data and Tinybird for analytics, self-hosted via Docker Compose, Coolify or Railway.
-
-- **+** Monitors and status pages declared in YAML or Terraform, applied from CLI or CI
-- **+** MCP server, --json CLI and typed API with read-only or read-write key scopes
-- **+** Checks run from 28 regions across 3 cloud providers
-- **+** Prebuilt images and Compose, Coolify and Railway deployment paths
-- **−** Needs several services: dashboard, API, workflows, checker, libSQL and Tinybird
-- **−** AGPL-3.0 license restricts closed-source network use
-- **−** Enterprise features are offered by contact; the README does not list which
-- **−** No tagged release; self-hosters track the main branch or latest images
-
-<sub>no GPU · Compose · Needs Docker, Turso/libSQL, Tinybird, Node.js, pnpm · port 3002 · [Repo](https://github.com/openstatushq/openstatus) · [▶️ Demo ↗](https://status.openstatus.dev) · [📖 Docs ↗](https://www.openstatus.dev/docs) · [🌐 Site ↗](https://www.openstatus.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openstatus/)</sub>
-
-<a name="spicedb"></a>
-### #&#8288;178 [spicedb](https://github.com/authzed/spicedb) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · Apache-2.0 · Nov 2026</sub>
-
-**Zanzibar-style authorization database with relationship-based permission checks.**
-
-SpiceDB is an authorization service inspired by Google's Zanzibar paper. You define a schema, write relationships, and call gRPC or HTTP APIs to check whether a subject can perform an action on a resource. It also answers reverse queries, supports caveats (ABAC plus ReBAC), and stores data in Spanner, CockroachDB, MySQL or PostgreSQL.
-
-- **+** Per-request consistency settings, following the Zanzibar design
-- **+** Multiple datastores: Spanner, CockroachDB, MySQL, PostgreSQL
-- **+** gRPC and HTTP APIs, client libraries, zed CLI and a browser playground
-- **+** Caveated relationships combine ReBAC and ABAC; reverse lookups supported
-- **−** Authorization only; authentication and identity providers must come from elsewhere
-- **−** Production deployment is recommended on Kubernetes, with an operator to manage
-- **−** Anonymous telemetry is on by default and must be disabled by flag
-- **−** Requires learning a custom schema language and relationship modeling
-
-<sub>no GPU · Docker + Compose · Needs PostgreSQL, MySQL, CockroachDB or Google Cloud Spanner (production) · port 8443 · [Repo](https://github.com/authzed/spicedb) · [▶️ Demo ↗](https://play.authzed.com) · [📖 Docs ↗](https://authzed.com/docs) · [🌐 Site ↗](https://authzed.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/spicedb/)</sub>
-
-<a name="aws-sam-cli"></a>
-### #&#8288;179 [aws-sam-cli](https://github.com/aws/aws-sam-cli) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · Apache-2.0 · Nov 2026</sub>
-
-**CLI to build, test locally, and deploy AWS Lambda serverless applications.**
-
-AWS SAM CLI builds, packages and deploys serverless apps defined in SAM or CloudFormation templates, covering Lambda, API Gateway, Step Functions, EventBridge, SQS and SNS. It runs Lambda functions and API Gateway locally in Docker containers via `sam local`, works with CDK apps, and syncs changes to the cloud with `sam sync`. It is written in Python and uses Click for the command line.
-
-- **+** Local Lambda and API Gateway emulation in Docker through `sam local`
-- **+** `sam sync` pushes code changes to a cloud dev environment without a full deploy
-- **+** `sam init` scaffolds apps from AWS templates for all supported runtimes
-- **+** `sam pipeline init` generates CI/CD pipelines; `sam logs` and `sam traces` tail CloudWatch and X-Ray
-- **−** Targets AWS only; deployments go through CloudFormation
-- **−** Local emulation requires Docker to be installed and running
-- **−** Not an AI project; no model or LLM features in the README
-
-<sub>no GPU · Docker · Needs Docker, AWS account, AWS CloudFormation · [Repo](https://github.com/aws/aws-sam-cli) · [📖 Docs ↗](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/what-is-sam.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aws-sam-cli/)</sub>
-
 <a name="objectbox-java"></a>
-### #&#8288;180 [objectbox-java](https://github.com/objectbox/objectbox-java) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (53) · Freshness: active (98) · Maintenance: fair (71) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;177 [objectbox-java](https://github.com/objectbox/objectbox-java) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (53) · Freshness: active (98) · Maintenance: fair (71) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Nov 2026</sub>
 
 **Embedded object database with vector search for Java, Kotlin and Android.**
 
@@ -3222,8 +3169,79 @@ ObjectBox Java is an on-device NoSQL object database for Android and JVM apps on
 
 <sub>[Repo](https://github.com/objectbox/objectbox-java) · [📖 Docs ↗](https://docs.objectbox.io) · [🌐 Site ↗](https://objectbox.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/objectbox-java/)</sub>
 
+<a name="crate"></a>
+### #&#8288;178 [crate](https://github.com/crate/crate) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Nov 2026</sub>
+
+**Distributed SQL database for real-time analytics, time-series and full-text search.**
+
+CrateDB is a distributed SQL database written in Java that speaks the PostgreSQL wire protocol and an HTTP API. It combines relational tables with dynamic schemas and queryable objects, and adds time-series, full-text and geospatial querying. Clusters auto-shard, auto-replicate and rebalance, and run on Kubernetes, cloud VMs or a single node.
+
+- **+** Standard SQL over PostgreSQL wire protocol or HTTP API, so existing clients work
+- **+** Auto-partitioning, sharding, replication and rebalancing with shared-nothing architecture
+- **+** Full-text, geospatial and time-series support in one engine
+- **+** Ships an Admin UI with SQL console, plus a CLI shell
+- **−** No AI, vector or LLM features described in the README; a general database
+- **−** Managed hosting is a paid product (CrateDB Cloud)
+- **−** Single-node run needs an explicit discovery.type=single-node flag and heap setting
+- **−** Not a drop-in PostgreSQL replacement; it has its own SQL dialect and features
+
+<sub>no GPU · port 4200 · [Repo](https://github.com/crate/crate) · [📖 Docs ↗](https://cratedb.com/docs/crate/reference/en/latest/) · [🌐 Site ↗](https://cratedb.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/crate/)</sub>
+
+<a name="openstatus"></a>
+### #&#8288;179 [openstatus](https://github.com/openstatushq/openstatus) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · AGPL-3.0 · Nov 2026</sub>
+
+**Status pages, uptime monitoring and incident response, configured as code.**
+
+openstatus combines public status pages, uptime checks from 28 regions and incident management in one platform. Monitors, pages and notification channels are declared in YAML or Terraform and applied from a CLI or CI, and an MCP server and Slack agent can operate incidents. The stack is a Next.js dashboard, a Hono API, a Go checker, Turso for data and Tinybird for analytics, self-hosted via Docker Compose, Coolify or Railway.
+
+- **+** Monitors and status pages declared in YAML or Terraform, applied from CLI or CI
+- **+** MCP server, --json CLI and typed API with read-only or read-write key scopes
+- **+** Checks run from 28 regions across 3 cloud providers
+- **+** Prebuilt images and Compose, Coolify and Railway deployment paths
+- **−** Needs several services: dashboard, API, workflows, checker, libSQL and Tinybird
+- **−** AGPL-3.0 license restricts closed-source network use
+- **−** Enterprise features are offered by contact; the README does not list which
+- **−** No tagged release; self-hosters track the main branch or latest images
+
+<sub>no GPU · Compose · Needs Docker, Turso/libSQL, Tinybird, Node.js, pnpm · port 3002 · [Repo](https://github.com/openstatushq/openstatus) · [▶️ Demo ↗](https://status.openstatus.dev) · [📖 Docs ↗](https://www.openstatus.dev/docs) · [🌐 Site ↗](https://www.openstatus.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openstatus/)</sub>
+
+<a name="aws-sam-cli"></a>
+### #&#8288;180 [aws-sam-cli](https://github.com/aws/aws-sam-cli) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · Apache-2.0 · Nov 2026</sub>
+
+**CLI to build, test locally, and deploy AWS Lambda serverless applications.**
+
+AWS SAM CLI builds, packages and deploys serverless apps defined in SAM or CloudFormation templates, covering Lambda, API Gateway, Step Functions, EventBridge, SQS and SNS. It runs Lambda functions and API Gateway locally in Docker containers via `sam local`, works with CDK apps, and syncs changes to the cloud with `sam sync`. It is written in Python and uses Click for the command line.
+
+- **+** Local Lambda and API Gateway emulation in Docker through `sam local`
+- **+** `sam sync` pushes code changes to a cloud dev environment without a full deploy
+- **+** `sam init` scaffolds apps from AWS templates for all supported runtimes
+- **+** `sam pipeline init` generates CI/CD pipelines; `sam logs` and `sam traces` tail CloudWatch and X-Ray
+- **−** Targets AWS only; deployments go through CloudFormation
+- **−** Local emulation requires Docker to be installed and running
+- **−** Not an AI project; no model or LLM features in the README
+
+<sub>no GPU · Docker · Needs Docker, AWS account, AWS CloudFormation · [Repo](https://github.com/aws/aws-sam-cli) · [📖 Docs ↗](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/what-is-sam.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aws-sam-cli/)</sub>
+
+<a name="prest"></a>
+### #&#8288;181 [prest](https://github.com/prest/prest) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Nov 2026</sub>
+
+**Go server that exposes PostgreSQL or MySQL as REST and read-only MCP APIs.**
+
+pREST is a Go service that sits in front of an existing PostgreSQL (9.5+) or MySQL (8.0.19+) database and serves CRUD over GET /{database}/{schema}/{table}. It adds custom SQL routes from query script templates, auth, ACLs, and a read-only MCP endpoint for AI clients. One instance can serve several databases through a registry or an allow-list.
+
+- **+** Instant REST CRUD on an existing Postgres or MySQL schema, no handwritten backend
+- **+** Read-only MCP endpoint built in, with docs for Cursor and Claude clients
+- **+** Query templates can bind values (sqlVal, sqlList, ident) instead of screened interpolation
+- **+** Serves multiple databases per instance; config can be passed as a JSON env var
+- **−** MySQL support is newer (v2.5.0); MariaDB, TiDB and Aurora MySQL are still roadmap
+- **−** On MySQL, schema must equal database, so other-schema paths return 404
+- **−** Interpolated query-script values are refused if they contain quotes or SQL keywords
+- **−** MySQL with default prepare = false interpolates placeholders instead of sending values out of band
+
+<sub>no GPU · Docker + Compose · Needs PostgreSQL 9.5+ or MySQL 8.0.19+ · [Repo](https://github.com/prest/prest) · [📖 Docs ↗](https://docs.prestd.com/) · [🌐 Site ↗](https://docs.prestd.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/prest/)</sub>
+
 <a name="supabase-js"></a>
-### #&#8288;181 [supabase-js](https://github.com/supabase/supabase-js) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Nov 2026</sub>
+### #&#8288;182 [supabase-js](https://github.com/supabase/supabase-js) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Nov 2026</sub>
 
 **Official JavaScript client SDK for Supabase services.**
 
@@ -3240,8 +3258,26 @@ Monorepo of the TypeScript client libraries for Supabase: a combined @supabase/s
 
 <sub>no GPU · Needs Supabase backend (Auth, PostgREST, Realtime, Storage, Edge Functions) · [Repo](https://github.com/supabase/supabase-js) · [📖 Docs ↗](https://supabase.com/docs/reference/javascript/introduction) · [🌐 Site ↗](https://supabase.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/supabase-js/)</sub>
 
+<a name="portr"></a>
+### #&#8288;183 [portr](https://github.com/amalshaji/portr) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · AGPL-3.0 · Nov 2026</sub>
+
+**Self-hosted tunnel server and CLI for exposing local services on public URLs.**
+
+Portr exposes local HTTP, TCP and WebSocket services on public URLs, using SSH or WebSocket as the client-to-server transport. The client starts a local request inspector on port 7777 with replay and stores HTTP logs in SQLite for `portr logs`. An admin dashboard manages teams, users and connections. It targets small-team development servers, not production.
+
+- **+** Local inspector at localhost:7777 replays requests, with editable method, path, headers and body
+- **+** Tunnels HTTP, TCP and WebSocket, with SSH or WebSocket transport chosen by client config
+- **+** Docker Compose services can be tunneled by adding a `portr.enable` label
+- **+** `portr logs` queries stored requests from ~/.portr/db.sqlite, with JSON output
+- **−** README advises against using it alongside production servers
+- **−** AGPL-3.0 license may constrain proprietary or hosted modifications
+- **−** Requires running your own server and domain, or using an existing one
+- **−** Not an AI project; AI support is limited to an agent skill and log CLI
+
+<sub>no GPU · Docker + Compose · port 7777 · [Repo](https://github.com/amalshaji/portr) · [📖 Docs ↗](https://portr.dev/docs/getting-started) · [🌐 Site ↗](https://portr.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/portr/)</sub>
+
 <a name="authgear-server"></a>
-### #&#8288;182 [authgear-server](https://github.com/authgear/authgear-server) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;184 [authgear-server](https://github.com/authgear/authgear-server) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Nov 2026</sub>
 
 **Self-hosted authentication server with login UI, admin portal and GraphQL Admin API.**
 
@@ -3259,7 +3295,7 @@ Authgear is a Go authentication service positioned as an alternative to Auth0, C
 <sub>no GPU · Compose · README: alternative to Firebase · [Repo](https://github.com/authgear/authgear-server) · [▶️ Demo ↗](https://demo.authgear.com/) · [📖 Docs ↗](https://docs.authgear.com/) · [🌐 Site ↗](https://www.authgear.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/authgear-server/)</sub>
 
 <a name="pixeltable"></a>
-### #&#8288;183 [pixeltable](https://github.com/pixeltable/pixeltable) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;185 [pixeltable](https://github.com/pixeltable/pixeltable) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Nov 2026</sub>
 
 **Python multimodal database with computed columns and HTTP routes in one file.**
 
@@ -3277,7 +3313,7 @@ Pixeltable stores images, video, audio and documents in tables, and treats trans
 <sub>Needs Python, ANTHROPIC_API_KEY (starter chat /ask route only) · Models: Anthropic (starter kit) · [Repo](https://github.com/pixeltable/pixeltable) · [📖 Docs ↗](https://docs.pixeltable.com/) · [🌐 Site ↗](https://www.pixeltable.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pixeltable/)</sub>
 
 <a name="mongo"></a>
-### #&#8288;184 [mongo](https://github.com/mongodb/mongo) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · custom license · Nov 2026</sub>
+### #&#8288;186 [mongo](https://github.com/mongodb/mongo) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · custom license · Nov 2026</sub>
 
 **Source code for the MongoDB document database server and sharding router.**
 
@@ -3295,7 +3331,7 @@ This is the C++ source of MongoDB: `mongod`, the database server, and `mongos`, 
 <sub>no GPU · [Repo](https://github.com/mongodb/mongo) · [📖 Docs ↗](https://docs.mongodb.com/manual/) · [🌐 Site ↗](https://www.mongodb.com/try/download/community) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mongo/)</sub>
 
 <a name="realm-swift"></a>
-### #&#8288;185 [realm-swift](https://github.com/realm/realm-swift) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;187 [realm-swift](https://github.com/realm/realm-swift) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Sep 2026</sub>
 
 **On-device object database for iOS, macOS, tvOS and watchOS apps.**
 
@@ -3313,7 +3349,7 @@ Realm Swift and Realm Objective-C are an embedded mobile database that stores ob
 <sub>no GPU · Needs Xcode 15.3+ (building from source) · [Repo](https://github.com/realm/realm-swift) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/realm-swift/)</sub>
 
 <a name="tyk"></a>
-### #&#8288;186 [tyk](https://github.com/tyktechnologies/tyk) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · custom license · Nov 2026</sub>
+### #&#8288;188 [tyk](https://github.com/tyktechnologies/tyk) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · custom license · Nov 2026</sub>
 
 **Go API gateway with auth, rate limiting and MCP traffic control.**
 
@@ -3331,7 +3367,7 @@ Tyk Gateway is an API gateway written in Go that proxies REST, GraphQL, gRPC, TC
 <sub>no GPU · Docker + Compose · Needs Redis · port 8080 · [Repo](https://github.com/tyktechnologies/tyk) · [📖 Docs ↗](https://tyk.io/docs/) · [🌐 Site ↗](https://tyk.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tyk/)</sub>
 
 <a name="oceanbase"></a>
-### #&#8288;187 [oceanbase](https://github.com/oceanbase/oceanbase) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;189 [oceanbase](https://github.com/oceanbase/oceanbase) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Nov 2026</sub>
 
 **Distributed MySQL-compatible relational database with Paxos replication and HTAP.**
 
@@ -3349,7 +3385,7 @@ OceanBase Database is a distributed relational database written in C++ and devel
 <sub>[Repo](https://github.com/oceanbase/oceanbase) · [📖 Docs ↗](https://en.oceanbase.com/docs/oceanbase-database) · [🌐 Site ↗](https://en.oceanbase.com/product/opensource) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/oceanbase/)</sub>
 
 <a name="hsweb-framework"></a>
-### #&#8288;188 [hsweb-framework](https://github.com/hs-web/hsweb-framework) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;190 [hsweb-framework](https://github.com/hs-web/hsweb-framework) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · Apache-2.0 · Nov 2026</sub>
 
 **Reactive Java admin-backend framework on Spring WebFlux and R2DBC.**
 
@@ -3367,7 +3403,7 @@ hsweb is a set of Maven modules for building admin backends on Spring Boot 2.x, 
 <sub>no GPU · Needs Java 8, Maven 3, Spring Boot 2.x, H2, MySQL, SQL Server or PostgreSQL · [Repo](https://github.com/hs-web/hsweb-framework) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hsweb-framework/)</sub>
 
 <a name="micronaut-core"></a>
-### #&#8288;189 [micronaut-core](https://github.com/micronaut-projects/micronaut-core) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;191 [micronaut-core](https://github.com/micronaut-projects/micronaut-core) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · Apache-2.0 · Nov 2026</sub>
 
 **JVM framework for microservices and HTTP servers with compile-time dependency injection.**
 
@@ -3385,7 +3421,7 @@ Micronaut Framework is a Java, Kotlin and Groovy framework for building HTTP ser
 <sub>no GPU · Needs JVM, Gradle · [Repo](https://github.com/micronaut-projects/micronaut-core) · [🌐 Site ↗](https://micronaut.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/micronaut-core/)</sub>
 
 <a name="permify"></a>
-### #&#8288;190 [permify](https://github.com/permify/permify) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;192 [permify](https://github.com/permify/permify) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · AGPL-3.0 · Nov 2026</sub>
 
 **Zanzibar-inspired authorization service for RBAC, ReBAC and ABAC access checks.**
 
@@ -3403,7 +3439,7 @@ Permify is a Go authorization service that answers access checks (for example, c
 <sub>no GPU · Docker + Compose · port 3476 · [Repo](https://github.com/permify/permify) · [▶️ Demo ↗](https://play.permify.co/) · [📖 Docs ↗](https://docs.permify.co/) · [🌐 Site ↗](https://permify.co/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/permify/)</sub>
 
 <a name="armeria"></a>
-### #&#8288;191 [armeria](https://github.com/line/armeria) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;193 [armeria](https://github.com/line/armeria) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · Apache-2.0 · Nov 2026</sub>
 
 **Java microservice framework for gRPC, Thrift and REST services.**
 
@@ -3419,26 +3455,8 @@ Armeria is a Java framework for building reactive microservices, created by the 
 
 <sub>no GPU · Needs Java 8 or later · [Repo](https://github.com/line/armeria) · [🌐 Site ↗](https://armeria.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/armeria/)</sub>
 
-<a name="prest"></a>
-### #&#8288;192 [prest](https://github.com/prest/prest) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Nov 2026</sub>
-
-**Go server that exposes PostgreSQL or MySQL as REST and read-only MCP APIs.**
-
-pREST is a Go service that sits in front of an existing PostgreSQL (9.5+) or MySQL (8.0.19+) database and serves CRUD over GET /{database}/{schema}/{table}. It adds custom SQL routes from query script templates, auth, ACLs, and a read-only MCP endpoint for AI clients. One instance can serve several databases through a registry or an allow-list.
-
-- **+** Instant REST CRUD on an existing Postgres or MySQL schema, no handwritten backend
-- **+** Read-only MCP endpoint built in, with docs for Cursor and Claude clients
-- **+** Query templates can bind values (sqlVal, sqlList, ident) instead of screened interpolation
-- **+** Serves multiple databases per instance; config can be passed as a JSON env var
-- **−** MySQL support is newer (v2.5.0); MariaDB, TiDB and Aurora MySQL are still roadmap
-- **−** On MySQL, schema must equal database, so other-schema paths return 404
-- **−** Interpolated query-script values are refused if they contain quotes or SQL keywords
-- **−** MySQL with default prepare = false interpolates placeholders instead of sending values out of band
-
-<sub>no GPU · Docker + Compose · Needs PostgreSQL 9.5+ or MySQL 8.0.19+ · [Repo](https://github.com/prest/prest) · [📖 Docs ↗](https://docs.prestd.com/) · [🌐 Site ↗](https://docs.prestd.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/prest/)</sub>
-
 <a name="microfeed"></a>
-### #&#8288;193 [microfeed](https://github.com/microfeed/microfeed) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (50) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;194 [microfeed](https://github.com/microfeed/microfeed) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · AGPL-3.0 · Nov 2026</sub>
 
 **Headless CMS that publishes web, RSS and JSON feeds from Cloudflare Workers.**
 
@@ -3456,7 +3474,7 @@ microfeed is a CMS that publishes audio, video, images, documents, posts and ext
 <sub>no GPU · Needs Cloudflare Workers, Cloudflare D1, Cloudflare R2 · [Repo](https://github.com/microfeed/microfeed) · [▶️ Demo ↗](https://llamacorn.listennotes.com/) · [📖 Docs ↗](https://docs.microfeed.org) · [🌐 Site ↗](https://www.microfeed.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/microfeed/)</sub>
 
 <a name="csghub"></a>
-### #&#8288;194 [csghub](https://github.com/opencsgs/csghub) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;195 [csghub](https://github.com/opencsgs/csghub) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (50) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · Apache-2.0 · Nov 2026</sub>
 
 **Self-hosted hub for models, datasets and Spaces, like a private Hugging Face.**
 
@@ -3473,26 +3491,26 @@ CSGHub stores, versions and distributes LLM assets such as models, datasets, Spa
 
 <sub>Docker · Needs Docker Compose or Helm/Kubernetes · Models: DeepSeek, Llama · [Repo](https://github.com/opencsgs/csghub) · [▶️ Demo ↗](https://opencsg.com) · [📖 Docs ↗](https://opencsg.com/docs/csghub/101/introduction) · [🌐 Site ↗](https://opencsg.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/csghub/)</sub>
 
-<a name="portr"></a>
-### #&#8288;195 [portr](https://github.com/amalshaji/portr) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · AGPL-3.0 · Nov 2026</sub>
+<a name="good-job"></a>
+### #&#8288;196 [good_job](https://github.com/bensheldon/good_job) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Nov 2026</sub>
 
-**Self-hosted tunnel server and CLI for exposing local services on public URLs.**
+**Multithreaded Postgres-backed Active Job queue for Ruby on Rails.**
 
-Portr exposes local HTTP, TCP and WebSocket services on public URLs, using SSH or WebSocket as the client-to-server transport. The client starts a local request inspector on port 7777 with replay and stores HTTP logs in SQLite for `portr logs`. An admin dashboard manages teams, users and connections. It targets small-team development servers, not production.
+GoodJob is a Rails gem that runs Active Job background jobs from a Postgres table, using advisory locks for run-once safety and LISTEN/NOTIFY to cut queue latency. Jobs run in a separate `good_job start` process or in threads inside the web server. It also covers cron-style jobs, batches, concurrency and throttling controls, and a web dashboard.
 
-- **+** Local inspector at localhost:7777 replays requests, with editable method, path, headers and body
-- **+** Tunnels HTTP, TCP and WebSocket, with SSH or WebSocket transport chosen by client config
-- **+** Docker Compose services can be tunneled by adding a `portr.enable` label
-- **+** `portr logs` queries stored requests from ~/.portr/db.sqlite, with JSON output
-- **−** README advises against using it alongside production servers
-- **−** AGPL-3.0 license may constrain proprietary or hosted modifications
-- **−** Requires running your own server and domain, or using an existing one
-- **−** Not an AI project; AI support is limited to an agent skill and log CLI
+- **+** Needs only Postgres, no Redis; uses advisory locks and LISTEN/NOTIFY
+- **+** Can run inside the web process (async mode) or as a separate CLI worker
+- **+** Built-in cron, batches, concurrency controls and a web dashboard
+- **+** Works with standard Active Job features: queues, priorities, delays, retries
+- **−** Rails and Postgres only; no other databases or non-Rails frameworks
+- **−** Requires Rails 6.1+, Ruby 3.0+ (or JRuby 9.4+) and Postgres 10+
+- **−** Not an AI project; fits this list only as general app infrastructure
+- **−** Needs extra setup for PgBouncer and database connection sizing
 
-<sub>no GPU · Docker + Compose · port 7777 · [Repo](https://github.com/amalshaji/portr) · [📖 Docs ↗](https://portr.dev/docs/getting-started) · [🌐 Site ↗](https://portr.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/portr/)</sub>
+<sub>no GPU · Needs PostgreSQL 10+, Ruby on Rails 6.1+ · [Repo](https://github.com/bensheldon/good_job) · [▶️ Demo ↗](https://goodjob-demo.herokuapp.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/good-job/)</sub>
 
 <a name="zenstack"></a>
-### #&#8288;196 [zenstack](https://github.com/zenstackhq/zenstack) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Nov 2026</sub>
+### #&#8288;197 [zenstack](https://github.com/zenstackhq/zenstack) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Nov 2026</sub>
 
 **Prisma-compatible TypeScript ORM with access control, built on Kysely.**
 
@@ -3510,7 +3528,7 @@ ZenStack V3 is a schema-first TypeScript ORM that keeps Prisma's schema style an
 <sub>no GPU · Needs Node.js or Bun, Kysely · [Repo](https://github.com/zenstackhq/zenstack) · [▶️ Demo ↗](https://stackblitz.com/~/github.com/zenstackhq/v3-doc-quick-start?file=zenstack%2fschema.zmodel&file=main.ts&view=editor&showSidebar=0&hideNavigation=1&hideExplorer=1) · [📖 Docs ↗](https://zenstack.dev/docs/) · [🌐 Site ↗](https://zenstack.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/zenstack/)</sub>
 
 <a name="serenity"></a>
-### #&#8288;197 [serenity](https://github.com/serenity-is/serenity) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Nov 2026</sub>
+### #&#8288;198 [serenity](https://github.com/serenity-is/serenity) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Nov 2026</sub>
 
 **ASP.NET Core and TypeScript framework for database-driven CRUD business apps.**
 
@@ -3528,7 +3546,7 @@ Serenity is an MIT-licensed application platform for data-centric business apps.
 <sub>no GPU · Needs .NET 10 SDK, Node.js 24 LTS, SQL database (SQL Server, PostgreSQL, MySQL, Oracle, Firebird or SQLite) · port 5000 · [Repo](https://github.com/serenity-is/serenity) · [▶️ Demo ↗](https://demo.serenity.is) · [📖 Docs ↗](https://serenity.is/docs) · [🌐 Site ↗](https://serenity.is) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/serenity/)</sub>
 
 <a name="daptin"></a>
-### #&#8288;198 [daptin](https://github.com/daptin/daptin) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · LGPL-3.0 · Nov 2026</sub>
+### #&#8288;199 [daptin](https://github.com/daptin/daptin) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · LGPL-3.0 · Nov 2026</sub>
 
 **Go application server that turns schema files into permissioned JSON:API backends.**
 
@@ -3545,8 +3563,44 @@ Daptin is a Go server that loads YAML or JSON schema files, creates the tables, 
 
 <sub>no GPU · Docker + Compose · Needs PostgreSQL (optional, in Compose stack) · Models: OpenAI-compatible chat, Responses, embeddings and image generation routing · port 6336 · [Repo](https://github.com/daptin/daptin) · [📖 Docs ↗](https://github.com/daptin/daptin/wiki) · [🌐 Site ↗](https://daptin.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/daptin/)</sub>
 
+<a name="avo"></a>
+### #&#8288;200 [avo](https://github.com/avo-hq/avo) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Nov 2026</sub>
+
+**Admin panel and internal tool framework for Ruby on Rails apps.**
+
+Avo is a Ruby gem that adds an admin panel, CMS or internal tool to an existing or new Rails app. Resources are defined in Ruby and generate CRUD views over Active Record, with fields, associations, filters, actions, dashboards and Pundit-based authorization. The UI is built on Hotwire, and the README lists no AI features.
+
+- **+** Drops into an existing Rails app without changing its code
+- **+** Covers CRUD, search, filters, actions, dashboards and Active Storage uploads
+- **+** Pundit authorization and i18n support are built in
+- **+** Custom fields and custom tools for pages beyond CRUD
+- **−** Rails and Active Record only; unusable outside Ruby apps
+- **−** No AI or LLM features described, so a loose fit for this list
+- **−** License is reported as NOASSERTION; check the repo before commercial use
+- **−** Several features, such as theming and inline editing, are still roadmap items
+
+<sub>no GPU · Docker + Compose · Needs Ruby on Rails, Active Record, Pundit (optional, for authorization) · [Repo](https://github.com/avo-hq/avo) · [▶️ Demo ↗](https://main.avodemo.com/) · [📖 Docs ↗](https://docs.avohq.io) · [🌐 Site ↗](https://avohq.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/avo/)</sub>
+
+<a name="casos"></a>
+### #&#8288;201 [casos](https://github.com/casosorg/casos) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Nov 2026</sub>
+
+**Single-binary Kubernetes cluster with web UI, app store and MCP server.**
+
+CasOS embeds the Kubernetes API server, controller manager and scheduler in one Go binary, turns the host into a worker node, and serves a web UI and Helm-based app store on port 20080. It can install Ollama and Open WebUI on an NVIDIA GPU, deploy from Git or docker-compose.yml, and expose a built-in MCP server so Claude Code, Cursor and Codex can deploy and manage apps. Extra machines join over SSH or a Headscale/Tailscale overlay.
+
+- **+** Embedded control plane in one executable; SQLite by default, no external cluster or database
+- **+** Built-in MCP server lets coding agents deploy apps, read logs and roll back
+- **+** Deploys from Git (Dockerfile or Node/Python/Go/static) and from pasted docker-compose.yml
+- **+** Joins machines behind NAT via embedded Headscale and WireGuard overlay
+- **−** Default admin/123 account auto-signs in until the password is changed
+- **−** macOS cannot be a worker node; needs a Linux machine over SSH or a VM
+- **−** Releases are x86_64 only; arm64 Linux must build from source
+- **−** No admin password recovery; requires deleting a row in the SQLite user table
+
+<sub>GPU optional · Needs WSL2 (Windows), SQLite (bundled), MySQL (optional), Casdoor (optional) · Models: Ollama, Qwen 3, DeepSeek R1, Gemma 3, gpt-oss · port 20080 · [Repo](https://github.com/casosorg/casos) · [▶️ Demo ↗](https://demo.casos.net) · [🌐 Site ↗](https://www.casos.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/casos/)</sub>
+
 <a name="camel"></a>
-### #&#8288;199 [apache/camel](https://github.com/apache/camel) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;202 [apache/camel](https://github.com/apache/camel) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · Apache-2.0 · Nov 2026</sub>
 
 **Java integration framework with 350+ connectors, routes in Java, YAML or XML.**
 
@@ -3564,7 +3618,7 @@ Apache Camel connects databases, APIs, message brokers and cloud services throug
 <sub>no GPU · Needs Java, Maven · Models: LangChain4j, OpenAI · [Repo](https://github.com/apache/camel) · [📖 Docs ↗](https://camel.apache.org/manual/getting-started.html) · [🌐 Site ↗](https://camel.apache.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/camel/)</sub>
 
 <a name="tsuru"></a>
-### #&#8288;200 [tsuru](https://github.com/tsuru/tsuru) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · BSD-3-Clause · Nov 2026</sub>
+### #&#8288;203 [tsuru](https://github.com/tsuru/tsuru) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · BSD-3-Clause · Nov 2026</sub>
 
 **Extensible PaaS that deploys apps onto Kubernetes clusters via a CLI.**
 
@@ -3582,7 +3636,7 @@ tsuru is a Go-based Platform as a Service that deploys and manages applications 
 <sub>no GPU · Docker + Compose · Needs Kubernetes, Minikube (local dev), Docker or Podman (local dev), Go, yq · [Repo](https://github.com/tsuru/tsuru) · [📖 Docs ↗](https://docs.tsuru.io/) · [🌐 Site ↗](https://tsuru.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tsuru/)</sub>
 
 <a name="dynamic-datasource"></a>
-### #&#8288;201 [dynamic-datasource](https://github.com/baomidou/dynamic-datasource) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;204 [dynamic-datasource](https://github.com/baomidou/dynamic-datasource) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · Apache-2.0 · Oct 2026</sub>
 
 **Spring Boot starter that routes calls to multiple datasources via @DS.**
 
@@ -3600,7 +3654,7 @@ Java library for Spring Boot 1.5 to 4.x that picks which DataSource a method cal
 <sub>no GPU · Needs Spring Boot, JDK 8+ (JDK 17+ for Boot 3/4), JDBC driver, Connection pool (Druid, HikariCP, etc.) · [Repo](https://github.com/baomidou/dynamic-datasource) · [📖 Docs ↗](https://doc.xiuceyun.cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dynamic-datasource/)</sub>
 
 <a name="dgs-framework"></a>
-### #&#8288;202 [dgs-framework](https://github.com/netflix/dgs-framework) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (45) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;205 [dgs-framework](https://github.com/netflix/dgs-framework) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (46) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · Apache-2.0 · Nov 2026</sub>
 
 **GraphQL server framework for Spring Boot, built by Netflix.**
 
@@ -3618,7 +3672,7 @@ DGS (Domain Graph Service) is a Kotlin/Java framework for building GraphQL serve
 <sub>no GPU · Needs Spring Boot, Gradle (code generation plugin) · [Repo](https://github.com/netflix/dgs-framework) · [📖 Docs ↗](https://netflix.github.io/dgs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dgs-framework/)</sub>
 
 <a name="remult"></a>
-### #&#8288;203 [remult](https://github.com/remult/remult) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Nov 2026</sub>
+### #&#8288;206 [remult](https://github.com/remult/remult) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Nov 2026</sub>
 
 **TypeScript entity library that generates CRUD, realtime API and typed client.**
 
@@ -3635,44 +3689,8 @@ Remult uses decorated TypeScript entity classes as a single definition for a RES
 
 <sub>no GPU · Needs Node.js, PostgreSQL, MySQL, SQLite, MongoDB, MSSQL or Oracle · [Repo](https://github.com/remult/remult) · [▶️ Demo ↗](https://learn.remult.dev/) · [📖 Docs ↗](https://remult.dev/docs) · [🌐 Site ↗](https://remult.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/remult/)</sub>
 
-<a name="good-job"></a>
-### #&#8288;204 [good_job](https://github.com/bensheldon/good_job) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Nov 2026</sub>
-
-**Multithreaded Postgres-backed Active Job queue for Ruby on Rails.**
-
-GoodJob is a Rails gem that runs Active Job background jobs from a Postgres table, using advisory locks for run-once safety and LISTEN/NOTIFY to cut queue latency. Jobs run in a separate `good_job start` process or in threads inside the web server. It also covers cron-style jobs, batches, concurrency and throttling controls, and a web dashboard.
-
-- **+** Needs only Postgres, no Redis; uses advisory locks and LISTEN/NOTIFY
-- **+** Can run inside the web process (async mode) or as a separate CLI worker
-- **+** Built-in cron, batches, concurrency controls and a web dashboard
-- **+** Works with standard Active Job features: queues, priorities, delays, retries
-- **−** Rails and Postgres only; no other databases or non-Rails frameworks
-- **−** Requires Rails 6.1+, Ruby 3.0+ (or JRuby 9.4+) and Postgres 10+
-- **−** Not an AI project; fits this list only as general app infrastructure
-- **−** Needs extra setup for PgBouncer and database connection sizing
-
-<sub>no GPU · Needs PostgreSQL 10+, Ruby on Rails 6.1+ · [Repo](https://github.com/bensheldon/good_job) · [▶️ Demo ↗](https://goodjob-demo.herokuapp.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/good-job/)</sub>
-
-<a name="avo"></a>
-### #&#8288;205 [avo](https://github.com/avo-hq/avo) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (30) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Nov 2026</sub>
-
-**Admin panel and internal tool framework for Ruby on Rails apps.**
-
-Avo is a Ruby gem that adds an admin panel, CMS or internal tool to an existing or new Rails app. Resources are defined in Ruby and generate CRUD views over Active Record, with fields, associations, filters, actions, dashboards and Pundit-based authorization. The UI is built on Hotwire, and the README lists no AI features.
-
-- **+** Drops into an existing Rails app without changing its code
-- **+** Covers CRUD, search, filters, actions, dashboards and Active Storage uploads
-- **+** Pundit authorization and i18n support are built in
-- **+** Custom fields and custom tools for pages beyond CRUD
-- **−** Rails and Active Record only; unusable outside Ruby apps
-- **−** No AI or LLM features described, so a loose fit for this list
-- **−** License is reported as NOASSERTION; check the repo before commercial use
-- **−** Several features, such as theming and inline editing, are still roadmap items
-
-<sub>no GPU · Docker + Compose · Needs Ruby on Rails, Active Record, Pundit (optional, for authorization) · [Repo](https://github.com/avo-hq/avo) · [▶️ Demo ↗](https://main.avodemo.com/) · [📖 Docs ↗](https://docs.avohq.io) · [🌐 Site ↗](https://avohq.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/avo/)</sub>
-
 <a name="reylo"></a>
-### #&#8288;206 [reylo](https://github.com/reylosql/reylo) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
+### #&#8288;207 [reylo](https://github.com/reylosql/reylo) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
 
 **Import .sql files into TypeScript with types inferred from your database.**
 
@@ -3689,26 +3707,8 @@ Reylo is a TypeScript 7.1 content mapper that lets you import .sql files and cal
 
 <sub>no GPU · Needs Node 24+, TypeScript 7.1 (beta), Dev database: Postgres, MySQL 8.0.38+, ClickHouse 25.11+ (preview) or SQLite · [Repo](https://github.com/reylosql/reylo) · [▶️ Demo ↗](https://reylo.dev/play) · [📖 Docs ↗](https://reylo.dev/docs) · [🌐 Site ↗](https://reylo.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/reylo/)</sub>
 
-<a name="casos"></a>
-### #&#8288;207 [casos](https://github.com/casosorg/casos) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Nov 2026</sub>
-
-**Single-binary Kubernetes cluster with web UI, app store and MCP server.**
-
-CasOS embeds the Kubernetes API server, controller manager and scheduler in one Go binary, turns the host into a worker node, and serves a web UI and Helm-based app store on port 20080. It can install Ollama and Open WebUI on an NVIDIA GPU, deploy from Git or docker-compose.yml, and expose a built-in MCP server so Claude Code, Cursor and Codex can deploy and manage apps. Extra machines join over SSH or a Headscale/Tailscale overlay.
-
-- **+** Embedded control plane in one executable; SQLite by default, no external cluster or database
-- **+** Built-in MCP server lets coding agents deploy apps, read logs and roll back
-- **+** Deploys from Git (Dockerfile or Node/Python/Go/static) and from pasted docker-compose.yml
-- **+** Joins machines behind NAT via embedded Headscale and WireGuard overlay
-- **−** Default admin/123 account auto-signs in until the password is changed
-- **−** macOS cannot be a worker node; needs a Linux machine over SSH or a VM
-- **−** Releases are x86_64 only; arm64 Linux must build from source
-- **−** No admin password recovery; requires deleting a row in the SQLite user table
-
-<sub>GPU optional · Needs WSL2 (Windows), SQLite (bundled), MySQL (optional), Casdoor (optional) · Models: Ollama, Qwen 3, DeepSeek R1, Gemma 3, gpt-oss · port 20080 · [Repo](https://github.com/casosorg/casos) · [▶️ Demo ↗](https://demo.casos.net) · [🌐 Site ↗](https://www.casos.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/casos/)</sub>
-
 <a name="arcadedb"></a>
-### #&#8288;208 [arcadedb](https://github.com/arcadedata/arcadedb) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;208 [arcadedb](https://github.com/arcadedata/arcadedb) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Nov 2026</sub>
 
 **Multi-model database covering graph, document, key/value, time series and vectors.**
 
@@ -3726,7 +3726,7 @@ ArcadeDB is an ACID database written in Java that stores graph, document, key/va
 <sub>no GPU · Compose · Needs Java 21+ · port 2480 · [Repo](https://github.com/arcadedata/arcadedb) · [📖 Docs ↗](https://docs.arcadedb.com) · [🌐 Site ↗](https://arcadedb.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/arcadedb/)</sub>
 
 <a name="uptrace-bun"></a>
-### #&#8288;209 [uptrace/bun](https://github.com/uptrace/bun) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · BSD-2-Clause · Nov 2026</sub>
+### #&#8288;209 [uptrace/bun](https://github.com/uptrace/bun) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · BSD-2-Clause · Nov 2026</sub>
 
 **SQL-first Go ORM for PostgreSQL, MySQL, MSSQL, SQLite and Oracle.**
 
@@ -3743,8 +3743,26 @@ Bun is a Go library built on database/sql that maps structs to tables and lets y
 
 <sub>no GPU · Needs A SQL database (PostgreSQL, MySQL/MariaDB, MSSQL, SQLite or Oracle) · [Repo](https://github.com/uptrace/bun) · [📖 Docs ↗](https://bun.uptrace.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/uptrace-bun/)</sub>
 
+<a name="django-oauth-toolkit"></a>
+### #&#8288;210 [django-oauth-toolkit](https://github.com/django-oauth/django-oauth-toolkit) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (45) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · custom license · Nov 2026</sub>
+
+**OAuth 2.0 authorization server and resource server library for Django.**
+
+Django app that adds OAuth2 endpoints, models and token logic to an existing Django project, built on OAuthLib. It can issue tokens as an authorization server or protect Django and DRF APIs as a resource server. Since 3.4.0 it covers the MCP authorization server role: PKCE required by default, RFC 8414 and RFC 9728 metadata endpoints, and optional Dynamic Client Registration and Client ID Metadata Documents.
+
+- **+** Runs inside an existing Django project, no separate auth service to operate
+- **+** Built on OAuthLib, aimed at RFC 6749 compliance
+- **+** MCP authorization support since 3.4.0: PKCE default, RFC 8414 and 9728 discovery
+- **+** Works as resource server for Django or Django REST Framework APIs
+- **−** Django only; not usable from other frameworks without a Django project
+- **−** Dynamic Client Registration and CIMD are off until enabled via settings
+- **−** README notes current spec gaps for MCP, detailed only in a release discussion
+- **−** Maintainers state they need help; project is community-staffed
+
+<sub>no GPU · Docker + Compose · Needs Django 5.2, 6.0 or 6.1, Python 3.11-3.14, oauthlib 3.2.2+ · [Repo](https://github.com/django-oauth/django-oauth-toolkit) · [📖 Docs ↗](https://django-oauth-toolkit.readthedocs.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/django-oauth-toolkit/)</sub>
+
 <a name="papercut-smtp"></a>
-### #&#8288;210 [papercut-smtp](https://github.com/changemakerstudios/papercut-smtp) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;211 [papercut-smtp](https://github.com/changemakerstudios/papercut-smtp) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (45) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · Apache-2.0 · Nov 2026</sub>
 
 **Local SMTP server and email viewer that catches mail your app sends in development.**
 
@@ -3762,7 +3780,7 @@ Papercut SMTP is a development SMTP server with a built-in viewer. Point an app 
 <sub>no GPU · Docker + Compose · port 8080 · [Repo](https://github.com/changemakerstudios/papercut-smtp) · [📖 Docs ↗](https://www.papercut-smtp.com/getting-started/) · [🌐 Site ↗](https://www.papercut-smtp.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/papercut-smtp/)</sub>
 
 <a name="drift"></a>
-### #&#8288;211 [drift](https://github.com/simolus3/drift) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Nov 2026</sub>
+### #&#8288;212 [drift](https://github.com/simolus3/drift) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Nov 2026</sub>
 
 **Reactive SQLite persistence library for Flutter and Dart with generated type-safe queries.**
 
@@ -3779,8 +3797,25 @@ Drift is a Dart and Flutter library on top of SQLite. Tables and queries are wri
 
 <sub>no GPU · Docker · Needs SQLite · [Repo](https://github.com/simolus3/drift) · [📖 Docs ↗](https://drift.simonbinder.eu/docs/getting-started/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/drift/)</sub>
 
+<a name="matrixone"></a>
+### #&#8288;213 [matrixone](https://github.com/matrixorigin/matrixone) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Nov 2026</sub>
+
+**MySQL-compatible HTAP database with Git-style snapshots and vector search.**
+
+MatrixOne is a Go database that speaks the MySQL protocol and runs transactional, analytical, full-text and vector workloads in one engine. It adds zero-copy snapshots, time travel, branching and rollback for data, plus IVF and HNSW vector indexes for RAG use. A Python SDK covers vector and full-text queries, and storage is separated from compute.
+
+- **+** MySQL protocol compatibility, so existing clients and ORMs connect on port 6001
+- **+** Built-in IVF and HNSW vector indexes plus full-text search, no separate vector store
+- **+** Snapshots, time travel and rollback for data without full backups
+- **+** Python SDK with ORM support for vector and boolean full-text queries
+- **−** Building from source needs Go 1.27.1 or later, GCC/Clang and Make
+- **−** Full cluster setup has multiple node types, heavier than an embedded database
+- **−** Infrastructure component, not an app starter you fork and run
+
+<sub>no GPU · [Repo](https://github.com/matrixorigin/matrixone) · [🌐 Site ↗](https://www.matrixorigin.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/matrixone/)</sub>
+
 <a name="aistore"></a>
-### #&#8288;212 [aistore](https://github.com/nvidia/aistore) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Nov 2026</sub>
+### #&#8288;214 [aistore](https://github.com/nvidia/aistore) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Nov 2026</sub>
 
 **Distributed object storage cluster for AI datasets, with S3 API and cloud backends.**
 
@@ -3798,7 +3833,7 @@ AIStore is a Go-written distributed object store that runs from a single Linux m
 <sub>no GPU · Docker · Needs Linux, Kubernetes (optional), Prometheus and Grafana (optional monitoring) · [Repo](https://github.com/nvidia/aistore) · [📖 Docs ↗](https://docs.nvidia.com/aistore/api-reference/python/aistore/sdk) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aistore/)</sub>
 
 <a name="delphimvcframework"></a>
-### #&#8288;213 [delphimvcframework](https://github.com/danieleteti/delphimvcframework) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (25) · Freshness: active (87) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;215 [delphimvcframework](https://github.com/danieleteti/delphimvcframework) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (26) · Freshness: active (87) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Nov 2026</sub>
 
 **Object Pascal framework for REST, JSON-RPC and MVC web services in Delphi.**
 
@@ -3816,7 +3851,7 @@ DelphiMVCFramework builds RESTful services, JSON-RPC 2.0 APIs and server-rendere
 <sub>no GPU · Needs Delphi 10.2 or newer, FireDAC (for MVCActiveRecord) · [Repo](https://github.com/danieleteti/delphimvcframework) · [📖 Docs ↗](https://www.danieleteti.it/books/) · [🌐 Site ↗](https://www.danieleteti.it) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/delphimvcframework/)</sub>
 
 <a name="sqlc"></a>
-### #&#8288;214 [sqlc](https://github.com/sqlc-dev/sqlc) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (84) · Freshness: active (96) · Maintenance: patchy (37) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Oct 2026</sub>
+### #&#8288;216 [sqlc](https://github.com/sqlc-dev/sqlc) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (84) · Freshness: active (96) · Maintenance: patchy (37) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Oct 2026</sub>
 
 **SQL compiler that generates type-safe application code from SQL queries.**
 
@@ -3833,7 +3868,7 @@ sqlc reads SQL queries and generates type-safe code with interfaces to those que
 <sub>no GPU · Docker + Compose · Compose runs MySQL, PostgreSQL, ClickHouse · [Repo](https://github.com/sqlc-dev/sqlc) · [▶️ Demo ↗](https://play.sqlc.dev/) · [📖 Docs ↗](https://docs.sqlc.dev) · [🌐 Site ↗](https://sqlc.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sqlc/)</sub>
 
 <a name="sqlx"></a>
-### #&#8288;215 [sqlx](https://github.com/transact-rs/sqlx) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;217 [sqlx](https://github.com/transact-rs/sqlx) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Nov 2026</sub>
 
 **Async Rust SQL toolkit with compile-time checked queries and no DSL.**
 
@@ -3851,7 +3886,7 @@ SQLx is a Rust crate for talking to PostgreSQL, MySQL/MariaDB and SQLite using a
 <sub>no GPU · Needs PostgreSQL, MySQL/MariaDB or SQLite, Rust toolchain, tokio or async-std · [Repo](https://github.com/transact-rs/sqlx) · [📖 Docs ↗](https://docs.rs/sqlx) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sqlx/)</sub>
 
 <a name="tortoise-orm"></a>
-### #&#8288;216 [tortoise-orm](https://github.com/tortoise/tortoise-orm) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;218 [tortoise-orm](https://github.com/tortoise/tortoise-orm) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · Apache-2.0 · Nov 2026</sub>
 
 **Async Python ORM with a Django-like API and built-in migrations.**
 
@@ -3869,7 +3904,7 @@ Tortoise ORM is an asyncio object-relational mapper for Python 3.10+ with a Djan
 <sub>no GPU · Needs Python 3.10+, aiosqlite (SQLite default), asyncpg or psycopg (PostgreSQL), aiomysql or asyncmy (MySQL), asyncodbc (MS SQL, Oracle) · [Repo](https://github.com/tortoise/tortoise-orm) · [📖 Docs ↗](https://tortoise.github.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tortoise-orm/)</sub>
 
 <a name="ihp"></a>
-### #&#8288;217 [ihp](https://github.com/digitallyinduced/ihp) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · MIT · Nov 2026</sub>
+### #&#8288;219 [ihp](https://github.com/digitallyinduced/ihp) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · MIT · Nov 2026</sub>
 
 **Haskell web framework with type-safe routing, queries and HTML templates.**
 
@@ -3886,150 +3921,8 @@ IHP is a full-stack Haskell web framework built on Nix, with type-safe routing, 
 
 <sub>no GPU · Needs Nix, devenv, PostgreSQL, GHC · Models: OpenAI (via ihp-openai) · [Repo](https://github.com/digitallyinduced/ihp) · [📖 Docs ↗](https://ihp.digitallyinduced.com/Guide/) · [🌐 Site ↗](https://ihp.digitallyinduced.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ihp/)</sub>
 
-<a name="graphql-php"></a>
-### #&#8288;218 [graphql-php](https://github.com/webonyx/graphql-php) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Nov 2026</sub>
-
-**PHP implementation of the GraphQL specification, ported from graphql-js.**
-
-graphql-php is a PHP library for building GraphQL servers, based on the JavaScript reference implementation graphql-js. It installs with Composer and is compliant with the October 2021 GraphQL specification, with September 2025 compliance in progress. It is a library rather than a starter app, so you wire it into your own HTTP framework.
-
-- **+** Fully compliant with the October 2021 GraphQL specification
-- **+** Semantic Versioning, with public API elements marked @api in PHPDoc
-- **+** Examples directory with a README per example
-- **+** Docs site includes a class reference; MIT license
-- **−** Repository is planned to move to a new home
-- **−** Only the latest version is actively developed; older ones mainly for sponsors
-- **−** September 2025 specification compliance is still in progress
-- **−** Library only: no HTTP server, UI or AI features included
-
-<sub>no GPU · Needs PHP, Composer · [Repo](https://github.com/webonyx/graphql-php) · [📖 Docs ↗](https://webonyx.github.io/graphql-php) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/graphql-php/)</sub>
-
-<a name="django-oauth-toolkit"></a>
-### #&#8288;219 [django-oauth-toolkit](https://github.com/django-oauth/django-oauth-toolkit) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · custom license · Nov 2026</sub>
-
-**OAuth 2.0 authorization server and resource server library for Django.**
-
-Django app that adds OAuth2 endpoints, models and token logic to an existing Django project, built on OAuthLib. It can issue tokens as an authorization server or protect Django and DRF APIs as a resource server. Since 3.4.0 it covers the MCP authorization server role: PKCE required by default, RFC 8414 and RFC 9728 metadata endpoints, and optional Dynamic Client Registration and Client ID Metadata Documents.
-
-- **+** Runs inside an existing Django project, no separate auth service to operate
-- **+** Built on OAuthLib, aimed at RFC 6749 compliance
-- **+** MCP authorization support since 3.4.0: PKCE default, RFC 8414 and 9728 discovery
-- **+** Works as resource server for Django or Django REST Framework APIs
-- **−** Django only; not usable from other frameworks without a Django project
-- **−** Dynamic Client Registration and CIMD are off until enabled via settings
-- **−** README notes current spec gaps for MCP, detailed only in a release discussion
-- **−** Maintainers state they need help; project is community-staffed
-
-<sub>no GPU · Docker + Compose · Needs Django 5.2, 6.0 or 6.1, Python 3.11-3.14, oauthlib 3.2.2+ · [Repo](https://github.com/django-oauth/django-oauth-toolkit) · [📖 Docs ↗](https://django-oauth-toolkit.readthedocs.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/django-oauth-toolkit/)</sub>
-
-<a name="pg-durable"></a>
-### #&#8288;220 [pg_durable](https://github.com/microsoft/pg_durable) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · custom license · Oct 2026</sub>
-
-**Durable, checkpointed SQL workflows that run inside PostgreSQL.**
-
-pg_durable is a Rust (pgrx) PostgreSQL extension for defining workflows as graphs of SQL steps with operators like `~>` and `|=>`. You start them with `df.start()`, and a background worker built on the duroxide runtime checkpoints each step and resumes after crashes or restarts. State is kept in Postgres tables such as `df.instances`, so no separate queue or orchestrator is needed.
-
-- **+** Runs inside Postgres as an extension; no Redis, Temporal or other service
-- **+** Workflow state is queryable in SQL (df.instances) and follows your existing backups
-- **+** Supports parallel fan-out, conditions, loops and HTTP calls from SQL
-- **+** Per-user row-level security; Debian packages and Docker image for PG 17 and 18
-- **−** Needs shared_preload_libraries, a restart and a superuser background worker role
-- **−** Steps must map to SQL or HTTP calls; arbitrary app code needs wrapping
-- **−** Published Docker image is for evaluation only, not production
-- **−** Prebuilt packages are amd64 only; no Windows source install
-
-<sub>no GPU · Docker + Compose · Needs PostgreSQL 17 or 18 · [Repo](https://github.com/microsoft/pg_durable) · [📖 Docs ↗](https://github.com/microsoft/pg_durable/blob/main/USER_GUIDE.md) · [🌐 Site ↗](https://microsoft.github.io/pg_durable/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pg-durable/)</sub>
-
-<a name="nestjs-typeorm"></a>
-### #&#8288;221 [nestjs/typeorm](https://github.com/nestjs/typeorm) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Nov 2026</sub>
-
-**TypeORM integration module for NestJS applications.**
-
-@nestjs/typeorm is the official NestJS module that wires TypeORM into Nest's dependency injection, installed with npm alongside typeorm. The README is brief and points to the NestJS docs for the overview and tutorial. It is a library for Nest backends, not a starter app, and it mentions an optional observability platform that records TypeORM queries.
-
-- **+** Maintained under the nestjs organization, MIT licensed, with a release on 2026-11-06
-- **+** Installs with a single npm command next to typeorm
-- **+** Documented in the official NestJS SQL techniques chapter
-- **−** Library only: no auth, billing or AI features included
-- **−** README has no usage examples, so setup depends on external docs
-- **−** Requires a NestJS project and a separately configured database
-- **−** Query observability section covers pg, mysql2, mssql and mongodb, not SQLite
-
-<sub>no GPU · Compose · Needs NestJS, TypeORM, SQL database · [Repo](https://github.com/nestjs/typeorm) · [📖 Docs ↗](https://docs.nestjs.com/techniques/sql) · [🌐 Site ↗](https://nestjs.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nestjs-typeorm/)</sub>
-
-<a name="matrixone"></a>
-### #&#8288;222 [matrixone](https://github.com/matrixorigin/matrixone) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Nov 2026</sub>
-
-**MySQL-compatible HTAP database with Git-style snapshots and vector search.**
-
-MatrixOne is a Go database that speaks the MySQL protocol and runs transactional, analytical, full-text and vector workloads in one engine. It adds zero-copy snapshots, time travel, branching and rollback for data, plus IVF and HNSW vector indexes for RAG use. A Python SDK covers vector and full-text queries, and storage is separated from compute.
-
-- **+** MySQL protocol compatibility, so existing clients and ORMs connect on port 6001
-- **+** Built-in IVF and HNSW vector indexes plus full-text search, no separate vector store
-- **+** Snapshots, time travel and rollback for data without full backups
-- **+** Python SDK with ORM support for vector and boolean full-text queries
-- **−** Building from source needs Go 1.27.1 or later, GCC/Clang and Make
-- **−** Full cluster setup has multiple node types, heavier than an embedded database
-- **−** Infrastructure component, not an app starter you fork and run
-
-<sub>no GPU · [Repo](https://github.com/matrixorigin/matrixone) · [🌐 Site ↗](https://www.matrixorigin.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/matrixone/)</sub>
-
-<a name="bex"></a>
-### #&#8288;223 [bex](https://github.com/bex-co/bex) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Nov 2026</sub>
-
-**Open-source Render-style PaaS that deploys from Git, operable by agents via MCP.**
-
-bex is a self-hostable platform-as-a-service written in Go that deploys Dockerfile or native-build projects (Go, Node.js, Python, Ruby, Rust, Elixir) from Git to HTTPS. It reads Render-style render.yaml Blueprints and exposes REST, GraphQL, MCP, a Render-compatible CLI and Kubernetes CRDs over one core. A Kubernetes operator runs workloads on Cluster API machines: Docker containers locally, Hetzner in production-shaped clusters. The README calls it an alpha, not ready for production.
-
-- **+** Reads render.yaml Blueprints and reuses the upstream Render CLI commands
-- **+** Dashboard, REST, GraphQL, MCP, CLI and CRDs all sit on one Go core
-- **+** Covers managed Postgres with PITR, Valkey-compatible Key Value, cron jobs, workers and static sites
-- **+** Render parity gaps are tracked in a documented evidence ledger
-- **−** README warns it is not ready for production; APIs and config can change
-- **−** Local quickstart needs kind, Cluster API, clusterctl and Go 1.25+; no Docker or compose install
-- **−** Some capabilities need optional backing services and fail closed without them
-- **−** Production-shaped clusters are described only for Hetzner machines via Cluster API
-
-<sub>no GPU · Docker · Needs Docker or OrbStack, Go 1.25+, kubectl, kind, clusterctl, Cluster API, PostgreSQL, Zot registry · README: alternative to Heroku · [Repo](https://github.com/bex-co/bex) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bex/)</sub>
-
-<a name="arangodb"></a>
-### #&#8288;224 [arangodb](https://github.com/arangodb/arangodb) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: patchy (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · custom license · Nov 2026</sub>
-
-**Multi-model database for graphs, JSON documents and full-text search via AQL.**
-
-ArangoDB is a C++ database that stores key-value pairs, JSON documents and graphs, and queries them with a single language, AQL. It includes ArangoSearch for indexing and ranked text search, and it shards and replicates data across cluster nodes with automatic failover. It is a general data backend rather than an AI starter, suited to graph or search-heavy apps.
-
-- **+** One query language (AQL) covers documents, graphs, joins and ranked full-text search
-- **+** Horizontal sharding, replication and automatic failover in cluster mode
-- **+** Schema-free by default, with optional schema validation and multi-collection transactions
-- **+** Runs on-prem, in the cloud or as a managed service (Arango Managed Platform)
-- **−** SmartGraphs, SmartJoins, Hot Backups and Encryption 360 are listed as Enterprise features
-- **−** Community Edition has no stated dataset limit removal; Enterprise is needed for unlimited size
-- **−** AQL is specific to ArangoDB, so SQL or Cypher queries need rewriting
-- **−** No tagged GitHub release; packages come from the vendor download page
-
-<sub>no GPU · port 8529 · [Repo](https://github.com/arangodb/arangodb) · [📖 Docs ↗](https://docs.arango.ai/) · [🌐 Site ↗](https://arango.ai/downloads/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/arangodb/)</sub>
-
-<a name="ubicloud"></a>
-### #&#8288;225 [ubicloud](https://github.com/ubicloud/ubicloud) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · AGPL-3.0 · Nov 2026</sub>
-
-**Open-source IaaS control plane for VMs, Postgres and Kubernetes on bare metal.**
-
-Ubicloud is a Ruby control plane (Roda, Sequel, Postgres) that turns leased bare metal servers into a cloud. It provisions Cloud Hypervisor VMs, private subnets, firewalls, managed PostgreSQL, Kubernetes, GitHub Actions runners and AI inference endpoints over SSH. It can be self-hosted via a demo compose setup or used as a managed service.
-
-- **+** Covers VMs, managed Postgres with HA and PITR, Kubernetes, and CI runners in one control plane
-- **+** Managed through console, REST API with OpenAPI spec, ubi CLI, or Terraform provider
-- **+** All state, including in-flight state machines, lives in a single Postgres database
-- **+** Postgres also runs on AWS and GCP, not only bare metal
-- **−** Self-host cloudify script currently supports only Hetzner bare metal servers
-- **−** Self-hosting needs leased bare metal plus Hetzner credentials, SSH keys and Ubuntu 24.04
-- **−** AGPL-3.0 license may restrict use in some commercial setups
-- **−** Service catalog is small compared with public clouds; README states 10% of services as the goal
-
-<sub>Docker · Needs PostgreSQL, Docker, Bare metal servers (Hetzner, Leaseweb, AWS Bare Metal), Ubuntu 24.04 on data plane hosts · port 3000 · [Repo](https://github.com/ubicloud/ubicloud) · [📖 Docs ↗](https://www.ubicloud.com/docs/architecture/attribute-based-access-control-abac) · [🌐 Site ↗](https://console.ubicloud.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ubicloud/)</sub>
-
 <a name="orientdb"></a>
-### #&#8288;226 [orientdb](https://github.com/orientechnologies/orientdb) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;220 [orientdb](https://github.com/orientechnologies/orientdb) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · Apache-2.0 · Nov 2026</sub>
 
 **Java multi-model NoSQL database with graph, document and SQL support.**
 
@@ -4047,7 +3940,7 @@ OrientDB is a Java database that stores graphs, documents, full-text indexes and
 <sub>no GPU · Needs Java · [Repo](https://github.com/orientechnologies/orientdb) · [📖 Docs ↗](http://orientdb.org/docs/3.2.x/gettingstarted/) · [🌐 Site ↗](https://orientdb.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/orientdb/)</sub>
 
 <a name="spring-cloud-gateway"></a>
-### #&#8288;227 [spring-cloud-gateway](https://github.com/spring-cloud/spring-cloud-gateway) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;221 [spring-cloud-gateway](https://github.com/spring-cloud/spring-cloud-gateway) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · Apache-2.0 · Nov 2026</sub>
 
 **API gateway for Spring Boot 3 with route predicates and per-route filters.**
 
@@ -4064,8 +3957,132 @@ Spring Cloud Gateway is a Java API gateway built on Spring Framework 6 and Sprin
 
 <sub>no GPU · Needs JDK 17, Maven, Spring Boot 3, Docker (tests needing Redis) · [Repo](https://github.com/spring-cloud/spring-cloud-gateway) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/spring-cloud-gateway/)</sub>
 
+<a name="graphql-php"></a>
+### #&#8288;222 [graphql-php](https://github.com/webonyx/graphql-php) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Nov 2026</sub>
+
+**PHP implementation of the GraphQL specification, ported from graphql-js.**
+
+graphql-php is a PHP library for building GraphQL servers, based on the JavaScript reference implementation graphql-js. It installs with Composer and is compliant with the October 2021 GraphQL specification, with September 2025 compliance in progress. It is a library rather than a starter app, so you wire it into your own HTTP framework.
+
+- **+** Fully compliant with the October 2021 GraphQL specification
+- **+** Semantic Versioning, with public API elements marked @api in PHPDoc
+- **+** Examples directory with a README per example
+- **+** Docs site includes a class reference; MIT license
+- **−** Repository is planned to move to a new home
+- **−** Only the latest version is actively developed; older ones mainly for sponsors
+- **−** September 2025 specification compliance is still in progress
+- **−** Library only: no HTTP server, UI or AI features included
+
+<sub>no GPU · Needs PHP, Composer · [Repo](https://github.com/webonyx/graphql-php) · [📖 Docs ↗](https://webonyx.github.io/graphql-php) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/graphql-php/)</sub>
+
+<a name="pg-durable"></a>
+### #&#8288;223 [pg_durable](https://github.com/microsoft/pg_durable) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · custom license · Oct 2026</sub>
+
+**Durable, checkpointed SQL workflows that run inside PostgreSQL.**
+
+pg_durable is a Rust (pgrx) PostgreSQL extension for defining workflows as graphs of SQL steps with operators like `~>` and `|=>`. You start them with `df.start()`, and a background worker built on the duroxide runtime checkpoints each step and resumes after crashes or restarts. State is kept in Postgres tables such as `df.instances`, so no separate queue or orchestrator is needed.
+
+- **+** Runs inside Postgres as an extension; no Redis, Temporal or other service
+- **+** Workflow state is queryable in SQL (df.instances) and follows your existing backups
+- **+** Supports parallel fan-out, conditions, loops and HTTP calls from SQL
+- **+** Per-user row-level security; Debian packages and Docker image for PG 17 and 18
+- **−** Needs shared_preload_libraries, a restart and a superuser background worker role
+- **−** Steps must map to SQL or HTTP calls; arbitrary app code needs wrapping
+- **−** Published Docker image is for evaluation only, not production
+- **−** Prebuilt packages are amd64 only; no Windows source install
+
+<sub>no GPU · Docker + Compose · Needs PostgreSQL 17 or 18 · [Repo](https://github.com/microsoft/pg_durable) · [📖 Docs ↗](https://github.com/microsoft/pg_durable/blob/main/USER_GUIDE.md) · [🌐 Site ↗](https://microsoft.github.io/pg_durable/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pg-durable/)</sub>
+
+<a name="nestjs-typeorm"></a>
+### #&#8288;224 [nestjs/typeorm](https://github.com/nestjs/typeorm) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Nov 2026</sub>
+
+**TypeORM integration module for NestJS applications.**
+
+@nestjs/typeorm is the official NestJS module that wires TypeORM into Nest's dependency injection, installed with npm alongside typeorm. The README is brief and points to the NestJS docs for the overview and tutorial. It is a library for Nest backends, not a starter app, and it mentions an optional observability platform that records TypeORM queries.
+
+- **+** Maintained under the nestjs organization, MIT licensed, with a release on 2026-11-06
+- **+** Installs with a single npm command next to typeorm
+- **+** Documented in the official NestJS SQL techniques chapter
+- **−** Library only: no auth, billing or AI features included
+- **−** README has no usage examples, so setup depends on external docs
+- **−** Requires a NestJS project and a separately configured database
+- **−** Query observability section covers pg, mysql2, mssql and mongodb, not SQLite
+
+<sub>no GPU · Compose · Needs NestJS, TypeORM, SQL database · [Repo](https://github.com/nestjs/typeorm) · [📖 Docs ↗](https://docs.nestjs.com/techniques/sql) · [🌐 Site ↗](https://nestjs.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nestjs-typeorm/)</sub>
+
+<a name="bex"></a>
+### #&#8288;225 [bex](https://github.com/bex-co/bex) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Nov 2026</sub>
+
+**Open-source Render-style PaaS that deploys from Git, operable by agents via MCP.**
+
+bex is a self-hostable platform-as-a-service written in Go that deploys Dockerfile or native-build projects (Go, Node.js, Python, Ruby, Rust, Elixir) from Git to HTTPS. It reads Render-style render.yaml Blueprints and exposes REST, GraphQL, MCP, a Render-compatible CLI and Kubernetes CRDs over one core. A Kubernetes operator runs workloads on Cluster API machines: Docker containers locally, Hetzner in production-shaped clusters. The README calls it an alpha, not ready for production.
+
+- **+** Reads render.yaml Blueprints and reuses the upstream Render CLI commands
+- **+** Dashboard, REST, GraphQL, MCP, CLI and CRDs all sit on one Go core
+- **+** Covers managed Postgres with PITR, Valkey-compatible Key Value, cron jobs, workers and static sites
+- **+** Render parity gaps are tracked in a documented evidence ledger
+- **−** README warns it is not ready for production; APIs and config can change
+- **−** Local quickstart needs kind, Cluster API, clusterctl and Go 1.25+; no Docker or compose install
+- **−** Some capabilities need optional backing services and fail closed without them
+- **−** Production-shaped clusters are described only for Hetzner machines via Cluster API
+
+<sub>no GPU · Docker · Needs Docker or OrbStack, Go 1.25+, kubectl, kind, clusterctl, Cluster API, PostgreSQL, Zot registry · README: alternative to Heroku · [Repo](https://github.com/bex-co/bex) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bex/)</sub>
+
+<a name="arangodb"></a>
+### #&#8288;226 [arangodb](https://github.com/arangodb/arangodb) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: patchy (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · custom license · Nov 2026</sub>
+
+**Multi-model database for graphs, JSON documents and full-text search via AQL.**
+
+ArangoDB is a C++ database that stores key-value pairs, JSON documents and graphs, and queries them with a single language, AQL. It includes ArangoSearch for indexing and ranked text search, and it shards and replicates data across cluster nodes with automatic failover. It is a general data backend rather than an AI starter, suited to graph or search-heavy apps.
+
+- **+** One query language (AQL) covers documents, graphs, joins and ranked full-text search
+- **+** Horizontal sharding, replication and automatic failover in cluster mode
+- **+** Schema-free by default, with optional schema validation and multi-collection transactions
+- **+** Runs on-prem, in the cloud or as a managed service (Arango Managed Platform)
+- **−** SmartGraphs, SmartJoins, Hot Backups and Encryption 360 are listed as Enterprise features
+- **−** Community Edition has no stated dataset limit removal; Enterprise is needed for unlimited size
+- **−** AQL is specific to ArangoDB, so SQL or Cypher queries need rewriting
+- **−** No tagged GitHub release; packages come from the vendor download page
+
+<sub>no GPU · port 8529 · [Repo](https://github.com/arangodb/arangodb) · [📖 Docs ↗](https://docs.arango.ai/) · [🌐 Site ↗](https://arango.ai/downloads/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/arangodb/)</sub>
+
+<a name="ubicloud"></a>
+### #&#8288;227 [ubicloud](https://github.com/ubicloud/ubicloud) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · AGPL-3.0 · Nov 2026</sub>
+
+**Open-source IaaS control plane for VMs, Postgres and Kubernetes on bare metal.**
+
+Ubicloud is a Ruby control plane (Roda, Sequel, Postgres) that turns leased bare metal servers into a cloud. It provisions Cloud Hypervisor VMs, private subnets, firewalls, managed PostgreSQL, Kubernetes, GitHub Actions runners and AI inference endpoints over SSH. It can be self-hosted via a demo compose setup or used as a managed service.
+
+- **+** Covers VMs, managed Postgres with HA and PITR, Kubernetes, and CI runners in one control plane
+- **+** Managed through console, REST API with OpenAPI spec, ubi CLI, or Terraform provider
+- **+** All state, including in-flight state machines, lives in a single Postgres database
+- **+** Postgres also runs on AWS and GCP, not only bare metal
+- **−** Self-host cloudify script currently supports only Hetzner bare metal servers
+- **−** Self-hosting needs leased bare metal plus Hetzner credentials, SSH keys and Ubuntu 24.04
+- **−** AGPL-3.0 license may restrict use in some commercial setups
+- **−** Service catalog is small compared with public clouds; README states 10% of services as the goal
+
+<sub>Docker · Needs PostgreSQL, Docker, Bare metal servers (Hetzner, Leaseweb, AWS Bare Metal), Ubuntu 24.04 on data plane hosts · port 3000 · [Repo](https://github.com/ubicloud/ubicloud) · [📖 Docs ↗](https://www.ubicloud.com/docs/architecture/attribute-based-access-control-abac) · [🌐 Site ↗](https://console.ubicloud.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ubicloud/)</sub>
+
+<a name="goravel"></a>
+### #&#8288;228 [goravel](https://github.com/goravel/goravel) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Nov 2026</sub>
+
+**Laravel-style web application framework for Go.**
+
+Goravel is a Go web framework that mirrors Laravel's structure and APIs, so PHP developers can reuse their conventions. It ships modules for HTTP routing, ORM, migrations, queues, task scheduling, JWT and session auth, cache, mail, gRPC and an Artisan-style CLI. It is a general backend scaffold with no AI-specific features.
+
+- **+** Broad built-in module set: ORM, migrations, queues, scheduler, mail, validation, gRPC
+- **+** Laravel-like API and Artisan console lower the learning curve for PHP developers
+- **+** Auth with JWT and session drivers, plus gates and policies for authorization
+- **+** MIT licensed, with a separate docs site and example repo
+- **−** No AI or model integration; it is a generic web framework
+- **−** Laravel-style facades and conventions may feel unidiomatic to Go developers
+- **−** Extensions come from separate packages rather than the core
+
+<sub>no GPU · Docker + Compose · Needs Go · [Repo](https://github.com/goravel/goravel) · [📖 Docs ↗](https://www.goravel.dev) · [🌐 Site ↗](https://www.goravel.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/goravel/)</sub>
+
 <a name="ergo"></a>
-### #&#8288;228 [ergo](https://github.com/ergo-services/ergo) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Nov 2026</sub>
+### #&#8288;229 [ergo](https://github.com/ergo-services/ergo) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Nov 2026</sub>
 
 **Actor model framework for Go with supervision trees and clustering.**
 
@@ -4083,7 +4100,7 @@ Ergo is a Go framework modeled on Erlang/OTP. Isolated processes exchange messag
 <sub>no GPU · [Repo](https://github.com/ergo-services/ergo) · [📖 Docs ↗](https://docs.ergo.services) · [🌐 Site ↗](https://ergo.services) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ergo/)</sub>
 
 <a name="memgraph"></a>
-### #&#8288;229 [memgraph](https://github.com/memgraph/memgraph) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · custom license · Nov 2026</sub>
+### #&#8288;230 [memgraph](https://github.com/memgraph/memgraph) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · custom license · Nov 2026</sub>
 
 **In-memory graph database with vector search for GraphRAG and analytics.**
 
@@ -4101,7 +4118,7 @@ Memgraph is an in-memory graph database written in C/C++ that speaks Neo4j-compa
 <sub>GPU optional · [Repo](https://github.com/memgraph/memgraph) · [📖 Docs ↗](https://memgraph.com/docs) · [🌐 Site ↗](https://memgraph.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/memgraph/)</sub>
 
 <a name="octelium"></a>
-### #&#8288;230 [octelium](https://github.com/octelium/octelium) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (50) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;231 [octelium](https://github.com/octelium/octelium) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · AGPL-3.0 · Nov 2026</sub>
 
 **Self-hosted zero trust access platform with VPN, tunnels, API and AI gateway.**
 
@@ -4119,7 +4136,7 @@ Octelium is a Kubernetes-based, identity-aware proxy platform that gives humans 
 <sub>RAM ≥ 2 GB · no GPU · Needs Kubernetes, Linux VM or server (Ubuntu 24.04+ or Debian 12+), Domain name · [Repo](https://github.com/octelium/octelium) · [▶️ Demo ↗](https://github.com/octelium/playground) · [📖 Docs ↗](https://octelium.com/docs/octelium/latest/overview/intro) · [🌐 Site ↗](https://octelium.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/octelium/)</sub>
 
 <a name="rbatis"></a>
-### #&#8288;231 [rbatis](https://github.com/rbatis/rbatis) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (37) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;232 [rbatis](https://github.com/rbatis/rbatis) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (38) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Nov 2026</sub>
 
 **Rust ORM and dynamic SQL compiler using compile-time code generation.**
 
@@ -4137,7 +4154,7 @@ Rbatis is a Rust ORM that compiles dynamic SQL written in py_sql, MyBatis-style 
 <sub>no GPU · Needs Rust toolchain, Tokio, A database such as MySQL, PostgreSQL, SQLite or MSSQL · [Repo](https://github.com/rbatis/rbatis) · [📖 Docs ↗](https://docs.rs/rbatis/) · [🌐 Site ↗](https://rbatis.github.io/rbatis.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rbatis/)</sub>
 
 <a name="doco-cd"></a>
-### #&#8288;232 [doco-cd](https://github.com/kimdre/doco-cd) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (30) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;233 [doco-cd](https://github.com/kimdre/doco-cd) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Nov 2026</sub>
 
 **GitOps deployment tool for Docker Compose projects and Swarm stacks.**
 
@@ -4153,8 +4170,26 @@ doco-cd watches Git repositories or OCI artifacts and deploys or updates Docker 
 
 <sub>no GPU · Docker + Compose · Needs Docker, Git provider · [Repo](https://github.com/kimdre/doco-cd) · [📖 Docs ↗](https://doco.cd/latest/) · [🌐 Site ↗](https://doco.cd/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/doco-cd/)</sub>
 
+<a name="nornicdb"></a>
+### #&#8288;234 [nornicdb](https://github.com/orneryd/nornicdb) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 938 · MIT · Nov 2026</sub>
+
+**Neo4j-compatible graph database with vector search and historical reads.**
+
+NornicDB is a graph database written in Go that accepts Cypher queries over Bolt and HTTP, so existing Neo4j drivers can connect. It combines graph traversal with vector and full-text retrieval, and keeps retained history through MVCC for historical reads. It runs as a server with CPU, CUDA, Metal or Vulkan builds, or embeds in a Go application.
+
+- **+** Speaks Bolt and Cypher, so Neo4j drivers and a migration guide apply
+- **+** Graph traversal, vector and full-text retrieval in a single database
+- **+** MVCC with retained history allows reads of past state
+- **+** Runs as a server or embeds as a Go library
+- **−** Neo4j compatibility has its own guide; check Cypher coverage before migrating
+- **−** README gives no inline benchmark numbers, only links to separate guides
+- **−** Docker on macOS cannot use Metal; GPU needs a native install
+- **−** Separate image per platform (arm64 Metal, amd64 CPU, CUDA, Vulkan) to choose from
+
+<sub>GPU optional · Docker + Compose · Models: BGE embeddings (bundled in -bge images) · port 7474 · [Repo](https://github.com/orneryd/nornicdb) · [📖 Docs ↗](https://orneryd.github.io/NornicDB/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nornicdb/)</sub>
+
 <a name="better-auth-cloudflare"></a>
-### #&#8288;233 [better-auth-cloudflare](https://github.com/zpg6/better-auth-cloudflare) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 602 · MIT · Oct 2026</sub>
+### #&#8288;235 [better-auth-cloudflare](https://github.com/zpg6/better-auth-cloudflare) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 602 · MIT · Oct 2026</sub>
 
 **Better Auth plugin for Cloudflare Workers with D1, KV, R2 and geolocation.**
 
@@ -4172,7 +4207,7 @@ A TypeScript library that wraps Better Auth with Cloudflare bindings. It support
 <sub>no GPU · Needs Cloudflare Workers, Better Auth, Cloudflare D1, Cloudflare KV, Cloudflare R2, Cloudflare Hyperdrive, Drizzle ORM · [Repo](https://github.com/zpg6/better-auth-cloudflare) · [▶️ Demo ↗](https://better-auth-cloudflare.zpg6.workers.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/better-auth-cloudflare/)</sub>
 
 <a name="relate"></a>
-### #&#8288;234 [relate](https://github.com/relatedb/relate) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 516 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;236 [relate](https://github.com/relatedb/relate) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 516 · Apache-2.0 · Nov 2026</sub>
 
 **Embedded in-memory graph database in Rust, queried with Cypher.**
 
@@ -4190,7 +4225,7 @@ Relate is a property-graph engine written in Rust that runs in-process and is qu
 <sub>no GPU · Docker · port 7474 · [Repo](https://github.com/relatedb/relate) · [📖 Docs ↗](https://relatedb.ai/) · [🌐 Site ↗](https://relatedb.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/relate/)</sub>
 
 <a name="gorm"></a>
-### #&#8288;235 [gorm](https://github.com/go-gorm/gorm) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 40k · MIT · Oct 2026</sub>
+### #&#8288;237 [gorm](https://github.com/go-gorm/gorm) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 40k · MIT · Oct 2026</sub>
 
 **ORM library for Go with associations, hooks, migrations and plugins.**
 
@@ -4208,7 +4243,7 @@ GORM is a Go object-relational mapper that maps structs to SQL tables. It covers
 <sub>no GPU · [Repo](https://github.com/go-gorm/gorm) · [📖 Docs ↗](https://gorm.io) · [🌐 Site ↗](https://gorm.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gorm/)</sub>
 
 <a name="sequelize"></a>
-### #&#8288;236 [sequelize](https://github.com/sequelize/sequelize) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (90) · Freshness: active (93) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · MIT · Nov 2026</sub>
+### #&#8288;238 [sequelize](https://github.com/sequelize/sequelize) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (90) · Freshness: active (93) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · MIT · Nov 2026</sub>
 
 **Promise-based Node.js ORM for Postgres, MySQL, SQLite, SQL Server and more.**
 
@@ -4226,7 +4261,7 @@ Sequelize is a TypeScript/Node.js ORM that maps models to tables across Postgres
 <sub>no GPU · Needs Node.js, A supported SQL database · [Repo](https://github.com/sequelize/sequelize) · [📖 Docs ↗](https://sequelize.org/docs/v6/getting-started) · [🌐 Site ↗](https://sequelize.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sequelize/)</sub>
 
 <a name="apitable"></a>
-### #&#8288;237 [apitable](https://github.com/apitable/apitable) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · AGPL-3.0 · Sep 2026</sub>
+### #&#8288;239 [apitable](https://github.com/apitable/apitable) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · AGPL-3.0 · Sep 2026</sub>
 
 **Self-hosted collaborative database-spreadsheet with REST API, forms and automations.**
 
@@ -4244,7 +4279,7 @@ APITable is a visual database with a spreadsheet-style UI, built on TypeScript (
 <sub>RAM ≥ 8 GB · no GPU · Compose · Needs Docker, Docker Compose v2 · port 80 · [Repo](https://github.com/apitable/apitable) · [▶️ Demo ↗](https://gitpod.io/#https://github.com/apitable/apitable) · [📖 Docs ↗](https://developers.aitable.ai/) · [🌐 Site ↗](https://aitable.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/apitable/)</sub>
 
 <a name="medoo"></a>
-### #&#8288;238 [medoo](https://github.com/catfan/medoo) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Oct 2026</sub>
+### #&#8288;240 [medoo](https://github.com/catfan/medoo) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Oct 2026</sub>
 
 **Single-file PHP database library with a query builder over PDO.**
 
@@ -4261,205 +4296,8 @@ Medoo is a PHP library that wraps PDO with a array-based API for insert, select 
 
 <sub>no GPU · Needs PHP 7.3 or later, PDO extension, Composer · [Repo](https://github.com/catfan/medoo) · [📖 Docs ↗](https://medoo.in) · [🌐 Site ↗](https://medoo.in) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/medoo/)</sub>
 
-<a name="goravel"></a>
-### #&#8288;239 [goravel](https://github.com/goravel/goravel) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Nov 2026</sub>
-
-**Laravel-style web application framework for Go.**
-
-Goravel is a Go web framework that mirrors Laravel's structure and APIs, so PHP developers can reuse their conventions. It ships modules for HTTP routing, ORM, migrations, queues, task scheduling, JWT and session auth, cache, mail, gRPC and an Artisan-style CLI. It is a general backend scaffold with no AI-specific features.
-
-- **+** Broad built-in module set: ORM, migrations, queues, scheduler, mail, validation, gRPC
-- **+** Laravel-like API and Artisan console lower the learning curve for PHP developers
-- **+** Auth with JWT and session drivers, plus gates and policies for authorization
-- **+** MIT licensed, with a separate docs site and example repo
-- **−** No AI or model integration; it is a generic web framework
-- **−** Laravel-style facades and conventions may feel unidiomatic to Go developers
-- **−** Extensions come from separate packages rather than the core
-
-<sub>no GPU · Docker + Compose · Needs Go · [Repo](https://github.com/goravel/goravel) · [📖 Docs ↗](https://www.goravel.dev) · [🌐 Site ↗](https://www.goravel.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/goravel/)</sub>
-
-<a name="kubeblocks"></a>
-### #&#8288;240 [kubeblocks](https://github.com/apecloud/kubeblocks) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (42) · Freshness: active (91) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · AGPL-3.0 · Nov 2026</sub>
-
-**Kubernetes operator managing many database engines through one set of CRDs.**
-
-KubeBlocks is a Go-based Kubernetes operator that uses a unified Cluster CRD to run and manage database engines such as PostgreSQL, MySQL, Redis, MongoDB, Kafka, Milvus and ClickHouse. It handles day-2 operations like upgrades, scaling, backup, continuous backup and point-in-time recovery. New engines are added by writing addons, and a kbcli command line tool complements kubectl.
-
-- **+** One Cluster API covers 35 engines, including Milvus, Qdrant and Weaviate vector databases
-- **+** Full backups, continuous backups and point-in-time recovery
-- **+** Prometheus integration with Grafana templates
-- **+** New engines added through addons, without a dedicated operator
-- **−** README maturity badge says alpha
-- **−** AGPL-3.0 license may restrict some commercial use
-- **−** Requires a Kubernetes cluster; not usable standalone
-- **−** Engine addons live in a separate kubeblocks-addons repository
-
-<sub>no GPU · Docker · Needs Kubernetes, Prometheus, Grafana · [Repo](https://github.com/apecloud/kubeblocks) · [📖 Docs ↗](https://kubeblocks.io/docs/preview/user_docs/overview/install-kubeblocks) · [🌐 Site ↗](https://kubeblocks.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kubeblocks/)</sub>
-
-<a name="nestjs"></a>
-### #&#8288;241 [nestjs](https://github.com/golevelup/nestjs) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Nov 2026</sub>
-
-**NestJS modules for RabbitMQ, Stripe, Hasura, Pub/Sub and webhooks.**
-
-Monorepo of npm packages under the @golevelup scope that add integrations and utilities to NestJS apps. Packages cover RabbitMQ (RPC and pub/sub), Google Cloud Pub/Sub, Graphile Worker, Stripe client and webhooks, Hasura event handlers, a GraphQL client, provider discovery, and Jest testing helpers. It contains no AI features, so it fits this list only loosely as backend plumbing.
-
-- **+** Separate npm packages per integration, so you install only what you use
-- **+** Covers RabbitMQ RPC and pub/sub, Stripe webhooks, and Hasura events
-- **+** Includes a discovery module and ts-jest helpers for testing NestJS apps
-- **+** MIT licensed, with per-package changelogs and changesets-based releases
-- **−** No AI, LLM, or agent functionality; unrelated to the rest of this list
-- **−** Only usable inside NestJS applications, in TypeScript
-- **−** Library collection, not a deployable backend or starter template
-- **−** README gives only one-line descriptions; usage lives in per-package folders
-
-<sub>no GPU · Compose · Needs NestJS, RabbitMQ, Stripe, Hasura, Google Cloud Pub/Sub, Graphile Worker · [Repo](https://github.com/golevelup/nestjs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nestjs/)</sub>
-
-<a name="nornicdb"></a>
-### #&#8288;242 [nornicdb](https://github.com/orneryd/nornicdb) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 938 · MIT · Nov 2026</sub>
-
-**Neo4j-compatible graph database with vector search and historical reads.**
-
-NornicDB is a graph database written in Go that accepts Cypher queries over Bolt and HTTP, so existing Neo4j drivers can connect. It combines graph traversal with vector and full-text retrieval, and keeps retained history through MVCC for historical reads. It runs as a server with CPU, CUDA, Metal or Vulkan builds, or embeds in a Go application.
-
-- **+** Speaks Bolt and Cypher, so Neo4j drivers and a migration guide apply
-- **+** Graph traversal, vector and full-text retrieval in a single database
-- **+** MVCC with retained history allows reads of past state
-- **+** Runs as a server or embeds as a Go library
-- **−** Neo4j compatibility has its own guide; check Cypher coverage before migrating
-- **−** README gives no inline benchmark numbers, only links to separate guides
-- **−** Docker on macOS cannot use Metal; GPU needs a native install
-- **−** Separate image per platform (arm64 Metal, amd64 CPU, CUDA, Vulkan) to choose from
-
-<sub>GPU optional · Docker + Compose · Models: BGE embeddings (bundled in -bge images) · port 7474 · [Repo](https://github.com/orneryd/nornicdb) · [📖 Docs ↗](https://orneryd.github.io/NornicDB/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nornicdb/)</sub>
-
-<a name="spring-cloud-alibaba"></a>
-### #&#8288;243 [spring-cloud-alibaba](https://github.com/alibaba/spring-cloud-alibaba) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (90) · Freshness: active (90) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · Apache-2.0 · Nov 2026</sub>
-
-**Spring Cloud integrations for Nacos, Sentinel, RocketMQ and Seata.**
-
-Java library set that connects Spring Cloud applications to Alibaba middleware through starters and annotations. It covers service discovery and config (Nacos), flow control and degradation (Sentinel), messaging (RocketMQ), distributed transactions (Seata), and Alibaba Cloud OSS, SMS and SchedulerX. Versioned in step with Spring Boot; the 2025.1.x branch targets Spring Boot 4.0.x and JDK 17+.
-
-- **+** Starters for Nacos, Sentinel, RocketMQ and Seata, imported through one BOM
-- **+** Branches map to Spring Boot lines from 1.x to 4.0.x
-- **+** Maven and Gradle dependency setup both documented
-- **+** Examples module with readmes for Sentinel, Nacos and RocketMQ
-- **−** Not an AI project; no model, agent or LLM features in the README
-- **−** Needs separately run Nacos, Sentinel, RocketMQ or Seata servers
-- **−** Several features depend on paid Alibaba Cloud services (OSS, SMS, SchedulerX)
-- **−** Grayscale release and lossless online/offline are only in the enterprise MSE edition
-
-<sub>no GPU · Needs Nacos, Sentinel, RocketMQ, Seata, Alibaba Cloud OSS, Alibaba Cloud SMS, Alibaba Cloud SchedulerX · [Repo](https://github.com/alibaba/spring-cloud-alibaba) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/spring-cloud-alibaba/)</sub>
-
-<a name="kratos"></a>
-### #&#8288;244 [kratos](https://github.com/go-kratos/kratos) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · MIT · Nov 2026</sub>
-
-**Go microservice framework with HTTP/gRPC transport and Protobuf code generation.**
-
-Kratos is a Go framework for building microservices. It provides a unified HTTP and gRPC transport layer, composable middleware (recovery, logging, validation, tracing, metrics, auth), and pluggable registry, config and encoding components. A kratos CLI scaffolds services and generates code from Protobuf definitions. It is a general backend framework, not an AI-specific project.
-
-- **+** One transport abstraction for HTTP and gRPC, with code generated from Protobuf
-- **+** CLI scaffolds a runnable service with kratos new and kratos run
-- **+** Optional integrations (registries, config stores, observability) live in contrib packages
-- **+** Logging uses standard-library log/slog; v3 reduces core dependencies
-- **−** No AI, model or agent features; it is a general microservice framework
-- **−** Requires Go 1.25+, protoc and protoc-gen-go installed locally
-- **−** v3 makes implicit behavior explicit; v2 services need migration first
-- **−** No Dockerfile or compose setup in the README
-
-<sub>no GPU · Needs Go 1.25+, protoc, protoc-gen-go · port 8000 · [Repo](https://github.com/go-kratos/kratos) · [📖 Docs ↗](https://go-kratos.dev/docs/getting-started/start) · [🌐 Site ↗](https://go-kratos.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kratos/)</sub>
-
-<a name="vercel"></a>
-### #&#8288;245 [vercel](https://github.com/vercel/vercel) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: weak (24) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Nov 2026</sub>
-
-**Source for the Vercel CLI and builders that deploy apps on git push.**
-
-This is the source repository for the Vercel CLI (`vercel` and `vc`) and the builder packages that deploy projects to the hosted Vercel platform. It is a pnpm and Turborepo monorepo written in TypeScript, with an optional native CLI binary published as `@vercel/vc-native`. It is a deployment tool, not an AI app starter, so it fits this list only loosely.
-
-- **+** Deploys from `git push`, the CLI, or the project import flow
-- **+** Install with `npm i -g vercel`; optional native binary via `@vercel/vc-native`
-- **+** Unit tests run on Vitest; local CLI changes run with `pnpm vercel`
-- **+** Apache-2.0 licensed, with a release in July 2026
-- **−** Deploys to the proprietary hosted Vercel platform; README describes no self-hosting
-- **−** Integration tests need a Vercel account, access token and team ID
-- **−** README describes no AI features or starter code
-- **−** Contributors are asked to discuss changes on Vercel Community before opening a PR
-
-<sub>no GPU · Needs Vercel account, Node.js, pnpm · [Repo](https://github.com/vercel/vercel) · [📖 Docs ↗](https://vercel.com/docs) · [🌐 Site ↗](https://vercel.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vercel/)</sub>
-
-<a name="gitpod"></a>
-### #&#8288;246 [gitpod](https://github.com/gitpod-io/gitpod) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (77) · Freshness: recent (70) · Maintenance: fair (62) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · AGPL-3.0 · Nov 2026</sub>
-
-**Cloud development environments configured per repo with .gitpod.yml.**
-
-Gitpod Classic starts ephemeral, Docker-based Linux workspaces in the cloud from a .gitpod.yml file in the repository. It integrates with GitHub, GitLab, Bitbucket and Azure DevOps, supports prebuilds, and runs VS Code in the browser or editor. The project has been renamed Ona, and the README no longer recommends this version.
-
-- **+** Environments defined per repo in .gitpod.yml, giving reproducible workspaces
-- **+** Supports GitHub, GitLab, Bitbucket and Azure DevOps
-- **+** Prebuilt environments reduce setup time at workspace start
-- **+** Related OpenVSCode Server and workspace images are published separately
-- **−** README says this version is no longer recommended; Ona replaces it
-- **−** Classic pay-as-you-go was sunset on October 15, 2025
-- **−** Last release is June 2023
-- **−** Not an AI starter; no model or agent features described
-
-<sub>Needs GitHub, GitLab, Bitbucket or Azure DevOps · [Repo](https://github.com/gitpod-io/gitpod) · [📖 Docs ↗](https://www.gitpod.io/docs) · [🌐 Site ↗](https://www.gitpod.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gitpod/)</sub>
-
-<a name="fission"></a>
-### #&#8288;247 [fission](https://github.com/fission/fission) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: weak (29) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.0k · Apache-2.0 · Nov 2026</sub>
-
-**Kubernetes-native serverless functions with a warm container pool.**
-
-Fission runs functions on a Kubernetes cluster from source code alone, using language-specific environments (NodeJS, Python, Ruby, Go, PHP, Bash, any Linux executable). Functions are triggered by HTTP requests, message queues or schedules and scale automatically. A pool of warm containers with a dynamic loader gives cold starts of about 100 ms. It is a general serverless framework with no AI-specific features.
-
-- **+** Warm container pool gives cold starts of about 100 ms, per the README
-- **+** Triggers include HTTP, message queues and scheduled tasks
-- **+** Environments cover NodeJS, Python, Ruby, Go, PHP, Bash and Linux executables
-- **+** Reuses existing Kubernetes monitoring and log aggregation tooling
-- **−** Requires an existing Kubernetes cluster; no standalone mode described
-- **−** Not AI-specific: no model serving, agent or LLM features
-- **−** Languages beyond the stock set need a custom environment image
-- **−** No Docker or Compose quick start in the repository
-
-<sub>no GPU · Needs Kubernetes · [Repo](https://github.com/fission/fission) · [📖 Docs ↗](https://fission.io/docs) · [🌐 Site ↗](https://fission.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fission/)</sub>
-
-<a name="docker-node"></a>
-### #&#8288;248 [docker-node](https://github.com/nodejs/docker-node) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · MIT · Nov 2026</sub>
-
-**Source for the official Node.js Docker base images on Docker Hub.**
-
-Dockerfiles and build automation for the official `node` images, which bundle Node.js and npm. Variants include the default buildpack-deps image, slim, alpine (musl), and Debian bookworm and trixie, plus a floating `lts` tag. It is a base image for Node.js apps, not an AI project or a starter, so the fit with this list is loose.
-
-- **+** Maintained under the nodejs org, with new images built automatically when Node.js releases
-- **+** Variants for different size and libc needs: default, slim, alpine (musl), bookworm, trixie
-- **+** `lts` floating tag selects the Active LTS release, and combines with variants like `lts-slim`
-- **+** Includes a usage guide with a multi-stage pattern for smaller images without npm or yarn
-- **−** Not an AI project and not a starter app; it only provides a runtime base image
-- **−** Alpine images use musl and omit git and bash, so glibc-built apps may need gcompat
-- **−** Alpine musl builds for amd64 are Node.js tier Experimental; other architectures are untested before release
-- **−** New tags can appear on Docker Hub with missing architectures for hours, causing 'no matching manifest'
-
-<sub>no GPU · Needs Docker · [Repo](https://github.com/nodejs/docker-node) · [🌐 Site ↗](https://hub.docker.com/_/node) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/docker-node/)</sub>
-
-<a name="couchdb"></a>
-### #&#8288;249 [couchdb](https://github.com/apache/couchdb) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: fair (55) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.0k · Apache-2.0 · Nov 2026</sub>
-
-**Document database with an HTTP API, Fauxton admin UI and clustering.**
-
-Apache CouchDB is a database written in Erlang, accessed over HTTP, and it ships with the Fauxton admin UI. The README covers installation on Unix-like systems and Windows, a dev cluster started with ./dev/run (three nodes, port 5984, optional haproxy) and a devcontainer for contributors. It describes no AI features.
-
-- **+** ./dev/run starts a local three-node cluster listening on port 5984
-- **+** Built-in Fauxton web UI and an install check at /_utils/#verifyinstall
-- **+** Apache-2.0 licensed, with hosted docs, a changelog and mailing-list support
-- **+** Devcontainer runs configure and make on first creation
-- **−** README has no feature overview, API examples or data model description
-- **−** No AI, vector search or LLM integration is described
-- **−** No Docker or compose files detected in the repo
-- **−** No tagged release listed; install is from source or per-OS guides
-
-<sub>no GPU · Needs Erlang, haproxy (optional, dev cluster) · port 5984 · [Repo](https://github.com/apache/couchdb) · [📖 Docs ↗](https://docs.couchdb.org/) · [🌐 Site ↗](https://couchdb.apache.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/couchdb/)</sub>
-
 <a name="terraform-hcloud-kube-hetzner"></a>
-### #&#8288;250 [terraform-hcloud-kube-hetzner](https://github.com/mysticaltech/terraform-hcloud-kube-hetzner) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (48) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · Sep 2026</sub>
+### #&#8288;241 [terraform-hcloud-kube-hetzner](https://github.com/mysticaltech/terraform-hcloud-kube-hetzner) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (49) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · Sep 2026</sub>
 
 **Terraform/OpenTofu module that builds k3s or RKE2 clusters on Hetzner Cloud.**
 
@@ -4477,7 +4315,7 @@ Kube-Hetzner is a Terraform/OpenTofu module that provisions a Kubernetes cluster
 <sub>no GPU · Needs Hetzner Cloud account and API token, OpenTofu or Terraform >= 1.10.1, Packer 1.16.0, kubectl, hcloud CLI · [Repo](https://github.com/mysticaltech/terraform-hcloud-kube-hetzner) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/terraform-hcloud-kube-hetzner/)</sub>
 
 <a name="crud"></a>
-### #&#8288;251 [crud](https://github.com/laravel-backpack/crud) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (45) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Nov 2026</sub>
+### #&#8288;242 [crud](https://github.com/laravel-backpack/crud) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (46) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Nov 2026</sub>
 
 **Laravel package that generates admin panels for Eloquent models.**
 
@@ -4495,7 +4333,7 @@ Backpack CRUD is a PHP package that builds admin interfaces on top of Eloquent m
 <sub>no GPU · Needs Laravel 12 (for Backpack v7), PHP · [Repo](https://github.com/laravel-backpack/crud) · [▶️ Demo ↗](https://demo.backpackforlaravel.com/admin) · [📖 Docs ↗](https://backpackforlaravel.com/docs/) · [🌐 Site ↗](https://backpackforlaravel.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/crud/)</sub>
 
 <a name="pg-graphql"></a>
-### #&#8288;252 [pg_graphql](https://github.com/supabase/pg_graphql) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (45) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;243 [pg_graphql](https://github.com/supabase/pg_graphql) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (45) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · Apache-2.0 · Nov 2026</sub>
 
 **PostgreSQL extension that generates a GraphQL API from your SQL schema.**
 
@@ -4511,80 +4349,170 @@ pg_graphql is a Postgres extension that reflects a GraphQL schema from existing 
 
 <sub>no GPU · Docker + Compose · Needs PostgreSQL 14+ · [Repo](https://github.com/supabase/pg_graphql) · [📖 Docs ↗](https://supabase.github.io/pg_graphql) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pg-graphql/)</sub>
 
-<a name="tinydb"></a>
-### #&#8288;253 [tinydb](https://github.com/msiemens/tinydb) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: patchy (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · MIT · Nov 2026</sub>
+<a name="kubeblocks"></a>
+### #&#8288;244 [kubeblocks](https://github.com/apecloud/kubeblocks) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (43) · Freshness: active (91) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · AGPL-3.0 · Nov 2026</sub>
 
-**Pure-Python document database that stores dicts in a JSON file.**
+**Kubernetes operator managing many database engines through one set of CRDs.**
 
-TinyDB is an embedded document database written in pure Python with no external dependencies. It stores dict documents in a JSON file by default and offers a query API built on Python operators (==, &, |, ~), plus named tables. Storage backends can be replaced, and middlewares such as CachingMiddleware wrap them. The project is in maintenance mode.
+KubeBlocks is a Go-based Kubernetes operator that uses a unified Cluster CRD to run and manage database engines such as PostgreSQL, MySQL, Redis, MongoDB, Kafka, Milvus and ClickHouse. It handles day-2 operations like upgrades, scaling, backup, continuous backup and point-in-time recovery. New engines are added by writing addons, and a kbcli command line tool complements kubectl.
 
-- **+** No dependencies and no server process; runs on Python 3.8+ and PyPy3
-- **+** Small codebase (about 1800 lines) with a README claim of 100% test coverage
-- **+** Storages and middlewares are swappable, e.g. CachingMiddleware over JSONStorage
-- **+** Queries use plain Python expressions, including regex and custom test functions
-- **−** Maintenance mode: no significant new features or architectural changes planned
-- **−** Aimed at small apps; README positions it as an alternative to SQL databases only at small scale
-- **−** No auth, networking or API layer; it is a library, not a backend service
-- **−** Not an AI project; fits this list only as an embedded data store
+- **+** One Cluster API covers 35 engines, including Milvus, Qdrant and Weaviate vector databases
+- **+** Full backups, continuous backups and point-in-time recovery
+- **+** Prometheus integration with Grafana templates
+- **+** New engines added through addons, without a dedicated operator
+- **−** README maturity badge says alpha
+- **−** AGPL-3.0 license may restrict some commercial use
+- **−** Requires a Kubernetes cluster; not usable standalone
+- **−** Engine addons live in a separate kubeblocks-addons repository
 
-<sub>no GPU · [Repo](https://github.com/msiemens/tinydb) · [📖 Docs ↗](https://tinydb.readthedocs.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tinydb/)</sub>
+<sub>no GPU · Docker · Needs Kubernetes, Prometheus, Grafana · [Repo](https://github.com/apecloud/kubeblocks) · [📖 Docs ↗](https://kubeblocks.io/docs/preview/user_docs/overview/install-kubeblocks) · [🌐 Site ↗](https://kubeblocks.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kubeblocks/)</sub>
 
-<a name="tenancy"></a>
-### #&#8288;254 [tenancy](https://github.com/archtechx/tenancy) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Nov 2026</sub>
+<a name="nestjs"></a>
+### #&#8288;245 [nestjs](https://github.com/golevelup/nestjs) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Nov 2026</sub>
 
-**Laravel package that adds multi-tenancy without changing application code.**
+**NestJS modules for RabbitMQ, Stripe, Hasura, Pub/Sub and webhooks.**
 
-stancl/tenancy is a PHP package that makes an existing Laravel app multi-tenant. It identifies tenants by hostname, including second-level domains, and switches the database connection per tenant without model traits or replacing Laravel classes such as Cache and Storage. The README points to v4 documentation on a separate site.
+Monorepo of npm packages under the @golevelup scope that add integrations and utilities to NestJS apps. Packages cover RabbitMQ (RPC and pub/sub), Google Cloud Pub/Sub, Graphile Worker, Stripe client and webhooks, Hasura event handlers, a GraphQL client, provider discovery, and Jest testing helpers. It contains no AI features, so it fits this list only loosely as backend plumbing.
 
-- **+** No model traits needed to switch the database connection per tenant
-- **+** Cache, Storage and similar Laravel classes are kept, not replaced
-- **+** Built-in hostname tenant identification, including second-level domains
-- **+** MIT license with CI workflow and a dedicated documentation site
-- **−** Laravel only; not usable in other PHP frameworks
-- **−** Not an AI project and has no AI features
-- **−** README badge says Laravel 10.x while its alt text says 11.x
-- **−** README has no install steps or tenancy models; those are in external docs
+- **+** Separate npm packages per integration, so you install only what you use
+- **+** Covers RabbitMQ RPC and pub/sub, Stripe webhooks, and Hasura events
+- **+** Includes a discovery module and ts-jest helpers for testing NestJS apps
+- **+** MIT licensed, with per-package changelogs and changesets-based releases
+- **−** No AI, LLM, or agent functionality; unrelated to the rest of this list
+- **−** Only usable inside NestJS applications, in TypeScript
+- **−** Library collection, not a deployable backend or starter template
+- **−** README gives only one-line descriptions; usage lives in per-package folders
 
-<sub>no GPU · Docker + Compose · Needs Laravel, PHP · [Repo](https://github.com/archtechx/tenancy) · [📖 Docs ↗](https://v4.tenancyforlaravel.com) · [🌐 Site ↗](https://tenancyforlaravel.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tenancy/)</sub>
+<sub>no GPU · Compose · Needs NestJS, RabbitMQ, Stripe, Hasura, Google Cloud Pub/Sub, Graphile Worker · [Repo](https://github.com/golevelup/nestjs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nestjs/)</sub>
 
-<a name="zappa"></a>
-### #&#8288;255 [zappa](https://github.com/zappa/zappa) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (47) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Nov 2026</sub>
+<a name="spring-cloud-alibaba"></a>
+### #&#8288;246 [spring-cloud-alibaba](https://github.com/alibaba/spring-cloud-alibaba) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (90) · Freshness: active (90) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · Apache-2.0 · Nov 2026</sub>
 
-**CLI that deploys Python WSGI and ASGI apps to AWS Lambda and API Gateway.**
+**Spring Cloud integrations for Nacos, Sentinel, RocketMQ and Seata.**
 
-Zappa packages a Python web app with its virtualenv dependencies, uploads it to S3, and creates the Lambda function, IAM role and API Gateway routes. It works with Flask, Bottle, Django, and ASGI apps such as FastAPI, Starlette and Quart. The CLI also covers updates, rollback, scheduled events, log tailing, custom domains with SSL, and async tasks.
+Java library set that connects Spring Cloud applications to Alibaba middleware through starters and annotations. It covers service discovery and config (Nacos), flow control and degradation (Sentinel), messaging (RocketMQ), distributed transactions (Seata), and Alibaba Cloud OSS, SMS and SchedulerX. Versioned in step with Spring Boot; the 2025.1.x branch targets Spring Boot 4.0.x and JDK 17+.
 
-- **+** Deploys existing Flask, Django or FastAPI apps with zappa init and zappa deploy
-- **+** Covers the deploy lifecycle: update, rollback, undeploy, tail logs, schedule, certify
-- **+** Supports ZIP and ECR Docker image deploys, plus slim_handler for packages over 50MB
-- **+** Includes async tasks, EventBridge schedules, keep-warm, and API Gateway auth options
-- **−** AWS only: tied to Lambda, API Gateway, S3 and IAM
-- **−** ASGI mode has no WebSocket, lifespan protocol or streaming responses
-- **−** API Gateway caps requests at 30s; longer work needs an ALB
-- **−** Default IAM policy is permissive and needs customizing for production
+- **+** Starters for Nacos, Sentinel, RocketMQ and Seata, imported through one BOM
+- **+** Branches map to Spring Boot lines from 1.x to 4.0.x
+- **+** Maven and Gradle dependency setup both documented
+- **+** Examples module with readmes for Sentinel, Nacos and RocketMQ
+- **−** Not an AI project; no model, agent or LLM features in the README
+- **−** Needs separately run Nacos, Sentinel, RocketMQ or Seata servers
+- **−** Several features depend on paid Alibaba Cloud services (OSS, SMS, SchedulerX)
+- **−** Grayscale release and lossless online/offline are only in the enterprise MSE edition
 
-<sub>no GPU · Needs AWS account, AWS Lambda, API Gateway, S3, Python 3.9-3.14 · [Repo](https://github.com/zappa/zappa) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/zappa/)</sub>
+<sub>no GPU · Needs Nacos, Sentinel, RocketMQ, Seata, Alibaba Cloud OSS, Alibaba Cloud SMS, Alibaba Cloud SchedulerX · [Repo](https://github.com/alibaba/spring-cloud-alibaba) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/spring-cloud-alibaba/)</sub>
 
-<a name="squidex"></a>
-### #&#8288;256 [squidex](https://github.com/squidex/squidex) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Nov 2026</sub>
+<a name="kratos"></a>
+### #&#8288;247 [kratos](https://github.com/go-kratos/kratos) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · MIT · Nov 2026</sub>
 
-**Headless CMS with REST API, OData filtering and Swagger, built on ASP.NET Core.**
+**Go microservice framework with HTTP/gRPC transport and Protobuf code generation.**
 
-Squidex is a headless content management system written in C# on ASP.NET Core with a CQRS architecture. It exposes content through an API with OData filters and Swagger definitions, and leaves the front end to you. It stores data in MongoDB, PostgreSQL, MySQL or SQL Server and has no AI features described in the README.
+Kratos is a Go framework for building microservices. It provides a unified HTTP and gRPC transport layer, composable middleware (recovery, logging, validation, tracing, metrics, auth), and pluggable registry, config and encoding components. A kratos CLI scaffolds services and generates code from Protobuf definitions. It is a general backend framework, not an AI-specific project.
 
-- **+** API with OData filtering and Swagger definitions for client generation
-- **+** Supports MongoDB, PostgreSQL, MySQL or SQL Server as the data store
-- **+** Deployment guides for Azure, AWS, GCP, Kubernetes, Docker, Heroku, Render, Vultr and IIS
-- **+** MIT license, with an optional hosted cloud version
-- **−** No built-in front end; you build the UI on top of the API
-- **−** Documentation is described as work in progress
-- **−** Requires the .NET 8 SDK for development, plus Node.js
-- **−** No AI features or AI-specific starters in the README
+- **+** One transport abstraction for HTTP and gRPC, with code generated from Protobuf
+- **+** CLI scaffolds a runnable service with kratos new and kratos run
+- **+** Optional integrations (registries, config stores, observability) live in contrib packages
+- **+** Logging uses standard-library log/slog; v3 reduces core dependencies
+- **−** No AI, model or agent features; it is a general microservice framework
+- **−** Requires Go 1.25+, protoc and protoc-gen-go installed locally
+- **−** v3 makes implicit behavior explicit; v2 services need migration first
+- **−** No Dockerfile or compose setup in the README
 
-<sub>no GPU · Docker · Needs MongoDB, PostgreSQL, MySQL or SQL Server, .NET 8 SDK (development), Node.js (development only) · [Repo](https://github.com/squidex/squidex) · [📖 Docs ↗](https://docs.squidex.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/squidex/)</sub>
+<sub>no GPU · Needs Go 1.25+, protoc, protoc-gen-go · port 8000 · [Repo](https://github.com/go-kratos/kratos) · [📖 Docs ↗](https://go-kratos.dev/docs/getting-started/start) · [🌐 Site ↗](https://go-kratos.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kratos/)</sub>
+
+<a name="vercel"></a>
+### #&#8288;248 [vercel](https://github.com/vercel/vercel) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: weak (24) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Nov 2026</sub>
+
+**Source for the Vercel CLI and builders that deploy apps on git push.**
+
+This is the source repository for the Vercel CLI (`vercel` and `vc`) and the builder packages that deploy projects to the hosted Vercel platform. It is a pnpm and Turborepo monorepo written in TypeScript, with an optional native CLI binary published as `@vercel/vc-native`. It is a deployment tool, not an AI app starter, so it fits this list only loosely.
+
+- **+** Deploys from `git push`, the CLI, or the project import flow
+- **+** Install with `npm i -g vercel`; optional native binary via `@vercel/vc-native`
+- **+** Unit tests run on Vitest; local CLI changes run with `pnpm vercel`
+- **+** Apache-2.0 licensed, with a release in July 2026
+- **−** Deploys to the proprietary hosted Vercel platform; README describes no self-hosting
+- **−** Integration tests need a Vercel account, access token and team ID
+- **−** README describes no AI features or starter code
+- **−** Contributors are asked to discuss changes on Vercel Community before opening a PR
+
+<sub>no GPU · Needs Vercel account, Node.js, pnpm · [Repo](https://github.com/vercel/vercel) · [📖 Docs ↗](https://vercel.com/docs) · [🌐 Site ↗](https://vercel.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vercel/)</sub>
+
+<a name="gitpod"></a>
+### #&#8288;249 [gitpod](https://github.com/gitpod-io/gitpod) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (77) · Freshness: recent (70) · Maintenance: fair (62) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · AGPL-3.0 · Nov 2026</sub>
+
+**Cloud development environments configured per repo with .gitpod.yml.**
+
+Gitpod Classic starts ephemeral, Docker-based Linux workspaces in the cloud from a .gitpod.yml file in the repository. It integrates with GitHub, GitLab, Bitbucket and Azure DevOps, supports prebuilds, and runs VS Code in the browser or editor. The project has been renamed Ona, and the README no longer recommends this version.
+
+- **+** Environments defined per repo in .gitpod.yml, giving reproducible workspaces
+- **+** Supports GitHub, GitLab, Bitbucket and Azure DevOps
+- **+** Prebuilt environments reduce setup time at workspace start
+- **+** Related OpenVSCode Server and workspace images are published separately
+- **−** README says this version is no longer recommended; Ona replaces it
+- **−** Classic pay-as-you-go was sunset on October 15, 2025
+- **−** Last release is June 2023
+- **−** Not an AI starter; no model or agent features described
+
+<sub>Needs GitHub, GitLab, Bitbucket or Azure DevOps · [Repo](https://github.com/gitpod-io/gitpod) · [📖 Docs ↗](https://www.gitpod.io/docs) · [🌐 Site ↗](https://www.gitpod.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gitpod/)</sub>
+
+<a name="fission"></a>
+### #&#8288;250 [fission](https://github.com/fission/fission) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: weak (29) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.0k · Apache-2.0 · Nov 2026</sub>
+
+**Kubernetes-native serverless functions with a warm container pool.**
+
+Fission runs functions on a Kubernetes cluster from source code alone, using language-specific environments (NodeJS, Python, Ruby, Go, PHP, Bash, any Linux executable). Functions are triggered by HTTP requests, message queues or schedules and scale automatically. A pool of warm containers with a dynamic loader gives cold starts of about 100 ms. It is a general serverless framework with no AI-specific features.
+
+- **+** Warm container pool gives cold starts of about 100 ms, per the README
+- **+** Triggers include HTTP, message queues and scheduled tasks
+- **+** Environments cover NodeJS, Python, Ruby, Go, PHP, Bash and Linux executables
+- **+** Reuses existing Kubernetes monitoring and log aggregation tooling
+- **−** Requires an existing Kubernetes cluster; no standalone mode described
+- **−** Not AI-specific: no model serving, agent or LLM features
+- **−** Languages beyond the stock set need a custom environment image
+- **−** No Docker or Compose quick start in the repository
+
+<sub>no GPU · Needs Kubernetes · [Repo](https://github.com/fission/fission) · [📖 Docs ↗](https://fission.io/docs) · [🌐 Site ↗](https://fission.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fission/)</sub>
+
+<a name="docker-node"></a>
+### #&#8288;251 [docker-node](https://github.com/nodejs/docker-node) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · MIT · Nov 2026</sub>
+
+**Source for the official Node.js Docker base images on Docker Hub.**
+
+Dockerfiles and build automation for the official `node` images, which bundle Node.js and npm. Variants include the default buildpack-deps image, slim, alpine (musl), and Debian bookworm and trixie, plus a floating `lts` tag. It is a base image for Node.js apps, not an AI project or a starter, so the fit with this list is loose.
+
+- **+** Maintained under the nodejs org, with new images built automatically when Node.js releases
+- **+** Variants for different size and libc needs: default, slim, alpine (musl), bookworm, trixie
+- **+** `lts` floating tag selects the Active LTS release, and combines with variants like `lts-slim`
+- **+** Includes a usage guide with a multi-stage pattern for smaller images without npm or yarn
+- **−** Not an AI project and not a starter app; it only provides a runtime base image
+- **−** Alpine images use musl and omit git and bash, so glibc-built apps may need gcompat
+- **−** Alpine musl builds for amd64 are Node.js tier Experimental; other architectures are untested before release
+- **−** New tags can appear on Docker Hub with missing architectures for hours, causing 'no matching manifest'
+
+<sub>no GPU · Needs Docker · [Repo](https://github.com/nodejs/docker-node) · [🌐 Site ↗](https://hub.docker.com/_/node) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/docker-node/)</sub>
+
+<a name="couchdb"></a>
+### #&#8288;252 [couchdb](https://github.com/apache/couchdb) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: fair (55) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.0k · Apache-2.0 · Nov 2026</sub>
+
+**Document database with an HTTP API, Fauxton admin UI and clustering.**
+
+Apache CouchDB is a database written in Erlang, accessed over HTTP, and it ships with the Fauxton admin UI. The README covers installation on Unix-like systems and Windows, a dev cluster started with ./dev/run (three nodes, port 5984, optional haproxy) and a devcontainer for contributors. It describes no AI features.
+
+- **+** ./dev/run starts a local three-node cluster listening on port 5984
+- **+** Built-in Fauxton web UI and an install check at /_utils/#verifyinstall
+- **+** Apache-2.0 licensed, with hosted docs, a changelog and mailing-list support
+- **+** Devcontainer runs configure and make on first creation
+- **−** README has no feature overview, API examples or data model description
+- **−** No AI, vector search or LLM integration is described
+- **−** No Docker or compose files detected in the repo
+- **−** No tagged release listed; install is from source or per-OS guides
+
+<sub>no GPU · Needs Erlang, haproxy (optional, dev cluster) · port 5984 · [Repo](https://github.com/apache/couchdb) · [📖 Docs ↗](https://docs.couchdb.org/) · [🌐 Site ↗](https://couchdb.apache.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/couchdb/)</sub>
 
 <a name="openchoreo"></a>
-### #&#8288;257 [openchoreo](https://github.com/openchoreo/openchoreo) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;253 [openchoreo](https://github.com/openchoreo/openchoreo) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · Apache-2.0 · Nov 2026</sub>
 
 **Kubernetes developer platform with Backstage portal, CI, GitOps and observability.**
 
@@ -4601,26 +4529,8 @@ OpenChoreo is a CNCF Sandbox developer platform for Kubernetes, written in Go. A
 
 <sub>no GPU · Docker · Needs Kubernetes, Backstage, Argo Workflows, Buildpacks · [Repo](https://github.com/openchoreo/openchoreo) · [📖 Docs ↗](https://openchoreo.dev/docs/getting-started/quick-start-guide/) · [🌐 Site ↗](https://openchoreo.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openchoreo/)</sub>
 
-<a name="datalevin"></a>
-### #&#8288;258 [datalevin](https://github.com/datalevin/datalevin) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · EPL-2.0 · Nov 2026</sub>
-
-**Embeddable Datalog database with KV, document, full-text and vector search.**
-
-Datalevin is a durable Datalog database built on a fork of LMDB, with a cost-based query optimizer and Datomic-style query syntax. It also works as an EDN key-value store, an indexed JSON/EDN/Markdown document store, and a full-text and vector search engine. It runs embedded (Java, Python, Node.js, Clojure), as a client/server with Raft HA and RBAC, or as a babashka pod. It also ships a local MCP server and llama.cpp for in-DB embedding and text generation.
-
-- **+** Embedded like SQLite, or networked with Raft HA and role-based access control
-- **+** One engine covers Datalog, KV, document, full-text and vector workloads
-- **+** Benchmarks against PostgreSQL, SQLite, Neo4j and MongoDB, with raw timings in the repo
-- **+** Deletes are real deletes; ACID transactions with WAL and async write modes
-- **−** Encryption at rest and in transit is still on the roadmap (1.3.0)
-- **−** Clojure-first API; Java, Python and Node.js users go through bindings
-- **−** Schema and time semantics differ from Datomic, so Datomic code needs changes
-- **−** Writes are serialized, and long read transactions make the database file grow
-
-<sub>Models: llama.cpp · port 8898 · [Repo](https://github.com/datalevin/datalevin) · [📖 Docs ↗](https://datalevin.org/docs) · [🌐 Site ↗](https://datalevin.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/datalevin/)</sub>
-
 <a name="horse"></a>
-### #&#8288;259 [horse](https://github.com/hashload/horse) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
+### #&#8288;254 [horse](https://github.com/hashload/horse) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
 
 **Express-inspired HTTP web framework for Delphi and Lazarus.**
 
@@ -4638,7 +4548,7 @@ Horse is a minimalist routing and middleware framework for building REST-style H
 <sub>no GPU · Needs Delphi or Lazarus (FPC), Boss package manager · port 9000 · [Repo](https://github.com/hashload/horse) · [📖 Docs ↗](https://github.com/HashLoad/horse/blob/master/doc/index.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/horse/)</sub>
 
 <a name="moonshine"></a>
-### #&#8288;260 [moonshine-software/moonshine](https://github.com/moonshine-software/moonshine) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Nov 2026</sub>
+### #&#8288;255 [moonshine-software/moonshine](https://github.com/moonshine-software/moonshine) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Nov 2026</sub>
 
 **Laravel admin panel framework with themes and a framework-independent CRUD core.**
 
@@ -4655,8 +4565,134 @@ MoonShine is an admin panel package for Laravel 11+ on PHP 8.4+, providing CRUD 
 
 <sub>no GPU · Needs PHP 8.4+, Laravel 11+ · [Repo](https://github.com/moonshine-software/moonshine) · [▶️ Demo ↗](https://demo.moonshine-laravel.com) · [📖 Docs ↗](https://getmoonshine.app/en/docs) · [🌐 Site ↗](https://getmoonshine.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/moonshine/)</sub>
 
+<a name="tinydb"></a>
+### #&#8288;256 [tinydb](https://github.com/msiemens/tinydb) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: patchy (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · MIT · Nov 2026</sub>
+
+**Pure-Python document database that stores dicts in a JSON file.**
+
+TinyDB is an embedded document database written in pure Python with no external dependencies. It stores dict documents in a JSON file by default and offers a query API built on Python operators (==, &, |, ~), plus named tables. Storage backends can be replaced, and middlewares such as CachingMiddleware wrap them. The project is in maintenance mode.
+
+- **+** No dependencies and no server process; runs on Python 3.8+ and PyPy3
+- **+** Small codebase (about 1800 lines) with a README claim of 100% test coverage
+- **+** Storages and middlewares are swappable, e.g. CachingMiddleware over JSONStorage
+- **+** Queries use plain Python expressions, including regex and custom test functions
+- **−** Maintenance mode: no significant new features or architectural changes planned
+- **−** Aimed at small apps; README positions it as an alternative to SQL databases only at small scale
+- **−** No auth, networking or API layer; it is a library, not a backend service
+- **−** Not an AI project; fits this list only as an embedded data store
+
+<sub>no GPU · [Repo](https://github.com/msiemens/tinydb) · [📖 Docs ↗](https://tinydb.readthedocs.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tinydb/)</sub>
+
+<a name="tenancy"></a>
+### #&#8288;257 [tenancy](https://github.com/archtechx/tenancy) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Nov 2026</sub>
+
+**Laravel package that adds multi-tenancy without changing application code.**
+
+stancl/tenancy is a PHP package that makes an existing Laravel app multi-tenant. It identifies tenants by hostname, including second-level domains, and switches the database connection per tenant without model traits or replacing Laravel classes such as Cache and Storage. The README points to v4 documentation on a separate site.
+
+- **+** No model traits needed to switch the database connection per tenant
+- **+** Cache, Storage and similar Laravel classes are kept, not replaced
+- **+** Built-in hostname tenant identification, including second-level domains
+- **+** MIT license with CI workflow and a dedicated documentation site
+- **−** Laravel only; not usable in other PHP frameworks
+- **−** Not an AI project and has no AI features
+- **−** README badge says Laravel 10.x while its alt text says 11.x
+- **−** README has no install steps or tenancy models; those are in external docs
+
+<sub>no GPU · Docker + Compose · Needs Laravel, PHP · [Repo](https://github.com/archtechx/tenancy) · [📖 Docs ↗](https://v4.tenancyforlaravel.com) · [🌐 Site ↗](https://tenancyforlaravel.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tenancy/)</sub>
+
+<a name="zappa"></a>
+### #&#8288;258 [zappa](https://github.com/zappa/zappa) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (48) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Nov 2026</sub>
+
+**CLI that deploys Python WSGI and ASGI apps to AWS Lambda and API Gateway.**
+
+Zappa packages a Python web app with its virtualenv dependencies, uploads it to S3, and creates the Lambda function, IAM role and API Gateway routes. It works with Flask, Bottle, Django, and ASGI apps such as FastAPI, Starlette and Quart. The CLI also covers updates, rollback, scheduled events, log tailing, custom domains with SSL, and async tasks.
+
+- **+** Deploys existing Flask, Django or FastAPI apps with zappa init and zappa deploy
+- **+** Covers the deploy lifecycle: update, rollback, undeploy, tail logs, schedule, certify
+- **+** Supports ZIP and ECR Docker image deploys, plus slim_handler for packages over 50MB
+- **+** Includes async tasks, EventBridge schedules, keep-warm, and API Gateway auth options
+- **−** AWS only: tied to Lambda, API Gateway, S3 and IAM
+- **−** ASGI mode has no WebSocket, lifespan protocol or streaming responses
+- **−** API Gateway caps requests at 30s; longer work needs an ALB
+- **−** Default IAM policy is permissive and needs customizing for production
+
+<sub>no GPU · Needs AWS account, AWS Lambda, API Gateway, S3, Python 3.9-3.14 · [Repo](https://github.com/zappa/zappa) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/zappa/)</sub>
+
+<a name="squidex"></a>
+### #&#8288;259 [squidex](https://github.com/squidex/squidex) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Nov 2026</sub>
+
+**Headless CMS with REST API, OData filtering and Swagger, built on ASP.NET Core.**
+
+Squidex is a headless content management system written in C# on ASP.NET Core with a CQRS architecture. It exposes content through an API with OData filters and Swagger definitions, and leaves the front end to you. It stores data in MongoDB, PostgreSQL, MySQL or SQL Server and has no AI features described in the README.
+
+- **+** API with OData filtering and Swagger definitions for client generation
+- **+** Supports MongoDB, PostgreSQL, MySQL or SQL Server as the data store
+- **+** Deployment guides for Azure, AWS, GCP, Kubernetes, Docker, Heroku, Render, Vultr and IIS
+- **+** MIT license, with an optional hosted cloud version
+- **−** No built-in front end; you build the UI on top of the API
+- **−** Documentation is described as work in progress
+- **−** Requires the .NET 8 SDK for development, plus Node.js
+- **−** No AI features or AI-specific starters in the README
+
+<sub>no GPU · Docker · Needs MongoDB, PostgreSQL, MySQL or SQL Server, .NET 8 SDK (development), Node.js (development only) · [Repo](https://github.com/squidex/squidex) · [📖 Docs ↗](https://docs.squidex.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/squidex/)</sub>
+
+<a name="data-client"></a>
+### #&#8288;260 [data-client](https://github.com/reactive/data-client) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (34) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Nov 2026</sub>
+
+**Normalized client-side data cache for React with REST, GraphQL and websocket support.**
+
+TypeScript library that defines API resources with schemas (Entity, Collection, Query) and binds them to React components through hooks like useSuspense and useLive. It keeps a normalized cache with optimistic updates and Suspense, and runs in Next.js, React Native, Expo and Vue. It is a frontend data layer, not an AI project, though it ships setup skills and plugins for Claude Code, Cursor and Codex.
+
+- **+** Normalized cache gives shared entities and referential equality across components without updater functions
+- **+** Covers REST, GraphQL, websockets and SSE through one schema-driven resource definition
+- **+** Built-in fixtures, MockResolver and Storybook mocking for testing data-dependent components
+- **+** Ships agent setup skills and plugins for Claude Code, Cursor and Codex
+- **−** Client-side library only; does not provide a backend, database or hosting
+- **−** Not an AI project; fits this list only through its agent setup skills
+- **−** Requires learning its own schema and Manager concepts instead of plain fetch hooks
+- **−** README lists Vue support but all examples use React
+
+<sub>no GPU · Needs React, npm · [Repo](https://github.com/reactive/data-client) · [▶️ Demo ↗](https://stackblitz.com/github/reactive/data-client/tree/master/examples/todo-app?file=src%2Fpages%2FHome%2FTodoList.tsx) · [📖 Docs ↗](https://dataclient.io/docs) · [🌐 Site ↗](https://dataclient.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/data-client/)</sub>
+
+<a name="datalevin"></a>
+### #&#8288;261 [datalevin](https://github.com/datalevin/datalevin) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · EPL-2.0 · Nov 2026</sub>
+
+**Embeddable Datalog database with KV, document, full-text and vector search.**
+
+Datalevin is a durable Datalog database built on a fork of LMDB, with a cost-based query optimizer and Datomic-style query syntax. It also works as an EDN key-value store, an indexed JSON/EDN/Markdown document store, and a full-text and vector search engine. It runs embedded (Java, Python, Node.js, Clojure), as a client/server with Raft HA and RBAC, or as a babashka pod. It also ships a local MCP server and llama.cpp for in-DB embedding and text generation.
+
+- **+** Embedded like SQLite, or networked with Raft HA and role-based access control
+- **+** One engine covers Datalog, KV, document, full-text and vector workloads
+- **+** Benchmarks against PostgreSQL, SQLite, Neo4j and MongoDB, with raw timings in the repo
+- **+** Deletes are real deletes; ACID transactions with WAL and async write modes
+- **−** Encryption at rest and in transit is still on the roadmap (1.3.0)
+- **−** Clojure-first API; Java, Python and Node.js users go through bindings
+- **−** Schema and time semantics differ from Datomic, so Datomic code needs changes
+- **−** Writes are serialized, and long read transactions make the database file grow
+
+<sub>Models: llama.cpp · port 8898 · [Repo](https://github.com/datalevin/datalevin) · [📖 Docs ↗](https://datalevin.org/docs) · [🌐 Site ↗](https://datalevin.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/datalevin/)</sub>
+
+<a name="cycle-orm"></a>
+### #&#8288;262 [cycle/orm](https://github.com/cycle/orm) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Nov 2026</sub>
+
+**PHP DataMapper ORM for plain objects, safe in long-running RoadRunner apps.**
+
+Cycle ORM is a PHP 8.2+ DataMapper library that maps plain PHP objects to MySQL, MariaDB, PostgreSQL, SQL Server and SQLite. It provides repositories, a query builder with eager and lazy loading, and an EntityManager with a disposable unit of work. The core is immutable so it can run in daemonized PHP such as RoadRunner. Schema building, migrations and attribute mapping come from separate packages.
+
+- **+** Immutable core and disposable unit of work, built for long-running PHP like RoadRunner
+- **+** Supports MySQL, MariaDB, PostgreSQL, SQL Server and SQLite
+- **+** Has-one, has-many, many-through-many and polymorphic relations, plus single table inheritance
+- **+** Ships an agent skill so coding agents can use the ORM API
+- **−** Library only: no auth, storage or API layer, so it is not a full backend
+- **−** Migrations, attribute mapping and schema building require separate cycle/* packages
+- **−** Requires PHP 8.2 or newer
+- **−** Active Record style needs the extra cycle/active-record package
+
+<sub>no GPU · Needs PHP 8.2+, Composer, MySQL, MariaDB, PostgreSQL, SQL Server or SQLite · [Repo](https://github.com/cycle/orm) · [📖 Docs ↗](https://cycle-orm.dev/docs) · [🌐 Site ↗](https://cycle-orm.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cycle-orm/)</sub>
+
 <a name="dante-cloud"></a>
-### #&#8288;261 [dante-cloud](https://github.com/dromara/dante-cloud) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 972 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;263 [dante-cloud](https://github.com/dromara/dante-cloud) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 972 · Apache-2.0 · Nov 2026</sub>
 
 **Spring Cloud microservice base that also runs as a monolith from one codebase.**
 
@@ -4674,7 +4710,7 @@ Dante Cloud is a Java microservice foundation built on Spring Boot 4.1, Spring C
 <sub>no GPU · Needs JDK 25+, Nacos, Dante Engine, Spring Boot Admin, EMQX, Minio · [Repo](https://github.com/dromara/dante-cloud) · [📖 Docs ↗](https://www.herodotus.cn) · [🌐 Site ↗](https://www.herodotus.cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dante-cloud/)</sub>
 
 <a name="busabase"></a>
-### #&#8288;262 [busabase](https://github.com/busabase/busabase) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 939 · MIT · Nov 2026</sub>
+### #&#8288;264 [busabase](https://github.com/busabase/busabase) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 939 · MIT · Nov 2026</sub>
 
 **Shared database and workspace where multiple AI agents read and write reviewed records.**
 
@@ -4691,8 +4727,26 @@ Busabase is a workspace of typed records, docs, files, skills, whiteboards, work
 
 <sub>no GPU · Needs Postgres (optional), S3-compatible storage (optional) · port 15419 · [Repo](https://github.com/busabase/busabase) · [📖 Docs ↗](https://busabase.com/docs) · [🌐 Site ↗](https://busabase.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/busabase/)</sub>
 
+<a name="conduit"></a>
+### #&#8288;265 [conduit](https://github.com/conduitplatform/conduit) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 926 · MIT · Nov 2026</sub>
+
+**Modular backend with auth, database, storage and generated REST/GraphQL APIs.**
+
+Conduit is a self-hosted backend built from ready-made modules: authentication, authorization, database, storage, email, SMS, push notifications, chat, forms and a router that exposes REST, GraphQL and WebSockets. Schemas defined in the database module get auto-generated CRUD endpoints, backed by MongoDB or PostgreSQL. A CLI bootstraps a local deployment with an admin dashboard, and Kubernetes instructions are provided.
+
+- **+** Auto-generated CRUD endpoints with Swagger and GraphQL docs from database schemas
+- **+** Database module supports both MongoDB and PostgreSQL
+- **+** CLI bootstrap includes an admin dashboard for local deployments
+- **+** Docker and Kubernetes deployment instructions are included
+- **−** Embeddings module is opt-in, disabled by default and not in standalone v1
+- **−** Local deployment starts with default admin/admin credentials
+- **−** Windows users must run the CLI through WSL
+- **−** Bootstrap installs the CLI via a curl-piped shell script
+
+<sub>no GPU · Docker + Compose · Needs Docker, Docker Compose, MongoDB or PostgreSQL · [Repo](https://github.com/conduitplatform/conduit) · [📖 Docs ↗](https://getconduit.dev/docs/overview/intro) · [🌐 Site ↗](https://getconduit.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/conduit/)</sub>
+
 <a name="age"></a>
-### #&#8288;263 [age](https://github.com/apache/age) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;266 [age](https://github.com/apache/age) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · Apache-2.0 · Nov 2026</sub>
 
 **PostgreSQL extension that adds openCypher graph queries alongside SQL.**
 
@@ -4710,7 +4764,7 @@ Apache AGE is a C extension for PostgreSQL 11 through 18 that stores graph data 
 <sub>Docker · Needs PostgreSQL 11-18 · [Repo](https://github.com/apache/age) · [📖 Docs ↗](https://age.apache.org/age-manual/master/index.html) · [🌐 Site ↗](https://age.apache.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/age/)</sub>
 
 <a name="absinthe"></a>
-### #&#8288;264 [absinthe](https://github.com/absinthe-graphql/absinthe) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · custom license · Nov 2026</sub>
+### #&#8288;267 [absinthe](https://github.com/absinthe-graphql/absinthe) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · custom license · Nov 2026</sub>
 
 **GraphQL server library for Elixir with Phoenix, Plug and Relay support.**
 
@@ -4728,7 +4782,7 @@ Absinthe implements the GraphQL spec for Elixir. Schemas are defined with macros
 <sub>no GPU · Needs Elixir 1.10+, Hex · [Repo](https://github.com/absinthe-graphql/absinthe) · [📖 Docs ↗](https://hexdocs.pm/absinthe) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/absinthe/)</sub>
 
 <a name="serverpod"></a>
-### #&#8288;265 [serverpod](https://github.com/serverpod/serverpod) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · BSD-3-Clause · Nov 2026</sub>
+### #&#8288;268 [serverpod](https://github.com/serverpod/serverpod) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (45) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · BSD-3-Clause · Nov 2026</sub>
 
 **Dart backend framework that generates a typed Flutter client and migrations.**
 
@@ -4746,7 +4800,7 @@ Serverpod is a Dart server framework for Flutter apps. You define models in YAML
 <sub>no GPU · Docker · Needs Flutter 3.44.4+, Postgres (embedded by default), Redis (optional, caching) · [Repo](https://github.com/serverpod/serverpod) · [📖 Docs ↗](https://docs.serverpod.dev) · [🌐 Site ↗](https://serverpod.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/serverpod/)</sub>
 
 <a name="fjall"></a>
-### #&#8288;266 [fjall](https://github.com/fjall-rs/fjall) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (37) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;269 [fjall](https://github.com/fjall-rs/fjall) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Nov 2026</sub>
 
 **Embeddable LSM-tree key-value storage engine for Rust applications.**
 
@@ -4763,26 +4817,8 @@ Fjall is a log-structured key-value store written in safe Rust, used as a librar
 
 <sub>no GPU · [Repo](https://github.com/fjall-rs/fjall) · [📖 Docs ↗](https://docs.rs/fjall) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fjall/)</sub>
 
-<a name="data-client"></a>
-### #&#8288;267 [data-client](https://github.com/reactive/data-client) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (33) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Nov 2026</sub>
-
-**Normalized client-side data cache for React with REST, GraphQL and websocket support.**
-
-TypeScript library that defines API resources with schemas (Entity, Collection, Query) and binds them to React components through hooks like useSuspense and useLive. It keeps a normalized cache with optimistic updates and Suspense, and runs in Next.js, React Native, Expo and Vue. It is a frontend data layer, not an AI project, though it ships setup skills and plugins for Claude Code, Cursor and Codex.
-
-- **+** Normalized cache gives shared entities and referential equality across components without updater functions
-- **+** Covers REST, GraphQL, websockets and SSE through one schema-driven resource definition
-- **+** Built-in fixtures, MockResolver and Storybook mocking for testing data-dependent components
-- **+** Ships agent setup skills and plugins for Claude Code, Cursor and Codex
-- **−** Client-side library only; does not provide a backend, database or hosting
-- **−** Not an AI project; fits this list only through its agent setup skills
-- **−** Requires learning its own schema and Manager concepts instead of plain fetch hooks
-- **−** README lists Vue support but all examples use React
-
-<sub>no GPU · Needs React, npm · [Repo](https://github.com/reactive/data-client) · [▶️ Demo ↗](https://stackblitz.com/github/reactive/data-client/tree/master/examples/todo-app?file=src%2Fpages%2FHome%2FTodoList.tsx) · [📖 Docs ↗](https://dataclient.io/docs) · [🌐 Site ↗](https://dataclient.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/data-client/)</sub>
-
 <a name="wrangler-action"></a>
-### #&#8288;268 [wrangler-action](https://github.com/cloudflare/wrangler-action) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (33) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;270 [wrangler-action](https://github.com/cloudflare/wrangler-action) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (34) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Sep 2026</sub>
 
 **GitHub Action that runs Wrangler to deploy Cloudflare Workers and Pages.**
 
@@ -4799,26 +4835,8 @@ A GitHub Action that installs and runs Wrangler (v4 by default, v3 selectable) i
 
 <sub>no GPU · Needs GitHub Actions, Cloudflare account and API token, Wrangler (npm) · [Repo](https://github.com/cloudflare/wrangler-action) · [📖 Docs ↗](https://developers.cloudflare.com/workers/wrangler/ci-cd/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wrangler-action/)</sub>
 
-<a name="cycle-orm"></a>
-### #&#8288;269 [cycle/orm](https://github.com/cycle/orm) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Nov 2026</sub>
-
-**PHP DataMapper ORM for plain objects, safe in long-running RoadRunner apps.**
-
-Cycle ORM is a PHP 8.2+ DataMapper library that maps plain PHP objects to MySQL, MariaDB, PostgreSQL, SQL Server and SQLite. It provides repositories, a query builder with eager and lazy loading, and an EntityManager with a disposable unit of work. The core is immutable so it can run in daemonized PHP such as RoadRunner. Schema building, migrations and attribute mapping come from separate packages.
-
-- **+** Immutable core and disposable unit of work, built for long-running PHP like RoadRunner
-- **+** Supports MySQL, MariaDB, PostgreSQL, SQL Server and SQLite
-- **+** Has-one, has-many, many-through-many and polymorphic relations, plus single table inheritance
-- **+** Ships an agent skill so coding agents can use the ORM API
-- **−** Library only: no auth, storage or API layer, so it is not a full backend
-- **−** Migrations, attribute mapping and schema building require separate cycle/* packages
-- **−** Requires PHP 8.2 or newer
-- **−** Active Record style needs the extra cycle/active-record package
-
-<sub>no GPU · Needs PHP 8.2+, Composer, MySQL, MariaDB, PostgreSQL, SQL Server or SQLite · [Repo](https://github.com/cycle/orm) · [📖 Docs ↗](https://cycle-orm.dev/docs) · [🌐 Site ↗](https://cycle-orm.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cycle-orm/)</sub>
-
 <a name="ape-volo-admin"></a>
-### #&#8288;270 [ape-volo-admin](https://github.com/xianhc/ape-volo-admin) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;271 [ape-volo-admin](https://github.com/xianhc/ape-volo-admin) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
 
 **.NET 10 and Vue 3 admin panel with RBAC, data scopes and job scheduling.**
 
@@ -4836,7 +4854,7 @@ Ape-Volo-Admin is a front-end/back-end split admin system: an ASP.NET Core backe
 <sub>no GPU · Needs SQLite (default), MySQL, SQL Server or PostgreSQL (optional), Redis (optional), Elasticsearch (optional) · port 9001 · [Repo](https://github.com/xianhc/ape-volo-admin) · [▶️ Demo ↗](https://vip.apevolo.com) · [📖 Docs ↗](https://www.apevolo.com) · [🌐 Site ↗](https://www.apevolo.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ape-volo-admin/)</sub>
 
 <a name="h5i"></a>
-### #&#8288;271 [h5i](https://github.com/h5i-dev/h5i) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;272 [h5i](https://github.com/h5i-dev/h5i) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Nov 2026</sub>
 
 **Rust web framework with Lean 4 verifiable kernels and a red-teaming CLI.**
 
@@ -4852,24 +4870,6 @@ h5i is an Axum-based Rust web framework (h5i-app) that separates application log
 - **−** Scope spans framework, pentest tooling and sandboxes, which makes it broad to adopt
 
 <sub>GPU optional · Docker · Needs Lean 4, Aeneas, Postgres (optional feature) · [Repo](https://github.com/h5i-dev/h5i) · [🌐 Site ↗](https://h5i.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/h5i/)</sub>
-
-<a name="conduit"></a>
-### #&#8288;272 [conduit](https://github.com/conduitplatform/conduit) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 926 · MIT · Nov 2026</sub>
-
-**Modular backend with auth, database, storage and generated REST/GraphQL APIs.**
-
-Conduit is a self-hosted backend built from ready-made modules: authentication, authorization, database, storage, email, SMS, push notifications, chat, forms and a router that exposes REST, GraphQL and WebSockets. Schemas defined in the database module get auto-generated CRUD endpoints, backed by MongoDB or PostgreSQL. A CLI bootstraps a local deployment with an admin dashboard, and Kubernetes instructions are provided.
-
-- **+** Auto-generated CRUD endpoints with Swagger and GraphQL docs from database schemas
-- **+** Database module supports both MongoDB and PostgreSQL
-- **+** CLI bootstrap includes an admin dashboard for local deployments
-- **+** Docker and Kubernetes deployment instructions are included
-- **−** Embeddings module is opt-in, disabled by default and not in standalone v1
-- **−** Local deployment starts with default admin/admin credentials
-- **−** Windows users must run the CLI through WSL
-- **−** Bootstrap installs the CLI via a curl-piped shell script
-
-<sub>no GPU · Docker + Compose · Needs Docker, Docker Compose, MongoDB or PostgreSQL · [Repo](https://github.com/conduitplatform/conduit) · [📖 Docs ↗](https://getconduit.dev/docs/overview/intro) · [🌐 Site ↗](https://getconduit.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/conduit/)</sub>
 
 <a name="cdk-blocks"></a>
 ### #&#8288;273 [cdk-blocks](https://github.com/aws/cdk-blocks) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 419 · Apache-2.0 · Nov 2026</sub>
@@ -4944,7 +4944,7 @@ Airbyte syncs data from APIs, databases and files into warehouses, lakes and AI 
 <sub>no GPU · [Repo](https://github.com/airbytehq/airbyte) · [▶️ Demo ↗](https://demo.airbyte.io/) · [📖 Docs ↗](https://docs.airbyte.com/) · [🌐 Site ↗](https://airbyte.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/airbyte/)</sub>
 
 <a name="auth"></a>
-### #&#8288;277 [auth](https://github.com/supabase/auth) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Nov 2026</sub>
+### #&#8288;277 [auth](https://github.com/supabase/auth) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (39) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Nov 2026</sub>
 
 **Go authentication server that issues JWTs and manages users on Postgres.**
 
@@ -4962,7 +4962,7 @@ Supabase Auth is a Go server, forked from Netlify's GoTrue, that handles sign-up
 <sub>no GPU · Docker · Needs Postgres, SMTP server (optional, for email), TLS-capable reverse proxy · port 9999 · [Repo](https://github.com/supabase/auth) · [📖 Docs ↗](https://supabase.com/docs/guides/auth/jwts) · [🌐 Site ↗](https://supabase.com/auth) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/auth/)</sub>
 
 <a name="apl-core"></a>
-### #&#8288;278 [apl-core](https://github.com/linode/apl-core) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (35) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;278 [apl-core](https://github.com/linode/apl-core) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Nov 2026</sub>
 
 **Kubernetes platform bundling Istio, Argo CD, Keycloak, Harbor and Tekton.**
 
@@ -4997,8 +4997,26 @@ Nitric is a Go-based CLI and framework where you declare APIs, buckets, queues, 
 
 <sub>no GPU · Needs Pulumi or Terraform (deployment), AWS, GCP or Azure account (deployment) · [Repo](https://github.com/nitrictech/nitric) · [📖 Docs ↗](https://nitric.io/docs) · [🌐 Site ↗](https://nitric.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nitric/)</sub>
 
+<a name="bob"></a>
+### #&#8288;280 [bob](https://github.com/stephenafamo/bob) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (31) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
+
+**Go SQL toolkit with query builder, generated models, factories and typed queries.**
+
+Bob is a set of Go packages that starts as a dialect-specific query builder and can be adopted step by step up to generated ORM models, test factories and sqlc-style typed query code. All layers support Postgres, MySQL/MariaDB and SQLite. It is a general database library with no AI features, so it fits this list only as a backend building block.
+
+- **+** Adoptable in layers, from raw query builder to generated ORM and factories
+- **+** Hand-written builder per dialect for Postgres, MySQL/MariaDB and SQLite
+- **+** Generates factories that create dependent rows for tests
+- **+** Generates typed Go code from hand-written SQL, like sqlc
+- **−** Go only; no support for other languages
+- **−** Supports only three databases: Postgres, MySQL/MariaDB, SQLite
+- **−** Query builder alone gives no type safety without generated mods
+- **−** No AI features; it is a general SQL library
+
+<sub>no GPU · Needs Postgres, MySQL/MariaDB or SQLite database · [Repo](https://github.com/stephenafamo/bob) · [📖 Docs ↗](https://bob.stephenafamo.com/docs) · [🌐 Site ↗](https://bob.stephenafamo.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bob/)</sub>
+
 <a name="helm-unittest"></a>
-### #&#8288;280 [helm-unittest](https://github.com/helm-unittest/helm-unittest) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
+### #&#8288;281 [helm-unittest](https://github.com/helm-unittest/helm-unittest) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
 
 **Helm plugin that unit-tests chart templates with YAML test suites.**
 
@@ -5016,7 +5034,7 @@ helm-unittest is a Helm plugin written in Go that renders a chart locally and ru
 <sub>no GPU · Docker · Needs Helm 3 or Helm 4 · [Repo](https://github.com/helm-unittest/helm-unittest) · [📖 Docs ↗](https://github.com/helm-unittest/helm-unittest/blob/main/DOCUMENT.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/helm-unittest/)</sub>
 
 <a name="openworkflow"></a>
-### #&#8288;281 [openworkflow](https://github.com/openworkflowdev/openworkflow) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;282 [openworkflow](https://github.com/openworkflowdev/openworkflow) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Nov 2026</sub>
 
 **TypeScript library for durable, resumable workflows backed by SQLite or Postgres.**
 
@@ -5034,7 +5052,7 @@ OpenWorkflow lets you define multi-step workflows in TypeScript with defineWorkf
 <sub>no GPU · Compose · Needs SQLite or PostgreSQL · [Repo](https://github.com/openworkflowdev/openworkflow) · [📖 Docs ↗](https://openworkflow.dev/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openworkflow/)</sub>
 
 <a name="storage"></a>
-### #&#8288;282 [storage](https://github.com/supabase/storage) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;283 [storage](https://github.com/supabase/storage) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Nov 2026</sub>
 
 **Object storage server with Postgres metadata and S3-compatible API.**
 
@@ -5052,7 +5070,7 @@ Supabase Storage is a TypeScript object storage service that exposes HTTP/REST, 
 <sub>no GPU · Docker + Compose · Needs Postgres, PostgREST, S3-compatible storage · port 5000 · [Repo](https://github.com/supabase/storage) · [📖 Docs ↗](https://supabase.io/docs/guides/storage) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/storage/)</sub>
 
 <a name="nuxt-hub-core"></a>
-### #&#8288;283 [nuxt-hub/core](https://github.com/nuxt-hub/core) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Nov 2026</sub>
+### #&#8288;284 [nuxt-hub/core](https://github.com/nuxt-hub/core) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Nov 2026</sub>
 
 **Nuxt module adding SQL database, blob storage, cache and KV to Nuxt apps.**
 
@@ -5069,7 +5087,7 @@ NuxtHub (@nuxthub/core) is a Nuxt module that adds optional server-side features
 <sub>no GPU · [Repo](https://github.com/nuxt-hub/core) · [📖 Docs ↗](https://hub.nuxt.com/docs/getting-started/installation) · [🌐 Site ↗](https://hub.nuxt.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nuxt-hub-core/)</sub>
 
 <a name="mongodb-odm"></a>
-### #&#8288;284 [mongodb-odm](https://github.com/doctrine/mongodb-odm) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
+### #&#8288;285 [mongodb-odm](https://github.com/doctrine/mongodb-odm) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
 
 **PHP object-document mapper for MongoDB, with a bundled coding-agent skill.**
 
@@ -5087,7 +5105,7 @@ Doctrine MongoDB ODM is a PHP library that maps PHP objects to MongoDB documents
 <sub>no GPU · Compose · Needs MongoDB, PHP, Composer · [Repo](https://github.com/doctrine/mongodb-odm) · [📖 Docs ↗](https://www.doctrine-project.org/projects/doctrine-mongodb-odm/en/stable/) · [🌐 Site ↗](https://www.doctrine-project.org/projects/mongodb-odm.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mongodb-odm/)</sub>
 
 <a name="helm-charts"></a>
-### #&#8288;285 [helm-charts](https://github.com/zopdev/helm-charts) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;286 [helm-charts](https://github.com/zopdev/helm-charts) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
 
 **Helm chart repository for datastores, apps and Kubernetes utilities.**
 
@@ -5105,7 +5123,7 @@ A Helm repository (helm.zop.dev) with charts for 18 datastores, including Postgr
 <sub>Needs Kubernetes cluster, Helm · [Repo](https://github.com/zopdev/helm-charts) · [🌐 Site ↗](https://helm.zop.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/helm-charts/)</sub>
 
 <a name="gun"></a>
-### #&#8288;286 [gun](https://github.com/amark/gun) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: widely used (84) · Freshness: recent (70) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · custom license · Nov 2026</sub>
+### #&#8288;287 [gun](https://github.com/amark/gun) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: widely used (85) · Freshness: recent (70) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · custom license · Nov 2026</sub>
 
 **Decentralized realtime graph database that syncs peer-to-peer in browsers and Node.**
 
@@ -5123,7 +5141,7 @@ GUN is a JavaScript graph synchronization engine that stores key/value, document
 <sub>no GPU · Docker · Needs Node.js, npm, @peculiar/webcrypto (Node/React Native, for SEA) · [Repo](https://github.com/amark/gun) · [▶️ Demo ↗](http://try.axe.eco/) · [📖 Docs ↗](https://gun.eco/docs/API) · [🌐 Site ↗](https://gun.eco/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gun/)</sub>
 
 <a name="neo4j"></a>
-### #&#8288;287 [neo4j](https://github.com/neo4j/neo4j) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: widely used (83) · Freshness: recent (70) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · GPL-3.0 · Oct 2026</sub>
+### #&#8288;288 [neo4j](https://github.com/neo4j/neo4j) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: widely used (83) · Freshness: recent (70) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · GPL-3.0 · Oct 2026</sub>
 
 **Graph database with ACID transactions, storing nodes and relationships.**
 
@@ -5141,7 +5159,7 @@ Neo4j is a Java graph database that stores data as nodes and relationships and q
 <sub>no GPU · Needs Java 21 (JDK), Apache Maven 3.9.11+ (build only) · port 7474 · [Repo](https://github.com/neo4j/neo4j) · [🌐 Site ↗](https://neo4j.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/neo4j/)</sub>
 
 <a name="loopback-next"></a>
-### #&#8288;288 [loopback-next](https://github.com/loopbackio/loopback-next) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · custom license · Nov 2026</sub>
+### #&#8288;289 [loopback-next](https://github.com/loopbackio/loopback-next) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · custom license · Nov 2026</sub>
 
 **TypeScript framework for building REST APIs defined with OpenAPI.**
 
@@ -5159,7 +5177,7 @@ LoopBack 4 is a TypeScript framework for building API servers that integrate wit
 <sub>no GPU · Needs Node.js · [Repo](https://github.com/loopbackio/loopback-next) · [📖 Docs ↗](https://loopback.io/doc/en/lb4/) · [🌐 Site ↗](https://loopback.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/loopback-next/)</sub>
 
 <a name="piccolo"></a>
-### #&#8288;289 [piccolo](https://github.com/piccolo-orm/piccolo) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (32) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Oct 2026</sub>
+### #&#8288;290 [piccolo](https://github.com/piccolo-orm/piccolo) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (33) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Oct 2026</sub>
 
 **Async and sync Python ORM and query builder with migrations and admin.**
 
@@ -5175,24 +5193,6 @@ Piccolo is a Python ORM and query builder that supports both asyncio and sync us
 - **−** No hosting or deployment layer; it is a library, not a backend service
 
 <sub>no GPU · Needs PostgreSQL or SQLite · [Repo](https://github.com/piccolo-orm/piccolo) · [📖 Docs ↗](https://piccolo-orm.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/piccolo/)</sub>
-
-<a name="bob"></a>
-### #&#8288;290 [bob](https://github.com/stephenafamo/bob) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
-
-**Go SQL toolkit with query builder, generated models, factories and typed queries.**
-
-Bob is a set of Go packages that starts as a dialect-specific query builder and can be adopted step by step up to generated ORM models, test factories and sqlc-style typed query code. All layers support Postgres, MySQL/MariaDB and SQLite. It is a general database library with no AI features, so it fits this list only as a backend building block.
-
-- **+** Adoptable in layers, from raw query builder to generated ORM and factories
-- **+** Hand-written builder per dialect for Postgres, MySQL/MariaDB and SQLite
-- **+** Generates factories that create dependent rows for tests
-- **+** Generates typed Go code from hand-written SQL, like sqlc
-- **−** Go only; no support for other languages
-- **−** Supports only three databases: Postgres, MySQL/MariaDB, SQLite
-- **−** Query builder alone gives no type safety without generated mods
-- **−** No AI features; it is a general SQL library
-
-<sub>no GPU · Needs Postgres, MySQL/MariaDB or SQLite database · [Repo](https://github.com/stephenafamo/bob) · [📖 Docs ↗](https://bob.stephenafamo.com/docs) · [🌐 Site ↗](https://bob.stephenafamo.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bob/)</sub>
 
 <a name="data-api-builder"></a>
 ### #&#8288;291 [data-api-builder](https://github.com/azure/data-api-builder) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
@@ -5212,8 +5212,26 @@ Data API builder (DAB) reads a JSON config and exposes tables, views and stored 
 
 <sub>no GPU · Docker · Needs NET 8 runtime or later, One of: Azure SQL, SQL Server, SQLDW, Cosmos DB, PostgreSQL, MySQL · port 5000 · [Repo](https://github.com/azure/data-api-builder) · [📖 Docs ↗](https://learn.microsoft.com/azure/data-api-builder/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/data-api-builder/)</sub>
 
+<a name="feder-cr-git-ai"></a>
+### #&#8288;292 [feder-cr/git-ai](https://github.com/feder-cr/git-ai) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 929 · custom license · Nov 2026</sub>
+
+**Git server for coding agents that lands concurrent changes by compare-and-swap.**
+
+gitai is a fork of GitLab's Gitaly that implements the server-centric source control design Anthropic described for Scion. Agents fetch sparse trees over gRPC, and changes are rebased and landed with a compare-and-swap, batched per branch instead of queued. Conflicts can go to a resolver you choose (any LLM, a deterministic tool, or none), and the server itself never calls a model.
+
+- **+** Batched landing: 200 of 250 changes landed vs 100-106 classic in the 50-agent benchmark
+- **+** Vendor neutral: server makes no LLM calls; resolvers are pluggable or optional
+- **+** Changeset log in SQLite or PostgreSQL, with packs in object storage and stateless nodes
+- **+** Per-agent tokens, RPC allowlist and branch policies; policy reloads on SIGUSR1
+- **−** Version 0.4.2; interfaces may change before 1.0
+- **−** Multi-node tested only on one machine; S3, GCS and Azure buckets untested
+- **−** Build needs Go 1.26, a C toolchain, Meson and Ninja; no Docker image mentioned
+- **−** Benchmark was run on the 0.3.0 tree and not repeated for 0.4.0
+
+<sub>no GPU · Needs Go 1.26, C toolchain, Meson, Ninja, SQLite or PostgreSQL, object storage (file, S3, GCS, Azure) · Models: any LLM provider for optional conflict resolution · [Repo](https://github.com/feder-cr/git-ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/feder-cr-git-ai/)</sub>
+
 <a name="deployer"></a>
-### #&#8288;292 [deployer](https://github.com/deployphp/deployer) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (73) · Freshness: active (97) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Aug 2026</sub>
+### #&#8288;293 [deployer](https://github.com/deployphp/deployer) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (74) · Freshness: active (97) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Aug 2026</sub>
 
 **PHP deployment tool with zero-downtime releases and framework recipes.**
 
@@ -5230,7 +5248,7 @@ Deployer is a PHP command-line tool that deploys applications to remote servers,
 <sub>no GPU · Docker · Needs PHP · [Repo](https://github.com/deployphp/deployer) · [📖 Docs ↗](https://deployer.org) · [🌐 Site ↗](https://deployer.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/deployer/)</sub>
 
 <a name="et"></a>
-### #&#8288;293 [et](https://github.com/egametang/et) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 10.0k · custom license · Nov 2026</sub>
+### #&#8288;294 [et](https://github.com/egametang/et) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 10.0k · custom license · Nov 2026</sub>
 
 **C# Unity and .NET MMO game framework with AI coding skills and analyzers.**
 
@@ -5248,7 +5266,7 @@ ET10 is a C# framework for online games, with a Unity client and a distributed .
 <sub>no GPU · Needs Unity, NET SDK, MongoDB · [Repo](https://github.com/egametang/et) · [🌐 Site ↗](https://et-framework.cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/et/)</sub>
 
 <a name="platform"></a>
-### #&#8288;294 [platform](https://github.com/orchidsoftware/platform) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (54) · Freshness: active (94) · Maintenance: fair (55) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Nov 2026</sub>
+### #&#8288;295 [platform](https://github.com/orchidsoftware/platform) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (55) · Freshness: active (94) · Maintenance: fair (55) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Nov 2026</sub>
 
 **Laravel package for building admin panels and back-office apps in PHP.**
 
@@ -5266,7 +5284,7 @@ Orchid is a Laravel package for building admin panels, back-office apps and dash
 <sub>no GPU · Needs Laravel, PHP · [Repo](https://github.com/orchidsoftware/platform) · [📖 Docs ↗](https://orchid.software/en/docs) · [🌐 Site ↗](https://orchid.software/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/platform/)</sub>
 
 <a name="fusio"></a>
-### #&#8288;295 [fusio](https://github.com/apioo/fusio) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (34) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;296 [fusio](https://github.com/apioo/fusio) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (35) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Nov 2026</sub>
 
 **PHP API gateway and management platform with developer portal and MCP support.**
 
@@ -5283,26 +5301,44 @@ Fusio is a self-hosted PHP backend that exposes databases and custom actions (PH
 
 <sub>no GPU · Needs MySQL, PostgreSQL or SQLite, Nginx or Apache (production), Ollama, OpenAI or Gemini (optional, AI agent) · Models: Ollama, ChatGPT, Gemini · port 8080 · [Repo](https://github.com/apioo/fusio) · [▶️ Demo ↗](https://demo.fusio-project.org) · [📖 Docs ↗](https://docs.fusio-project.org/) · [🌐 Site ↗](https://www.fusio-project.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fusio/)</sub>
 
-<a name="feder-cr-git-ai"></a>
-### #&#8288;296 [feder-cr/git-ai](https://github.com/feder-cr/git-ai) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 929 · custom license · Nov 2026</sub>
+<a name="firecms"></a>
+### #&#8288;297 [firecms](https://github.com/firecmsco/firecms) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · custom license · Nov 2026</sub>
 
-**Git server for coding agents that lands concurrent changes by compare-and-swap.**
+**React admin panel and headless CMS framework for Firebase Firestore.**
 
-gitai is a fork of GitLab's Gitaly that implements the server-centric source control design Anthropic described for Scion. Agents fetch sparse trees over gRPC, and changes are rebased and landed with a compare-and-swap, batched per branch instead of queued. Conflicts can go to a resolver you choose (any LLM, a deterministic tool, or none), and the server itself never calls a model.
+FireCMS is a React and TypeScript framework that generates CRUD tables, forms and entity views from a schema on top of Firebase/Firestore, with MongoDB support in the PRO edition. It scaffolds with `npx create-firecms-app` or runs as the managed FireCMS Cloud. The MIT core covers custom fields and views; the schema editor, AI features, history, import/export and user management are in BSL-licensed PRO or Cloud.
 
-- **+** Batched landing: 200 of 250 changes landed vs 100-106 classic in the 50-agent benchmark
-- **+** Vendor neutral: server makes no LLM calls; resolvers are pluggable or optional
-- **+** Changeset log in SQLite or PostgreSQL, with packs in object storage and stateless nodes
-- **+** Per-agent tokens, RPC allowlist and branch policies; policy reloads on SIGUSR1
-- **−** Version 0.4.2; interfaces may change before 1.0
-- **−** Multi-node tested only on one machine; S3, GCS and Azure buckets untested
-- **−** Build needs Go 1.26, a C toolchain, Meson and Ninja; no Docker image mentioned
-- **−** Benchmark was run on the 0.3.0 tree and not repeated for 0.4.0
+- **+** Spreadsheet, card and Kanban views generated from a schema, with real-time Firestore updates
+- **+** Custom fields and views are plain React components, with hooks for auth and side panels
+- **+** Can infer a schema from an existing Firestore or MongoDB collection
+- **+** Role-based permissions for collections, fields and actions
+- **−** Schema editor, AI autofill, DataTalk, history and import/export are not in the MIT Community edition
+- **−** PRO packages use the Business Source License, so the license is mixed
+- **−** Tied to Firebase/Firestore; MongoDB support is PRO only and not in Cloud
+- **−** Cloud is a paid SaaS after a 1-month trial
 
-<sub>no GPU · Needs Go 1.26, C toolchain, Meson, Ninja, SQLite or PostgreSQL, object storage (file, S3, GCS, Azure) · Models: any LLM provider for optional conflict resolution · [Repo](https://github.com/feder-cr/git-ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/feder-cr-git-ai/)</sub>
+<sub>no GPU · Needs Firebase, Firestore, Firebase Auth, Firebase Storage, MongoDB (PRO, optional) · Models: OpenAI, Google Gemini · [Repo](https://github.com/firecmsco/firecms) · [▶️ Demo ↗](https://demo.firecms.co) · [📖 Docs ↗](https://firecms.co/docs) · [🌐 Site ↗](https://firecms.co) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/firecms/)</sub>
+
+<a name="enroute"></a>
+### #&#8288;298 [enroute](https://github.com/enroute-sh/enroute) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 468 · Apache-2.0 · Nov 2026</sub>
+
+**Programmable Git server in Rust that stores repositories in object storage.**
+
+Enroute is a Git server written in Rust that terminates smart HTTP Git connections and exposes a gRPC API. Repositories are stored as immutable layers in S3, GCS or Azure Blob, with a replicated log per repository on three ledger nodes. Opt-in hooks for authentication, visibility, pre-receive and post-receive let your application decide access and which pushes land.
+
+- **+** One binary with no external database; a local directory works as the object store
+- **+** Claims over 7,500 pushes per second to a single repository, acknowledged after majority ledger disk write
+- **+** Same binary scales from one node to separate compute and three or more ledger nodes
+- **+** Hooks and gRPC API let you build custom code hosting without forking the server
+- **−** Early status: any 0.x release can change storage format, configuration and API
+- **−** Storage format changes require moving repositories to a new deployment
+- **−** Only smart HTTP today; SSH and git:// transports are on the roadmap
+- **−** Pull requests are disabled; patches go by email under a CLA assigning rights
+
+<sub>no GPU · Needs Object storage (S3, Google Cloud Storage, Azure Blob, or local directory), Persistent disk per ledger node · port 8080 · [Repo](https://github.com/enroute-sh/enroute) · [🌐 Site ↗](https://enroute.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/enroute/)</sub>
 
 <a name="tile38"></a>
-### #&#8288;297 [tile38](https://github.com/tidwall/tile38) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.8k · MIT · Nov 2026</sub>
+### #&#8288;299 [tile38](https://github.com/tidwall/tile38) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.8k · MIT · Nov 2026</sub>
 
 **In-memory geospatial database with spatial search and realtime geofencing.**
 
@@ -5320,7 +5356,7 @@ Tile38 is a Go server that stores lat/lon points, bounding boxes, Geohashes, and
 <sub>no GPU · Docker · port 9851 · [Repo](https://github.com/tidwall/tile38) · [📖 Docs ↗](https://tile38.com/commands) · [🌐 Site ↗](https://tile38.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tile38/)</sub>
 
 <a name="ignite"></a>
-### #&#8288;298 [apache/ignite](https://github.com/apache/ignite) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;300 [apache/ignite](https://github.com/apache/ignite) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Nov 2026</sub>
 
 **Distributed in-memory database with SQL, ACID transactions and compute APIs.**
 
@@ -5337,8 +5373,26 @@ Apache Ignite is a distributed database written in Java that keeps data in memor
 
 <sub>no GPU · [Repo](https://github.com/apache/ignite) · [📖 Docs ↗](https://ignite.apache.org/docs/latest/) · [🌐 Site ↗](https://ignite.apache.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ignite/)</sub>
 
+<a name="sqladmin"></a>
+### #&#8288;301 [sqladmin](https://github.com/smithyhq/sqladmin) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: known (41) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · BSD-3-Clause · Sep 2026</sub>
+
+**Admin interface for SQLAlchemy models on Starlette and FastAPI apps.**
+
+SQLAdmin mounts a web admin UI (default path /admin) onto a Starlette or FastAPI app and generates CRUD views from SQLAlchemy models. Views are declared as ModelView subclasses, forms are built with WTForms, and the UI uses Tabler. It supports sync and async SQLAlchemy engines and SQLModel. It is a general database admin library, not an AI tool.
+
+- **+** Small API: one ModelView subclass per model, registered with admin.add_view
+- **+** Works with both sync and async SQLAlchemy engines, plus SQLModel
+- **+** Optional extras for session auth (auth) and i18n via Babel
+- **+** Public live demo and hosted documentation
+- **−** Only works with SQLAlchemy models; no other ORMs
+- **−** Requires a Starlette or FastAPI host app; not standalone
+- **−** Authentication is not on by default and needs the auth extra plus your own backend
+- **−** No AI features; it is a generic admin panel
+
+<sub>no GPU · Needs SQLAlchemy, Starlette or FastAPI, WTForms, itsdangerous (auth extra), babel (i18n extra) · [Repo](https://github.com/smithyhq/sqladmin) · [▶️ Demo ↗](https://sqladmin-demo.vercel.app/admin) · [📖 Docs ↗](https://smithyhq.github.io/sqladmin) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sqladmin/)</sub>
+
 <a name="nest-admin"></a>
-### #&#8288;299 [buqiyuan/nest-admin](https://github.com/buqiyuan/nest-admin) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Nov 2026</sub>
+### #&#8288;302 [buqiyuan/nest-admin](https://github.com/buqiyuan/nest-admin) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Nov 2026</sub>
 
 **NestJS and Vue 3 role-based admin system with MySQL and Redis.**
 
@@ -5356,7 +5410,7 @@ A split frontend/backend admin system: a NestJS + TypeORM API backed by MySQL an
 <sub>no GPU · Docker + Compose · Needs MySQL 8+, Redis, Node.js 20+, pnpm, Docker 20+ with Compose 2.17+ · port 7001 · [Repo](https://github.com/buqiyuan/nest-admin) · [▶️ Demo ↗](https://vue3-antdv-admin.pages.dev) · [📖 Docs ↗](https://nest-admin-api.pages.dev/api-docs/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nest-admin/)</sub>
 
 <a name="sqlite-data"></a>
-### #&#8288;300 [sqlite-data](https://github.com/pointfreeco/sqlite-data) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: known (32) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Nov 2026</sub>
+### #&#8288;303 [sqlite-data](https://github.com/pointfreeco/sqlite-data) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: known (33) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Nov 2026</sub>
 
 **Swift SQLite persistence library replacing SwiftData, with CloudKit sync.**
 
@@ -5373,26 +5427,26 @@ SQLiteData is a Swift package built on GRDB and StructuredQueries that gives App
 
 <sub>no GPU · Needs GRDB, StructuredQueries, CloudKit (optional sync) · [Repo](https://github.com/pointfreeco/sqlite-data) · [📖 Docs ↗](https://swiftpackageindex.com/pointfreeco/sqlite-data/main/documentation/sqlitedata) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sqlite-data/)</sub>
 
-<a name="firecms"></a>
-### #&#8288;301 [firecms](https://github.com/firecmsco/firecms) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · custom license · Nov 2026</sub>
+<a name="neo4j-python-driver"></a>
+### #&#8288;304 [neo4j-python-driver](https://github.com/neo4j/neo4j-python-driver) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · custom license · Nov 2026</sub>
 
-**React admin panel and headless CMS framework for Firebase Firestore.**
+**Official Neo4j Bolt driver for running Cypher queries from Python.**
 
-FireCMS is a React and TypeScript framework that generates CRUD tables, forms and entity views from a schema on top of Firebase/Firestore, with MongoDB support in the PRO edition. It scaffolds with `npx create-firecms-app` or runs as the managed FireCMS Cloud. The MIT core covers custom fields and views; the schema editor, AI features, history, import/export and user management are in BSL-licensed PRO or Cloud.
+The official Python driver for Neo4j, speaking the Bolt protocol. It exposes GraphDatabase.driver and execute_query for running Cypher against a Neo4j server, with routing control for reads and writes. It supports Python 3.11 through 3.15, and an optional Rust extension package is available for better performance.
 
-- **+** Spreadsheet, card and Kanban views generated from a schema, with real-time Firestore updates
-- **+** Custom fields and views are plain React components, with hooks for auth and side panels
-- **+** Can infer a schema from an existing Firestore or MongoDB collection
-- **+** Role-based permissions for collections, fields and actions
-- **−** Schema editor, AI autofill, DataTalk, history and import/export are not in the MIT Community edition
-- **−** PRO packages use the Business Source License, so the license is mixed
-- **−** Tied to Firebase/Firestore; MongoDB support is PRO only and not in Cloud
-- **−** Cloud is a paid SaaS after a 1-month trial
+- **+** Maintained by Neo4j, with a stated policy of no breaking API changes within a major version
+- **+** Supports Python 3.11 to 3.15
+- **+** Optional Rust extensions (neo4j-rust-ext) for better performance
+- **+** Manual, full API docs, migration guide and example project are linked
+- **−** Only talks to Neo4j servers; no other graph or database backends
+- **−** Requires a separate running Neo4j server
+- **−** Rust extensions are not installed by default
+- **−** Not an AI project itself; no model or vector-search features are described
 
-<sub>no GPU · Needs Firebase, Firestore, Firebase Auth, Firebase Storage, MongoDB (PRO, optional) · Models: OpenAI, Google Gemini · [Repo](https://github.com/firecmsco/firecms) · [▶️ Demo ↗](https://demo.firecms.co) · [📖 Docs ↗](https://firecms.co/docs) · [🌐 Site ↗](https://firecms.co) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/firecms/)</sub>
+<sub>no GPU · Needs Neo4j server · [Repo](https://github.com/neo4j/neo4j-python-driver) · [📖 Docs ↗](https://neo4j.com/docs/python-manual/current/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/neo4j-python-driver/)</sub>
 
 <a name="orange-orm"></a>
-### #&#8288;302 [orange-orm](https://github.com/alfateam/orange-orm) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · ISC · Nov 2026</sub>
+### #&#8288;305 [orange-orm](https://github.com/alfateam/orange-orm) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · ISC · Nov 2026</sub>
 
 **Active Record ORM for Node.js, Bun and Deno with no code generation.**
 
@@ -5409,26 +5463,8 @@ Orange ORM maps tables and relations (hasOne, hasMany, references) to typed obje
 
 <sub>no GPU · Needs sqlite3 (Node 21 and earlier), pg, mysql2, tedious, oracledb, @electric-sql/pglite, msnodesqlv8 · [Repo](https://github.com/alfateam/orange-orm) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/orange-orm/)</sub>
 
-<a name="enroute"></a>
-### #&#8288;303 [enroute](https://github.com/enroute-sh/enroute) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 468 · Apache-2.0 · Nov 2026</sub>
-
-**Programmable Git server in Rust that stores repositories in object storage.**
-
-Enroute is a Git server written in Rust that terminates smart HTTP Git connections and exposes a gRPC API. Repositories are stored as immutable layers in S3, GCS or Azure Blob, with a replicated log per repository on three ledger nodes. Opt-in hooks for authentication, visibility, pre-receive and post-receive let your application decide access and which pushes land.
-
-- **+** One binary with no external database; a local directory works as the object store
-- **+** Claims over 7,500 pushes per second to a single repository, acknowledged after majority ledger disk write
-- **+** Same binary scales from one node to separate compute and three or more ledger nodes
-- **+** Hooks and gRPC API let you build custom code hosting without forking the server
-- **−** Early status: any 0.x release can change storage format, configuration and API
-- **−** Storage format changes require moving repositories to a new deployment
-- **−** Only smart HTTP today; SSH and git:// transports are on the roadmap
-- **−** Pull requests are disabled; patches go by email under a CLA assigning rights
-
-<sub>no GPU · Needs Object storage (S3, Google Cloud Storage, Azure Blob, or local directory), Persistent disk per ledger node · port 8080 · [Repo](https://github.com/enroute-sh/enroute) · [🌐 Site ↗](https://enroute.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/enroute/)</sub>
-
 <a name="ent"></a>
-### #&#8288;304 [ent](https://github.com/ent/ent) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: widely used (82) · Freshness: active (94) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;306 [ent](https://github.com/ent/ent) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: widely used (82) · Freshness: active (94) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Oct 2026</sub>
 
 **Entity framework for Go that generates typed database code from schemas.**
 
@@ -5446,7 +5482,7 @@ ent models a database schema as Go code and generates a statically typed API for
 <sub>no GPU · Needs MySQL, MariaDB, TiDB, PostgreSQL, CockroachDB, SQLite, Gremlin · [Repo](https://github.com/ent/ent) · [📖 Docs ↗](https://entgo.io) · [🌐 Site ↗](https://entgo.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ent/)</sub>
 
 <a name="badger"></a>
-### #&#8288;305 [badger](https://github.com/dgraph-io/badger) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;307 [badger](https://github.com/dgraph-io/badger) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Oct 2026</sub>
 
 **Embeddable key-value database for Go with ACID transactions.**
 
@@ -5464,7 +5500,7 @@ BadgerDB is an embeddable, persistent key-value store written in pure Go, with n
 <sub>no GPU · Needs Go 1.23 or above · [Repo](https://github.com/dgraph-io/badger) · [📖 Docs ↗](https://badger.dgraph.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/badger/)</sub>
 
 <a name="im-server"></a>
-### #&#8288;306 [im-server](https://github.com/juggleim/im-server) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (46) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;308 [im-server](https://github.com/juggleim/im-server) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (47) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Nov 2026</sub>
 
 **Self-hosted instant messaging server in Go over Protobuf and WebSocket.**
 
@@ -5481,44 +5517,8 @@ JuggleIM is a multi-tenant instant messaging backend written in Go. Clients conn
 
 <sub>no GPU · Docker + Compose · Needs MySQL, MongoDB (optional) · port 8090 · [Repo](https://github.com/juggleim/im-server) · [📖 Docs ↗](https://www.juggle.im/docs/guide/intro/) · [🌐 Site ↗](https://www.juggle.im) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/im-server/)</sub>
 
-<a name="neo4j-python-driver"></a>
-### #&#8288;307 [neo4j-python-driver](https://github.com/neo4j/neo4j-python-driver) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · custom license · Nov 2026</sub>
-
-**Official Neo4j Bolt driver for running Cypher queries from Python.**
-
-The official Python driver for Neo4j, speaking the Bolt protocol. It exposes GraphDatabase.driver and execute_query for running Cypher against a Neo4j server, with routing control for reads and writes. It supports Python 3.11 through 3.15, and an optional Rust extension package is available for better performance.
-
-- **+** Maintained by Neo4j, with a stated policy of no breaking API changes within a major version
-- **+** Supports Python 3.11 to 3.15
-- **+** Optional Rust extensions (neo4j-rust-ext) for better performance
-- **+** Manual, full API docs, migration guide and example project are linked
-- **−** Only talks to Neo4j servers; no other graph or database backends
-- **−** Requires a separate running Neo4j server
-- **−** Rust extensions are not installed by default
-- **−** Not an AI project itself; no model or vector-search features are described
-
-<sub>no GPU · Needs Neo4j server · [Repo](https://github.com/neo4j/neo4j-python-driver) · [📖 Docs ↗](https://neo4j.com/docs/python-manual/current/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/neo4j-python-driver/)</sub>
-
-<a name="nodedb"></a>
-### #&#8288;308 [nodedb](https://github.com/nodedb-lab/nodedb) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 257 · custom license · Nov 2026</sub>
-
-**Multi-model database in Rust for agent memory, embedded or clustered.**
-
-NodeDB is a Rust database that combines vector, graph, full-text, document, columnar, timeseries, spatial, key-value and array engines in one process, queried over the PostgreSQL wire protocol. It runs as a single-node or distributed server (Origin) or as an embedded library (NodeDB-Lite) that syncs to the server via CRDTs. It targets agent memory but is a general-purpose database; the server is currently public beta at v0.6.2.
-
-- **+** Eight engines share one process, so vector, graph and full-text queries need no network hops
-- **+** Speaks pgwire, HTTP, WebSocket, RESP, ILP and native MessagePack; works with psql
-- **+** NodeDB-Lite embeds on mobile, desktop and browser (WASM, experimental) with offline CRDT sync
-- **+** Row-level security, RBAC, hash-chained audit log and per-tenant encryption included
-- **−** Public beta: on-disk format changes between minors; 0.5 data directories cannot open in 0.6
-- **−** Server is BSL 1.1, which forbids offering it as a hosted database service
-- **−** Requires Linux kernel 5.1 or newer for io_uring
-- **−** High-cardinality GROUP BY runs 3-10x slower than ClickHouse in its own benchmark
-
-<sub>GPU optional · Docker + Compose · port 6480 · [Repo](https://github.com/nodedb-lab/nodedb) · [📖 Docs ↗](https://nodedb.dev/docs) · [🌐 Site ↗](https://nodedb.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nodedb/)</sub>
-
 <a name="agensgraph"></a>
-### #&#8288;309 [agensgraph](https://github.com/skaiworldwide-oss/agensgraph) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;309 [agensgraph](https://github.com/skaiworldwide-oss/agensgraph) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Oct 2026</sub>
 
 **PostgreSQL fork with a built-in property graph queried via SQL, openCypher and GQL.**
 
@@ -5535,8 +5535,26 @@ AgensGraph is a fork of PostgreSQL, not an extension, that stores graphs and rel
 
 <sub>no GPU · Models: pgvector embeddings, MCP clients, LangChain, LlamaIndex, LightRAG · [Repo](https://github.com/skaiworldwide-oss/agensgraph) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agensgraph/)</sub>
 
+<a name="nodedb"></a>
+### #&#8288;310 [nodedb](https://github.com/nodedb-lab/nodedb) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 257 · custom license · Nov 2026</sub>
+
+**Multi-model database in Rust for agent memory, embedded or clustered.**
+
+NodeDB is a Rust database that combines vector, graph, full-text, document, columnar, timeseries, spatial, key-value and array engines in one process, queried over the PostgreSQL wire protocol. It runs as a single-node or distributed server (Origin) or as an embedded library (NodeDB-Lite) that syncs to the server via CRDTs. It targets agent memory but is a general-purpose database; the server is currently public beta at v0.6.2.
+
+- **+** Eight engines share one process, so vector, graph and full-text queries need no network hops
+- **+** Speaks pgwire, HTTP, WebSocket, RESP, ILP and native MessagePack; works with psql
+- **+** NodeDB-Lite embeds on mobile, desktop and browser (WASM, experimental) with offline CRDT sync
+- **+** Row-level security, RBAC, hash-chained audit log and per-tenant encryption included
+- **−** Public beta: on-disk format changes between minors; 0.5 data directories cannot open in 0.6
+- **−** Server is BSL 1.1, which forbids offering it as a hosted database service
+- **−** Requires Linux kernel 5.1 or newer for io_uring
+- **−** High-cardinality GROUP BY runs 3-10x slower than ClickHouse in its own benchmark
+
+<sub>GPU optional · Docker + Compose · port 6480 · [Repo](https://github.com/nodedb-lab/nodedb) · [📖 Docs ↗](https://nodedb.dev/docs) · [🌐 Site ↗](https://nodedb.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nodedb/)</sub>
+
 <a name="robustmq"></a>
-### #&#8288;310 [robustmq](https://github.com/robustmq/robustmq) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (31) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;311 [robustmq](https://github.com/robustmq/robustmq) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (31) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · Apache-2.0 · Nov 2026</sub>
 
 **Rust message broker for MQTT, Kafka, NATS and AMQP on shared storage.**
 
@@ -5554,7 +5572,7 @@ RobustMQ is a single-binary message broker written in Rust, with built-in Raft m
 <sub>no GPU · Docker + Compose · port 58080 · [Repo](https://github.com/robustmq/robustmq) · [▶️ Demo ↗](http://demo.robustmq.com:58080) · [🌐 Site ↗](https://robustmq.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/robustmq/)</sub>
 
 <a name="go-spring"></a>
-### #&#8288;311 [go-spring](https://github.com/go-spring/go-spring) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;312 [go-spring](https://github.com/go-spring/go-spring) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (30) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Nov 2026</sub>
 
 **Spring Boot-style dependency injection and starter framework for Go services.**
 
@@ -5571,8 +5589,26 @@ Go-Spring is a Go application framework with an IoC container, constructor-based
 
 <sub>no GPU · [Repo](https://github.com/go-spring/go-spring) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/go-spring/)</sub>
 
+<a name="pop"></a>
+### #&#8288;313 [pop](https://github.com/gobuffalo/pop) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Nov 2026</sub>
+
+**Go library for CRUD, migrations and queries on top of sqlx.**
+
+Pop is a Go library that wraps sqlx to handle CRUD operations, schema migrations and query building. It follows ActiveRecord-style conventions: an id column, automatic created_at and updated_at timestamps, and pluralized snake_case table names. It also has a CLI toolbox for migrations. It has no AI features.
+
+- **+** Convention-based mapping: id, created_at, updated_at and table names need no configuration
+- **+** Covers CRUD, migrations and query building in one Go package
+- **+** Built on sqlx, so it keeps familiar Go SQL semantics
+- **+** MIT license with a CLI toolbox and hosted documentation
+- **−** Requires an id column and an ID struct field on every model
+- **−** No AI or LLM features, so it is off-topic for an AI project list
+- **−** Go only; it is a library, not a standalone backend or service
+- **−** README is brief; usage detail lives on the external Buffalo docs site
+
+<sub>no GPU · Compose · Needs sqlx · [Repo](https://github.com/gobuffalo/pop) · [📖 Docs ↗](https://gobuffalo.io/docs/db/getting-started) · [🌐 Site ↗](https://gobuffalo.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pop/)</sub>
+
 <a name="mongoengine"></a>
-### #&#8288;312 [mongoengine](https://github.com/mongoengine/mongoengine) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (51) · Freshness: active (93) · Maintenance: patchy (43) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Sep 2026</sub>
+### #&#8288;314 [mongoengine](https://github.com/mongoengine/mongoengine) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (51) · Freshness: active (93) · Maintenance: patchy (43) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Sep 2026</sub>
 
 **Python object-document mapper for MongoDB built on PyMongo.**
 
@@ -5590,7 +5626,7 @@ MongoEngine maps Python classes to MongoDB collections, with typed fields, valid
 <sub>no GPU · Docker + Compose · Needs MongoDB, PyMongo >=4.0, Python >=3.10 · [Repo](https://github.com/mongoengine/mongoengine) · [📖 Docs ↗](https://mongoengine-odm.readthedocs.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mongoengine/)</sub>
 
 <a name="faasd"></a>
-### #&#8288;313 [faasd](https://github.com/openfaas/faasd) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (43) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · custom license · Nov 2026</sub>
+### #&#8288;315 [faasd](https://github.com/openfaas/faasd) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (44) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · custom license · Nov 2026</sub>
 
 **Single-host serverless functions runtime on containerd, using OpenFaaS components.**
 
@@ -5607,8 +5643,26 @@ faasd runs OpenFaaS on one Linux host without Kubernetes. It is a single Go bina
 
 <sub>RAM ≥ 2 GB · no GPU · Compose · Needs containerd, CNI, systemd · [Repo](https://github.com/openfaas/faasd) · [📖 Docs ↗](https://docs.openfaas.com/deployment/edge/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/faasd/)</sub>
 
+<a name="butterbase"></a>
+### #&#8288;316 [butterbase](https://github.com/butterbase-ai/butterbase) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (42) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Nov 2026</sub>
+
+**Open-source backend with per-app Postgres, functions, RAG and a built-in MCP server.**
+
+Butterbase is a Fastify-based backend that gives each app its own Postgres database with RLS, auto-generated REST, auth, S3/R2 storage, Deno serverless functions, realtime, a KV store and Durable Objects. It adds an AI gateway, managed RAG collections and graph-spec agents, and exposes all of it as MCP tools at /mcp. The repo also ships a Claude Code plugin and two full app templates (CRM and support agent).
+
+- **+** Real per-app Postgres with RLS, migrations and auto-generated REST, so no proprietary datastore
+- **+** Every capability is exposed as MCP tools over HTTP at /mcp or stdio via npx @butterbase/mcp
+- **+** Apache-2.0 with the runtime data plane included; no feature-gated community edition
+- **+** Includes AI gateway, RAG, agents, KV, realtime and Durable Objects alongside auth and storage
+- **−** Self-host setup is manual: submodules, npm ci, compose, then separate migrations and a dev-user seed
+- **−** Self-hosted AI gateway has no upstream router adapters; you must implement RouterAdapter yourself
+- **−** Billing, multi-region orchestration and dashboards are private to the managed cloud
+- **−** `butterbase clone` of the templates requires a managed butterbase.ai account
+
+<sub>no GPU · Compose · Needs Docker, Node 22+, PostgreSQL, Redis, S3/R2 (LocalStack locally), Cloudflare Workers, Deno · Models: unknown · port 4000 · [Repo](https://github.com/butterbase-ai/butterbase) · [📖 Docs ↗](https://docs.butterbase.ai/core-concepts/office-clients/) · [🌐 Site ↗](https://butterbase.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/butterbase/)</sub>
+
 <a name="lucky"></a>
-### #&#8288;314 [lucky](https://github.com/luckyframework/lucky) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (40) · Freshness: active (97) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Nov 2026</sub>
+### #&#8288;317 [lucky](https://github.com/luckyframework/lucky) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (40) · Freshness: active (97) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Nov 2026</sub>
 
 **Type-safe Crystal web framework with compile-time checked routes and queries.**
 
@@ -5626,7 +5680,7 @@ Lucky is a full-stack web framework written in Crystal. It provides actions for 
 <sub>no GPU · Docker + Compose · Needs Crystal, PostgreSQL · [Repo](https://github.com/luckyframework/lucky) · [📖 Docs ↗](https://luckyframework.org/guides) · [🌐 Site ↗](https://luckyframework.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lucky/)</sub>
 
 <a name="webman"></a>
-### #&#8288;315 [webman](https://github.com/walkor/webman) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (39) · Freshness: active (92) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Oct 2026</sub>
+### #&#8288;318 [webman](https://github.com/walkor/webman) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (40) · Freshness: active (92) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Oct 2026</sub>
 
 **PHP web framework built on the workerman event-driven server.**
 
@@ -5642,26 +5696,8 @@ webman is a PHP web framework built on workerman, a resident-memory PHP server, 
 
 <sub>no GPU · Docker + Compose · Needs PHP, workerman · [Repo](https://github.com/walkor/webman) · [📖 Docs ↗](https://webman.workerman.net) · [🌐 Site ↗](https://www.workerman.net/webman) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/webman/)</sub>
 
-<a name="pop"></a>
-### #&#8288;316 [pop](https://github.com/gobuffalo/pop) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Nov 2026</sub>
-
-**Go library for CRUD, migrations and queries on top of sqlx.**
-
-Pop is a Go library that wraps sqlx to handle CRUD operations, schema migrations and query building. It follows ActiveRecord-style conventions: an id column, automatic created_at and updated_at timestamps, and pluralized snake_case table names. It also has a CLI toolbox for migrations. It has no AI features.
-
-- **+** Convention-based mapping: id, created_at, updated_at and table names need no configuration
-- **+** Covers CRUD, migrations and query building in one Go package
-- **+** Built on sqlx, so it keeps familiar Go SQL semantics
-- **+** MIT license with a CLI toolbox and hosted documentation
-- **−** Requires an id column and an ID struct field on every model
-- **−** No AI or LLM features, so it is off-topic for an AI project list
-- **−** Go only; it is a library, not a standalone backend or service
-- **−** README is brief; usage detail lives on the external Buffalo docs site
-
-<sub>no GPU · Compose · Needs sqlx · [Repo](https://github.com/gobuffalo/pop) · [📖 Docs ↗](https://gobuffalo.io/docs/db/getting-started) · [🌐 Site ↗](https://gobuffalo.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pop/)</sub>
-
 <a name="madong-admin-saas"></a>
-### #&#8288;317 [madong-admin-saas](https://github.com/madong-code/madong-admin-saas) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;319 [madong-admin-saas](https://github.com/madong-code/madong-admin-saas) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
 
 **Multi-tenant PHP admin backend on Webman with tenant isolation and plugins.**
 
@@ -5679,7 +5715,7 @@ Madong-Saas is the server side of a multi-tenant admin system built on the Webma
 <sub>no GPU · Needs PHP 8.2-8.4, Composer 2.x, MySQL 5.7/8.0, Redis 5.0+ · port 8500 · [Repo](https://github.com/madong-code/madong-admin-saas) · [📖 Docs ↗](https://madong.tech) · [🌐 Site ↗](https://madong.tech) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/madong-admin-saas/)</sub>
 
 <a name="madong-admin"></a>
-### #&#8288;318 [madong-admin](https://github.com/madong-code/madong-admin) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;320 [madong-admin](https://github.com/madong-code/madong-admin) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
 
 **PHP Webman admin backend with plugins, code generator and two admin UIs.**
 
@@ -5697,7 +5733,7 @@ Madong is a PHP 8.2–8.4 backend for admin panels, built on Webman 2.2 with MyS
 <sub>no GPU · Needs PHP 8.2-8.4, MySQL 8.0+, Redis 7.0+, Composer 2.x, Node.js with pnpm, Nginx or Apache · port 8500 · [Repo](https://github.com/madong-code/madong-admin) · [▶️ Demo ↗](http://v5.madong.tech/admin) · [📖 Docs ↗](https://madong.tech) · [🌐 Site ↗](https://madong.tech) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/madong-admin/)</sub>
 
 <a name="spring-boot-starter"></a>
-### #&#8288;319 [spring-boot-starter](https://github.com/mybatis/spring-boot-starter) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;321 [spring-boot-starter](https://github.com/mybatis/spring-boot-starter) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · Apache-2.0 · Nov 2026</sub>
 
 **Spring Boot auto-configuration and starters for the MyBatis SQL mapper.**
 
@@ -5714,26 +5750,26 @@ Java library that auto-configures MyBatis inside Spring Boot applications, with 
 
 <sub>no GPU · Needs Java 17+, Spring Boot, MyBatis 3.5, MyBatis-Spring · [Repo](https://github.com/mybatis/spring-boot-starter) · [📖 Docs ↗](http://www.mybatis.org/spring-boot-starter/mybatis-spring-boot-autoconfigure) · [🌐 Site ↗](https://mybatis.org/spring-boot-starter/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/spring-boot-starter/)</sub>
 
-<a name="butterbase"></a>
-### #&#8288;320 [butterbase](https://github.com/butterbase-ai/butterbase) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (42) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Nov 2026</sub>
+<a name="mica"></a>
+### #&#8288;322 [mica](https://github.com/lets-mica/mica) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (36) · Freshness: active (90) · Maintenance: patchy (32) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · LGPL-3.0 · Nov 2026</sub>
 
-**Open-source backend with per-app Postgres, functions, RAG and a built-in MCP server.**
+**Spring Boot and Spring Cloud base components and utilities for Java microservices.**
 
-Butterbase is a Fastify-based backend that gives each app its own Postgres database with RLS, auto-generated REST, auth, S3/R2 storage, Deno serverless functions, realtime, a KV store and Durable Objects. It adds an AI gateway, managed RAG collections and graph-spec agents, and exposes all of it as MCP tools at /mcp. The repo also ships a Claude Code plugin and two full app templates (CRM and support agent).
+Mica is a Java library set (Maven BOM net.dreamlu:mica-bom) of base components and utility toolkits for Spring Boot and Spring Cloud microservices, supporting both Spring Web and WebFlux. Release lines track Spring Boot versions: 4.0.x, 3.5.x and 3.4.x are maintained. It contains no AI or model features, so it fits this list only loosely as a backend building block.
 
-- **+** Real per-app Postgres with RLS, migrations and auto-generated REST, so no proprietary datastore
-- **+** Every capability is exposed as MCP tools over HTTP at /mcp or stdio via npx @butterbase/mcp
-- **+** Apache-2.0 with the runtime data plane included; no feature-gated community edition
-- **+** Includes AI gateway, RAG, agents, KV, realtime and Durable Objects alongside auth and storage
-- **−** Self-host setup is manual: submodules, npm ci, compose, then separate migrations and a dev-user seed
-- **−** Self-hosted AI gateway has no upstream router adapters; you must implement RouterAdapter yourself
-- **−** Billing, multi-region orchestration and dashboards are private to the managed cloud
-- **−** `butterbase clone` of the templates requires a managed butterbase.ai account
+- **+** Version numbers follow Spring Boot, with maintained lines for 4.0, 3.5 and 3.4
+- **+** Supports both Spring Web and WebFlux
+- **+** Published to Maven Central, with auto-published SNAPSHOT builds after each push
+- **+** Related modules exist for MQTT, WeChat and Spring Boot starter generation
+- **−** No AI, LLM or agent functionality; it is a general Java service library
+- **−** Primary docs and README are in Chinese; the English README is a separate file
+- **−** LGPL-3.0 plus a stated 19999 fee for closed-source modification without consent
+- **−** Known Lombok issue breaks Map/Bean conversion for properties like xX; no fix planned
 
-<sub>no GPU · Compose · Needs Docker, Node 22+, PostgreSQL, Redis, S3/R2 (LocalStack locally), Cloudflare Workers, Deno · Models: unknown · port 4000 · [Repo](https://github.com/butterbase-ai/butterbase) · [📖 Docs ↗](https://docs.butterbase.ai/core-concepts/office-clients/) · [🌐 Site ↗](https://butterbase.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/butterbase/)</sub>
+<sub>no GPU · Needs JDK 17+, Spring Boot, Maven · [Repo](https://github.com/lets-mica/mica) · [🌐 Site ↗](http://wiki.dreamlu.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mica/)</sub>
 
 <a name="ruoyi-cloud"></a>
-### #&#8288;321 [ruoyi-cloud](https://github.com/yangzongzhuan/ruoyi-cloud) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (30) · Freshness: active (95) · Maintenance: fair (59) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
+### #&#8288;323 [ruoyi-cloud](https://github.com/yangzongzhuan/ruoyi-cloud) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (30) · Freshness: active (95) · Maintenance: fair (59) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
 
 **Spring Cloud and Vue admin platform with code generation.**
 
@@ -5751,7 +5787,7 @@ RuoYi-Cloud is the microservice edition of the RuoYi admin framework. The backen
 <sub>no GPU · Docker + Compose · Needs Nacos, Redis, Sentinel, Seata · port 80 · [Repo](https://github.com/yangzongzhuan/ruoyi-cloud) · [▶️ Demo ↗](http://ruoyi.vip) · [📖 Docs ↗](http://doc.ruoyi.vip) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ruoyi-cloud/)</sub>
 
 <a name="cot"></a>
-### #&#8288;322 [cot](https://github.com/cot-rs/cot) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;324 [cot](https://github.com/cot-rs/cot) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
 
 **Django-style web framework for Rust with its own ORM and admin panel.**
 
@@ -5768,7 +5804,7 @@ Cot is a batteries-included Rust web framework built on axum, with an API modele
 <sub>no GPU · Compose · Needs Rust toolchain, cot-cli · [Repo](https://github.com/cot-rs/cot) · [📖 Docs ↗](https://cot.rs/guide/latest/) · [🌐 Site ↗](https://cot.rs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cot/)</sub>
 
 <a name="wcdb"></a>
-### #&#8288;323 [wcdb](https://github.com/tencent/wcdb) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (74) · Freshness: active (94) · Maintenance: weak (12) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · custom license · Oct 2026</sub>
+### #&#8288;325 [wcdb](https://github.com/tencent/wcdb) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (74) · Freshness: active (94) · Maintenance: weak (12) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · custom license · Oct 2026</sub>
 
 **SQLite and SQLCipher-based embedded database with ORM for mobile and desktop apps.**
 
@@ -5785,26 +5821,8 @@ WCDB is the database framework used in WeChat. It wraps SQLite and SQLCipher wit
 
 <sub>no GPU · Needs SQLite, SQLCipher, Zstd · [Repo](https://github.com/tencent/wcdb) · [📖 Docs ↗](https://github.com/Tencent/wcdb/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wcdb/)</sub>
 
-<a name="mica"></a>
-### #&#8288;324 [mica](https://github.com/lets-mica/mica) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (35) · Freshness: active (90) · Maintenance: patchy (32) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · LGPL-3.0 · Nov 2026</sub>
-
-**Spring Boot and Spring Cloud base components and utilities for Java microservices.**
-
-Mica is a Java library set (Maven BOM net.dreamlu:mica-bom) of base components and utility toolkits for Spring Boot and Spring Cloud microservices, supporting both Spring Web and WebFlux. Release lines track Spring Boot versions: 4.0.x, 3.5.x and 3.4.x are maintained. It contains no AI or model features, so it fits this list only loosely as a backend building block.
-
-- **+** Version numbers follow Spring Boot, with maintained lines for 4.0, 3.5 and 3.4
-- **+** Supports both Spring Web and WebFlux
-- **+** Published to Maven Central, with auto-published SNAPSHOT builds after each push
-- **+** Related modules exist for MQTT, WeChat and Spring Boot starter generation
-- **−** No AI, LLM or agent functionality; it is a general Java service library
-- **−** Primary docs and README are in Chinese; the English README is a separate file
-- **−** LGPL-3.0 plus a stated 19999 fee for closed-source modification without consent
-- **−** Known Lombok issue breaks Map/Bean conversion for properties like xX; no fix planned
-
-<sub>no GPU · Needs JDK 17+, Spring Boot, Maven · [Repo](https://github.com/lets-mica/mica) · [🌐 Site ↗](http://wiki.dreamlu.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mica/)</sub>
-
 <a name="nyxis"></a>
-### #&#8288;325 [nyxis](https://github.com/nyxfoundation/nyxis) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 325 · MIT · Nov 2026</sub>
+### #&#8288;326 [nyxis](https://github.com/nyxfoundation/nyxis) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 325 · MIT · Nov 2026</sub>
 
 **Lean backend framework with Cedar policies and a proof of authorization safety.**
 
@@ -5821,44 +5839,8 @@ Nyxis is a backend framework written in Lean 4. The developer writes only a Ceda
 
 <sub>no GPU · Needs Lean 4 (elan), Python 3.12+, PostgreSQL (Supabase), Supabase Auth, curl 8.4+, libpq, libcrypto, OpenSSL CLI, C compiler · [Repo](https://github.com/nyxfoundation/nyxis) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nyxis/)</sub>
 
-<a name="olric"></a>
-### #&#8288;326 [olric](https://github.com/olric-data/olric) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (46) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Nov 2026</sub>
-
-**Distributed in-memory key/value cache in Go, embeddable or standalone.**
-
-Olric is a distributed in-memory key/value store and cache written in Go. It shards and replicates data across a cluster, speaks the Redis protocol (RESP) so redis-cli and existing Redis clients work, and also provides Redis-compatible publish/subscribe. It runs either embedded in a Go application or as the standalone olric-server. It is not an AI project and has no model or LLM features.
-
-- **+** Redis protocol, so redis-cli and standard Redis clients connect without a custom SDK
-- **+** Automatic partitioning, rebalancing and replication with no external coordination service
-- **+** Runs embedded in a Go app or as a standalone olric-server
-- **+** Eviction by LRU, TTL and max idle duration; atomic ops and lock primitive
-- **−** In-memory only; no persistence, so data is lost when the cluster goes down
-- **−** Eventually consistent (PA/EC); not suitable for data needing strict consistency
-- **−** Authentication is a single password with no TLS; needs a proxy or VPN
-- **−** Embedded client is not covered by authentication; locks are for non-critical use
-
-<sub>no GPU · Docker + Compose · [Repo](https://github.com/olric-data/olric) · [📖 Docs ↗](https://pkg.go.dev/github.com/olric-data/olric/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/olric/)</sub>
-
-<a name="libsql"></a>
-### #&#8288;327 [libsql](https://github.com/tursodatabase/libsql) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: widely used (82) · Freshness: recent (70) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Nov 2026</sub>
-
-**SQLite fork with embedded replicas, a remote server and multi-language drivers.**
-
-libSQL is an open-contribution fork of SQLite maintained by Turso. It keeps the SQLite file format and C API, and adds embedded replicas, a server for remote access, an extended ALTER TABLE, randomized ROWID, WebAssembly user-defined functions and a virtual WAL interface. Official drivers cover TypeScript/JS, Rust and Go; the README says new features are now developed in Turso, a Rust rewrite.
-
-- **+** Keeps the SQLite file format and full SQLite C API compatibility
-- **+** Embedded replicas plus libsql-server for remote access
-- **+** Official drivers for TypeScript/JS, Rust and Go
-- **+** MIT licensed and open to outside contributions
-- **−** Inherits SQLite's single-writer model; no concurrent writes
-- **−** README points new projects to Turso, where new features are built
-- **−** Python and C drivers are marked experimental
-- **−** Last tagged release is 2025-02-14
-
-<sub>no GPU · Docker + Compose · [Repo](https://github.com/tursodatabase/libsql) · [📖 Docs ↗](https://docs.turso.tech) · [🌐 Site ↗](https://turso.tech/libsql) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/libsql/)</sub>
-
 <a name="pinme"></a>
-### #&#8288;328 [pinme](https://github.com/glitternetwork/pinme) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (47) · Freshness: active (87) · Maintenance: weak (17) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Jul 2026</sub>
+### #&#8288;327 [pinme](https://github.com/glitternetwork/pinme) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (48) · Freshness: active (87) · Maintenance: weak (17) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Jul 2026</sub>
 
 **CLI that deploys a frontend, Worker backend and D1 database in one command.**
 
@@ -5875,26 +5857,26 @@ PinMe is a Node.js CLI that creates a project from an official template and depl
 
 <sub>no GPU · Needs Node.js >= 16.13.0, PinMe account (login or AppKey), PinMe platform (Worker, D1, IPFS) · [Repo](https://github.com/glitternetwork/pinme) · [🌐 Site ↗](https://pinme.eth.limo/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pinme/)</sub>
 
-<a name="nixopus"></a>
-### #&#8288;329 [nixopus](https://github.com/nixopus/nixopus) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · custom license · Sep 2026</sub>
+<a name="olric"></a>
+### #&#8288;328 [olric](https://github.com/olric-data/olric) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (46) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Nov 2026</sub>
 
-**Self-hosted deployment platform with an AI agent that builds and ships repos.**
+**Distributed in-memory key/value cache in Go, embeddable or standalone.**
 
-Nixopus deploys apps from a connected GitHub repo onto your own servers. An LLM agent, reachable from a web dashboard or a VS Code/Cursor extension, analyzes the codebase, generates build config, deploys, and manages domains, logs and rollbacks. Caddy handles TLS, and a single curl installer sets up Docker if it is missing.
+Olric is a distributed in-memory key/value store and cache written in Go. It shards and replicates data across a cluster, speaks the Redis protocol (RESP) so redis-cli and existing Redis clients work, and also provides Redis-compatible publish/subscribe. It runs either embedded in a Go application or as the standalone olric-server. It is not an AI project and has no model or LLM features.
 
-- **+** Agent generates build config and deploys from chat, in the dashboard or the editor extension
-- **+** Six LLM providers supported: OpenRouter, OpenAI, Anthropic, Google, DeepSeek and Groq
-- **+** Caddy gives automatic Let's Encrypt TLS, custom domains, and rollbacks from retained images
-- **+** Runs on a 1 GB VPS, amd64 or arm64, with a one-line installer
-- **−** Automatic failure diagnosis and fix PRs are marked as in development
-- **−** Multi-machine deployments, load balancing and autoscaling are only on the roadmap
-- **−** Needs a fresh dedicated VPS; installer must run as root
-- **−** AGPL-3.0 with a separate commercial license for enterprises
+- **+** Redis protocol, so redis-cli and standard Redis clients connect without a custom SDK
+- **+** Automatic partitioning, rebalancing and replication with no external coordination service
+- **+** Runs embedded in a Go app or as a standalone olric-server
+- **+** Eviction by LRU, TTL and max idle duration; atomic ops and lock primitive
+- **−** In-memory only; no persistence, so data is lost when the cluster goes down
+- **−** Eventually consistent (PA/EC); not suitable for data needing strict consistency
+- **−** Authentication is a single password with no TLS; needs a proxy or VPN
+- **−** Embedded client is not covered by authentication; locks are for non-critical use
 
-<sub>RAM ≥ 1 GB · no GPU · Compose · Needs Docker Engine, Docker Compose V2, Caddy, LLM provider API key, GitHub · Models: OpenRouter, OpenAI, Anthropic, Google, DeepSeek · port 80 · [Repo](https://github.com/nixopus/nixopus) · [▶️ Demo ↗](https://dashboard.nixopus.com) · [📖 Docs ↗](https://docs.nixopus.com) · [🌐 Site ↗](https://nixopus.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nixopus/)</sub>
+<sub>no GPU · Docker + Compose · [Repo](https://github.com/olric-data/olric) · [📖 Docs ↗](https://pkg.go.dev/github.com/olric-data/olric/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/olric/)</sub>
 
 <a name="para"></a>
-### #&#8288;330 [para](https://github.com/erudika/para) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 576 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;329 [para](https://github.com/erudika/para) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 576 · Apache-2.0 · Nov 2026</sub>
 
 **Multitenant Java backend server for object storage, search and auth over REST.**
 
@@ -5911,8 +5893,44 @@ Para is a Java backend server and framework that stores and retrieves objects th
 
 <sub>no GPU · Docker · Needs Java (JDK 8+ to build), optional DynamoDB, Cassandra, MongoDB or SQL database, optional Elasticsearch/OpenSearch, optional Hazelcast, Amazon SQS, S3, SES · port 8080 · [Repo](https://github.com/erudika/para) · [▶️ Demo ↗](https://paraio.com) · [📖 Docs ↗](https://paraio.org/docs) · [🌐 Site ↗](https://paraio.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/para/)</sub>
 
+<a name="libsql"></a>
+### #&#8288;330 [libsql](https://github.com/tursodatabase/libsql) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: widely used (83) · Freshness: recent (70) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Nov 2026</sub>
+
+**SQLite fork with embedded replicas, a remote server and multi-language drivers.**
+
+libSQL is an open-contribution fork of SQLite maintained by Turso. It keeps the SQLite file format and C API, and adds embedded replicas, a server for remote access, an extended ALTER TABLE, randomized ROWID, WebAssembly user-defined functions and a virtual WAL interface. Official drivers cover TypeScript/JS, Rust and Go; the README says new features are now developed in Turso, a Rust rewrite.
+
+- **+** Keeps the SQLite file format and full SQLite C API compatibility
+- **+** Embedded replicas plus libsql-server for remote access
+- **+** Official drivers for TypeScript/JS, Rust and Go
+- **+** MIT licensed and open to outside contributions
+- **−** Inherits SQLite's single-writer model; no concurrent writes
+- **−** README points new projects to Turso, where new features are built
+- **−** Python and C drivers are marked experimental
+- **−** Last tagged release is 2025-02-14
+
+<sub>no GPU · Docker + Compose · [Repo](https://github.com/tursodatabase/libsql) · [📖 Docs ↗](https://docs.turso.tech) · [🌐 Site ↗](https://turso.tech/libsql) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/libsql/)</sub>
+
+<a name="nixopus"></a>
+### #&#8288;331 [nixopus](https://github.com/nixopus/nixopus) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · custom license · Sep 2026</sub>
+
+**Self-hosted deployment platform with an AI agent that builds and ships repos.**
+
+Nixopus deploys apps from a connected GitHub repo onto your own servers. An LLM agent, reachable from a web dashboard or a VS Code/Cursor extension, analyzes the codebase, generates build config, deploys, and manages domains, logs and rollbacks. Caddy handles TLS, and a single curl installer sets up Docker if it is missing.
+
+- **+** Agent generates build config and deploys from chat, in the dashboard or the editor extension
+- **+** Six LLM providers supported: OpenRouter, OpenAI, Anthropic, Google, DeepSeek and Groq
+- **+** Caddy gives automatic Let's Encrypt TLS, custom domains, and rollbacks from retained images
+- **+** Runs on a 1 GB VPS, amd64 or arm64, with a one-line installer
+- **−** Automatic failure diagnosis and fix PRs are marked as in development
+- **−** Multi-machine deployments, load balancing and autoscaling are only on the roadmap
+- **−** Needs a fresh dedicated VPS; installer must run as root
+- **−** AGPL-3.0 with a separate commercial license for enterprises
+
+<sub>RAM ≥ 1 GB · no GPU · Compose · Needs Docker Engine, Docker Compose V2, Caddy, LLM provider API key, GitHub · Models: OpenRouter, OpenAI, Anthropic, Google, DeepSeek · port 80 · [Repo](https://github.com/nixopus/nixopus) · [▶️ Demo ↗](https://dashboard.nixopus.com) · [📖 Docs ↗](https://docs.nixopus.com) · [🌐 Site ↗](https://nixopus.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nixopus/)</sub>
+
 <a name="lamp-cloud"></a>
-### #&#8288;331 [lamp-cloud](https://github.com/dromara/lamp-cloud) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;332 [lamp-cloud](https://github.com/dromara/lamp-cloud) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · Apache-2.0 · Oct 2026</sub>
 
 **Java multi-tenant Spring Cloud admin platform with RBAC and code generator.**
 
@@ -5930,7 +5948,7 @@ lamp-cloud is a Java 17 back-end framework for admin systems, built on Spring Cl
 <sub>no GPU · Needs Nacos, Seata, Sentinel, RabbitMQ, MinIO or FastDFS, SkyWalking, lamp-util · [Repo](https://github.com/dromara/lamp-cloud) · [▶️ Demo ↗](https://max-datasource.tangyh.top) · [📖 Docs ↗](https://tangyh.top/doc/%E7%AE%80%E4%BB%8B.html) · [🌐 Site ↗](https://tangyh.top) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lamp-cloud/)</sub>
 
 <a name="doracms"></a>
-### #&#8288;332 [doracms](https://github.com/doramart/doracms) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (46) · Freshness: recent (70) · Maintenance: patchy (30) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Nov 2026</sub>
+### #&#8288;333 [doracms](https://github.com/doramart/doracms) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (47) · Freshness: recent (70) · Maintenance: patchy (30) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Nov 2026</sub>
 
 **Content management system on EggJS 3 and Vue 3 with a separate admin panel.**
 
@@ -5948,7 +5966,7 @@ EggCMS (DoraCMS) is a pnpm monorepo with an EggJS 3 server, a Vue 3 user front e
 <sub>no GPU · Docker + Compose · Needs MongoDB or MariaDB, Redis (optional), Nginx (optional), Aliyun OSS or Qiniu (optional) · port 8080 · [Repo](https://github.com/doramart/doracms) · [▶️ Demo ↗](https://demo.doracms.net) · [📖 Docs ↗](https://www.doracms.net/deployment/docker) · [🌐 Site ↗](https://www.doracms.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/doracms/)</sub>
 
 <a name="skeema"></a>
-### #&#8288;333 [skeema](https://github.com/skeema/skeema) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;334 [skeema](https://github.com/skeema/skeema) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Nov 2026</sub>
 
 **Declarative MySQL and MariaDB schema management from CREATE statements in Git.**
 
@@ -5965,8 +5983,26 @@ Skeema is a Go CLI that exports MySQL and MariaDB schemas as one CREATE statemen
 
 <sub>no GPU · Needs MySQL or MariaDB, pt-online-schema-change (optional), gh-ost (optional) · [Repo](https://github.com/skeema/skeema) · [📖 Docs ↗](https://www.skeema.io/docs/) · [🌐 Site ↗](https://www.skeema.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/skeema/)</sub>
 
+<a name="starlette-admin"></a>
+### #&#8288;335 [starlette-admin](https://github.com/jowilf/starlette-admin) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (19) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
+
+**Admin dashboard generator for FastAPI and Starlette apps with CRUD views.**
+
+starlette-admin is a Python library that mounts a generated admin UI onto a FastAPI or Starlette app. You register a ModelView per model and get CRUD pages with search, sorting, pagination, a nested AND/OR filter builder, bulk actions, and import/export. It ships adapters for SQLAlchemy, SQLModel, Tortoise ORM, Beanie, and MongoEngine, and a base class for custom data sources.
+
+- **+** Adapters for SQLAlchemy, SQLModel, Tortoise, Beanie (MongoDB) and MongoEngine
+- **+** Export to CSV, Excel, JSON, PDF; import with dry-run validation
+- **+** Local and S3-compatible file storage, plus event hooks around CRUD operations
+- **+** Quickstart is about 40 lines and mounts to an existing app with mount_to
+- **−** Library only: needs an existing FastAPI or Starlette app and ORM models
+- **−** No AI features; it is a general admin UI, not an AI project
+- **−** Authentication is pluggable, so login logic must be written by you
+- **−** Custom data sources require subclassing BaseModelView and implementing it yourself
+
+<sub>no GPU · Needs FastAPI or Starlette, SQLAlchemy, SQLModel, Tortoise ORM, Beanie or MongoEngine · [Repo](https://github.com/jowilf/starlette-admin) · [▶️ Demo ↗](https://starlette-admin-demo.jowilf.com/) · [📖 Docs ↗](https://jowilf.github.io/starlette-admin) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/starlette-admin/)</sub>
+
 <a name="boilerplates"></a>
-### #&#8288;334 [boilerplates](https://github.com/christianlempa/boilerplates) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.0k · MIT · Aug 2026</sub>
+### #&#8288;336 [boilerplates](https://github.com/christianlempa/boilerplates) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.0k · MIT · Aug 2026</sub>
 
 **CLI that renders Docker Compose, Terraform and Ansible templates from git libraries.**
 
@@ -5983,8 +6019,26 @@ Boilerplates is a Python CLI that renders reusable infrastructure templates (Com
 
 <sub>Needs pipx, git · [Repo](https://github.com/christianlempa/boilerplates) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/boilerplates/)</sub>
 
+<a name="beanie"></a>
+### #&#8288;337 [beanie](https://github.com/beanieodm/beanie) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (40) · Freshness: active (100) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · Apache-2.0 · Oct 2026</sub>
+
+**Async Python ODM for MongoDB with Pydantic models.**
+
+Beanie maps MongoDB collections to Pydantic-based Document classes and exposes async insert, find, update and delete using Python expression syntax. It uses the PyMongo async client under the hood and includes data and schema migrations. A synchronous sibling, Bunnet, exists for non-async code.
+
+- **+** Queries written as Python expressions, e.g. Product.price < 10
+- **+** Pydantic models double as document schemas; Indexed fields declare indexes
+- **+** Data and schema migrations are built in
+- **+** Linked examples cover FastAPI, JWT auth and Azure Cosmos DB
+- **−** MongoDB only; no support for other databases
+- **−** Maintainers warn reviews and issue replies are slower while v3 is built
+- **−** Async only; sync use needs the separate Bunnet library
+- **−** Library, not a service: no hosting, auth or API layer included
+
+<sub>no GPU · Needs MongoDB, Pydantic, PyMongo · [Repo](https://github.com/beanieodm/beanie) · [📖 Docs ↗](https://beanie-odm.dev) · [🌐 Site ↗](https://beanie-odm.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/beanie/)</sub>
+
 <a name="skytable"></a>
-### #&#8288;335 [skytable](https://github.com/skytable/skytable) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (39) · Freshness: recent (70) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · AGPL-3.0 · Sep 2026</sub>
+### #&#8288;338 [skytable](https://github.com/skytable/skytable) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (39) · Freshness: recent (70) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · AGPL-3.0 · Sep 2026</sub>
 
 **In-memory NoSQL database with a column-oriented model and SQL-like BlueQL.**
 
@@ -6002,7 +6056,7 @@ Skytable is a primarily in-memory NoSQL database written in Rust. It uses multit
 <sub>no GPU · Docker · [Repo](https://github.com/skytable/skytable) · [📖 Docs ↗](https://docs.skytable.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/skytable/)</sub>
 
 <a name="faas-netes"></a>
-### #&#8288;336 [faas-netes](https://github.com/openfaas/faas-netes) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (35) · Freshness: active (98) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · custom license · Nov 2026</sub>
+### #&#8288;339 [faas-netes](https://github.com/openfaas/faas-netes) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (35) · Freshness: active (98) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · custom license · Nov 2026</sub>
 
 **OpenFaaS provider that runs serverless functions on Kubernetes.**
 
@@ -6020,7 +6074,7 @@ faas-netes is the Kubernetes provider for OpenFaaS. It deploys and scales functi
 <sub>no GPU · Docker · Needs Kubernetes 1.19+, Helm · [Repo](https://github.com/openfaas/faas-netes) · [📖 Docs ↗](https://docs.openfaas.com/deployment/kubernetes/) · [🌐 Site ↗](https://www.openfaas.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/faas-netes/)</sub>
 
 <a name="cnosdb"></a>
-### #&#8288;337 [cnosdb](https://github.com/cnosdb/cnosdb) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · AGPL-3.0 · Oct 2026</sub>
+### #&#8288;340 [cnosdb](https://github.com/cnosdb/cnosdb) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · AGPL-3.0 · Oct 2026</sub>
 
 **Distributed time-series database in Rust with SQL and line-protocol writes.**
 
@@ -6038,7 +6092,7 @@ CnosDB is a distributed time-series database written in Rust, aimed at IoT, conn
 <sub>no GPU · Docker · Needs Rust, CMake, FlatBuffers, Protobuf · [Repo](https://github.com/cnosdb/cnosdb) · [📖 Docs ↗](https://docs.cnosdb.com/) · [🌐 Site ↗](https://www.cnosdb.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cnosdb/)</sub>
 
 <a name="neon"></a>
-### #&#8288;338 [neon](https://github.com/neondatabase/neon) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: widely used (87) · Freshness: recent (74) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Aug 2026</sub>
+### #&#8288;341 [neon](https://github.com/neondatabase/neon) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: widely used (87) · Freshness: recent (74) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Aug 2026</sub>
 
 **Serverless Postgres with separated storage and compute, plus branching.**
 
@@ -6056,7 +6110,7 @@ Neon replaces the PostgreSQL storage layer with a distributed storage engine mad
 <sub>no GPU · Docker + Compose · Needs Rust toolchain, protoc 3.15+, PostgreSQL client, Python 3.11+ and poetry (tests only) · [Repo](https://github.com/neondatabase/neon) · [📖 Docs ↗](https://neon.com/docs) · [🌐 Site ↗](https://neon.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/neon/)</sub>
 
 <a name="sanic"></a>
-### #&#8288;339 [sanic](https://github.com/sanic-org/sanic) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: widely used (84) · Freshness: recent (76) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · May 2026</sub>
+### #&#8288;342 [sanic](https://github.com/sanic-org/sanic) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: widely used (84) · Freshness: recent (76) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · May 2026</sub>
 
 **Async Python web server and framework with a built-in CLI runner.**
 
@@ -6074,7 +6128,7 @@ Sanic is a Python 3.10+ web server and framework built on async/await. It ships 
 <sub>no GPU · Docker · Needs uvloop, ujson · port 8000 · [Repo](https://github.com/sanic-org/sanic) · [📖 Docs ↗](https://sanic.dev) · [🌐 Site ↗](https://sanic.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sanic/)</sub>
 
 <a name="pouchdb"></a>
-### #&#8288;340 [pouchdb](https://github.com/apache/pouchdb) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: widely used (83) · Freshness: recent (70) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;343 [pouchdb](https://github.com/apache/pouchdb) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: widely used (83) · Freshness: recent (70) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Nov 2026</sub>
 
 **JavaScript document database for browsers and Node.js that syncs with CouchDB.**
 
@@ -6092,7 +6146,7 @@ PouchDB is a JavaScript database inspired by Apache CouchDB, built to run inside
 <sub>no GPU · [Repo](https://github.com/apache/pouchdb) · [📖 Docs ↗](https://pouchdb.com/api.html) · [🌐 Site ↗](https://pouchdb.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pouchdb/)</sub>
 
 <a name="perfect"></a>
-### #&#8288;341 [perfect](https://github.com/perfectlysoft/perfect) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: popular (77) · Freshness: recent (70) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;344 [perfect](https://github.com/perfectlysoft/perfect) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: popular (77) · Freshness: recent (70) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Oct 2026</sub>
 
 **Index of server-side Swift packages: HTTP server, ORM, sessions, OAuth.**
 
@@ -6110,7 +6164,7 @@ Perfect is a map to separate server-side Swift 6 packages: a SwiftNIO-based HTTP
 <sub>no GPU · Needs Swift 6.2+, SwiftNIO, MySQL, PostgreSQL, SQLite, MongoDB or Redis (per package) · [Repo](https://github.com/perfectlysoft/perfect) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/perfect/)</sub>
 
 <a name="garden"></a>
-### #&#8288;342 [garden](https://github.com/garden-io/garden) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (47) · Freshness: recent (71) · Maintenance: patchy (33) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MPL-2.0 · Jun 2026</sub>
+### #&#8288;345 [garden](https://github.com/garden-io/garden) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (47) · Freshness: recent (71) · Maintenance: patchy (33) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MPL-2.0 · Jun 2026</sub>
 
 **Kubernetes dev, test and CI automation driven by garden.yml action graphs.**
 
@@ -6127,26 +6181,8 @@ Garden is a standalone TypeScript binary that builds, deploys and tests Kubernet
 
 <sub>no GPU · Needs Kubernetes cluster, Helm, Terraform (optional), Pulumi (optional) · [Repo](https://github.com/garden-io/garden) · [📖 Docs ↗](https://docs.garden.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/garden/)</sub>
 
-<a name="beanie"></a>
-### #&#8288;343 [beanie](https://github.com/beanieodm/beanie) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (39) · Freshness: active (100) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · Apache-2.0 · Oct 2026</sub>
-
-**Async Python ODM for MongoDB with Pydantic models.**
-
-Beanie maps MongoDB collections to Pydantic-based Document classes and exposes async insert, find, update and delete using Python expression syntax. It uses the PyMongo async client under the hood and includes data and schema migrations. A synchronous sibling, Bunnet, exists for non-async code.
-
-- **+** Queries written as Python expressions, e.g. Product.price < 10
-- **+** Pydantic models double as document schemas; Indexed fields declare indexes
-- **+** Data and schema migrations are built in
-- **+** Linked examples cover FastAPI, JWT auth and Azure Cosmos DB
-- **−** MongoDB only; no support for other databases
-- **−** Maintainers warn reviews and issue replies are slower while v3 is built
-- **−** Async only; sync use needs the separate Bunnet library
-- **−** Library, not a service: no hosting, auth or API layer included
-
-<sub>no GPU · Needs MongoDB, Pydantic, PyMongo · [Repo](https://github.com/beanieodm/beanie) · [📖 Docs ↗](https://beanie-odm.dev) · [🌐 Site ↗](https://beanie-odm.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/beanie/)</sub>
-
 <a name="classic-jazz"></a>
-### #&#8288;344 [classic-jazz](https://github.com/garden-co/classic-jazz) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (38) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Nov 2026</sub>
+### #&#8288;346 [classic-jazz](https://github.com/garden-co/classic-jazz) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (39) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Nov 2026</sub>
 
 **Local-first synced database with auth and permissions, now legacy.**
 
@@ -6163,8 +6199,26 @@ Classic Jazz is the first-generation Jazz database. It syncs data, files and LLM
 
 <sub>no GPU · [Repo](https://github.com/garden-co/classic-jazz) · [📖 Docs ↗](https://classic.jazz.tools/docs) · [🌐 Site ↗](https://classic.jazz.tools) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/classic-jazz/)</sub>
 
+<a name="go-restful"></a>
+### #&#8288;347 [go-restful](https://github.com/emicklei/go-restful) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: popular (57) · Freshness: recent (76) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · MIT · Nov 2026</sub>
+
+**Go package for building REST web services with routing, filters and JSON/XML.**
+
+go-restful is a Go library for defining REST APIs by mapping HTTP methods and path patterns to handler functions grouped into WebServices. It reads and writes JSON and XML, supports filters at service or route level, and handles gzip/deflate, CORS, OPTIONS and panic recovery. It is a general HTTP library with no AI-specific features.
+
+- **+** Default router supports path params, regex and Google custom methods like /resource/name:customVerb
+- **+** Filters at service or route level cover CORS, OPTIONS and content encoding
+- **+** Swagger/OpenAPI declaration available via the separate go-restful-openapi package
+- **+** Hooks for router, JSON decoder, compression, panic recovery and error handlers
+- **−** No AI, model or agent functionality; it is a generic HTTP service library
+- **−** Go modules supported only from v3; v2 and earlier do not support them
+- **−** Only JSON and XML built in; other serializers need custom EntityReaderWriter
+- **−** Last release (2025-08-15) is older than the latest commit (2026-10-08)
+
+<sub>no GPU · [Repo](https://github.com/emicklei/go-restful) · [📖 Docs ↗](https://pkg.go.dev/github.com/emicklei/go-restful/v3) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/go-restful/)</sub>
+
 <a name="matecloud"></a>
-### #&#8288;345 [matecloud](https://github.com/mateaix/matecloud) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;348 [matecloud](https://github.com/mateaix/matecloud) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Oct 2026</sub>
 
 **Java DDD microservice scaffold on Spring Boot 4 with Spring AI and MCP tools.**
 
@@ -6182,7 +6236,7 @@ MateCloud is a Spring Boot 4, Spring Cloud and Dubbo 3 microservice scaffold. It
 <sub>no GPU · Docker + Compose · Needs JDK 21, Maven 3.9, Docker Compose, MySQL, Redis, RabbitMQ, Nacos, MinIO, Node.js 20 · Models: Anthropic, OpenAI, DeepSeek, Ollama, Zhipu (compatible endpoint) · port 9010 · [Repo](https://github.com/mateaix/matecloud) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/matecloud/)</sub>
 
 <a name="steedos-platform"></a>
-### #&#8288;346 [steedos-platform](https://github.com/steedos/steedos-platform) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (27) · Freshness: active (90) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;349 [steedos-platform](https://github.com/steedos/steedos-platform) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (28) · Freshness: active (90) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · AGPL-3.0 · Nov 2026</sub>
 
 **Metadata-driven low-code platform that generates enterprise apps, APIs and UI from YAML.**
 
@@ -6200,7 +6254,7 @@ Steedos Platform is a Salesforce-style metadata-driven enterprise app platform i
 <sub>Docker + Compose · Needs MongoDB, PostgreSQL · port 5100 · [Repo](https://github.com/steedos/steedos-platform) · [📖 Docs ↗](https://docs.steedos.com/) · [🌐 Site ↗](https://objectstack.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/steedos-platform/)</sub>
 
 <a name="nebula"></a>
-### #&#8288;347 [vesoft-inc/nebula](https://github.com/vesoft-inc/nebula) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: popular (75) · Freshness: recent (70) · Maintenance: weak (12) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;350 [vesoft-inc/nebula](https://github.com/vesoft-inc/nebula) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: popular (76) · Freshness: recent (70) · Maintenance: weak (12) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Sep 2026</sub>
 
 **Distributed graph database with OpenCypher-compatible queries.**
 
@@ -6218,7 +6272,7 @@ NebulaGraph is a graph database written in C++ that separates storage from compu
 <sub>no GPU · Docker · [Repo](https://github.com/vesoft-inc/nebula) · [📖 Docs ↗](https://docs.nebula-graph.io/) · [🌐 Site ↗](https://nebula-graph.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nebula/)</sub>
 
 <a name="sqlboiler"></a>
-### #&#8288;348 [sqlboiler](https://github.com/aarondl/sqlboiler) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: popular (64) · Freshness: recent (72) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.0k · custom license · Nov 2026</sub>
+### #&#8288;351 [sqlboiler](https://github.com/aarondl/sqlboiler) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: popular (65) · Freshness: recent (72) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.0k · custom license · Nov 2026</sub>
 
 **Database-first Go ORM generator that builds typed models from your schema.**
 
@@ -6236,7 +6290,7 @@ SQLBoiler is a command-line code generator that reads an existing database schem
 <sub>no GPU · Needs Go 1.13+, PostgreSQL, MySQL 5.6.30+, MSSQL 2012+ or SQLite3 for generation · [Repo](https://github.com/aarondl/sqlboiler) · [📖 Docs ↗](https://pkg.go.dev/mod/github.com/aarondl/sqlboiler/v4) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sqlboiler/)</sub>
 
 <a name="qor"></a>
-### #&#8288;349 [qor](https://github.com/qor/qor) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: popular (58) · Freshness: recent (70) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · MIT · Nov 2026</sub>
+### #&#8288;352 [qor](https://github.com/qor/qor) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: popular (58) · Freshness: recent (70) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · MIT · Nov 2026</sub>
 
 **Go libraries for building admin panels, CMS and e-commerce back offices.**
 
@@ -6253,26 +6307,8 @@ QOR is a set of Go libraries for business applications, CMSs and e-commerce syst
 
 <sub>no GPU · Needs Go, Node.js, Gulp · [Repo](https://github.com/qor/qor) · [📖 Docs ↗](https://doc.getqor.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/qor/)</sub>
 
-<a name="go-restful"></a>
-### #&#8288;350 [go-restful](https://github.com/emicklei/go-restful) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: popular (56) · Freshness: recent (76) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · MIT · Nov 2026</sub>
-
-**Go package for building REST web services with routing, filters and JSON/XML.**
-
-go-restful is a Go library for defining REST APIs by mapping HTTP methods and path patterns to handler functions grouped into WebServices. It reads and writes JSON and XML, supports filters at service or route level, and handles gzip/deflate, CORS, OPTIONS and panic recovery. It is a general HTTP library with no AI-specific features.
-
-- **+** Default router supports path params, regex and Google custom methods like /resource/name:customVerb
-- **+** Filters at service or route level cover CORS, OPTIONS and content encoding
-- **+** Swagger/OpenAPI declaration available via the separate go-restful-openapi package
-- **+** Hooks for router, JSON decoder, compression, panic recovery and error handlers
-- **−** No AI, model or agent functionality; it is a generic HTTP service library
-- **−** Go modules supported only from v3; v2 and earlier do not support them
-- **−** Only JSON and XML built in; other serializers need custom EntityReaderWriter
-- **−** Last release (2025-08-15) is older than the latest commit (2026-10-08)
-
-<sub>no GPU · [Repo](https://github.com/emicklei/go-restful) · [📖 Docs ↗](https://pkg.go.dev/github.com/emicklei/go-restful/v3) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/go-restful/)</sub>
-
 <a name="motor"></a>
-### #&#8288;351 [motor](https://github.com/mongodb/motor) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (38) · Freshness: recent (70) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;353 [motor](https://github.com/mongodb/motor) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (38) · Freshness: recent (70) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Nov 2026</sub>
 
 **Non-blocking MongoDB driver for Python asyncio and Tornado.**
 
@@ -6289,8 +6325,26 @@ Motor is a coroutine-based MongoDB driver for asyncio and Tornado applications, 
 
 <sub>no GPU · Needs MongoDB, PyMongo >=4.9,<5, Python 3.11+ · [Repo](https://github.com/mongodb/motor) · [📖 Docs ↗](https://motor.readthedocs.io/en/stable/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/motor/)</sub>
 
+<a name="ballcat"></a>
+### #&#8288;354 [ballcat](https://github.com/ballcat-projects/ballcat) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Nov 2026</sub>
+
+**Java component library for building admin-backend projects quickly.**
+
+BallCat is a set of Java components published to Maven Central that provide base capabilities for building admin-system backends. It sits alongside separate repos for business modules, a code generator, a server template (ballcat-boot) and React and Vue admin frontends. The master branch is the 2.x line, which the README marks as still in development; 1.x lives on its own branch.
+
+- **+** All JARs are published to Maven Central, with changelogs for each version
+- **+** Companion repos cover code generation, server template and React, Vue2, Vue3 admin UIs
+- **+** Separate documentation sites for 1.x and 2.x
+- **+** Apache-2.0 license
+- **−** Master branch is 2.x and the README says it is still in development
+- **−** No AI features; it is a general Java admin framework
+- **−** README and community channels are in Chinese, with a WeChat group for support
+- **−** No Docker or Compose files in this repo
+
+<sub>no GPU · Needs Java, Maven · [Repo](https://github.com/ballcat-projects/ballcat) · [📖 Docs ↗](https://v2.ballcat.cn/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ballcat/)</sub>
+
 <a name="openwhisk"></a>
-### #&#8288;352 [openwhisk](https://github.com/apache/openwhisk) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (63) · Freshness: recent (70) · Maintenance: weak (19) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;355 [openwhisk](https://github.com/apache/openwhisk) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (64) · Freshness: recent (70) · Maintenance: weak (19) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · Apache-2.0 · Nov 2026</sub>
 
 **Serverless functions platform with triggers, rules and action composition.**
 
@@ -6308,7 +6362,7 @@ Apache OpenWhisk runs functions as serverless actions, exposes them as APIs, and
 <sub>Needs Docker, Java, Node.js, Kubernetes (optional) · port 3232 · [Repo](https://github.com/apache/openwhisk) · [🌐 Site ↗](http://openwhisk.apache.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openwhisk/)</sub>
 
 <a name="kubero"></a>
-### #&#8288;353 [kubero](https://github.com/kubero-dev/kubero) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (52) · Freshness: recent (78) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · GPL-3.0 · Oct 2026</sub>
+### #&#8288;356 [kubero](https://github.com/kubero-dev/kubero) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (52) · Freshness: recent (78) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · GPL-3.0 · Oct 2026</sub>
 
 **Self-hosted PaaS that deploys containers and Git apps on Kubernetes.**
 
@@ -6325,26 +6379,8 @@ Kubero is a self-hosted Heroku-style PaaS that runs on Kubernetes through two co
 
 <sub>no GPU · Docker + Compose · Needs Kubernetes, Kubero Operator, Kubero CLI · [Repo](https://github.com/kubero-dev/kubero) · [▶️ Demo ↗](https://demo.kubero.dev) · [📖 Docs ↗](https://www.kubero.dev/docs/) · [🌐 Site ↗](https://www.kubero.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kubero/)</sub>
 
-<a name="ballcat"></a>
-### #&#8288;354 [ballcat](https://github.com/ballcat-projects/ballcat) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Nov 2026</sub>
-
-**Java component library for building admin-backend projects quickly.**
-
-BallCat is a set of Java components published to Maven Central that provide base capabilities for building admin-system backends. It sits alongside separate repos for business modules, a code generator, a server template (ballcat-boot) and React and Vue admin frontends. The master branch is the 2.x line, which the README marks as still in development; 1.x lives on its own branch.
-
-- **+** All JARs are published to Maven Central, with changelogs for each version
-- **+** Companion repos cover code generation, server template and React, Vue2, Vue3 admin UIs
-- **+** Separate documentation sites for 1.x and 2.x
-- **+** Apache-2.0 license
-- **−** Master branch is 2.x and the README says it is still in development
-- **−** No AI features; it is a general Java admin framework
-- **−** README and community channels are in Chinese, with a WeChat group for support
-- **−** No Docker or Compose files in this repo
-
-<sub>no GPU · Needs Java, Maven · [Repo](https://github.com/ballcat-projects/ballcat) · [📖 Docs ↗](https://v2.ballcat.cn/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ballcat/)</sub>
-
 <a name="nestjs-authentication-and-authorization"></a>
-### #&#8288;355 [nestjs-authentication-and-authorization](https://github.com/anilahir/nestjs-authentication-and-authorization) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 291 · MIT · Nov 2026</sub>
+### #&#8288;357 [nestjs-authentication-and-authorization](https://github.com/anilahir/nestjs-authentication-and-authorization) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 291 · MIT · Nov 2026</sub>
 
 **NestJS auth example using JWT, bcrypt and Redis without Passport.**
 
@@ -6361,7 +6397,7 @@ A NestJS example API that implements register, login, profile and logout with bc
 <sub>no GPU · Docker + Compose · Needs MySQL, Redis · port 3000 · [Repo](https://github.com/anilahir/nestjs-authentication-and-authorization) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nestjs-authentication-and-authorization/)</sub>
 
 <a name="json-server"></a>
-### #&#8288;356 [json-server](https://github.com/typicode/json-server) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: widely used (98) · Freshness: recent (53) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 76k · MIT · Mar 2026</sub>
+### #&#8288;358 [json-server](https://github.com/typicode/json-server) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: widely used (98) · Freshness: recent (53) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 76k · MIT · Mar 2026</sub>
 
 **Fake REST API served from a single JSON or JSON5 file.**
 
@@ -6379,7 +6415,7 @@ json-server is an npm package that turns a db.json or db.json5 file into a REST 
 <sub>no GPU · Needs Node.js, npm · port 3000 · [Repo](https://github.com/typicode/json-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/json-server/)</sub>
 
 <a name="db"></a>
-### #&#8288;357 [db](https://github.com/upper/db) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: known (47) · Freshness: recent (70) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Nov 2026</sub>
+### #&#8288;359 [db](https://github.com/upper/db) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: known (47) · Freshness: recent (70) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Nov 2026</sub>
 
 **Go data access layer with one API for SQL databases and MongoDB.**
 
@@ -6397,7 +6433,7 @@ upper/db is a Go library that provides a common data access API over PostgreSQL,
 <sub>no GPU · Needs PostgreSQL, MySQL, MSSQL, CockroachDB, MongoDB, QL or SQLite (one of) · [Repo](https://github.com/upper/db) · [▶️ Demo ↗](https://tour.upper.io) · [📖 Docs ↗](https://upper.io/v4) · [🌐 Site ↗](https://upper.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/db/)</sub>
 
 <a name="exograph"></a>
-### #&#8288;358 [exograph](https://github.com/exograph/exograph) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: niche (3) · Freshness: active (97) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 352 · custom license · Nov 2026</sub>
+### #&#8288;360 [exograph](https://github.com/exograph/exograph) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: niche (3) · Freshness: active (97) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 352 · custom license · Nov 2026</sub>
 
 **Declarative backend framework that generates GraphQL APIs from a domain model.**
 
@@ -6413,26 +6449,8 @@ Exograph is a backend framework written in Rust. You describe your domain model 
 
 <sub>Docker · [Repo](https://github.com/exograph/exograph) · [📖 Docs ↗](https://exograph.dev/docs) · [🌐 Site ↗](https://exograph.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/exograph/)</sub>
 
-<a name="keto"></a>
-### #&#8288;359 [keto](https://github.com/ory/keto) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (58) · Freshness: active (85) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · Apache-2.0 · Jul 2026</sub>
-
-**Open-source Zanzibar-style authorization server for relationship-based permission checks.**
-
-Ory Keto is a Go server implementing Google's Zanzibar model. You define namespaces in the Ory Permission Language, store relation tuples, and query them to check permissions (ReBAC). The README claims sub-10ms checks and horizontal scaling to billions of relationships, with PostgreSQL, MySQL or CockroachDB as storage.
-
-- **+** Implements the Zanzibar relation-tuple model with a dedicated policy language (OPL)
-- **+** Supports PostgreSQL, MySQL and CockroachDB as storage
-- **+** Installs on Linux, macOS, Windows, Docker and Kubernetes, or builds from source
-- **+** Works with any identity provider; not tied to other Ory components
-- **−** Enterprise features, CVE-patch SLAs and multi-tenancy require the paid Ory Enterprise License
-- **−** Quickstart uses the Ory Network hosted service, not a local self-hosted run
-- **−** Authorization only; identity and login need separate tools such as Kratos
-- **−** Latency and scale figures are README claims with no benchmark shown
-
-<sub>no GPU · Docker + Compose · Needs PostgreSQL, MySQL, CockroachDB · [Repo](https://github.com/ory/keto) · [📖 Docs ↗](https://www.ory.com/docs/keto) · [🌐 Site ↗](https://www.ory.com/cloud) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/keto/)</sub>
-
 <a name="judge0"></a>
-### #&#8288;360 [judge0](https://github.com/judge0/judge0) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (52) · Freshness: recent (70) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · GPL-3.0 · Oct 2026</sub>
+### #&#8288;361 [judge0](https://github.com/judge0/judge0) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: popular (53) · Freshness: recent (70) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · GPL-3.0 · Oct 2026</sub>
 
 **Sandboxed code execution API for 90+ languages, self-hosted or managed.**
 
@@ -6449,8 +6467,43 @@ Judge0 is an HTTP JSON API that compiles and runs untrusted source code in a san
 
 <sub>Docker + Compose · Compose runs PostgreSQL, Redis · [Repo](https://github.com/judge0/judge0) · [▶️ Demo ↗](https://ide.judge0.com) · [📖 Docs ↗](https://ce.judge0.com) · [🌐 Site ↗](https://judge0.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/judge0/)</sub>
 
+<a name="amplication"></a>
+### #&#8288;362 [amplication](https://github.com/amplication/amplication) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: widely used (81) · Freshness: recent (56) · Maintenance: weak (5) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · custom license · Apr 2026</sub>
+
+**Generates NestJS and Node.js backend services from data models, with team templates.**
+
+Amplication generates backend microservices (APIs, data models, DTOs) from a modeled domain, and pushes the code to your Git repository. Organizations can define their own live templates and plugins so generated services follow shared standards, and the tool handles package updates and versioning. It can be used hosted at app.amplication.com or run locally as an Nx monorepo for development.
+
+- **+** Generates editable service code (APIs, data models, DTOs) that you own and commit to Git
+- **+** Plugin system and custom live templates enforce shared standards across services
+- **+** Handles package updates, patches and versioning of generated services
+- **+** Hosted version available, so no local setup is needed to try it
+- **−** Components under the ee directory use a separate Enterprise Edition license
+- **−** Self-hosting is documented only as a development setup, not a production deployment guide
+- **−** Local setup needs Node.js, Docker and several services run via npm scripts
+
+<sub>no GPU · Compose · Needs Node.js, Docker, Git · [Repo](https://github.com/amplication/amplication) · [🌐 Site ↗](https://amplication.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/amplication/)</sub>
+
+<a name="keto"></a>
+### #&#8288;363 [keto](https://github.com/ory/keto) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (58) · Freshness: active (85) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · Apache-2.0 · Jul 2026</sub>
+
+**Open-source Zanzibar-style authorization server for relationship-based permission checks.**
+
+Ory Keto is a Go server implementing Google's Zanzibar model. You define namespaces in the Ory Permission Language, store relation tuples, and query them to check permissions (ReBAC). The README claims sub-10ms checks and horizontal scaling to billions of relationships, with PostgreSQL, MySQL or CockroachDB as storage.
+
+- **+** Implements the Zanzibar relation-tuple model with a dedicated policy language (OPL)
+- **+** Supports PostgreSQL, MySQL and CockroachDB as storage
+- **+** Installs on Linux, macOS, Windows, Docker and Kubernetes, or builds from source
+- **+** Works with any identity provider; not tied to other Ory components
+- **−** Enterprise features, CVE-patch SLAs and multi-tenancy require the paid Ory Enterprise License
+- **−** Quickstart uses the Ory Network hosted service, not a local self-hosted run
+- **−** Authorization only; identity and login need separate tools such as Kratos
+- **−** Latency and scale figures are README claims with no benchmark shown
+
+<sub>no GPU · Docker + Compose · Needs PostgreSQL, MySQL, CockroachDB · [Repo](https://github.com/ory/keto) · [📖 Docs ↗](https://www.ory.com/docs/keto) · [🌐 Site ↗](https://www.ory.com/cloud) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/keto/)</sub>
+
 <a name="pony"></a>
-### #&#8288;361 [pony](https://github.com/ponyorm/pony) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: known (48) · Freshness: active (94) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · Apache-2.0 · Aug 2026</sub>
+### #&#8288;364 [pony](https://github.com/ponyorm/pony) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: known (48) · Freshness: active (94) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · Apache-2.0 · Aug 2026</sub>
 
 **Python ORM that translates generator expressions into SQL queries.**
 
@@ -6468,7 +6521,7 @@ Pony is a Python object-relational mapper that analyzes the abstract syntax tree
 <sub>no GPU · Needs SQLite, MySQL, PostgreSQL or Oracle database · [Repo](https://github.com/ponyorm/pony) · [📖 Docs ↗](https://docs.ponyorm.org) · [🌐 Site ↗](https://ponyorm.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pony/)</sub>
 
 <a name="framework"></a>
-### #&#8288;362 [top-think/framework](https://github.com/top-think/framework) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: known (40) · Freshness: active (89) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · custom license · Nov 2026</sub>
+### #&#8288;365 [top-think/framework](https://github.com/top-think/framework) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: known (41) · Freshness: active (89) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · custom license · Nov 2026</sub>
 
 **PHP 8 web application framework with ORM and PSR support.**
 
@@ -6486,7 +6539,7 @@ ThinkPHP 8 is a general-purpose PHP web framework requiring PHP 8.0+ and think-o
 <sub>no GPU · Needs PHP 8.0+, Composer, think-orm 3.0+ · port 8000 · [Repo](https://github.com/top-think/framework) · [📖 Docs ↗](https://doc.thinkphp.cn) · [🌐 Site ↗](https://www.thinkphp.cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/framework/)</sub>
 
 <a name="taozhi1010-nest-admin"></a>
-### #&#8288;363 [taozhi1010/nest-admin](https://github.com/taozhi1010/nest-admin) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 953 · MIT · Nov 2026</sub>
+### #&#8288;366 [taozhi1010/nest-admin](https://github.com/taozhi1010/nest-admin) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 953 · MIT · Nov 2026</sub>
 
 **NestJS admin backend with RBAC, scheduled jobs, monitoring and code generation.**
 
@@ -6503,25 +6556,8 @@ Nest-Admin is a NestJS backend management system covering user, department, role
 
 <sub>no GPU · [Repo](https://github.com/taozhi1010/nest-admin) · [▶️ Demo ↗](https://nest-admin.dooring.vip/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/taozhi1010-nest-admin/)</sub>
 
-<a name="amplication"></a>
-### #&#8288;364 [amplication](https://github.com/amplication/amplication) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: widely used (81) · Freshness: recent (56) · Maintenance: weak (5) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · custom license · Apr 2026</sub>
-
-**Generates NestJS and Node.js backend services from data models, with team templates.**
-
-Amplication generates backend microservices (APIs, data models, DTOs) from a modeled domain, and pushes the code to your Git repository. Organizations can define their own live templates and plugins so generated services follow shared standards, and the tool handles package updates and versioning. It can be used hosted at app.amplication.com or run locally as an Nx monorepo for development.
-
-- **+** Generates editable service code (APIs, data models, DTOs) that you own and commit to Git
-- **+** Plugin system and custom live templates enforce shared standards across services
-- **+** Handles package updates, patches and versioning of generated services
-- **+** Hosted version available, so no local setup is needed to try it
-- **−** Components under the ee directory use a separate Enterprise Edition license
-- **−** Self-hosting is documented only as a development setup, not a production deployment guide
-- **−** Local setup needs Node.js, Docker and several services run via npm scripts
-
-<sub>no GPU · Compose · Needs Node.js, Docker, Git · [Repo](https://github.com/amplication/amplication) · [🌐 Site ↗](https://amplication.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/amplication/)</sub>
-
 <a name="laf"></a>
-### #&#8288;365 [laf](https://github.com/labring/laf) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: popular (65) · Freshness: recent (62) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · Apache-2.0 · Jul 2026</sub>
+### #&#8288;367 [laf](https://github.com/labring/laf) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: popular (66) · Freshness: recent (62) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · Apache-2.0 · Jul 2026</sub>
 
 **Cloud development platform with JS/TS cloud functions, database and storage.**
 
@@ -6539,7 +6575,7 @@ laf is a cloud development platform that provides cloud functions written in JS/
 <sub>no GPU · Needs Kubernetes · [Repo](https://github.com/labring/laf) · [▶️ Demo ↗](https://bja.sealos.run) · [🌐 Site ↗](https://laf.run/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/laf/)</sub>
 
 <a name="spring-boot-jwt"></a>
-### #&#8288;366 [spring-boot-jwt](https://github.com/murraco/spring-boot-jwt) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Oct 2026</sub>
+### #&#8288;368 [spring-boot-jwt](https://github.com/murraco/spring-boot-jwt) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Oct 2026</sub>
 
 **Spring Boot JWT auth service with rotating, revocable refresh tokens.**
 
@@ -6556,26 +6592,8 @@ A Spring Boot 3.5 / Java 17 REST API that implements signup, signin, refresh and
 
 <sub>no GPU · Docker · Needs Java 17, H2 (default, in-memory), MySQL (optional) · port 8080 · [Repo](https://github.com/murraco/spring-boot-jwt) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/spring-boot-jwt/)</sub>
 
-<a name="filodb"></a>
-### #&#8288;367 [filodb](https://github.com/filodb/filodb) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (25) · Freshness: recent (70) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Nov 2026</sub>
-
-**Distributed in-memory time series database with PromQL, fed from Kafka.**
-
-FiloDB is a Scala time series database that ingests from Apache Kafka into sharded, off-heap in-memory storage, persists to Cassandra, and answers PromQL queries over an HTTP API. Nodes form a cluster via Akka Cluster. It supports Prometheus-style and custom multi-column schemas, plus an optimized histogram format. It is not an AI project and fits this list only loosely, as a database backend.
-
-- **+** PromQL queries with tag-based indexing, plus a Grafana setup
-- **+** Sharded across processes, with off-heap columnar compression to limit GC
-- **+** Multiple schemas per cluster and a dedicated histogram format
-- **+** Ships a CLI, an Influx line protocol gateway for Telegraf, and a downsample mode
-- **−** Needs Cassandra and Kafka running alongside it; no Docker or compose setup
-- **−** Last tagged release is 2022-11-18
-- **−** Building needs Java 11, SBT, Rust and a C compiler
-- **−** README lists transactional and OLAP workloads as anti-use-cases
-
-<sub>no GPU · Needs Apache Cassandra 2.x/3.x, Apache Kafka 0.10+, Java 11, SBT, Rust, C compiler, Apache Spark 2.0 (optional) · port 8080 · [Repo](https://github.com/filodb/filodb) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/filodb/)</sub>
-
 <a name="pg"></a>
-### #&#8288;368 [pg](https://github.com/go-pg/pg) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: popular (59) · Freshness: recent (75) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · BSD-2-Clause · May 2026</sub>
+### #&#8288;369 [pg](https://github.com/go-pg/pg) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: popular (60) · Freshness: recent (75) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · BSD-2-Clause · May 2026</sub>
 
 **PostgreSQL client and ORM for Go, now in maintenance mode.**
 
@@ -6593,7 +6611,7 @@ go-pg is a Go PostgreSQL client with a struct-based ORM, covering relations (has
 <sub>no GPU · Needs PostgreSQL · [Repo](https://github.com/go-pg/pg) · [📖 Docs ↗](https://pg.uptrace.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pg/)</sub>
 
 <a name="devise-token-auth"></a>
-### #&#8288;369 [devise_token_auth](https://github.com/lynndylanhurley/devise_token_auth) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (46) · Freshness: active (88) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · WTFPL · Jul 2026</sub>
+### #&#8288;370 [devise_token_auth](https://github.com/lynndylanhurley/devise_token_auth) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: known (47) · Freshness: active (88) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · WTFPL · Jul 2026</sub>
 
 **Token-based authentication gem for Rails APIs, built on Devise and OmniAuth.**
 
@@ -6610,8 +6628,26 @@ Devise Token Auth is a Ruby gem that adds token-based authentication to Rails ap
 
 <sub>no GPU · Needs Rails, Devise, OmniAuth · [Repo](https://github.com/lynndylanhurley/devise_token_auth) · [▶️ Demo ↗](https://stackblitz.com/github/neroniaky/angular-token) · [📖 Docs ↗](https://devise-token-auth.gitbook.io/devise-token-auth) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/devise-token-auth/)</sub>
 
+<a name="filodb"></a>
+### #&#8288;371 [filodb](https://github.com/filodb/filodb) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (26) · Freshness: recent (70) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Nov 2026</sub>
+
+**Distributed in-memory time series database with PromQL, fed from Kafka.**
+
+FiloDB is a Scala time series database that ingests from Apache Kafka into sharded, off-heap in-memory storage, persists to Cassandra, and answers PromQL queries over an HTTP API. Nodes form a cluster via Akka Cluster. It supports Prometheus-style and custom multi-column schemas, plus an optimized histogram format. It is not an AI project and fits this list only loosely, as a database backend.
+
+- **+** PromQL queries with tag-based indexing, plus a Grafana setup
+- **+** Sharded across processes, with off-heap columnar compression to limit GC
+- **+** Multiple schemas per cluster and a dedicated histogram format
+- **+** Ships a CLI, an Influx line protocol gateway for Telegraf, and a downsample mode
+- **−** Needs Cassandra and Kafka running alongside it; no Docker or compose setup
+- **−** Last tagged release is 2022-11-18
+- **−** Building needs Java 11, SBT, Rust and a C compiler
+- **−** README lists transactional and OLAP workloads as anti-use-cases
+
+<sub>no GPU · Needs Apache Cassandra 2.x/3.x, Apache Kafka 0.10+, Java 11, SBT, Rust, C compiler, Apache Spark 2.0 (optional) · port 8080 · [Repo](https://github.com/filodb/filodb) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/filodb/)</sub>
+
 <a name="matt-42-lithium"></a>
-### #&#8288;370 [matt-42/lithium](https://github.com/matt-42/lithium) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Oct 2026</sub>
+### #&#8288;372 [matt-42/lithium](https://github.com/matt-42/lithium) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Oct 2026</sub>
 
 **C++ libraries for HTTP servers and SQL database access.**
 
@@ -6628,7 +6664,7 @@ Lithium is a set of C++ libraries that includes an HTTP server and SQL drivers. 
 <sub>no GPU · [Repo](https://github.com/matt-42/lithium) · [📖 Docs ↗](https://matt-42.github.io/lithium) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/matt-42-lithium/)</sub>
 
 <a name="aerich"></a>
-### #&#8288;371 [aerich](https://github.com/tortoise/aerich) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;373 [aerich](https://github.com/tortoise/aerich) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
 
 **Database migration CLI for Tortoise ORM, similar to Alembic.**
 
@@ -6646,7 +6682,7 @@ Aerich generates and applies schema migrations for Tortoise ORM models. It provi
 <sub>no GPU · Needs tortoise-orm, MySQL, Postgres or SQLite database · [Repo](https://github.com/tortoise/aerich) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aerich/)</sub>
 
 <a name="neomodel"></a>
-### #&#8288;372 [neomodel](https://github.com/neo4j-contrib/neomodel) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Oct 2026</sub>
+### #&#8288;374 [neomodel](https://github.com/neo4j-contrib/neomodel) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Oct 2026</sub>
 
 **Python object graph mapper for Neo4j with class-based models and a query API.**
 
@@ -6664,7 +6700,7 @@ neomodel is a Python OGM built on the official neo4j driver. You define nodes an
 <sub>no GPU · Compose · Needs Neo4j 2025.x / 5.x / 4.4, neo4j Python driver · [Repo](https://github.com/neo4j-contrib/neomodel) · [📖 Docs ↗](http://neomodel.readthedocs.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/neomodel/)</sub>
 
 <a name="flask-sqlalchemy"></a>
-### #&#8288;373 [flask-sqlalchemy](https://github.com/pallets-eco/flask-sqlalchemy) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: popular (50) · Freshness: slowing (43) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · BSD-3-Clause · May 2026</sub>
+### #&#8288;375 [flask-sqlalchemy](https://github.com/pallets-eco/flask-sqlalchemy) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: popular (51) · Freshness: slowing (43) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · BSD-3-Clause · May 2026</sub>
 
 **Flask extension that integrates SQLAlchemy with app config and sessions.**
 
@@ -6682,7 +6718,7 @@ Flask-SQLAlchemy is a Flask extension that wires SQLAlchemy into a Flask app. It
 <sub>no GPU · Needs Flask, SQLAlchemy · [Repo](https://github.com/pallets-eco/flask-sqlalchemy) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/flask-sqlalchemy/)</sub>
 
 <a name="incubator-pegasus"></a>
-### #&#8288;374 [incubator-pegasus](https://github.com/apache/incubator-pegasus) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: known (34) · Freshness: recent (70) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;376 [incubator-pegasus](https://github.com/apache/incubator-pegasus) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: known (34) · Freshness: recent (70) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Nov 2026</sub>
 
 **Distributed key-value store with strong consistency, built on RocksDB.**
 
@@ -6700,7 +6736,7 @@ Apache Pegasus is a horizontally scalable key-value store written in C++. It use
 <sub>no GPU · Docker + Compose · Needs RocksDB, HDFS (optional, for backups) · [Repo](https://github.com/apache/incubator-pegasus) · [📖 Docs ↗](https://pegasus.apache.org) · [🌐 Site ↗](https://pegasus.apache.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/incubator-pegasus/)</sub>
 
 <a name="nubase"></a>
-### #&#8288;375 [nubase](https://github.com/ottermind/nubase) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 621 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;377 [nubase](https://github.com/ottermind/nubase) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 621 · Apache-2.0 · Nov 2026</sub>
 
 **Self-hosted multi-project backend that coding agents drive over MCP.**
 
@@ -6717,8 +6753,26 @@ Nubase is a Java backend with a Next.js Studio that gives each project its own P
 
 <sub>no GPU · Docker · Needs PostgreSQL 15 with pgvector, Redis, S3/R2/MinIO (optional storage), Cloudflare Workers for Platforms (optional), LLM provider (optional, for Memory) · Models: OpenAI, Anthropic, OpenAI-compatible providers · port 9999 · [Repo](https://github.com/ottermind/nubase) · [🌐 Site ↗](https://nubase.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nubase/)</sub>
 
+<a name="djongo"></a>
+### #&#8288;378 [djongo](https://github.com/doableware/djongo) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: known (32) · Freshness: recent (70) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · AGPL-3.0 · Oct 2026</sub>
+
+**Django database backend that runs the ORM against MongoDB.**
+
+djongo is a Django database engine that compiles the SQL generated by the Django ORM into MongoDB query documents. Existing models, migrations and contrib apps (admin, auth, sessions) work against MongoDB, and it adds embedded model, embedded array and embedded form fields. Setup is a pip install plus an ENGINE setting in settings.py.
+
+- **+** Keeps the standard Django ORM; no model rewrite to adopt MongoDB
+- **+** Django Admin can add and edit MongoDB documents
+- **+** Embedded model and embedded array fields for nested documents
+- **+** Setup is one pip install and a DATABASES entry
+- **−** Translates SQL to MongoDB queries, so complex ORM queries may not map cleanly
+- **−** Subqueries and nested querysets require MongoDB 3.6 or higher
+- **−** AGPL-3.0 license may restrict use in closed-source network services
+- **−** Last tagged release is from 2018 despite recent commits
+
+<sub>no GPU · Needs Django, MongoDB 3.4+, Python 3.6+ · [Repo](https://github.com/doableware/djongo) · [📖 Docs ↗](https://www.djongomapper.com/) · [🌐 Site ↗](https://www.djongomapper.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/djongo/)</sub>
+
 <a name="dicedb"></a>
-### #&#8288;376 [dicedb](https://github.com/dicedb/dicedb) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: popular (73) · Freshness: slowing (46) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · custom license · Mar 2026</sub>
+### #&#8288;379 [dicedb](https://github.com/dicedb/dicedb) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: popular (73) · Freshness: slowing (46) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · custom license · Mar 2026</sub>
 
 **Valkey fork that spills evicted keys to disk via RocksDB.**
 
@@ -6736,7 +6790,7 @@ DiceDB is a fork of Valkey (itself a Redis fork) that stays compatible with Redi
 <sub>no GPU · Needs RocksDB (spill module) · [Repo](https://github.com/dicedb/dicedb) · [📖 Docs ↗](https://dicedb.io/docs/conf) · [🌐 Site ↗](https://dicedb.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dicedb/)</sub>
 
 <a name="buffalo"></a>
-### #&#8288;377 [buffalo](https://github.com/gobuffalo/buffalo) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: popular (67) · Freshness: recent (52) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · MIT · Mar 2026</sub>
+### #&#8288;380 [buffalo](https://github.com/gobuffalo/buffalo) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: popular (68) · Freshness: recent (52) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · MIT · Mar 2026</sub>
 
 **Go web framework that generates a full project with frontend, routing and database.**
 
@@ -6753,26 +6807,26 @@ Buffalo generates a Go web project with front-end assets (JavaScript, SCSS), rou
 
 <sub>no GPU · Docker · Needs Go 1.23 or 1.24, Go modules, Database (optional, via Pop) · [Repo](https://github.com/gobuffalo/buffalo) · [📖 Docs ↗](https://gobuffalo.io/documentation/getting_started/installation) · [🌐 Site ↗](http://gobuffalo.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/buffalo/)</sub>
 
-<a name="djongo"></a>
-### #&#8288;378 [djongo](https://github.com/doableware/djongo) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: known (31) · Freshness: recent (70) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · AGPL-3.0 · Oct 2026</sub>
+<a name="foal"></a>
+### #&#8288;381 [foal](https://github.com/foalts/foal) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: known (32) · Freshness: active (86) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Jul 2026</sub>
 
-**Django database backend that runs the ORM against MongoDB.**
+**TypeScript Node.js web framework with CLI, ORM, auth and GraphQL support.**
 
-djongo is a Django database engine that compiles the SQL generated by the Django ORM into MongoDB query documents. Existing models, migrations and contrib apps (admin, auth, sessions) work against MongoDB, and it adds embedded model, embedded array and embedded form fields. Setup is a pip install plus an ENGINE setting in settings.py.
+FoalTS is a general-purpose Node.js framework written in TypeScript. It bundles a CLI, ORM, authentication, testing tools, GraphQL and Swagger API support, and AWS utilities, so an app does not need separately assembled npm packages. It contains no AI features; it is a conventional backend framework, scaffolded with `npx @foal/cli createapp`.
 
-- **+** Keeps the standard Django ORM; no model rewrite to adopt MongoDB
-- **+** Django Admin can add and edit MongoDB documents
-- **+** Embedded model and embedded array fields for nested documents
-- **+** Setup is one pip install and a DATABASES entry
-- **−** Translates SQL to MongoDB queries, so complex ORM queries may not map cleanly
-- **−** Subqueries and nested querysets require MongoDB 3.6 or higher
-- **−** AGPL-3.0 license may restrict use in closed-source network services
-- **−** Last tagged release is from 2018 despite recent commits
+- **+** Auth, ORM, CLI, GraphQL and Swagger included in one framework
+- **+** Written entirely in TypeScript with static typing
+- **+** README cites more than 2100 tests (as of December 2020)
+- **+** Published LTS schedule: 5.x active, supports Node 22 and 24
+- **−** No built-in AI, LLM or agent features
+- **−** Not a hosted or self-hosted backend service; you write and deploy the app yourself
+- **−** Version 5.x requires Node 22 or 24 and TypeScript 5.5+
+- **−** Smaller community than Express or NestJS (about 1.9k stars)
 
-<sub>no GPU · Needs Django, MongoDB 3.4+, Python 3.6+ · [Repo](https://github.com/doableware/djongo) · [📖 Docs ↗](https://www.djongomapper.com/) · [🌐 Site ↗](https://www.djongomapper.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/djongo/)</sub>
+<sub>no GPU · Compose · Compose runs MySQL, PostgreSQL, MongoDB, Redis · port 3001 · [Repo](https://github.com/foalts/foal) · [📖 Docs ↗](https://foalts.org/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/foal/)</sub>
 
 <a name="fluent"></a>
-### #&#8288;379 [fluent](https://github.com/vapor/fluent) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (25) · Freshness: recent (77) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Aug 2026</sub>
+### #&#8288;382 [fluent](https://github.com/vapor/fluent) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (25) · Freshness: recent (77) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Aug 2026</sub>
 
 **Swift package integrating the FluentKit ORM into Vapor apps.**
 
@@ -6788,7 +6842,7 @@ Fluent connects FluentKit, a Swift database abstraction layer, to the Vapor appl
 <sub>no GPU · Needs Vapor, FluentKit · [Repo](https://github.com/vapor/fluent) · [📖 Docs ↗](https://docs.vapor.codes/fluent/overview/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fluent/)</sub>
 
 <a name="lowdb"></a>
-### #&#8288;380 [lowdb](https://github.com/typicode/lowdb) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: widely used (86) · Freshness: quiet (30) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Mar 2026</sub>
+### #&#8288;383 [lowdb](https://github.com/typicode/lowdb) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: widely used (86) · Freshness: quiet (30) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Mar 2026</sub>
 
 **Local JSON file database for Node.js and browsers, queried with plain JavaScript.**
 
@@ -6806,7 +6860,7 @@ lowdb is a pure ESM npm library that loads a JSON file into a plain JavaScript o
 <sub>no GPU · [Repo](https://github.com/typicode/lowdb) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lowdb/)</sub>
 
 <a name="vearch"></a>
-### #&#8288;381 [vearch](https://github.com/vearch/vearch) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: known (36) · Freshness: active (81) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Jul 2026</sub>
+### #&#8288;384 [vearch](https://github.com/vearch/vearch) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: known (36) · Freshness: active (81) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Jul 2026</sub>
 
 **Distributed vector database with hybrid vector and scalar-filter search.**
 
@@ -6822,26 +6876,8 @@ Vearch is a distributed vector database for similarity search over embeddings. A
 
 <sub>[Repo](https://github.com/vearch/vearch) · [📖 Docs ↗](https://vearch.readthedocs.io/en/latest) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vearch/)</sub>
 
-<a name="foal"></a>
-### #&#8288;382 [foal](https://github.com/foalts/foal) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: known (32) · Freshness: active (86) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Jul 2026</sub>
-
-**TypeScript Node.js web framework with CLI, ORM, auth and GraphQL support.**
-
-FoalTS is a general-purpose Node.js framework written in TypeScript. It bundles a CLI, ORM, authentication, testing tools, GraphQL and Swagger API support, and AWS utilities, so an app does not need separately assembled npm packages. It contains no AI features; it is a conventional backend framework, scaffolded with `npx @foal/cli createapp`.
-
-- **+** Auth, ORM, CLI, GraphQL and Swagger included in one framework
-- **+** Written entirely in TypeScript with static typing
-- **+** README cites more than 2100 tests (as of December 2020)
-- **+** Published LTS schedule: 5.x active, supports Node 22 and 24
-- **−** No built-in AI, LLM or agent features
-- **−** Not a hosted or self-hosted backend service; you write and deploy the app yourself
-- **−** Version 5.x requires Node 22 or 24 and TypeScript 5.5+
-- **−** Smaller community than Express or NestJS (about 1.9k stars)
-
-<sub>no GPU · Compose · Compose runs MySQL, PostgreSQL, MongoDB, Redis · port 3001 · [Repo](https://github.com/foalts/foal) · [📖 Docs ↗](https://foalts.org/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/foal/)</sub>
-
 <a name="rspc"></a>
-### #&#8288;383 [rspc](https://github.com/specta-rs/rspc) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: niche (24) · Freshness: recent (70) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
+### #&#8288;385 [rspc](https://github.com/specta-rs/rspc) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: niche (24) · Freshness: recent (70) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
 
 **tRPC-style typed router for building Rust API servers.**
 
@@ -6859,7 +6895,7 @@ rspc is a Rust library for defining a router of queries and mutations as typed p
 <sub>no GPU · [Repo](https://github.com/specta-rs/rspc) · [📖 Docs ↗](https://docs.rs/rspc) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rspc/)</sub>
 
 <a name="serverless-appsync-plugin"></a>
-### #&#8288;384 [serverless-appsync-plugin](https://github.com/sid88in/serverless-appsync-plugin) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: niche (16) · Freshness: active (94) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 955 · MIT · Aug 2026</sub>
+### #&#8288;386 [serverless-appsync-plugin](https://github.com/sid88in/serverless-appsync-plugin) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: niche (16) · Freshness: active (94) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 955 · MIT · Aug 2026</sub>
 
 **Serverless Framework plugin that deploys AWS AppSync GraphQL APIs from YAML.**
 
@@ -6877,7 +6913,7 @@ Adds an appSync block to serverless.yml that generates the CloudFormation for an
 <sub>no GPU · Needs AWS account, Serverless Framework v3+, Node.js 20+ · [Repo](https://github.com/sid88in/serverless-appsync-plugin) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/serverless-appsync-plugin/)</sub>
 
 <a name="graphql"></a>
-### #&#8288;385 [graphql](https://github.com/redwoodjs/graphql) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: widely used (83) · Freshness: quiet (15) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Dec 2025</sub>
+### #&#8288;387 [graphql](https://github.com/redwoodjs/graphql) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: widely used (83) · Freshness: quiet (15) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Dec 2025</sub>
 
 **Full-stack React framework with GraphQL API and Prisma, now succeeded by RedwoodSDK.**
 
@@ -6895,7 +6931,7 @@ RedwoodJS is an opinionated TypeScript web framework: a React frontend (Vite) ta
 <sub>no GPU · Needs Node.js, Prisma-supported database · [Repo](https://github.com/redwoodjs/graphql) · [🌐 Site ↗](https://redwoodjs.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/graphql/)</sub>
 
 <a name="flask-migrate"></a>
-### #&#8288;386 [flask-migrate](https://github.com/miguelgrinberg/flask-migrate) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: known (37) · Freshness: recent (69) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Aug 2026</sub>
+### #&#8288;388 [flask-migrate](https://github.com/miguelgrinberg/flask-migrate) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: known (37) · Freshness: recent (69) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Aug 2026</sub>
 
 **Flask extension for SQLAlchemy database migrations using Alembic.**
 
@@ -6913,7 +6949,7 @@ Flask-Migrate wraps Alembic so Flask apps using SQLAlchemy can create, autogener
 <sub>no GPU · Needs Flask, SQLAlchemy, Alembic, Flask-SQLAlchemy · [Repo](https://github.com/miguelgrinberg/flask-migrate) · [📖 Docs ↗](https://flask-migrate.readthedocs.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/flask-migrate/)</sub>
 
 <a name="ferretdb"></a>
-### #&#8288;387 [ferretdb](https://github.com/ferretdb/ferretdb) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: popular (73) · Freshness: slowing (30) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Feb 2026</sub>
+### #&#8288;389 [ferretdb](https://github.com/ferretdb/ferretdb) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: popular (74) · Freshness: slowing (30) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Feb 2026</sub>
 
 **MongoDB-compatible proxy that stores documents in PostgreSQL.**
 
@@ -6931,7 +6967,7 @@ FerretDB is a Go proxy that accepts MongoDB 5.0+ wire protocol traffic and trans
 <sub>no GPU · Compose · Needs PostgreSQL, DocumentDB extension · [Repo](https://github.com/ferretdb/ferretdb) · [📖 Docs ↗](https://docs.ferretdb.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ferretdb/)</sub>
 
 <a name="sled"></a>
-### #&#8288;388 [sled](https://github.com/spacejam/sled) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (69) · Freshness: slowing (32) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.2k · Apache-2.0 · Apr 2026</sub>
+### #&#8288;390 [sled](https://github.com/spacejam/sled) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (69) · Freshness: slowing (32) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.2k · Apache-2.0 · Apr 2026</sub>
 
 **Embedded key-value database for Rust with a BTreeMap-like API.**
 
@@ -6949,7 +6985,7 @@ sled is an embedded Rust database exposing a thread-safe, ordered byte-key API s
 <sub>no GPU · [Repo](https://github.com/spacejam/sled) · [📖 Docs ↗](https://docs.rs/sled) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sled/)</sub>
 
 <a name="gel"></a>
-### #&#8288;389 [gel](https://github.com/geldata/gel) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: popular (77) · Freshness: quiet (19) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Dec 2025</sub>
+### #&#8288;391 [gel](https://github.com/geldata/gel) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: popular (78) · Freshness: quiet (19) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Dec 2025</sub>
 
 **Graph-relational database with object types and the EdgeQL query language.**
 
@@ -6967,7 +7003,7 @@ Gel is a database that models data as object types with properties and links ins
 <sub>no GPU · [Repo](https://github.com/geldata/gel) · [📖 Docs ↗](https://docs.geldata.com) · [🌐 Site ↗](https://www.geldata.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gel/)</sub>
 
 <a name="nodejs-backend-architecture-typescript"></a>
-### #&#8288;390 [nodejs-backend-architecture-typescript](https://github.com/afteracademy/nodejs-backend-architecture-typescript) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: known (42) · Freshness: recent (54) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Jul 2026</sub>
+### #&#8288;392 [nodejs-backend-architecture-typescript](https://github.com/afteracademy/nodejs-backend-architecture-typescript) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: known (43) · Freshness: recent (54) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Jul 2026</sub>
 
 **Express, TypeScript and MongoDB blog API with JWT auth and Redis caching.**
 
@@ -6984,26 +7020,8 @@ A reference backend for a Medium-style blogging platform, built on Express, Type
 
 <sub>no GPU · Docker + Compose · Needs MongoDB, Redis, Docker Compose · port 3000 · [Repo](https://github.com/afteracademy/nodejs-backend-architecture-typescript) · [📖 Docs ↗](https://documenter.getpostman.com/view/1552895/2s8Z6u4a6N) · [🌐 Site ↗](https://afteracademy.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nodejs-backend-architecture-typescript/)</sub>
 
-<a name="1backend"></a>
-### #&#8288;391 [1backend](https://github.com/1backend/1backend) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: known (36) · Freshness: recent (56) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · AGPL-3.0 · May 2026</sub>
-
-**Microservices platform with auth, routing and registry, plus an LLM runtime.**
-
-1Backend is a Go server that acts as proxy and runtime for microservices and microfrontends. Services register their own accounts and instance URLs, then become reachable under their slug on port 11337. It also provides user accounts, email, an ORM that works without a database, and multitenancy, and can run LLMs in containers.
-
-- **+** Language-agnostic HTTP API for service registration, with Go SDK and examples
-- **+** Routes microfrontends by domain, with automatic SSL in edge proxy mode
-- **+** Multitenant: several apps or sites on one install
-- **+** Ships an oo CLI for login, environments and route management
-- **−** AGPL-3.0 license constrains closed-source network use
-- **−** Version 0.9.2, pre-1.0; last release 2025-10-12
-- **−** Desktop version discontinued; CLI install requires Go
-- **−** README gives no RAM, GPU or supported LLM format details
-
-<sub>Compose · Needs Docker · port 11337 · [Repo](https://github.com/1backend/1backend) · [📖 Docs ↗](https://1backend.com/docs/category/running-the-server) · [🌐 Site ↗](https://1backend.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/1backend/)</sub>
-
 <a name="vectorchord"></a>
-### #&#8288;392 [vectorchord](https://github.com/supervc-stack/vectorchord) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: known (31) · Freshness: recent (59) · Maintenance: weak (6) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Apr 2026</sub>
+### #&#8288;393 [vectorchord](https://github.com/supervc-stack/vectorchord) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: known (31) · Freshness: recent (59) · Maintenance: weak (6) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Apr 2026</sub>
 
 **PostgreSQL extension for vector search with RaBitQ compression.**
 
@@ -7020,8 +7038,26 @@ VectorChord (vchord) is a Rust-based PostgreSQL extension that adds a vchordrq i
 
 <sub>no GPU · Needs PostgreSQL, pgvector · [Repo](https://github.com/supervc-stack/vectorchord) · [📖 Docs ↗](https://docs.vectorchord.ai/vectorchord/) · [🌐 Site ↗](https://vectorchord.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vectorchord/)</sub>
 
+<a name="1backend"></a>
+### #&#8288;394 [1backend](https://github.com/1backend/1backend) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: known (37) · Freshness: recent (56) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · AGPL-3.0 · May 2026</sub>
+
+**Microservices platform with auth, routing and registry, plus an LLM runtime.**
+
+1Backend is a Go server that acts as proxy and runtime for microservices and microfrontends. Services register their own accounts and instance URLs, then become reachable under their slug on port 11337. It also provides user accounts, email, an ORM that works without a database, and multitenancy, and can run LLMs in containers.
+
+- **+** Language-agnostic HTTP API for service registration, with Go SDK and examples
+- **+** Routes microfrontends by domain, with automatic SSL in edge proxy mode
+- **+** Multitenant: several apps or sites on one install
+- **+** Ships an oo CLI for login, environments and route management
+- **−** AGPL-3.0 license constrains closed-source network use
+- **−** Version 0.9.2, pre-1.0; last release 2025-10-12
+- **−** Desktop version discontinued; CLI install requires Go
+- **−** README gives no RAM, GPU or supported LLM format details
+
+<sub>Compose · Needs Docker · port 11337 · [Repo](https://github.com/1backend/1backend) · [📖 Docs ↗](https://1backend.com/docs/category/running-the-server) · [🌐 Site ↗](https://1backend.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/1backend/)</sub>
+
 <a name="kubefirst"></a>
-### #&#8288;393 [kubefirst](https://github.com/konstructio/kubefirst) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: known (33) · Freshness: slowing (42) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Feb 2026</sub>
+### #&#8288;395 [kubefirst](https://github.com/konstructio/kubefirst) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: known (34) · Freshness: slowing (42) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Feb 2026</sub>
 
 **CLI that provisions Kubernetes clusters with a GitOps stack on cloud or local.**
 
@@ -7038,7 +7074,7 @@ Kubefirst is a Go CLI that creates a Kubernetes cluster with a GitOps platform o
 <sub>Needs Akamai, AWS, Azure, Civo, DigitalOcean, Google Cloud, Vultr, K3s, k3d · [Repo](https://github.com/konstructio/kubefirst) · [📖 Docs ↗](https://kubefirst-pro.konstruct.io/docs/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kubefirst/)</sub>
 
 <a name="go-backend-clean-architecture"></a>
-### #&#8288;394 [go-backend-clean-architecture](https://github.com/amitshekhariitbhu/go-backend-clean-architecture) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: popular (61) · Freshness: quiet (24) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · Apache-2.0 · Feb 2026</sub>
+### #&#8288;396 [go-backend-clean-architecture](https://github.com/amitshekhariitbhu/go-backend-clean-architecture) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: popular (61) · Freshness: quiet (24) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · Apache-2.0 · Feb 2026</sub>
 
 **Go REST API template with Gin, MongoDB and JWT auth in layers.**
 
@@ -7056,7 +7092,7 @@ A Go backend template organized into router, controller, usecase, repository and
 <sub>no GPU · Docker + Compose · Needs MongoDB, Go, Docker (optional) · port 8080 · [Repo](https://github.com/amitshekhariitbhu/go-backend-clean-architecture) · [📖 Docs ↗](https://documenter.getpostman.com/view/391588/2s8Z75S9xy) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/go-backend-clean-architecture/)</sub>
 
 <a name="eliasdb"></a>
-### #&#8288;395 [eliasdb](https://github.com/krotik/eliasdb) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: niche (17) · Freshness: recent (68) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MPL-2.0 · Aug 2026</sub>
+### #&#8288;397 [eliasdb](https://github.com/krotik/eliasdb) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: niche (18) · Freshness: recent (68) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MPL-2.0 · Aug 2026</sub>
 
 **Embeddable graph database in Go with GraphQL, EQL queries and full-text search.**
 
@@ -7073,8 +7109,26 @@ EliasDB stores data as nodes and edges on a custom transactional key-value store
 
 <sub>no GPU · Docker · port 9090 · [Repo](https://github.com/krotik/eliasdb) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/eliasdb/)</sub>
 
+<a name="pg-mem"></a>
+### #&#8288;398 [pg-mem](https://github.com/oguimbal/pg-mem) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: known (37) · Freshness: quiet (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Feb 2026</sub>
+
+**In-memory Postgres emulator for Node, Deno and browsers, used for unit tests.**
+
+pg-mem emulates a PostgreSQL database in memory as a TypeScript library, running in Node, Deno or the browser. It uses immutable data structures, so a test suite can build a schema once and restore a snapshot before each test. Adapters bind it to pg, pg-promise, knex, kysely, typeorm, slonik, mikro-orm and pg-native. It is not an AI project.
+
+- **+** db.backup() and restore() reset state instantly, which suits per-test isolation
+- **+** Adapters for pg, knex, kysely, typeorm, pg-promise, slonik and mikro-orm
+- **+** Runs in-process in Node, Deno or browser with no Postgres server
+- **+** Custom functions, types and pseudo-extensions can be registered from JavaScript
+- **−** Home-made SQL parser rejects some valid Postgres syntax
+- **−** No native extensions; uuid-ossp and similar must be mocked
+- **−** Numeric types are JavaScript numbers, so numeric(x,y) may misbehave
+- **−** No timezone support; indices are basic and materialized views are plain views
+
+<sub>no GPU · [Repo](https://github.com/oguimbal/pg-mem) · [▶️ Demo ↗](https://oguimbal.github.io/pg-mem-playground/) · [📖 Docs ↗](https://github.com/oguimbal/pg-mem/wiki/FAQ) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pg-mem/)</sub>
+
 <a name="localflare"></a>
-### #&#8288;396 [localflare](https://github.com/rohanprasadofficial/localflare) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: niche (27) · Freshness: slowing (38) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Mar 2026</sub>
+### #&#8288;399 [localflare](https://github.com/rohanprasadofficial/localflare) <sub>score [20](../README.md#-how-we-rank "Score 20/100. Adoption: niche (28) · Freshness: slowing (38) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Mar 2026</sub>
 
 **Local dashboard for browsing D1, KV, R2, Queues and Durable Objects in Workers dev.**
 
@@ -7092,7 +7146,7 @@ Localflare is a CLI that runs a sidecar API worker inside the same wrangler dev 
 <sub>no GPU · Needs Node.js 18+, wrangler, Cloudflare Workers project with wrangler.toml · port 8787 · [Repo](https://github.com/rohanprasadofficial/localflare) · [📖 Docs ↗](https://localflare.dev/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/localflare/)</sub>
 
 <a name="ponzu"></a>
-### #&#8288;397 [ponzu](https://github.com/ponzu-cms/ponzu) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: popular (59) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · BSD-3-Clause · Nov 2025</sub>
+### #&#8288;400 [ponzu](https://github.com/ponzu-cms/ponzu) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: popular (60) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · BSD-3-Clause · Nov 2025</sub>
 
 **Go CMS and JSON API server with generated content editors.**
 
@@ -7110,7 +7164,7 @@ Ponzu is a Go HTTP server framework and CMS. A CLI generates content types and a
 <sub>no GPU · Docker · Needs Go 1.8+, git · port 8080 · [Repo](https://github.com/ponzu-cms/ponzu) · [📖 Docs ↗](https://docs.ponzu-cms.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ponzu/)</sub>
 
 <a name="userbase"></a>
-### #&#8288;398 [userbase](https://github.com/smallbets/userbase) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: known (36) · Freshness: quiet (20) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Jan 2026</sub>
+### #&#8288;401 [userbase](https://github.com/smallbets/userbase) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: known (37) · Freshness: quiet (20) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Jan 2026</sub>
 
 **Browser SDK for user accounts and encrypted data storage without a backend.**
 
@@ -7128,7 +7182,7 @@ Userbase is a JavaScript SDK that handles sign-up, login and per-user data persi
 <sub>no GPU · Needs AWS account, Node.js, npm · port 3000 · [Repo](https://github.com/smallbets/userbase) · [📖 Docs ↗](https://userbase.com/docs/) · [🌐 Site ↗](https://userbase.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/userbase/)</sub>
 
 <a name="pogreb"></a>
-### #&#8288;399 [pogreb](https://github.com/akrylysov/pogreb) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: niche (23) · Freshness: slowing (32) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Apr 2026</sub>
+### #&#8288;402 [pogreb](https://github.com/akrylysov/pogreb) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: niche (23) · Freshness: slowing (32) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Apr 2026</sub>
 
 **Embedded Go key-value store tuned for fast random reads.**
 
@@ -7146,7 +7200,7 @@ Pogreb is a pure-Go embedded key-value store, imported as a library and opened w
 <sub>no GPU · [Repo](https://github.com/akrylysov/pogreb) · [📖 Docs ↗](https://pkg.go.dev/github.com/akrylysov/pogreb) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pogreb/)</sub>
 
 <a name="rwf"></a>
-### #&#8288;400 [rwf](https://github.com/levkk/rwf) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: niche (18) · Freshness: slowing (34) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Apr 2026</sub>
+### #&#8288;403 [rwf](https://github.com/levkk/rwf) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: niche (19) · Freshness: slowing (34) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Apr 2026</sub>
 
 **Rust MVC web framework with PostgreSQL ORM, templates, auth and jobs.**
 
@@ -7164,7 +7218,7 @@ Rwf is a model-view-controller web framework for Rust, added to a project with `
 <sub>no GPU · Needs PostgreSQL, Rust toolchain · [Repo](https://github.com/levkk/rwf) · [📖 Docs ↗](https://levkk.github.io/rwf/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rwf/)</sub>
 
 <a name="teo"></a>
-### #&#8288;401 [teo](https://github.com/teodevgroup/teo) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: niche (24) · Freshness: quiet (27) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Feb 2026</sub>
+### #&#8288;404 [teo](https://github.com/teodevgroup/teo) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: niche (25) · Freshness: quiet (27) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Feb 2026</sub>
 
 **Asynchronous Rust ORM for MySQL, PostgreSQL, SQLite and MongoDB.**
 
@@ -7182,7 +7236,7 @@ Teo is an ORM for Rust with a query API and incremental database migration, and 
 <sub>no GPU · Needs MySQL, PostgreSQL, SQLite or MongoDB · [Repo](https://github.com/teodevgroup/teo) · [📖 Docs ↗](https://docs.teodev.io/) · [🌐 Site ↗](https://teodev.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/teo/)</sub>
 
 <a name="warrant"></a>
-### #&#8288;402 [warrant](https://github.com/warrant-dev/warrant) <sub>score [7](../README.md#-how-we-rank "Score 7/100. Adoption: niche (22) · Freshness: quiet (1) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2025</sub>
+### #&#8288;405 [warrant](https://github.com/warrant-dev/warrant) <sub>score [7](../README.md#-how-we-rank "Score 7/100. Adoption: niche (23) · Freshness: quiet (1) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2025</sub>
 
 **Zanzibar-inspired authorization service for RBAC, ABAC and ReBAC checks.**
 
@@ -7200,7 +7254,7 @@ Warrant is a Go service that stores an application's authorization model and ans
 <sub>no GPU · Docker · Needs MySQL, Postgres or SQLite · [Repo](https://github.com/warrant-dev/warrant) · [📖 Docs ↗](https://workos.com/docs/fga) · [🌐 Site ↗](https://warrant.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/warrant/)</sub>
 
 <a name="merchant"></a>
-### #&#8288;403 [merchant](https://github.com/ygwyg/merchant) <sub>score [6](../README.md#-how-we-rank "Score 6/100. Adoption: niche (3) · Freshness: quiet (16) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 376 · MIT · Jan 2026</sub>
+### #&#8288;406 [merchant](https://github.com/ygwyg/merchant) <sub>score [6](../README.md#-how-we-rank "Score 6/100. Adoption: niche (3) · Freshness: quiet (16) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 376 · MIT · Jan 2026</sub>
 
 **Commerce API for products, inventory, checkout and orders on Cloudflare.**
 
