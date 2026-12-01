@@ -183,26 +183,8 @@ serviette watches a folder or remote source (Google Drive, S3/MinIO, SharePoint,
 
 <sub>Python, OpenAI, LiteLLM, SentenceTransformers, Gemini · Needs Pathway license key, Python with pip 23.1+, OpenAI API key (optional, for generated answers), Vector database (embedded DuckDB by default) · [Repo](https://github.com/pathwaycom/serviette) · [📖 Docs ↗](https://github.com/pathwaycom/serviette/blob/main/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/llm-app/)</sub>
 
-<a name="redisearch"></a>
-### #&#8288;11 [redisearch](https://github.com/redisearch/redisearch) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · custom license · Nov 2026</sub>
-
-**Redis module for secondary indexing, full-text and vector search.**
-
-RediSearch is a Redis module that lets you declare indexes over Redis hashes and query them with its own query language. It supports full-text search with BM25 ranking, stemming, fuzzy and phonetic matching, numeric and geo filters, aggregations, and vector similarity search (KNN, filtered KNN, range). Since Redis 8 it is built into Redis, and standalone releases are no longer published.
-
-- **+** Runs inside Redis, so search sits next to existing hash data
-- **+** Vector search with KNN, filtered KNN and range queries
-- **+** Full-text features: BM25, stemming, fuzzy, phonetic, Chinese tokenization
-- **+** Compressed inverted indexes aimed at a low memory footprint
-- **−** No standalone releases; Redis 8 and later bundle it
-- **−** Distributed cluster version only in Redis Cloud and Enterprise
-- **−** License is RSALv2, SSPLv1 or AGPLv3, not permissive
-- **−** Not a RAG toolkit: no embedding generation or LLM integration
-
-<sub>Rust · Needs Redis · Docker · [Repo](https://github.com/redisearch/redisearch) · [📖 Docs ↗](https://redis.io/docs/latest/develop/ai/search-and-query/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/redisearch/)</sub>
-
 <a name="zvec-grep"></a>
-### #&#8288;12 [zvec-grep](https://github.com/zvec-ai/zvec-grep) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;11 [zvec-grep](https://github.com/zvec-ai/zvec-grep) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · Apache-2.0 · Dec 2026</sub>
 
 **Local CLI combining ripgrep, BM25 and vector search over code and documents.**
 
@@ -218,6 +200,24 @@ zg indexes a project into a .zvec-grep/ directory and searches it with exact tex
 - **−** Agent integration documented only for OpenCode in the README
 
 <sub>Rust, local/potion-retrieval-32m, Qwen3.7 Text Embedding · Needs Node.js/npm for install, zvec · [Repo](https://github.com/zvec-ai/zvec-grep) · [📖 Docs ↗](https://zvec.org/en/docs/zvec-grep/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/zvec-grep/)</sub>
+
+<a name="redisearch"></a>
+### #&#8288;12 [redisearch](https://github.com/redisearch/redisearch) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · custom license · Nov 2026</sub>
+
+**Redis module for secondary indexing, full-text and vector search.**
+
+RediSearch is a Redis module that lets you declare indexes over Redis hashes and query them with its own query language. It supports full-text search with BM25 ranking, stemming, fuzzy and phonetic matching, numeric and geo filters, aggregations, and vector similarity search (KNN, filtered KNN, range). Since Redis 8 it is built into Redis, and standalone releases are no longer published.
+
+- **+** Runs inside Redis, so search sits next to existing hash data
+- **+** Vector search with KNN, filtered KNN and range queries
+- **+** Full-text features: BM25, stemming, fuzzy, phonetic, Chinese tokenization
+- **+** Compressed inverted indexes aimed at a low memory footprint
+- **−** No standalone releases; Redis 8 and later bundle it
+- **−** Distributed cluster version only in Redis Cloud and Enterprise
+- **−** License is RSALv2, SSPLv1 or AGPLv3, not permissive
+- **−** Not a RAG toolkit: no embedding generation or LLM integration
+
+<sub>Rust · Needs Redis · Docker · [Repo](https://github.com/redisearch/redisearch) · [📖 Docs ↗](https://redis.io/docs/latest/develop/ai/search-and-query/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/redisearch/)</sub>
 
 <a name="chinese-poetry-api"></a>
 ### #&#8288;13 [chinese-poetry-api](https://github.com/palemoky/chinese-poetry-api) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · GPL-3.0 · Nov 2026</sub>
@@ -310,7 +310,7 @@ Async FastAPI and Langchain service that ingests documents, embeds them under a 
 <sub>Python, OpenAI, Azure OpenAI, AWS Bedrock, Google GenAI · Needs PostgreSQL with pgvector (or Atlas MongoDB), Embedding provider API (OpenAI by default) · Docker · [Repo](https://github.com/librechat-ai/rag-api) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rag-api/)</sub>
 
 <a name="launchstack"></a>
-### #&#8288;18 [launchstack](https://github.com/deodat-lawson/launchstack) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (30) · Freshness: active (96) · Maintenance: patchy (40) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 898 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;18 [launchstack](https://github.com/deodat-lawson/launchstack) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (30) · Freshness: active (96) · Maintenance: patchy (41) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 898 · Apache-2.0 · Dec 2026</sub>
 
 **TypeScript engine for document ingestion, OCR, hybrid RAG and knowledge graphs.**
 
