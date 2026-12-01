@@ -40,26 +40,8 @@ Monorepo of reference projects for building on the Claude API. It includes a cus
 
 <sub>Python, Claude · Needs Claude API key · [Repo](https://github.com/anthropics/claude-quickstarts) · [📖 Docs ↗](https://docs.claude.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-quickstarts/)</sub>
 
-<a name="ant-design-x-vue"></a>
-### 🥉 [ant-design-x-vue](https://github.com/wzc520pyfm/ant-design-x-vue) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
-
-**Vue component library for building AI chat interfaces, port of Ant Design X.**
-
-Vue 3 implementation of Ant Design X, a set of UI components for AI conversation pages such as Bubble, with an XProvider for configuration. It connects to OpenAI-compatible inference services and includes data stream management helpers. It is written in TypeScript and installed from npm alongside ant-design-vue.
-
-- **+** Typed TypeScript components with fine-grained style customization
-- **+** Targets OpenAI-standard inference services with built-in data stream management
-- **+** Follows the upstream React Ant Design X API, easing porting between the two
-- **+** MIT license with recent release and commits
-- **−** Requires ant-design-vue and Vue 3.3 or newer
-- **−** README is mainly in Chinese, and the English version is a separate file
-- **−** Frontend components only; no backend or model serving included
-- **−** Component list and templates are not detailed in the README
-
-<sub>TypeScript, OpenAI-compatible APIs · Needs vue >=3.3, ant-design-vue · [Repo](https://github.com/wzc520pyfm/ant-design-x-vue) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ant-design-x-vue/)</sub>
-
 <a name="chatgpt-telegram-workers"></a>
-### #&#8288;4 [chatgpt-telegram-workers](https://github.com/tbxark/chatgpt-telegram-workers) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Nov 2026</sub>
+### 🥉 [chatgpt-telegram-workers](https://github.com/tbxark/chatgpt-telegram-workers) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
 
 **Telegram bot that proxies chat to multiple LLM providers on Cloudflare Workers.**
 
@@ -75,6 +57,24 @@ A TypeScript Telegram bot that forwards messages to LLM providers such as OpenAI
 - **−** Migrating from v1 to v2 requires following a separate migration guide
 
 <sub>TypeScript, OpenAI, Cloudflare AI, Cohere, Anthropic · Needs Telegram bot token, Cloudflare Workers KV · Docker · [Repo](https://github.com/tbxark/chatgpt-telegram-workers) · [📖 Docs ↗](https://github.com/TBXark/ChatGPT-Telegram-Workers/blob/master/doc/en/DEPLOY.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chatgpt-telegram-workers/)</sub>
+
+<a name="ant-design-x-vue"></a>
+### #&#8288;4 [ant-design-x-vue](https://github.com/wzc520pyfm/ant-design-x-vue) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
+
+**Vue component library for building AI chat interfaces, port of Ant Design X.**
+
+Vue 3 implementation of Ant Design X, a set of UI components for AI conversation pages such as Bubble, with an XProvider for configuration. It connects to OpenAI-compatible inference services and includes data stream management helpers. It is written in TypeScript and installed from npm alongside ant-design-vue.
+
+- **+** Typed TypeScript components with fine-grained style customization
+- **+** Targets OpenAI-standard inference services with built-in data stream management
+- **+** Follows the upstream React Ant Design X API, easing porting between the two
+- **+** MIT license with recent release and commits
+- **−** Requires ant-design-vue and Vue 3.3 or newer
+- **−** README is mainly in Chinese, and the English version is a separate file
+- **−** Frontend components only; no backend or model serving included
+- **−** Component list and templates are not detailed in the README
+
+<sub>TypeScript, OpenAI-compatible APIs · Needs vue >=3.3, ant-design-vue · [Repo](https://github.com/wzc520pyfm/ant-design-x-vue) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ant-design-x-vue/)</sub>
 
 <a name="ling-stack"></a>
 ### #&#8288;5 [ling-stack](https://github.com/ling-stack-org/ling-stack) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 985 · MIT · Dec 2026</sub>
