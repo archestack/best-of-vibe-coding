@@ -58,7 +58,7 @@ Next.js app that has an LLM generate draw.io XML on a real draw.io canvas, so di
 <sub>TypeScript, AWS Bedrock, OpenAI, Anthropic, Google AI · Needs LLM provider API key (or Ollama for local models), Node.js and npm · Docker · env example file · [Repo](https://github.com/dayuanjiang/next-ai-draw-io) · [▶️ Demo ↗](https://next-ai-drawio.jiang.jp/) · [📖 Docs ↗](https://next-ai-drawio.jiang.jp/en/docs) · [🌐 Site ↗](https://next-ai-drawio.jiang.jp/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/next-ai-draw-io/)</sub>
 
 <a name="plate"></a>
-### #&#8288;4 [plate](https://github.com/udecode/plate) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · custom license · Nov 2026</sub>
+### #&#8288;4 [plate](https://github.com/udecode/plate) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · custom license · Dec 2026</sub>
 
 **Rich-text editor framework for React built on Slate, with plugins and AI.**
 
@@ -75,7 +75,7 @@ Plate is a plugin-based rich-text editor framework for React, built on slate-rea
 <sub>TypeScript · Needs React, slate-react · [Repo](https://github.com/udecode/plate) · [📖 Docs ↗](https://platejs.org/docs) · [🌐 Site ↗](https://platejs.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/plate/)</sub>
 
 <a name="fresh"></a>
-### #&#8288;5 [fresh](https://github.com/sinelaw/fresh) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.6k · GPL-3.0 · Nov 2026</sub>
+### #&#8288;5 [fresh](https://github.com/sinelaw/fresh) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.6k · GPL-3.0 · Nov 2026</sub>
 
 **Terminal text editor with VS Code-style keybindings, mouse support and LSP.**
 
@@ -111,7 +111,7 @@ Yank Note is a desktop Markdown editor built on the Monaco kernel, with local Ma
 <sub>TypeScript, OpenAI, Ollama, Gemini, Kimi · Needs pandoc (export) · [Repo](https://github.com/purocean/yn) · [▶️ Demo ↗](https://demo.yank-note.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yn/)</sub>
 
 <a name="shaders"></a>
-### #&#8288;7 [shaders](https://github.com/shader-effects-inc/shaders) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Nov 2026</sub>
+### #&#8288;7 [shaders](https://github.com/shader-effects-inc/shaders) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Nov 2026</sub>
 
 **WebGPU shader effects as components for React, Vue, Svelte, Solid and JS.**
 
@@ -145,26 +145,8 @@ Builder.io is a visual development platform that connects to an existing site or
 
 <sub>TypeScript · Needs Builder.io account · [Repo](https://github.com/builderio/builder) · [📖 Docs ↗](https://www.builder.io/c/docs/developers) · [🌐 Site ↗](https://builder.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/builder/)</sub>
 
-<a name="erd-editor"></a>
-### #&#8288;9 [erd-editor](https://github.com/dineug/erd-editor) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
-
-**Visual database schema designer for browser, IDEs and coding agents.**
-
-ERD Editor draws database schemas on a canvas and stores them in a single `.erd.json` file. It runs as a web PWA, a VS Code, JetBrains, Obsidian or Google Drive plugin, and an embeddable `<erd-editor>` custom element. A separate MCP server, `@dineug/erd-editor-mcp`, lets Claude Code, Codex or other MCP clients edit the diagram, live in an editor or directly on the file.
-
-- **+** Imports SQL DDL, GraphQL SDL, DBML and AML; exports DDL for eight databases
-- **+** Generates code for 22 languages and ORMs, plus PNG and SVG
-- **+** Same `.erd.json` across web, VS Code, JetBrains, Obsidian and Google Drive
-- **+** MCP agent edits appear live and its undo reverts only its own changes
-- **−** Obsidian plugin is desktop only
-- **−** Web collaboration session ends when the host closes their last tab
-- **−** Agent edits are refused when the editor connection is off or workspace untrusted
-- **−** No direct connection to a live database mentioned; schemas come from imports
-
-<sub>TypeScript · Needs Node.js 22.12+ (MCP server) · [Repo](https://github.com/dineug/erd-editor) · [▶️ Demo ↗](https://erd-editor.io) · [📖 Docs ↗](https://docs.erd-editor.io) · [🌐 Site ↗](https://erd-editor.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/erd-editor/)</sub>
-
 <a name="mroffice"></a>
-### #&#8288;10 [mroffice](https://github.com/xinatian/mroffice) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;9 [mroffice](https://github.com/xinatian/mroffice) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · AGPL-3.0 · Nov 2026</sub>
 
 **Browser editors for documents, sheets, slides, PDF and code, with an AI copilot.**
 
@@ -180,6 +162,24 @@ Source for the five editors behind MR Office, published as React packages on npm
 - **−** Copilot AI is a hosted service with a daily free allowance, then paid
 
 <sub>TypeScript · Needs Node.js and npm, MR Office hosted embed (for docx/xlsx/pptx), MR Office account (for AI and MCP) · [Repo](https://github.com/xinatian/mroffice) · [▶️ Demo ↗](https://mroffice.ai/en/developers/embed/demo) · [📖 Docs ↗](https://mroffice.ai/en/developers) · [🌐 Site ↗](https://mroffice.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mroffice/)</sub>
+
+<a name="erd-editor"></a>
+### #&#8288;10 [erd-editor](https://github.com/dineug/erd-editor) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
+
+**Visual database schema designer for browser, IDEs and coding agents.**
+
+ERD Editor draws database schemas on a canvas and stores them in a single `.erd.json` file. It runs as a web PWA, a VS Code, JetBrains, Obsidian or Google Drive plugin, and an embeddable `<erd-editor>` custom element. A separate MCP server, `@dineug/erd-editor-mcp`, lets Claude Code, Codex or other MCP clients edit the diagram, live in an editor or directly on the file.
+
+- **+** Imports SQL DDL, GraphQL SDL, DBML and AML; exports DDL for eight databases
+- **+** Generates code for 22 languages and ORMs, plus PNG and SVG
+- **+** Same `.erd.json` across web, VS Code, JetBrains, Obsidian and Google Drive
+- **+** MCP agent edits appear live and its undo reverts only its own changes
+- **−** Obsidian plugin is desktop only
+- **−** Web collaboration session ends when the host closes their last tab
+- **−** Agent edits are refused when the editor connection is off or workspace untrusted
+- **−** No direct connection to a live database mentioned; schemas come from imports
+
+<sub>TypeScript · Needs Node.js 22.12+ (MCP server) · [Repo](https://github.com/dineug/erd-editor) · [▶️ Demo ↗](https://erd-editor.io) · [📖 Docs ↗](https://docs.erd-editor.io) · [🌐 Site ↗](https://erd-editor.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/erd-editor/)</sub>
 
 <a name="ui-components"></a>
 ### #&#8288;11 [ui-components](https://github.com/starc007/ui-components) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (47) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Nov 2026</sub>
@@ -323,7 +323,7 @@ A Nuxt and Nuxt UI starter that wraps TipTap in a Notion-style WYSIWYG editor wi
 <sub>TypeScript, Any model via Vercel AI Gateway · Needs Vercel AI Gateway (optional), NuxtHub Blob (optional), PartyKit (optional) · GitHub template · env example file · [Repo](https://github.com/nuxt-ui-templates/editor) · [▶️ Demo ↗](https://editor-template.nuxt.dev/) · [📖 Docs ↗](https://ui.nuxt.com/docs/getting-started/installation/nuxt) · [🌐 Site ↗](https://ui.nuxt.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nuxt-ui-editor/)</sub>
 
 <a name="tersa"></a>
-### #&#8288;19 [tersa](https://github.com/vercel-labs/tersa) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: niche (26) · Freshness: slowing (42) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Feb 2026</sub>
+### #&#8288;19 [tersa](https://github.com/vercel-labs/tersa) <sub>score [20](../README.md#-how-we-rank "Score 20/100. Adoption: niche (26) · Freshness: slowing (42) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Feb 2026</sub>
 
 **Node canvas for chaining text, image and video models via AI Gateway.**
 
@@ -340,7 +340,7 @@ Next.js 15 app with a ReactFlow canvas where you connect text, image and video n
 <sub>TypeScript, Vercel AI SDK Gateway · Needs Vercel AI Gateway credentials, Vercel Blob · [Repo](https://github.com/vercel-labs/tersa) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tersa/)</sub>
 
 <a name="monacopilot"></a>
-### #&#8288;20 [monacopilot](https://github.com/arshad-yaseen/monacopilot) <sub>score [11](../README.md#-how-we-rank "Score 11/100. Adoption: niche (7) · Freshness: quiet (28) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 298 · MIT · Jan 2026</sub>
+### #&#8288;20 [monacopilot](https://github.com/arshad-yaseen/monacopilot) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (7) · Freshness: quiet (28) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 298 · MIT · Jan 2026</sub>
 
 **AI inline code completions for the Monaco editor.**
 
