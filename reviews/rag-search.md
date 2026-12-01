@@ -41,7 +41,7 @@ XERJ is a Rust search engine that autoindexes folders of code, docs, logs, CSV, 
 <sub>Rust, XERJ Query-1 (release binaries only), lexical embedder (default), neural embedder (opt-in) · [Repo](https://github.com/xerj-org/xerj) · [▶️ Demo ↗](https://xerj.org/playground/) · [📖 Docs ↗](https://xerj.org/docs/) · [🌐 Site ↗](https://xerj.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/xerj/)</sub>
 
 <a name="xberg"></a>
-### 🥉 [xberg](https://github.com/xberg-io/xberg) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.6k · MIT · Nov 2026</sub>
+### 🥉 [xberg](https://github.com/xberg-io/xberg) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.6k · MIT · Dec 2026</sub>
 
 **Rust document extraction engine with OCR, tables and 15 language bindings.**
 
@@ -77,7 +77,7 @@ Sonic is a Rust search backend that indexes text pushed over its Sonic Channel T
 <sub>Rust · Docker · [Repo](https://github.com/valeriansaliou/sonic) · [▶️ Demo ↗](https://help.crisp.chat/) · [📖 Docs ↗](https://github.com/valeriansaliou/sonic/blob/master/CONFIGURATION.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sonic/)</sub>
 
 <a name="manticoresearch"></a>
-### #&#8288;5 [manticoresearch](https://github.com/manticoresoftware/manticoresearch) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · GPL-3.0 · Nov 2026</sub>
+### #&#8288;5 [manticoresearch](https://github.com/manticoresoftware/manticoresearch) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · GPL-3.0 · Dec 2026</sub>
 
 **C++ search database with full-text, vector and hybrid search over SQL and HTTP.**
 
@@ -95,7 +95,7 @@ Manticore Search is a C++ search database with SQL (MySQL protocol) and HTTP JSO
 <sub>C++, auto-embeddings, LLM-backed CALL CHAT · Needs Manticore Columnar Library (columnar storage), LLM provider (conversational search) · [Repo](https://github.com/manticoresoftware/manticoresearch) · [▶️ Demo ↗](https://play.manticoresearch.com) · [📖 Docs ↗](https://manual.manticoresearch.com) · [🌐 Site ↗](https://manticoresearch.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/manticoresearch/)</sub>
 
 <a name="auto-ontology"></a>
-### #&#8288;6 [auto-ontology](https://github.com/nvidia/auto-ontology) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;6 [auto-ontology](https://github.com/nvidia/auto-ontology) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · Apache-2.0 · Dec 2026</sub>
 
 **Ontology layer that grounds text-to-SQL agents in certified business definitions.**
 
@@ -202,7 +202,7 @@ zg indexes a project into a .zvec-grep/ directory and searches it with exact tex
 <sub>Rust, local/potion-retrieval-32m, Qwen3.7 Text Embedding · Needs Node.js/npm for install, zvec · [Repo](https://github.com/zvec-ai/zvec-grep) · [📖 Docs ↗](https://zvec.org/en/docs/zvec-grep/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/zvec-grep/)</sub>
 
 <a name="redisearch"></a>
-### #&#8288;12 [redisearch](https://github.com/redisearch/redisearch) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · custom license · Nov 2026</sub>
+### #&#8288;12 [redisearch](https://github.com/redisearch/redisearch) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · custom license · Dec 2026</sub>
 
 **Redis module for secondary indexing, full-text and vector search.**
 
@@ -219,26 +219,8 @@ RediSearch is a Redis module that lets you declare indexes over Redis hashes and
 
 <sub>Rust · Needs Redis · Docker · [Repo](https://github.com/redisearch/redisearch) · [📖 Docs ↗](https://redis.io/docs/latest/develop/ai/search-and-query/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/redisearch/)</sub>
 
-<a name="chinese-poetry-api"></a>
-### #&#8288;13 [chinese-poetry-api](https://github.com/palemoky/chinese-poetry-api) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · GPL-3.0 · Nov 2026</sub>
-
-**Chinese classical poetry API with REST, GraphQL, MCP and optional semantic search.**
-
-Go service that serves about 400,000 Chinese poems (Tang poetry, Song ci, Yuan qu and more) from SQLite with FTS5 search. It exposes REST with an OpenAPI document, GraphQL and a read-only MCP endpoint, and stores simplified and traditional text together, switched by `?lang=`. Optional semantic search uses a bge-m3 vector file plus any OpenAI-compatible embeddings endpoint.
-
-- **+** Three interfaces on one port: REST with OpenAPI 3.2, GraphQL and MCP over Streamable HTTP
-- **+** Simplified and traditional Chinese from one database via the lang parameter
-- **+** Semantic search is optional; the service runs normally without the vector file
-- **+** Built-in IP rate limiting and multi-arch Docker image (amd64/arm64)
-- **−** Semantic search needs a roughly 200MB vector file and an external embeddings API
-- **−** Semantic search adds about 350MB resident memory and a 2-second startup load
-- **−** Building with plain `go` requires the `sqlite_fts5` tag, or search fails
-- **−** Documentation is in Chinese only; the dataset comes in via git submodules
-
-<sub>Go, bge-m3 · Needs SQLite with FTS5, Ollama or OpenAI-compatible embeddings API (optional, semantic search), Git submodules (dataset) · Docker · env example file · [Repo](https://github.com/palemoky/chinese-poetry-api) · [▶️ Demo ↗](https://poetry.palemoky.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chinese-poetry-api/)</sub>
-
 <a name="spiceai"></a>
-### #&#8288;14 [spiceai](https://github.com/spiceai/spiceai) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;13 [spiceai](https://github.com/spiceai/spiceai) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Nov 2026</sub>
 
 **Rust SQL engine that federates, accelerates and searches data for AI apps.**
 
@@ -255,8 +237,26 @@ Spice is a single Rust binary (spiced) built on DataFusion and Arrow that connec
 
 <sub>Rust, OpenAI, Anthropic, xAI, AWS Bedrock · Docker · [Repo](https://github.com/spiceai/spiceai) · [📖 Docs ↗](https://spiceai.org/docs) · [🌐 Site ↗](https://spiceai.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/spiceai/)</sub>
 
+<a name="chinese-poetry-api"></a>
+### #&#8288;14 [chinese-poetry-api](https://github.com/palemoky/chinese-poetry-api) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · GPL-3.0 · Nov 2026</sub>
+
+**Chinese classical poetry API with REST, GraphQL, MCP and optional semantic search.**
+
+Go service that serves about 400,000 Chinese poems (Tang poetry, Song ci, Yuan qu and more) from SQLite with FTS5 search. It exposes REST with an OpenAPI document, GraphQL and a read-only MCP endpoint, and stores simplified and traditional text together, switched by `?lang=`. Optional semantic search uses a bge-m3 vector file plus any OpenAI-compatible embeddings endpoint.
+
+- **+** Three interfaces on one port: REST with OpenAPI 3.2, GraphQL and MCP over Streamable HTTP
+- **+** Simplified and traditional Chinese from one database via the lang parameter
+- **+** Semantic search is optional; the service runs normally without the vector file
+- **+** Built-in IP rate limiting and multi-arch Docker image (amd64/arm64)
+- **−** Semantic search needs a roughly 200MB vector file and an external embeddings API
+- **−** Semantic search adds about 350MB resident memory and a 2-second startup load
+- **−** Building with plain `go` requires the `sqlite_fts5` tag, or search fails
+- **−** Documentation is in Chinese only; the dataset comes in via git submodules
+
+<sub>Go, bge-m3 · Needs SQLite with FTS5, Ollama or OpenAI-compatible embeddings API (optional, semantic search), Git submodules (dataset) · Docker · env example file · [Repo](https://github.com/palemoky/chinese-poetry-api) · [▶️ Demo ↗](https://poetry.palemoky.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chinese-poetry-api/)</sub>
+
 <a name="antfly"></a>
-### #&#8288;15 [antfly](https://github.com/antflydb/antfly) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 530 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;15 [antfly](https://github.com/antflydb/antfly) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 531 · Apache-2.0 · Dec 2026</sub>
 
 **Search database with BM25, vector and graph indexes plus in-process ML inference.**
 
@@ -274,7 +274,7 @@ Antfly is a database written in Zig that combines BM25 full-text, dense and spar
 <sub>Zig, GGUF, safetensors, ONNX, Ollama · [Repo](https://github.com/antflydb/antfly) · [📖 Docs ↗](https://antfly.io/docs) · [🌐 Site ↗](https://antfly.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/antfly/)</sub>
 
 <a name="chat-langchain"></a>
-### #&#8288;16 [chat-langchain](https://github.com/langchain-ai/chat-langchain) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Nov 2026</sub>
+### #&#8288;16 [chat-langchain](https://github.com/langchain-ai/chat-langchain) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Dec 2026</sub>
 
 **LangChain docs Q&A agent with a Next.js chat frontend.**
 
@@ -291,23 +291,23 @@ Documentation assistant that answers questions about LangChain, LangGraph and La
 
 <sub>Python, Anthropic (or another provider) · Needs Managed Deep Agents (mda), Supabase, Pylon, LangSmith, Anthropic API key (or another provider) · env example file · [Repo](https://github.com/langchain-ai/chat-langchain) · [📖 Docs ↗](https://docs.langchain.com/oss/python/langchain/overview) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chat-langchain/)</sub>
 
-<a name="rag-api"></a>
-### #&#8288;17 [rag-api](https://github.com/librechat-ai/rag-api) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (32) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 928 · MIT · Nov 2026</sub>
+<a name="chat-with-your-data-solution-accelerator"></a>
+### #&#8288;17 [chat-with-your-data-solution-accelerator](https://github.com/azure-samples/chat-with-your-data-solution-accelerator) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (36) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
 
-**FastAPI service for per-file document embedding and retrieval on pgvector.**
+**Azure RAG chat app that answers from your documents with citations.**
 
-Async FastAPI and Langchain service that ingests documents, embeds them under a file_id, and answers similarity queries against pgvector or Atlas MongoDB. Built mainly as the RAG backend for LibreChat, but usable for any ID-based retrieval. Reads and deletes are scoped to an owner taken from a verified JWT.
+Deploys a React frontend, a FastAPI backend and an Azure Functions ingestion worker to Azure Container Apps with `azd up`. Uploaded files and web pages are parsed, chunked and embedded, then answered with streamed responses and inline citations. Retrieval and chat history use either Azure AI Search with Cosmos DB or PostgreSQL with pgvector, chosen at deploy time.
 
-- **+** Many embedding providers: OpenAI, Azure, Bedrock, Google GenAI, VertexAI, Hugging Face, TEI, Ollama
-- **+** Reads and deletes are scoped by JWT owner before ranking
-- **+** Batched async ingestion with bounded memory and rollback on failure
-- **+** Optional RAG_DISTANCE_THRESHOLD drops weak matches to cut downstream LLM tokens
-- **−** entity_id is caller-asserted; untrusted callers need upstream authorization
-- **−** Upgrading the service before the client orphans agent knowledge-base files on delete
-- **−** Chunks with no user_id become unreadable after upgrade unless backfilled with SQL
-- **−** Omitting JWT_SECRET disables authentication and stamps all chunks as public
+- **+** Choice of Azure AI Search + Cosmos DB or PostgreSQL + pgvector at deploy time
+- **+** Managed identity and RBAC for all calls; no Key Vault or app secrets
+- **+** Admin UI for ingesting documents and editing prompts without code changes
+- **+** Two selectable orchestrators: Agent Framework or LangGraph
+- **−** Azure-only; requires Foundry, Document Intelligence, Storage, and Container Apps
+- **−** Needs Contributor and RBAC rights on the subscription, plus model quota
+- **−** README calls it a starting point, not production-ready
+- **−** No Docker or compose files detected in the repo; local setup is in docs
 
-<sub>Python, OpenAI, Azure OpenAI, AWS Bedrock, Google GenAI · Needs PostgreSQL with pgvector (or Atlas MongoDB), Embedding provider API (OpenAI by default) · Docker · [Repo](https://github.com/librechat-ai/rag-api) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rag-api/)</sub>
+<sub>Python, Azure AI Foundry chat and embedding models · Needs Azure AI Foundry, Azure AI Search, Azure Cosmos DB, Azure Database for PostgreSQL, Azure Document Intelligence, Azure Storage, Azure Container Apps, Azure Functions, Azure Content Safety, Azure AI Speech · Docker · env example file · [Repo](https://github.com/azure-samples/chat-with-your-data-solution-accelerator) · [📖 Docs ↗](https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator/blob/main/docs/DeploymentGuide.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chat-with-your-data-solution-accelerator/)</sub>
 
 <a name="launchstack"></a>
 ### #&#8288;18 [launchstack](https://github.com/deodat-lawson/launchstack) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (30) · Freshness: active (96) · Maintenance: patchy (41) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 898 · Apache-2.0 · Dec 2026</sub>
@@ -327,23 +327,23 @@ Launchstack is a pnpm monorepo of TypeScript packages for ingestion, OCR, chunki
 
 <sub>TypeScript, Gemini, Azure OpenAI, OpenAI-compatible chat endpoints, OpenAI-compatible embeddings · Needs Postgres with pgvector, S3-compatible storage, Neo4j (optional), Docling (optional OCR), Inngest (optional) · env example file · [Repo](https://github.com/deodat-lawson/launchstack) · [🌐 Site ↗](https://launchstack.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/launchstack/)</sub>
 
-<a name="chat-with-your-data-solution-accelerator"></a>
-### #&#8288;19 [chat-with-your-data-solution-accelerator](https://github.com/azure-samples/chat-with-your-data-solution-accelerator) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (36) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
+<a name="rag-api"></a>
+### #&#8288;19 [rag-api](https://github.com/librechat-ai/rag-api) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (32) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 928 · MIT · Nov 2026</sub>
 
-**Azure RAG chat app that answers from your documents with citations.**
+**FastAPI service for per-file document embedding and retrieval on pgvector.**
 
-Deploys a React frontend, a FastAPI backend and an Azure Functions ingestion worker to Azure Container Apps with `azd up`. Uploaded files and web pages are parsed, chunked and embedded, then answered with streamed responses and inline citations. Retrieval and chat history use either Azure AI Search with Cosmos DB or PostgreSQL with pgvector, chosen at deploy time.
+Async FastAPI and Langchain service that ingests documents, embeds them under a file_id, and answers similarity queries against pgvector or Atlas MongoDB. Built mainly as the RAG backend for LibreChat, but usable for any ID-based retrieval. Reads and deletes are scoped to an owner taken from a verified JWT.
 
-- **+** Choice of Azure AI Search + Cosmos DB or PostgreSQL + pgvector at deploy time
-- **+** Managed identity and RBAC for all calls; no Key Vault or app secrets
-- **+** Admin UI for ingesting documents and editing prompts without code changes
-- **+** Two selectable orchestrators: Agent Framework or LangGraph
-- **−** Azure-only; requires Foundry, Document Intelligence, Storage, and Container Apps
-- **−** Needs Contributor and RBAC rights on the subscription, plus model quota
-- **−** README calls it a starting point, not production-ready
-- **−** No Docker or compose files detected in the repo; local setup is in docs
+- **+** Many embedding providers: OpenAI, Azure, Bedrock, Google GenAI, VertexAI, Hugging Face, TEI, Ollama
+- **+** Reads and deletes are scoped by JWT owner before ranking
+- **+** Batched async ingestion with bounded memory and rollback on failure
+- **+** Optional RAG_DISTANCE_THRESHOLD drops weak matches to cut downstream LLM tokens
+- **−** entity_id is caller-asserted; untrusted callers need upstream authorization
+- **−** Upgrading the service before the client orphans agent knowledge-base files on delete
+- **−** Chunks with no user_id become unreadable after upgrade unless backfilled with SQL
+- **−** Omitting JWT_SECRET disables authentication and stamps all chunks as public
 
-<sub>Python, Azure AI Foundry chat and embedding models · Needs Azure AI Foundry, Azure AI Search, Azure Cosmos DB, Azure Database for PostgreSQL, Azure Document Intelligence, Azure Storage, Azure Container Apps, Azure Functions, Azure Content Safety, Azure AI Speech · Docker · env example file · [Repo](https://github.com/azure-samples/chat-with-your-data-solution-accelerator) · [📖 Docs ↗](https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator/blob/main/docs/DeploymentGuide.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chat-with-your-data-solution-accelerator/)</sub>
+<sub>Python, OpenAI, Azure OpenAI, AWS Bedrock, Google GenAI · Needs PostgreSQL with pgvector (or Atlas MongoDB), Embedding provider API (OpenAI by default) · Docker · [Repo](https://github.com/librechat-ai/rag-api) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rag-api/)</sub>
 
 <a name="langchainrb"></a>
 ### #&#8288;20 [langchainrb](https://github.com/patterns-ai-core/langchainrb) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (47) · Freshness: recent (70) · Maintenance: fair (55) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Nov 2026</sub>
