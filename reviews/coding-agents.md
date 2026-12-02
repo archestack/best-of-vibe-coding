@@ -23,7 +23,7 @@ Claw Code is a Rust implementation of the `claw` CLI agent harness, built from s
 <sub>no GPU · Docker + Compose · Needs Rust toolchain (cargo), LLM API key · Models: Anthropic API, OpenAI API, OpenAI-compatible local servers (Ollama, llama.cpp, vLLM) · [Repo](https://github.com/ultraworkers/claw-code) · [📖 Docs ↗](https://github.com/ultraworkers/claw-code/blob/main/USAGE.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claw-code/)</sub>
 
 <a name="t3code"></a>
-### 🥈 [t3code](https://github.com/pingdotgg/t3code) <sub>score [96](../README.md#-how-we-rank "Score 96/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 86k · MIT · Dec 2026</sub>
+### 🥈 [t3code](https://github.com/pingdotgg/t3code) <sub>score [96](../README.md#-how-we-rank "Score 96/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 87k · MIT · Dec 2026</sub>
 
 **Desktop, web and mobile front end for controlling local coding agent CLIs.**
 
@@ -59,7 +59,7 @@ Codewhale is a terminal coding agent that reads a repository, edits files and ru
 <sub>GPU optional · Docker · Needs Git repository, Provider API key or local runtime (Ollama, vLLM, SGLang), bubblewrap (optional, Linux sandbox) · Models: DeepSeek, Anthropic, OpenAI, Google, Mistral · [Repo](https://github.com/codewhale-hq/codewhale) · [📖 Docs ↗](https://github.com/codewhale-hq/codewhale/blob/main/docs/README.md) · [🌐 Site ↗](https://codewhale.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codewhale/)</sub>
 
 <a name="archon"></a>
-### #&#8288;4 [Archon](https://github.com/coleam00/archon) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · MIT · Dec 2026</sub>
+### #&#8288;4 [Archon](https://github.com/coleam00/archon) <sub>score [95](../README.md#-how-we-rank "Score 95/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · MIT · Dec 2026</sub>
 
 **YAML workflow engine that runs Claude Code, Codex and Pi through gated steps.**
 
@@ -149,7 +149,7 @@ Paseo runs a local daemon that manages coding agent CLIs (Claude Code, Codex, Co
 <sub>no GPU · Docker + Compose · Needs Claude Code, Codex, Copilot, OpenCode, Pi, Antigravity or Muse Code CLI (at least one), Node.js/npm for CLI install · Models: Claude Code, Codex, GitHub Copilot, OpenCode, Pi · port 6767 · [Repo](https://github.com/getpaseo/paseo) · [📖 Docs ↗](https://paseo.sh/docs) · [🌐 Site ↗](https://paseo.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/paseo/)</sub>
 
 <a name="opensre"></a>
-### #&#8288;9 [opensre](https://github.com/tracer-cloud/opensre) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;9 [opensre](https://github.com/tracer-cloud/opensre) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Nov 2026</sub>
 
 **CLI agent that investigates failed CI runs and pushes fixes to the PR branch.**
 
@@ -221,7 +221,7 @@ OpenChamber is a front end for OpenCode coding agents, shipped as a desktop app 
 <sub>no GPU · Docker + Compose · Needs OpenCode CLI, Node.js 24.14+ · Models: OpenCode providers · [Repo](https://github.com/openchamber/openchamber) · [📖 Docs ↗](https://github.com/openchamber/openchamber/blob/main/packages/docs/content/docs/quickstart.mdx) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openchamber/)</sub>
 
 <a name="opencode"></a>
-### #&#8288;13 [opencode](https://github.com/anomalyco/opencode) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 230k · MIT · Dec 2026</sub>
+### #&#8288;13 [opencode](https://github.com/anomalyco/opencode) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 231k · MIT · Dec 2026</sub>
 
 **Terminal-based AI coding agent with build and plan modes.**
 
@@ -310,7 +310,7 @@ cmux is a Swift/AppKit macOS terminal built on libghostty. Its sidebar shows git
 <sub>Needs macOS · [Repo](https://github.com/manaflow-ai/cmux) · [▶️ Demo ↗](https://www.youtube.com/watch?v=i-WxO5YUTOs) · [📖 Docs ↗](https://cmux.com/docs/getting-started) · [🌐 Site ↗](https://cmux.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cmux/)</sub>
 
 <a name="codecompanion-nvim"></a>
-### #&#8288;18 [codecompanion.nvim](https://github.com/olimorris/codecompanion.nvim) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.0k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;18 [codecompanion.nvim](https://github.com/olimorris/codecompanion.nvim) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.0k · Apache-2.0 · Dec 2026</sub>
 
 **Neovim plugin for chatting with LLMs and ACP coding agents.**
 
@@ -507,7 +507,7 @@ Chat On Steroids is an Electron-style desktop app (Windows, macOS, Linux) that c
 <sub>no GPU · Needs ChatGPT account with custom MCP app support, OpenAI tunnel and restricted API key, Chrome 125+, Edge or Brave with browser extension, Secret Service keyring (Linux) · Models: ChatGPT models available to your account · [Repo](https://github.com/totec448-spec/chat-on-steroids) · [📖 Docs ↗](https://github.com/totec448-spec/chat-on-steroids/blob/main/docs/setup.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chat-on-steroids/)</sub>
 
 <a name="orca"></a>
-### #&#8288;29 [orca](https://github.com/stablyai/orca) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 150k · MIT · Dec 2026</sub>
+### #&#8288;29 [orca](https://github.com/stablyai/orca) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 151k · MIT · Dec 2026</sub>
 
 **Desktop app that runs multiple CLI coding agents in parallel git worktrees.**
 
@@ -597,7 +597,7 @@ Crush is a Go terminal UI coding agent from Charm that works against a project d
 <sub>no GPU · Needs LLM provider API key or local model server (e.g. Ollama), Optional LSP servers (e.g. gopls) · Models: Anthropic, OpenAI, Google Gemini, Amazon Bedrock, Azure OpenAI · [Repo](https://github.com/charmbracelet/crush) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/crush/)</sub>
 
 <a name="jcode"></a>
-### #&#8288;34 [jcode](https://github.com/1jehuang/jcode) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · Dec 2026</sub>
+### #&#8288;34 [jcode](https://github.com/1jehuang/jcode) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · Dec 2026</sub>
 
 **Rust terminal coding agent built to run many parallel sessions with low RAM.**
 
@@ -705,7 +705,7 @@ M3E Canvas is a static Next.js app where you drag Material 3 Expressive parts on
 <sub>no GPU · Needs Node.js and npm (to build locally), Optional API key for OpenAI, Claude, Gemini or DeepSeek · Models: OpenAI, Claude, Gemini, DeepSeek · port 3000 · [Repo](https://github.com/lnkiai/m3e-canvas) · [▶️ Demo ↗](https://lnkiai.github.io/m3e-canvas/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/m3e-canvas/)</sub>
 
 <a name="emdash"></a>
-### #&#8288;40 [generalaction/emdash](https://github.com/generalaction/emdash) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;40 [generalaction/emdash](https://github.com/generalaction/emdash) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · Apache-2.0 · Dec 2026</sub>
 
 **Desktop app that runs multiple coding agents in separate Git worktrees.**
 
@@ -758,26 +758,8 @@ Kiro Crew is a Python Gateway that runs agent sessions on your own machine or a 
 
 <sub>Docker + Compose · Needs kiro-cli, Python 3.12+, Node.js 22.12+ (source build) · Models: Kiro models via kiro-cli (ACP), Other verified ACP harnesses · port 5476 · [Repo](https://github.com/kirodotdev/kirocrew) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kirocrew/)</sub>
 
-<a name="gemini-cli"></a>
-### #&#8288;43 [gemini-cli](https://github.com/google-gemini/gemini-cli) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 110k · Apache-2.0 · Dec 2026</sub>
-
-**Terminal coding agent for Gemini Code Assist enterprise users.**
-
-Gemini CLI (`gemini`) is a TypeScript terminal agent that reads and edits a codebase, runs shell commands, and can be scripted with `-p` and JSON or stream-JSON output. It extends through MCP servers in `~/.gemini/settings.json`, GEMINI.md context files, custom commands and extensions. The README now scopes it to Gemini Code Assist Standard/Enterprise and legacy paid API or Vertex keys; free and Google AI Pro/Ultra users moved to Antigravity CLI.
-
-- **+** Headless mode with json and stream-json output for scripts and CI
-- **+** MCP servers, custom commands, extensions and GEMINI.md context files for customization
-- **+** Three auth paths: Google login with Cloud project, Gemini API key, Vertex AI
-- **+** Installs via npx, npm, Homebrew, MacPorts or conda; stable, preview and nightly channels
-- **−** No free tier or Google AI Pro/Ultra access since June 18, 2026; moved to Antigravity CLI
-- **−** Not tuned for the Gemini 4 series, per the README
-- **−** Not suitable for benchmarking Gemini models; harness gives unrepresentative scores
-- **−** Only Gemini models are documented; no other providers listed
-
-<sub>no GPU · Docker · Needs Node.js, Google Cloud project, Gemini API key or Vertex AI credentials · Models: Gemini (e.g. gemini-2.5-flash) · [Repo](https://github.com/google-gemini/gemini-cli) · [📖 Docs ↗](https://www.geminicli.com/docs/get-started) · [🌐 Site ↗](https://geminicli.com/docs/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gemini-cli/)</sub>
-
 <a name="kilocode"></a>
-### #&#8288;44 [kilocode](https://github.com/kilo-org/kilocode) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · MIT · Dec 2026</sub>
+### #&#8288;43 [kilocode](https://github.com/kilo-org/kilocode) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · MIT · Dec 2026</sub>
 
 **Coding agent for VS Code, JetBrains and the terminal with 500+ models.**
 
@@ -795,7 +777,7 @@ Kilo Code is a coding agent that runs as a VS Code extension, a JetBrains plugin
 <sub>no GPU · Needs VS Code, JetBrains IDE or terminal, LLM provider or Kilo account · Models: 500+ models via providers, OpenAI GPT, Anthropic Claude, Google Gemini, xAI Grok · [Repo](https://github.com/kilo-org/kilocode) · [▶️ Demo ↗](https://app.kilo.ai/cloud) · [📖 Docs ↗](https://kilo.ai/docs) · [🌐 Site ↗](https://kilo.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kilocode/)</sub>
 
 <a name="cindy"></a>
-### #&#8288;45 [cindy](https://github.com/makecindy/cindy) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;44 [cindy](https://github.com/makecindy/cindy) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
 
 **Desktop and mobile AI agent client that runs Claude Code, Codex and Pi.**
 
@@ -813,7 +795,7 @@ Cindy is an Electron desktop and Expo mobile client that puts Claude Code, Codex
 <sub>GPU optional · Docker · Needs Node.js >= 22.13, pnpm 11.x, Git LFS, Cindy cloud account (optional) · Models: Claude Code subscriptions, Codex subscriptions, API providers, local models, Cindy managed models · [Repo](https://github.com/makecindy/cindy) · [🌐 Site ↗](https://cindy.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cindy/)</sub>
 
 <a name="openevolve"></a>
-### #&#8288;46 [openevolve](https://github.com/algorithmicsuperintelligence/openevolve) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.9k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;45 [openevolve](https://github.com/algorithmicsuperintelligence/openevolve) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.9k · Apache-2.0 · Dec 2026</sub>
 
 **Evolutionary coding agent that mutates programs with LLMs against your scoring function.**
 
@@ -831,7 +813,7 @@ OpenEvolve is an open-source implementation of Google DeepMind's AlphaEvolve. It
 <sub>no GPU · Docker · Needs Python 3.10+, LLM API access (OpenAI-compatible) · Models: OpenAI-compatible APIs, Google Gemini, Claude Code CLI, GitHub Copilot CLI, Codex CLI · [Repo](https://github.com/algorithmicsuperintelligence/openevolve) · [📖 Docs ↗](https://github.com/algorithmicsuperintelligence/openevolve/blob/main/docs/how-it-works.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openevolve/)</sub>
 
 <a name="gh-aw"></a>
-### #&#8288;47 [gh-aw](https://github.com/github/gh-aw) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Dec 2026</sub>
+### #&#8288;46 [gh-aw](https://github.com/github/gh-aw) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Dec 2026</sub>
 
 **GitHub CLI extension that compiles Markdown agent workflows into Actions.**
 
@@ -849,7 +831,7 @@ gh-aw is a GitHub CLI extension where a workflow is Markdown with YAML frontmatt
 <sub>no GPU · Docker · Needs GitHub CLI, GitHub Actions · Models: GitHub Copilot, Claude Code, OpenAI Codex, Google Gemini, Pi · [Repo](https://github.com/github/gh-aw) · [📖 Docs ↗](https://github.github.com/gh-aw/setup/quick-start/) · [🌐 Site ↗](https://github.github.com/gh-aw/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gh-aw/)</sub>
 
 <a name="code-graph-rag"></a>
-### #&#8288;48 [code-graph-rag](https://github.com/vitali87/code-graph-rag) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · MIT · Dec 2026</sub>
+### #&#8288;47 [code-graph-rag](https://github.com/vitali87/code-graph-rag) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · MIT · Dec 2026</sub>
 
 **CLI that indexes a codebase into a graph for natural-language queries and edits.**
 
@@ -865,6 +847,24 @@ Code-Graph-RAG parses a multi-language repository with Tree-sitter into a knowle
 - **−** `--clean` deletes every project in the shared graph, not just the current repo
 
 <sub>Docker · Needs Python 3.12+, ripgrep, Memgraph (optional), Neo4j (optional), Qdrant (optional, with Memgraph stack) · [Repo](https://github.com/vitali87/code-graph-rag) · [📖 Docs ↗](https://docs.code-graph-rag.com/) · [🌐 Site ↗](https://code-graph-rag.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/code-graph-rag/)</sub>
+
+<a name="gemini-cli"></a>
+### #&#8288;48 [gemini-cli](https://github.com/google-gemini/gemini-cli) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 110k · Apache-2.0 · Dec 2026</sub>
+
+**Terminal coding agent for Gemini Code Assist enterprise users.**
+
+Gemini CLI (`gemini`) is a TypeScript terminal agent that reads and edits a codebase, runs shell commands, and can be scripted with `-p` and JSON or stream-JSON output. It extends through MCP servers in `~/.gemini/settings.json`, GEMINI.md context files, custom commands and extensions. The README now scopes it to Gemini Code Assist Standard/Enterprise and legacy paid API or Vertex keys; free and Google AI Pro/Ultra users moved to Antigravity CLI.
+
+- **+** Headless mode with json and stream-json output for scripts and CI
+- **+** MCP servers, custom commands, extensions and GEMINI.md context files for customization
+- **+** Three auth paths: Google login with Cloud project, Gemini API key, Vertex AI
+- **+** Installs via npx, npm, Homebrew, MacPorts or conda; stable, preview and nightly channels
+- **−** No free tier or Google AI Pro/Ultra access since June 18, 2026; moved to Antigravity CLI
+- **−** Not tuned for the Gemini 4 series, per the README
+- **−** Not suitable for benchmarking Gemini models; harness gives unrepresentative scores
+- **−** Only Gemini models are documented; no other providers listed
+
+<sub>no GPU · Docker · Needs Node.js, Google Cloud project, Gemini API key or Vertex AI credentials · Models: Gemini (e.g. gemini-2.5-flash) · [Repo](https://github.com/google-gemini/gemini-cli) · [📖 Docs ↗](https://www.geminicli.com/docs/get-started) · [🌐 Site ↗](https://geminicli.com/docs/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gemini-cli/)</sub>
 
 <a name="openinterpreter"></a>
 ### #&#8288;49 [openinterpreter](https://github.com/openinterpreter/openinterpreter) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 69k · Apache-2.0 · Dec 2026</sub>
@@ -885,7 +885,7 @@ Open Interpreter is a Rust fork of OpenAI's Codex that runs as a terminal coding
 <sub>Needs agent-browser, trycua · Models: OpenAI-compatible Chat Completions providers, Kimi K3, DeepSeek, Z.AI GLM · [Repo](https://github.com/openinterpreter/openinterpreter) · [📖 Docs ↗](https://www.openinterpreter.com/docs/terminal) · [🌐 Site ↗](https://www.openinterpreter.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openinterpreter/)</sub>
 
 <a name="gitbutler"></a>
-### #&#8288;50 [gitbutler](https://github.com/gitbutlerapp/gitbutler) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · custom license · Dec 2026</sub>
+### #&#8288;50 [gitbutler](https://github.com/gitbutlerapp/gitbutler) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · custom license · Dec 2026</sub>
 
 **Git client with stacked and parallel branches, as a desktop GUI and CLI.**
 
@@ -921,7 +921,7 @@ bb is an agentic IDE that runs coding work in threads you can follow live, steer
 <sub>no GPU · Needs Node.js 22.19+ (source checkout), pnpm 9.15.0 (source checkout), authenticated provider CLI, Git for Windows (native Windows) · Models: unknown · port 38886 · [Repo](https://github.com/get-bb/bb) · [📖 Docs ↗](https://github.com/get-bb/bb/blob/main/docs/configuration.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bb/)</sub>
 
 <a name="avante-nvim"></a>
-### #&#8288;52 [avante.nvim](https://github.com/avante-corp/avante.nvim) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;52 [avante.nvim](https://github.com/avante-corp/avante.nvim) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Dec 2026</sub>
 
 **Neovim plugin that adds a Cursor-style AI chat and code-apply workflow.**
 
@@ -974,8 +974,26 @@ Claurst is a terminal coding agent written in Rust, started as a clean-room reim
 
 <sub>no GPU · Needs Anthropic API key or ChatGPT (Codex) subscription, libasound2-dev (optional, for voice build) · Models: Anthropic, ChatGPT (Codex), multi-provider (others unspecified) · [Repo](https://github.com/kuberwastaken/claurst) · [📖 Docs ↗](https://claurst.kuber.studio/docs) · [🌐 Site ↗](https://claurst.kuber.studio) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claurst/)</sub>
 
+<a name="codepilot"></a>
+### #&#8288;55 [codepilot](https://github.com/op7418/codepilot) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · custom license · Dec 2026</sub>
+
+**Desktop client for chat and coding agents across many AI providers.**
+
+CodePilot is an Electron and Next.js desktop app for macOS, Windows and Linux that runs chat and coding sessions against 17+ providers, including Anthropic, OpenRouter, Bedrock, Vertex, Ollama and custom OpenAI- or Anthropic-compatible endpoints. It adds MCP servers, skills, a persistent assistant workspace, a task scheduler and bridges to Telegram, Discord, Feishu, QQ and WeChat. Data is stored locally in SQLite.
+
+- **+** Switch providers and models mid-conversation across 17+ providers plus custom endpoints
+- **+** Session rewind to checkpoints, split-screen sessions, and token and cost charts
+- **+** MCP servers over stdio, sse or http, with runtime status monitoring
+- **+** Chat history stays local in SQLite; signed macOS builds update in-app
+- **−** BSL-1.1 license: commercial use needs a separate license until the 2029-03-16 change date
+- **−** File editing, terminal commands and git operations need the Claude Code CLI installed separately
+- **−** Windows builds are unsigned, and Linux updates are manual downloads
+- **−** Interface is English and Chinese only; image generation is limited to Gemini
+
+<sub>Needs Node.js 24+ (build from source), Claude Code CLI (optional) · Models: Anthropic, OpenRouter, AWS Bedrock, Google Vertex AI, Ollama · port 3000 · [Repo](https://github.com/op7418/codepilot) · [📖 Docs ↗](https://www.codepilot.sh/docs) · [🌐 Site ↗](https://www.codepilot.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codepilot/)</sub>
+
 <a name="maestro"></a>
-### #&#8288;55 [runmaestro/maestro](https://github.com/runmaestro/maestro) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;56 [runmaestro/maestro](https://github.com/runmaestro/maestro) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · AGPL-3.0 · Dec 2026</sub>
 
 **Desktop app for running multiple coding agents in parallel with playbook automation.**
 
@@ -991,23 +1009,6 @@ Maestro is a cross-platform desktop app that manages several CLI coding agents (
 - **−** Tasks are prompt/response, not interactive sessions like the native agent CLIs
 
 <sub>no GPU · Needs Claude Code, Codex, OpenCode, Factory Droid, Copilot-CLI, Qwen Code or Oh My Pi CLI, Git (optional), Cloudflare tunnel (optional, remote access) · Models: Claude Code, OpenAI Codex, OpenCode, Factory Droid, Copilot-CLI (beta) · [Repo](https://github.com/runmaestro/maestro) · [📖 Docs ↗](https://docs.runmaestro.ai) · [🌐 Site ↗](https://runmaestro.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/maestro/)</sub>
-
-<a name="athas"></a>
-### #&#8288;56 [athas](https://github.com/athasdev/athas) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · AGPL-3.0 · Dec 2026</sub>
-
-**Desktop code editor with Git, LSP, vim keybindings and AI agents.**
-
-Athas is a desktop code editor built with Tauri (Rust backend, React frontend). It bundles syntax highlighting, LSP support, Git integration, an integrated terminal, vim keybindings, database viewers and AI agents. It installs via shell script, Homebrew, APT, DNF, or prebuilt packages for macOS, Windows and Linux.
-
-- **+** Tauri build rather than Electron, so a native webview app
-- **+** Packaged for Homebrew, APT, DNF, AppImage, .deb, .rpm and a Windows install script
-- **+** LSP, Git, terminal, vim keybindings and database viewers in one editor
-- **+** Enterprise policy controls: managed mode and extension allowlist
-- **−** AGPL-3.0, and the project may also ship under commercial terms
-- **−** Contributors must agree to a Contributor License and Feedback Agreement
-- **−** Building from source needs Node.js 24, Bun 1.3.14 and Rust
-
-<sub>Needs Node.js 24 (build), Bun 1.3.14 (build), Rust (build), WebKitGTK 4.1 (Linux tar.gz) · [Repo](https://github.com/athasdev/athas) · [📖 Docs ↗](https://athas.dev/docs) · [🌐 Site ↗](https://athas.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/athas/)</sub>
 
 <a name="ovis"></a>
 ### #&#8288;57 [devswha/ovis](https://github.com/devswha/ovis) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Dec 2026</sub>
@@ -1044,8 +1045,26 @@ DeepCode is a Python coding agent that works in your repository and runs from a 
 
 <sub>no GPU · Needs Python 3.12+, LLM provider or local model server · Models: Cloud and local model providers, Amazon Bedrock, Opper, DeepSeek V4, GLM-5.2 · port 3081 · [Repo](https://github.com/hkuds/deepcode) · [🌐 Site ↗](https://hkuds.github.io/DeepCode/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/deepcode/)</sub>
 
+<a name="claude-cage"></a>
+### #&#8288;59 [claude-cage](https://github.com/lee-xeo/claude-cage) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Dec 2026</sub>
+
+**Desktop app that runs Claude Code in an isolated VM behind your own proxy.**
+
+Claude Cage is a Go desktop app that creates a macOS, Windows or Linux guest VM (via Lima) with its own network, timezone and language settings. It routes all guest traffic through a built-in Mihomo proxy and pauses outbound access when its network and isolation checks fail. Terminal, browser, editor and Claude Desktop sit in one workbench, with optional SSH VPS deployment, multi-account quota tracking and phone pairing.
+
+- **+** No direct-connection fallback: guest goes offline if the proxy or critical checks fail
+- **+** Guest OS choice: macOS, Windows or Linux VM, or a remote Linux VPS over SSH without KVM
+- **+** Installer bundles the proxy core; no Go, Node.js, Docker or Clash needed
+- **+** Shares only the default workspace and folders you open; host Claude login and SSH keys stay out
+- **−** Supports only Apple Silicon Macs, Windows x64 and Debian/Ubuntu x86_64; no Intel Mac or ARM64 Windows/Linux
+- **−** Projects share one guest's tools, accounts and filesystem; no per-project isolation
+- **−** Needs your own proxy node; public UDP, IPv6 and ICMP are restricted
+- **−** Docs are mainly Chinese; checks cannot guarantee against account restrictions
+
+<sub>Docker + Compose · Needs Lima, Mihomo (bundled), Clash/Mihomo YAML proxy subscription, uv (source builds only) · Models: Claude (via Claude Code) · [Repo](https://github.com/lee-xeo/claude-cage) · [📖 Docs ↗](https://claude-cage.com/docs/) · [🌐 Site ↗](https://claude-cage.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-cage/)</sub>
+
 <a name="openrig"></a>
-### #&#8288;59 [openrig](https://github.com/mvschwarz/openrig) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;60 [openrig](https://github.com/mvschwarz/openrig) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.0k · Apache-2.0 · Dec 2026</sub>
 
 **Define and run a persistent team of Claude Code and Codex agents.**
 
@@ -1063,7 +1082,7 @@ OpenRig is a CLI (`rig`) and TUI that launches and manages teams of coding agent
 <sub>no GPU · Docker · Needs Node.js 22 or 24, tmux, Claude Code or Codex (signed in), Herdr (optional) · Models: Claude Code, Codex · [Repo](https://github.com/mvschwarz/openrig) · [📖 Docs ↗](https://github.com/mvschwarz/openrig/blob/main/docs/reference/quickstart.md) · [🌐 Site ↗](https://openrig.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openrig/)</sub>
 
 <a name="zcode"></a>
-### #&#8288;60 [zcode](https://github.com/zai-org/zcode) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.0k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;61 [zcode](https://github.com/zai-org/zcode) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.0k · Apache-2.0 · Nov 2026</sub>
 
 **AI coding workbench with desktop app, browser UI and terminal agent.**
 
@@ -1079,24 +1098,6 @@ ZCode is a TypeScript monorepo with an Electron desktop client, a web client, an
 - **−** Local desktop builds are unsigned; macOS needs a quarantine workaround
 
 <sub>no GPU · Docker · Needs Node.js 24.14.0, pnpm 10.33.2, Git · port 3030 · [Repo](https://github.com/zai-org/zcode) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/zcode/)</sub>
-
-<a name="codepilot"></a>
-### #&#8288;61 [codepilot](https://github.com/op7418/codepilot) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · custom license · Dec 2026</sub>
-
-**Desktop client for chat and coding agents across many AI providers.**
-
-CodePilot is an Electron and Next.js desktop app for macOS, Windows and Linux that runs chat and coding sessions against 17+ providers, including Anthropic, OpenRouter, Bedrock, Vertex, Ollama and custom OpenAI- or Anthropic-compatible endpoints. It adds MCP servers, skills, a persistent assistant workspace, a task scheduler and bridges to Telegram, Discord, Feishu, QQ and WeChat. Data is stored locally in SQLite.
-
-- **+** Switch providers and models mid-conversation across 17+ providers plus custom endpoints
-- **+** Session rewind to checkpoints, split-screen sessions, and token and cost charts
-- **+** MCP servers over stdio, sse or http, with runtime status monitoring
-- **+** Chat history stays local in SQLite; signed macOS builds update in-app
-- **−** BSL-1.1 license: commercial use needs a separate license until the 2029-03-16 change date
-- **−** File editing, terminal commands and git operations need the Claude Code CLI installed separately
-- **−** Windows builds are unsigned, and Linux updates are manual downloads
-- **−** Interface is English and Chinese only; image generation is limited to Gemini
-
-<sub>Needs Node.js 24+ (build from source), Claude Code CLI (optional) · Models: Anthropic, OpenRouter, AWS Bedrock, Google Vertex AI, Ollama · port 3000 · [Repo](https://github.com/op7418/codepilot) · [📖 Docs ↗](https://www.codepilot.sh/docs) · [🌐 Site ↗](https://www.codepilot.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codepilot/)</sub>
 
 <a name="codeg"></a>
 ### #&#8288;62 [codeg](https://github.com/spacering-net/codeg) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · Apache-2.0 · Dec 2026</sub>
@@ -1134,8 +1135,25 @@ Pure Lua replacement for github/copilot.vim that runs the Copilot Language Serve
 
 <sub>no GPU · Needs Neovim 0.11.0+, GitHub Copilot account, Node.js 22+ (only for nodejs server type), copilot-lsp (optional, for NES), curl, wget or PowerShell (first install) · Models: GitHub Copilot · [Repo](https://github.com/zbirenbaum/copilot.lua) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/copilot-lua/)</sub>
 
+<a name="athas"></a>
+### #&#8288;64 [athas](https://github.com/athasdev/athas) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · AGPL-3.0 · Dec 2026</sub>
+
+**Desktop code editor with Git, LSP, vim keybindings and AI agents.**
+
+Athas is a desktop code editor built with Tauri (Rust backend, React frontend). It bundles syntax highlighting, LSP support, Git integration, an integrated terminal, vim keybindings, database viewers and AI agents. It installs via shell script, Homebrew, APT, DNF, or prebuilt packages for macOS, Windows and Linux.
+
+- **+** Tauri build rather than Electron, so a native webview app
+- **+** Packaged for Homebrew, APT, DNF, AppImage, .deb, .rpm and a Windows install script
+- **+** LSP, Git, terminal, vim keybindings and database viewers in one editor
+- **+** Enterprise policy controls: managed mode and extension allowlist
+- **−** AGPL-3.0, and the project may also ship under commercial terms
+- **−** Contributors must agree to a Contributor License and Feedback Agreement
+- **−** Building from source needs Node.js 24, Bun 1.3.14 and Rust
+
+<sub>Needs Node.js 24 (build), Bun 1.3.14 (build), Rust (build), WebKitGTK 4.1 (Linux tar.gz) · [Repo](https://github.com/athasdev/athas) · [📖 Docs ↗](https://athas.dev/docs) · [🌐 Site ↗](https://athas.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/athas/)</sub>
+
 <a name="autonomous-company"></a>
-### #&#8288;64 [autonomous-company](https://github.com/maxmiksa/autonomous-company) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Nov 2026</sub>
+### #&#8288;65 [autonomous-company](https://github.com/maxmiksa/autonomous-company) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Nov 2026</sub>
 
 **Shell loop that runs Claude Code or Codex CLI as a 14-role product team.**
 
@@ -1153,7 +1171,7 @@ Runs a shell loop that repeatedly calls Claude Code (default) or Codex CLI with 
 <sub>no GPU · Needs Claude Code or Codex CLI, Python 3.10+, Git, make, WSL2 with systemd (Windows) · Models: Claude Code, Codex CLI, Cursor (optional), OpenAI-compatible (optional) · port 8810 · [Repo](https://github.com/maxmiksa/autonomous-company) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/autonomous-company/)</sub>
 
 <a name="zeroshot"></a>
-### #&#8288;65 [zeroshot](https://github.com/the-open-engine/zeroshot) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Dec 2026</sub>
+### #&#8288;66 [zeroshot](https://github.com/the-open-engine/zeroshot) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Dec 2026</sub>
 
 **Graph-based orchestrator that routes coding agents through enforced review steps.**
 
@@ -1171,7 +1189,7 @@ zeroshot runs coding agents (Claude Code, Codex, Copilot CLI, Pi) through a JSON
 <sub>no GPU · Docker · Needs Node.js/npm, Claude Code, Codex, Copilot CLI or Pi, GitHub, GitHub Enterprise or GitLab for PR delivery · Models: Claude Code, Codex, Copilot CLI, Pi, OpenAI · [Repo](https://github.com/the-open-engine/zeroshot) · [📖 Docs ↗](https://zeroshot.sh/docs/) · [🌐 Site ↗](https://zeroshot.sh/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/zeroshot/)</sub>
 
 <a name="happy"></a>
-### #&#8288;66 [happy](https://github.com/slopus/happy) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · MIT · Dec 2026</sub>
+### #&#8288;67 [happy](https://github.com/slopus/happy) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · MIT · Dec 2026</sub>
 
 **Mobile app and CLI for running Claude Code and Codex from your phone.**
 
@@ -1189,7 +1207,7 @@ Happy wraps the Claude Code and Codex harnesses in a terminal CLI (`npm install 
 <sub>no GPU · Docker · Needs Node.js/npm, Claude Code or Codex, Cloudflare Workers (push server) · Models: Claude, Codex · safety checks passed 1 of 2 · [Repo](https://github.com/slopus/happy) · [📖 Docs ↗](https://happy.engineering/welcome/) · [🌐 Site ↗](https://happy.engineering/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/happy/)</sub>
 
 <a name="munder-difflin"></a>
-### #&#8288;67 [munder-difflin](https://github.com/harnessmd/munder-difflin) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Dec 2026</sub>
+### #&#8288;68 [munder-difflin](https://github.com/harnessmd/munder-difflin) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Dec 2026</sub>
 
 **Desktop app that runs many terminal coding agents as a coordinated team.**
 
@@ -1206,26 +1224,26 @@ Electron desktop app that wraps terminal agent CLIs (Claude Code, Codex, Gemini 
 
 <sub>GPU optional · Needs Agent CLIs (claude, codex, etc.), git, Node, uv, MemPalace · Models: Claude Code, OpenAI Codex, Gemini CLI, Antigravity, Grok · [Repo](https://github.com/harnessmd/munder-difflin) · [📖 Docs ↗](https://munderdiffl.in/blog/how-to-install-and-use-munder-difflin/) · [🌐 Site ↗](https://harnessmd.com/download) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/munder-difflin/)</sub>
 
-<a name="claude-cage"></a>
-### #&#8288;68 [claude-cage](https://github.com/lee-xeo/claude-cage) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.9k · MIT · Dec 2026</sub>
+<a name="ralph-claude-code"></a>
+### #&#8288;69 [ralph-claude-code](https://github.com/frankbria/ralph-claude-code) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.7k · MIT · Dec 2026</sub>
 
-**Desktop app that runs Claude Code in an isolated VM behind your own proxy.**
+**Bash loop that reruns Claude Code on a task list until done.**
 
-Claude Cage is a Go desktop app that creates a macOS, Windows or Linux guest VM (via Lima) with its own network, timezone and language settings. It routes all guest traffic through a built-in Mihomo proxy and pauses outbound access when its network and isolation checks fail. Terminal, browser, editor and Claude Desktop sit in one workbench, with optional SSH VPS deployment, multi-account quota tracking and phone pairing.
+Ralph is a set of shell commands that run Claude Code repeatedly against a project's PROMPT.md and fix_plan.md, following Geoffrey Huntley's "Ralph Wiggum" technique. It stops only when completion heuristics and an explicit EXIT_SIGNAL agree. It adds rate limiting (100 calls/hour by default), a circuit breaker, session resume and tmux monitoring, with optional Docker and E2B sandboxes.
 
-- **+** No direct-connection fallback: guest goes offline if the proxy or critical checks fail
-- **+** Guest OS choice: macOS, Windows or Linux VM, or a remote Linux VPS over SSH without KVM
-- **+** Installer bundles the proxy core; no Go, Node.js, Docker or Clash needed
-- **+** Shares only the default workspace and folders you open; host Claude login and SSH keys stay out
-- **−** Supports only Apple Silicon Macs, Windows x64 and Debian/Ubuntu x86_64; no Intel Mac or ARM64 Windows/Linux
-- **−** Projects share one guest's tools, accounts and filesystem; no per-project isolation
-- **−** Needs your own proxy node; public UDP, IPv6 and ICMP are restricted
-- **−** Docs are mainly Chinese; checks cannot guarantee against account restrictions
+- **+** Exit needs both completion indicators and an explicit EXIT_SIGNAL, reducing premature stops
+- **+** Circuit breaker, hourly rate limit and 5-hour API limit handling guard against runaway loops
+- **+** Imports tasks from PRD files, GitHub issues or beads; ralph-enable detects project type
+- **+** Optional Docker or E2B sandbox, dry-run mode, git backup branches with rollback
+- **−** Tied to the claude CLI; multi-provider support (Codex, Gemini, etc.) is still in progress
+- **−** Unreleased change makes .ralphrc data-only, breaking files that relied on shell syntax
+- **−** Exit detection relies partly on natural-language heuristics, so tuning may be needed
+- **−** No tagged release; installs by cloning the repo and running install.sh
 
-<sub>Docker + Compose · Needs Lima, Mihomo (bundled), Clash/Mihomo YAML proxy subscription, uv (source builds only) · Models: Claude (via Claude Code) · [Repo](https://github.com/lee-xeo/claude-cage) · [📖 Docs ↗](https://claude-cage.com/docs/) · [🌐 Site ↗](https://claude-cage.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-cage/)</sub>
+<sub>no GPU · Docker · Needs Claude Code CLI, tmux, Docker (optional sandbox), E2B (optional sandbox) · Models: Claude (via Claude Code) · [Repo](https://github.com/frankbria/ralph-claude-code) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ralph-claude-code/)</sub>
 
 <a name="aicommits"></a>
-### #&#8288;69 [aicommits](https://github.com/nutlope/aicommits) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.1k · MIT · Oct 2026</sub>
+### #&#8288;70 [aicommits](https://github.com/nutlope/aicommits) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.1k · MIT · Oct 2026</sub>
 
 **CLI that writes git commit messages from staged diffs using an LLM.**
 
@@ -1243,7 +1261,7 @@ aicommits is a Node.js CLI that reads your staged git changes and proposes a com
 <sub>no GPU · Needs Node.js 22+, LLM provider API key, or logged-in claude/codex CLI, or local Ollama/LM Studio · Models: Together AI, OpenAI, Anthropic, Claude Agent, Codex · [Repo](https://github.com/nutlope/aicommits) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aicommits/)</sub>
 
 <a name="thinkrail"></a>
-### #&#8288;70 [thinkrail](https://github.com/jetbrains/thinkrail) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;71 [thinkrail](https://github.com/jetbrains/thinkrail) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.5k · Apache-2.0 · Dec 2026</sub>
 
 **Desktop and browser IDE that runs the pi coding agent in git worktrees.**
 
@@ -1261,7 +1279,7 @@ ThinkRail wraps the pi coding agent in a workbench with Monaco editor tabs, term
 <sub>no GPU · Needs git, pi coding agent, model provider (JetBrains AI or own credentials), Node.js >= 22.19 and Bun 1.4.4 (development only) · Models: JetBrains AI, any pi-supported provider, OpenAI-compatible servers (LiteLLM, sglang, vLLM, Ollama, LM Studio, llama.cpp) · [Repo](https://github.com/jetbrains/thinkrail) · [🌐 Site ↗](https://thinkrail.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/thinkrail/)</sub>
 
 <a name="kimi-code"></a>
-### #&#8288;71 [kimi-code](https://github.com/moonshotai/kimi-code) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · MIT · Dec 2026</sub>
+### #&#8288;72 [kimi-code](https://github.com/moonshotai/kimi-code) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · MIT · Dec 2026</sub>
 
 **Terminal coding agent that edits code and runs shell commands with Kimi models.**
 
@@ -1279,7 +1297,7 @@ Kimi Code CLI is a terminal coding agent written in TypeScript. It reads and edi
 <sub>no GPU · Needs Moonshot AI Kimi account or API key, Git for Windows (Windows only) · Models: Kimi (Moonshot AI), other compatible providers · [Repo](https://github.com/moonshotai/kimi-code) · [📖 Docs ↗](https://moonshotai.github.io/kimi-code/en/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kimi-code/)</sub>
 
 <a name="coucou"></a>
-### #&#8288;72 [coucou](https://github.com/louis-cfm/coucou) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · MIT · Dec 2026</sub>
+### #&#8288;73 [coucou](https://github.com/louis-cfm/coucou) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · MIT · Dec 2026</sub>
 
 **Notch companion app that monitors AI coding agent sessions and approves permissions.**
 
@@ -1297,7 +1315,7 @@ Coucou is a Swift/SwiftUI macOS app (with Tauri builds for Windows and Linux, pl
 <sub>no GPU · Needs Claude Code or other agent CLIs, iCloud (iPhone sync), FluidAudio (Parakeet dictation), Ollama or LM Studio (optional) · Models: Claude, Gemini, OpenAI, DeepSeek, Qwen · [Repo](https://github.com/louis-cfm/coucou) · [📖 Docs ↗](https://github.com/Louis-CFM/coucou/blob/main/docs/AGENTS.md) · [🌐 Site ↗](https://louisraille.fr/botan) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/coucou/)</sub>
 
 <a name="stagewise"></a>
-### #&#8288;73 [stagewise](https://github.com/stagewise-io/stagewise) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;74 [stagewise](https://github.com/stagewise-io/stagewise) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · AGPL-3.0 · Nov 2026</sub>
 
 **Desktop IDE with a built-in coding agent and browser access.**
 
@@ -1315,7 +1333,7 @@ stagewise is an IDE with a built-in coding agent that can read a browser tab's c
 <sub>Needs Model provider API key or subscription · Models: Moonshot Kimi, Alibaba Qwen, MiniMax, Xiaomi MiMo, Mistral · [Repo](https://github.com/stagewise-io/stagewise) · [🌐 Site ↗](https://ade.stagewise.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/stagewise/)</sub>
 
 <a name="maka"></a>
-### #&#8288;74 [maka](https://github.com/apache/maka) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;75 [maka](https://github.com/apache/maka) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · Apache-2.0 · Dec 2026</sub>
 
 **Local-first agent workspace with a Rust host, terminal UI and desktop app.**
 
@@ -1333,7 +1351,7 @@ Apache Maka (Incubating) runs agents through a background Rust Runtime Host that
 <sub>Needs Rust stable, Node.js 24+, npm, just · [Repo](https://github.com/apache/maka) · [🌐 Site ↗](https://maka.apache.org/en/downloads/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/maka/)</sub>
 
 <a name="gptme"></a>
-### #&#8288;75 [gptme](https://github.com/gptme/gptme) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · MIT · Dec 2026</sub>
+### #&#8288;76 [gptme](https://github.com/gptme/gptme) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · MIT · Dec 2026</sub>
 
 **Terminal AI agent that runs shell, Python, browser and file tools.**
 
@@ -1350,7 +1368,7 @@ gptme is a Python CLI agent that runs shell commands and Python, edits files wit
 <sub>GPU optional · Compose · Needs Python, Playwright (browser tool), gptme-rag (rag tool), Ollama or OpenAI-compatible server (local models) · Models: Anthropic, OpenAI, Google Gemini, DeepSeek, OpenRouter · [Repo](https://github.com/gptme/gptme) · [▶️ Demo ↗](https://chat.gptme.org) · [📖 Docs ↗](https://gptme.org/docs/) · [🌐 Site ↗](https://gptme.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gptme/)</sub>
 
 <a name="dsh-tauri-deepseek-harness-desktop"></a>
-### #&#8288;76 [dsh-tauri/deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
+### #&#8288;77 [dsh-tauri/deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
 
 **Tauri desktop client for DeepSeek Harness with plugin management and mobile pairing.**
 
@@ -1367,8 +1385,26 @@ Desktop wrapper for the upstream DeepSeek Harness (dsh) agent platform, built wi
 
 <sub>Needs DeepSeek Harness (dsh) kernel 0.2.1-rc.4+, Git (for Git features), Cloudflare tunnel (optional, remote access) · [Repo](https://github.com/dsh-tauri/deepseek-harness-desktop) · [📖 Docs ↗](https://dshtauri.mintlify.site) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-tauri-deepseek-harness-desktop/)</sub>
 
+<a name="supacode"></a>
+### #&#8288;78 [supacode](https://github.com/supabitapp/supacode) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Dec 2026</sub>
+
+**Native macOS app running coding agents in parallel, one git worktree each.**
+
+Supacode is a Swift macOS app that gives each coding-agent task its own git worktree and terminal (libghostty), all in one window. Sessions run under the zmx daemon so they survive quitting the app or dropped SSH connections. It detects Claude, Codex and Copilot via installed hooks, shows busy/awaiting/idle badges, and offers a `supacode` CLI and deeplinks.
+
+- **+** Per-task git worktree and terminal lets agents run in parallel without colliding
+- **+** Sessions persist via zmx across app restarts and, when the host has zmx, SSH drops
+- **+** Live agent status badges and notifications for Claude, Codex and Copilot
+- **+** `supacode` CLI and supacode:// deeplinks allow scripting and hotkey actions
+- **−** Requires macOS 26.0+; no Linux or Windows support
+- **−** Remote SSH repositories are Beta with some local-only features reduced
+- **−** Building from source needs mise, Xcode, Metal Toolchain and a Zig-built GhosttyKit
+- **−** License is not identified (NOASSERTION); README only points to a LICENSE file
+
+<sub>Needs macOS 26.0+, git, zmx, mise (build), Xcode (build) · Models: Claude, Codex, Copilot · [Repo](https://github.com/supabitapp/supacode) · [🌐 Site ↗](https://supacode.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/supacode/)</sub>
+
 <a name="codex"></a>
-### #&#8288;77 [codex](https://github.com/openai/codex) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 137k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;79 [codex](https://github.com/openai/codex) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 137k · Apache-2.0 · Dec 2026</sub>
 
 **OpenAI's terminal coding agent that runs locally.**
 
@@ -1386,7 +1422,7 @@ Codex CLI is a coding agent from OpenAI that runs in the terminal on your machin
 <sub>no GPU · Needs ChatGPT account or OpenAI API key · Models: OpenAI models · [Repo](https://github.com/openai/codex) · [📖 Docs ↗](https://developers.openai.com/codex) · [🌐 Site ↗](https://chatgpt.com/codex) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codex/)</sub>
 
 <a name="mimo-code"></a>
-### #&#8288;78 [mimo-code](https://github.com/xiaomimimo/mimo-code) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Nov 2026</sub>
+### #&#8288;80 [mimo-code](https://github.com/xiaomimimo/mimo-code) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Nov 2026</sub>
 
 **Terminal coding assistant with persistent memory, subagents and workflows.**
 
@@ -1403,26 +1439,8 @@ MiMoCode is a terminal-native coding agent that reads and writes code, runs comm
 
 <sub>no GPU · Needs sox (voice input), Exa API (optional web search), xsel (WSL clipboard) · Models: Xiaomi MiMo-V2.6-Pro, MiMo-V2.6-Flash, Codex (ChatGPT Pro/Plus) OAuth, Anthropic, OpenAI · port 4096 · [Repo](https://github.com/xiaomimimo/mimo-code) · [🌐 Site ↗](https://mimo.xiaomi.com/coder) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mimo-code/)</sub>
 
-<a name="ralph-claude-code"></a>
-### #&#8288;79 [ralph-claude-code](https://github.com/frankbria/ralph-claude-code) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.7k · MIT · Dec 2026</sub>
-
-**Bash loop that reruns Claude Code on a task list until done.**
-
-Ralph is a set of shell commands that run Claude Code repeatedly against a project's PROMPT.md and fix_plan.md, following Geoffrey Huntley's "Ralph Wiggum" technique. It stops only when completion heuristics and an explicit EXIT_SIGNAL agree. It adds rate limiting (100 calls/hour by default), a circuit breaker, session resume and tmux monitoring, with optional Docker and E2B sandboxes.
-
-- **+** Exit needs both completion indicators and an explicit EXIT_SIGNAL, reducing premature stops
-- **+** Circuit breaker, hourly rate limit and 5-hour API limit handling guard against runaway loops
-- **+** Imports tasks from PRD files, GitHub issues or beads; ralph-enable detects project type
-- **+** Optional Docker or E2B sandbox, dry-run mode, git backup branches with rollback
-- **−** Tied to the claude CLI; multi-provider support (Codex, Gemini, etc.) is still in progress
-- **−** Unreleased change makes .ralphrc data-only, breaking files that relied on shell syntax
-- **−** Exit detection relies partly on natural-language heuristics, so tuning may be needed
-- **−** No tagged release; installs by cloning the repo and running install.sh
-
-<sub>no GPU · Docker · Needs Claude Code CLI, tmux, Docker (optional sandbox), E2B (optional sandbox) · Models: Claude (via Claude Code) · [Repo](https://github.com/frankbria/ralph-claude-code) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ralph-claude-code/)</sub>
-
 <a name="hapi"></a>
-### #&#8288;80 [hapi](https://github.com/tiann/hapi) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;81 [hapi](https://github.com/tiann/hapi) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · AGPL-3.0 · Dec 2026</sub>
 
 **Remote control for local Claude Code, Codex and other coding agent sessions.**
 
@@ -1440,7 +1458,7 @@ HAPI wraps official coding agent CLIs (Claude Code, Codex, Cursor Agent, OpenCod
 <sub>no GPU · Needs Bun 1.4.4 (build from source), Claude Code / Codex / other agent CLIs, Optional: Cloudflare Tunnel or Tailscale · Models: Claude Code, Codex, Cursor Agent, Grok Build, OpenCode · [Repo](https://github.com/tiann/hapi) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hapi/)</sub>
 
 <a name="openbitfun"></a>
-### #&#8288;81 [openbitfun](https://github.com/gcwing/openbitfun) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Nov 2026</sub>
+### #&#8288;82 [openbitfun](https://github.com/gcwing/openbitfun) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Dec 2026</sub>
 
 **Desktop agent workspace with phone remote control and agent-built Mini Apps.**
 
@@ -1458,7 +1476,7 @@ OpenBitFun is a Tauri desktop app (Windows, macOS, Linux) with a Rust agent runt
 <sub>Compose · Needs Relay server (for cross-device sync), Node.js 22.12+ (source build), pnpm 10.15.0 (source build), Rust toolchain (source build), Tauri prerequisites (source build) · Models: GLM-5.3-Flash, DeepSeek-V4-Flash, MCP tools · [Repo](https://github.com/gcwing/openbitfun) · [📖 Docs ↗](https://playbook.openbitfun.com) · [🌐 Site ↗](https://openbitfun.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openbitfun/)</sub>
 
 <a name="neo"></a>
-### #&#8288;82 [neo](https://github.com/neomjs/neo) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Dec 2026</sub>
+### #&#8288;83 [neo](https://github.com/neomjs/neo) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Dec 2026</sub>
 
 **Multi-threaded JavaScript UI engine with grids, Gantt, scheduler and dock layouts.**
 
@@ -1476,7 +1494,7 @@ Neo.mjs is a browser application engine that runs app logic, VDOM diffing, data 
 <sub>no GPU · Needs Node.js, npm · Models: Claude, Gemini, GPT, Kimi · [Repo](https://github.com/neomjs/neo) · [▶️ Demo ↗](https://neomjs.com/examples) · [📖 Docs ↗](https://neomjs.com/learn) · [🌐 Site ↗](https://neomjs.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/neo/)</sub>
 
 <a name="nanocoder"></a>
-### #&#8288;83 [nanocoder](https://github.com/nano-collective/nanocoder) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · custom license · Dec 2026</sub>
+### #&#8288;84 [nanocoder](https://github.com/nano-collective/nanocoder) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · custom license · Dec 2026</sub>
 
 **Terminal coding agent for local or OpenAI-compatible models.**
 
@@ -1494,7 +1512,7 @@ Nanocoder is a terminal coding agent written in TypeScript, installed through np
 <sub>GPU optional · Needs Node.js/npm, Ollama (for local models), Git and gh CLI (worktree command) · Models: Ollama, OpenAI-compatible APIs, OpenRouter, Requesty, Anthropic · [Repo](https://github.com/nano-collective/nanocoder) · [📖 Docs ↗](https://docs.nanocollective.org/nanocoder/docs) · [🌐 Site ↗](https://nanocollective.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nanocoder/)</sub>
 
 <a name="codync"></a>
-### #&#8288;84 [codync](https://github.com/leepokai/codync) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;85 [codync](https://github.com/leepokai/codync) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Dec 2026</sub>
 
 **Message your local coding agents as persistent bots from iPhone or desktop.**
 
@@ -1510,24 +1528,6 @@ Codync runs a Rust host (codync-host) on your computer that drives coding agents
 - **−** Remote access beyond your network needs the hosted Cloudflare relay and an account
 
 <sub>no GPU · Needs Node.js (for Claude Code, Codex, Pi ACP adapters), Installed coding agents (Claude Code, Codex, etc.), Cloudflare relay (optional, remote access) · Models: Agent Client Protocol agents, Claude Code, Codex, Cursor, Gemini CLI · port 19222 · [Repo](https://github.com/leepokai/codync) · [📖 Docs ↗](https://www.codync.dev/docs) · [🌐 Site ↗](https://www.codync.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codync/)</sub>
-
-<a name="supacode"></a>
-### #&#8288;85 [supacode](https://github.com/supabitapp/supacode) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Dec 2026</sub>
-
-**Native macOS app running coding agents in parallel, one git worktree each.**
-
-Supacode is a Swift macOS app that gives each coding-agent task its own git worktree and terminal (libghostty), all in one window. Sessions run under the zmx daemon so they survive quitting the app or dropped SSH connections. It detects Claude, Codex and Copilot via installed hooks, shows busy/awaiting/idle badges, and offers a `supacode` CLI and deeplinks.
-
-- **+** Per-task git worktree and terminal lets agents run in parallel without colliding
-- **+** Sessions persist via zmx across app restarts and, when the host has zmx, SSH drops
-- **+** Live agent status badges and notifications for Claude, Codex and Copilot
-- **+** `supacode` CLI and supacode:// deeplinks allow scripting and hotkey actions
-- **−** Requires macOS 26.0+; no Linux or Windows support
-- **−** Remote SSH repositories are Beta with some local-only features reduced
-- **−** Building from source needs mise, Xcode, Metal Toolchain and a Zig-built GhosttyKit
-- **−** License is not identified (NOASSERTION); README only points to a LICENSE file
-
-<sub>Needs macOS 26.0+, git, zmx, mise (build), Xcode (build) · Models: Claude, Codex, Copilot · [Repo](https://github.com/supabitapp/supacode) · [🌐 Site ↗](https://supacode.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/supacode/)</sub>
 
 <a name="cate"></a>
 ### #&#8288;86 [cate](https://github.com/0-ai-ug/cate) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Nov 2026</sub>
@@ -1566,7 +1566,7 @@ agtx is a Rust TUI that manages coding agent CLIs (Claude Code, Codex, Grok, Cur
 <sub>no GPU · Docker · Needs tmux, git, gh (optional), Tailscale (optional, for remote mobile access) · Models: Claude Code, Codex, Grok, Cursor, OpenCode · [Repo](https://github.com/fynnfluegge/agtx) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agtx/)</sub>
 
 <a name="gnhf"></a>
-### #&#8288;88 [gnhf](https://github.com/kunchenguid/gnhf) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Nov 2026</sub>
+### #&#8288;88 [gnhf](https://github.com/kunchenguid/gnhf) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Nov 2026</sub>
 
 **Overnight loop that runs coding agent CLIs, one committed change per iteration.**
 
@@ -1709,7 +1709,7 @@ Symphony watches a Linear board for work and spawns isolated agent runs for each
 <sub>Needs Linear, Codex · Models: Codex · [Repo](https://github.com/openai/symphony) · [▶️ Demo ↗](https://player.vimeo.com/video/1186371009?h=5626e4b899) · [📖 Docs ↗](https://github.com/openai/symphony/blob/main/SPEC.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/symphony/)</sub>
 
 <a name="terax-ai"></a>
-### #&#8288;96 [terax-ai](https://github.com/crynta/terax-ai) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;96 [terax-ai](https://github.com/crynta/terax-ai) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.5k · Apache-2.0 · Dec 2026</sub>
 
 **Terminal-first desktop workspace with editor, git panel and agentic AI side-panel.**
 
@@ -1835,7 +1835,7 @@ nodeterm is an Electron desktop app, with a self-hosted browser edition, that pl
 <sub>no GPU · Docker · Needs Node.js 20+ (build from source), tmux (Linux; bundled in macOS release), Node 22 (Server Edition), agent CLIs such as Claude Code · Models: Claude Code, Codex, Gemini, GitHub Copilot, opencode · port 8443 · [Repo](https://github.com/eneskirca/nodeterm) · [📖 Docs ↗](https://nodeterm.dev/docs) · [🌐 Site ↗](https://nodeterm.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nodeterm/)</sub>
 
 <a name="happier"></a>
-### #&#8288;103 [happier](https://github.com/happier-dev/happier) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Dec 2026</sub>
+### #&#8288;103 [happier](https://github.com/happier-dev/happier) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Dec 2026</sub>
 
 **Phone, desktop and web control room for Claude Code, Codex and other agents.**
 
@@ -1941,7 +1941,7 @@ Forge is a Rust CLI coding agent that reads files, writes patches and runs comma
 <sub>no GPU · Needs LLM provider API credentials, ZSH (for plugin mode), git · Models: OpenAI, Anthropic, other LLM providers · [Repo](https://github.com/tailcallhq/forgecode) · [🌐 Site ↗](https://forgecode.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/forgecode/)</sub>
 
 <a name="eac-desktop"></a>
-### #&#8288;109 [eac-desktop](https://github.com/ebony-vinyl/eac-desktop) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · Nov 2026</sub>
+### #&#8288;109 [eac-desktop](https://github.com/ebony-vinyl/eac-desktop) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Nov 2026</sub>
 
 **Tauri desktop app that runs the DeepSeek Harness agent with a local Web UI.**
 
@@ -2030,26 +2030,8 @@ Tianshu Harness is a TypeScript coding-agent runtime with a terminal TUI, a desk
 
 <sub>no GPU · Needs Node.js 24.22.1+ or 26.12.1+ (CLI), LLM provider API key or OpenAI-compatible endpoint · Models: DeepSeek, Claude, Codex (GPT), Gemini, GLM · [Repo](https://github.com/huiliyi37/tianshu-harness) · [📖 Docs ↗](https://github.com/huiliyi37/tianshu-harness/blob/main/docs/user-guide.md) · [🌐 Site ↗](https://tianshuharness.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tianshu-harness/)</sub>
 
-<a name="bernstein"></a>
-### #&#8288;114 [bernstein](https://github.com/sipyourdrink-ltd/bernstein) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: known (38) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
-
-**Deterministic orchestrator that runs CLI coding agents in parallel git worktrees.**
-
-Bernstein is a Python CLI that decomposes a goal into tasks with one LLM call, then schedules them with plain Python rather than a model. Each coding task runs in its own git worktree behind merge gates, using Claude Code, Codex, Gemini CLI or 50+ other CLI agent adapters. Runs are recorded in a replay journal and lineage spine, with optional HMAC-chained audit logs and signed receipts that can be verified offline. The README marks it beta and solo-maintained.
-
-- **+** Scheduler is plain Python with no LLM in the coordination loop, so plans replay
-- **+** Signed run receipts verify offline with `bernstein verify receipt` and a pinned public key
-- **+** 50+ CLI agent adapters plus a generic `--prompt` wrapper
-- **+** File-based state under `.sdd/`, no SaaS hop or third-party data plane
-- **−** Marked beta and solo-maintained; minor versions may change interfaces
-- **−** Needs a separately installed and authenticated CLI agent; `bernstein doctor` checks this
-- **−** HMAC audit chain is opt-in via `BERNSTEIN_AUDIT=1` or `--audit`
-- **−** Stricter filesystem isolation is opt-in; with worktrees disabled, tasks share one checkout
-
-<sub>no GPU · Docker + Compose · Needs git, a CLI coding agent (Claude Code, Codex, Gemini CLI, etc.), Python 3.12+ · Models: Claude Code, Codex, Gemini CLI, 50+ CLI agent adapters · [Repo](https://github.com/sipyourdrink-ltd/bernstein) · [📖 Docs ↗](https://docs.bernstein.run/) · [🌐 Site ↗](https://bernstein.run) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bernstein/)</sub>
-
 <a name="ccpocket"></a>
-### #&#8288;115 [ccpocket](https://github.com/k9i-0/ccpocket) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
+### #&#8288;114 [ccpocket](https://github.com/k9i-0/ccpocket) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
 
 **Mobile chat client for running Codex and Claude sessions on your own machine.**
 
@@ -2067,7 +2049,7 @@ CC Pocket is a Flutter app for iOS, Android, macOS, Linux and Windows that talks
 <sub>no GPU · Needs Node.js 22.19.0+, Codex CLI or Claude Code CLI, Tailscale (optional, for remote access), Flutter (for development) · Models: Codex, Claude · port 8765 · [Repo](https://github.com/k9i-0/ccpocket) · [📖 Docs ↗](https://k9i-0.github.io/ccpocket/architecture/) · [🌐 Site ↗](https://k9i-0.github.io/ccpocket/install/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ccpocket/)</sub>
 
 <a name="github1s"></a>
-### #&#8288;116 [github1s](https://github.com/conwnet/github1s) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Nov 2026</sub>
+### #&#8288;115 [github1s](https://github.com/conwnet/github1s) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Nov 2026</sub>
 
 **Read-only VS Code in the browser for GitHub and GitLab repositories.**
 
@@ -2085,7 +2067,7 @@ GitHub1s opens a GitHub repository in a VS Code web interface when you add "1s" 
 <sub>no GPU · Docker · Needs Sourcegraph, searchcode, OSS Insight, GitHub or GitLab APIs · Models: User-configured model endpoint that accepts browser requests · [Repo](https://github.com/conwnet/github1s) · [▶️ Demo ↗](https://github1s.com/conwnet/github1s) · [📖 Docs ↗](https://github.com/conwnet/github1s/blob/master/docs/usage.md) · [🌐 Site ↗](https://github1s.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/github1s/)</sub>
 
 <a name="firstmate"></a>
-### #&#8288;117 [firstmate](https://github.com/kunchenguid/firstmate) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.2k · MIT · Dec 2026</sub>
+### #&#8288;116 [firstmate](https://github.com/kunchenguid/firstmate) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Dec 2026</sub>
 
 **Agent distro where one chat agent runs parallel coding agents.**
 
@@ -2103,7 +2085,7 @@ firstmate is a cloned repo of instructions (AGENTS.md), skills and shell helper 
 <sub>no GPU · Needs git, GitHub CLI (gh), tmux (default backend), treehouse, a supported agent harness (Claude Code, Grok, Pi, Codex, etc.) · Models: Claude Code, Grok, Pi, Oh My Pi, Codex · [Repo](https://github.com/kunchenguid/firstmate) · [📖 Docs ↗](https://github.com/kunchenguid/firstmate/blob/main/docs/architecture.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/firstmate/)</sub>
 
 <a name="design-extract"></a>
-### #&#8288;118 [design-extract](https://github.com/manavarya09/design-extract) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · MIT · Dec 2026</sub>
+### #&#8288;117 [design-extract](https://github.com/manavarya09/design-extract) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · MIT · Dec 2026</sub>
 
 **CLI that extracts a live site's design tokens into Tailwind, Figma and shadcn files.**
 
@@ -2121,7 +2103,7 @@ designlang opens a URL in headless Chromium and reads the design system from the
 <sub>no GPU · Docker · Needs Node.js 20+, Chromium (Playwright) or Google Chrome, Optional: Atlas Cloud, OpenAI or Anthropic API key for --smart · Models: OpenAI-compatible API (Atlas Cloud), OpenAI, Anthropic · [Repo](https://github.com/manavarya09/design-extract) · [▶️ Demo ↗](https://designlang.app/watch) · [🌐 Site ↗](https://designlang.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/design-extract/)</sub>
 
 <a name="obsidian-agent-client"></a>
-### #&#8288;119 [obsidian-agent-client](https://github.com/rait-09/obsidian-agent-client) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;118 [obsidian-agent-client](https://github.com/rait-09/obsidian-agent-client) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Nov 2026</sub>
 
 **Obsidian plugin that chats with Claude Code, Codex, Gemini CLI and other ACP agents.**
 
@@ -2139,7 +2121,7 @@ Desktop-only Obsidian plugin that launches locally installed agents as child pro
 <sub>Needs Obsidian desktop, An ACP-compatible agent CLI (e.g. Claude Code, Codex, Gemini CLI) · Models: Claude Code, Codex, Gemini CLI, Mistral Vibe, OpenCode · [Repo](https://github.com/rait-09/obsidian-agent-client) · [📖 Docs ↗](https://rait-09.github.io/obsidian-agent-client/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/obsidian-agent-client/)</sub>
 
 <a name="nimbalyst"></a>
-### #&#8288;120 [nimbalyst](https://github.com/nimbalyst/nimbalyst) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Nov 2026</sub>
+### #&#8288;119 [nimbalyst](https://github.com/nimbalyst/nimbalyst) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Nov 2026</sub>
 
 **Desktop workspace for running Codex and Claude Code sessions with visual editors.**
 
@@ -2157,7 +2139,7 @@ Electron desktop app (macOS, Windows, Linux) that wraps coding agents such as Co
 <sub>no GPU · Needs Codex or Claude Code (or other supported agent), Node 24 and pnpm (build from source only) · Models: Codex, Claude Code, OpenCode (alpha), GitHub Copilot (alpha), Gemini · [Repo](https://github.com/nimbalyst/nimbalyst) · [📖 Docs ↗](https://docs.nimbalyst.com/) · [🌐 Site ↗](https://nimbalyst.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nimbalyst/)</sub>
 
 <a name="chorus"></a>
-### #&#8288;121 [chorus](https://github.com/chorus-aidlc/chorus) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;120 [chorus](https://github.com/chorus-aidlc/chorus) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · AGPL-3.0 · Nov 2026</sub>
 
 **Coordinates teams of coding agents and humans through an idea-to-task pipeline.**
 
@@ -2173,6 +2155,24 @@ Chorus is a Next.js server that runs an AI-DLC workflow: agents draft proposals,
 - **−** Multi-agent or production use needs external PostgreSQL, Docker or AWS setup
 
 <sub>no GPU · Docker + Compose · Needs PostgreSQL 17 (embedded PGlite by default), Redis 7 (optional) · port 8637 · [Repo](https://github.com/chorus-aidlc/chorus) · [📖 Docs ↗](https://doc.chorus-ai.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chorus/)</sub>
+
+<a name="bernstein"></a>
+### #&#8288;121 [bernstein](https://github.com/sipyourdrink-ltd/bernstein) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (38) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
+
+**Deterministic orchestrator that runs CLI coding agents in parallel git worktrees.**
+
+Bernstein is a Python CLI that decomposes a goal into tasks with one LLM call, then schedules them with plain Python rather than a model. Each coding task runs in its own git worktree behind merge gates, using Claude Code, Codex, Gemini CLI or 50+ other CLI agent adapters. Runs are recorded in a replay journal and lineage spine, with optional HMAC-chained audit logs and signed receipts that can be verified offline. The README marks it beta and solo-maintained.
+
+- **+** Scheduler is plain Python with no LLM in the coordination loop, so plans replay
+- **+** Signed run receipts verify offline with `bernstein verify receipt` and a pinned public key
+- **+** 50+ CLI agent adapters plus a generic `--prompt` wrapper
+- **+** File-based state under `.sdd/`, no SaaS hop or third-party data plane
+- **−** Marked beta and solo-maintained; minor versions may change interfaces
+- **−** Needs a separately installed and authenticated CLI agent; `bernstein doctor` checks this
+- **−** HMAC audit chain is opt-in via `BERNSTEIN_AUDIT=1` or `--audit`
+- **−** Stricter filesystem isolation is opt-in; with worktrees disabled, tasks share one checkout
+
+<sub>no GPU · Docker + Compose · Needs git, a CLI coding agent (Claude Code, Codex, Gemini CLI, etc.), Python 3.12+ · Models: Claude Code, Codex, Gemini CLI, 50+ CLI agent adapters · [Repo](https://github.com/sipyourdrink-ltd/bernstein) · [📖 Docs ↗](https://docs.bernstein.run/) · [🌐 Site ↗](https://bernstein.run) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bernstein/)</sub>
 
 <a name="kandev"></a>
 ### #&#8288;122 [kandev](https://github.com/kdlbs/kandev) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (38) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · AGPL-3.0 · Dec 2026</sub>
@@ -2515,7 +2515,7 @@ Deva is an Electron desktop agent (Windows, macOS, Linux) that works from a sing
 <sub>no GPU · Needs Node.js 20+ and pnpm 10 (source build only), Model provider API key or Ollama, Cloudflare Workers or Node.js server (optional mobile relay) · Models: Anthropic, OpenAI, Google Gemini, DeepSeek, Kimi · [Repo](https://github.com/sqfcyily/deva) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/deva/)</sub>
 
 <a name="zero"></a>
-### #&#8288;141 [zero](https://github.com/twigpine/zero) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
+### #&#8288;141 [zero](https://github.com/twigpine/zero) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Dec 2026</sub>
 
 **Terminal coding agent in Go with a TUI, headless exec mode and 25+ providers.**
 
@@ -2549,7 +2549,7 @@ AiderDesk is a TypeScript desktop app that began as a GUI for the Aider CLI and 
 <sub>Docker · Needs Aider CLI, LanceDB · Models: OpenAI, Anthropic, Gemini, DeepSeek, Ollama · [Repo](https://github.com/hotovo/aider-desk) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aider-desk/)</sub>
 
 <a name="jean"></a>
-### #&#8288;143 [jean](https://github.com/coollabsio/jean) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;143 [jean](https://github.com/coollabsio/jean) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
 
 **Desktop and headless workspace running parallel AI coding agents in git worktrees.**
 
@@ -2566,8 +2566,26 @@ Jean is a Tauri v2 desktop app, with a headless Linux `jean-server`, that runs C
 
 <sub>no GPU · Docker · Needs Agent CLIs (Claude, Codex, Cursor, OpenCode, etc.), git, Node.js and Rust (build from source) · Models: Claude, Codex, Cursor, OpenCode, Pi · port 3456 · [Repo](https://github.com/coollabsio/jean) · [🌐 Site ↗](https://jean.build) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jean/)</sub>
 
+<a name="repoprompt-ce"></a>
+### #&#8288;144 [repoprompt-ce](https://github.com/repoprompt/repoprompt-ce) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Dec 2026</sub>
+
+**Native macOS app that builds code context and orchestrates CLI coding agents.**
+
+RepoPrompt CE is a Swift macOS app that assembles prompts from selected files, CodeMaps, file trees and Git diffs, then hands them to AI models or CLI agents. It also ships an MCP server so external MCP clients can search repos, curate context and run agent sessions. Worktrees are managed by the app, and workspaces can span multiple roots.
+
+- **+** Context Builder lets an agent pick relevant files within a token budget
+- **+** Bundled MCP server exposes repo search and context curation to external clients
+- **+** Multi-root workspaces and app-managed worktrees with .worktreeinclude file copying
+- **+** Installable as a signed, notarized app via a Homebrew cask
+- **−** Requires macOS 26 or later; no Linux or Windows support
+- **−** Building from source needs full Xcode 26 and Python 3
+- **−** Ad-hoc debug builds do not persist saved API keys across launches
+- **−** Local production build is self-signed, not notarized, and not redistributable
+
+<sub>no GPU · Needs macOS 26+, Xcode 26 (source builds), Python 3 (launcher scripts), Homebrew (optional install) · Models: unknown · [Repo](https://github.com/repoprompt/repoprompt-ce) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/repoprompt-ce/)</sub>
+
 <a name="screenshot-to-code"></a>
-### #&#8288;144 [screenshot-to-code](https://github.com/abi/screenshot-to-code) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: weak (24) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 82k · MIT · Nov 2026</sub>
+### #&#8288;145 [screenshot-to-code](https://github.com/abi/screenshot-to-code) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: weak (24) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 82k · MIT · Nov 2026</sub>
 
 **Turns screenshots, mockups and screen recordings into HTML, React or Vue code.**
 
@@ -2585,7 +2603,7 @@ A React/Vite frontend and FastAPI backend that send a screenshot, Figma design o
 <sub>no GPU · Compose · Needs OpenAI, Anthropic or Gemini API key, Replicate API key (recommended), Playwright Chromium (optional), Poetry, pnpm · Models: GPT-5.5, GPT-5.4 Mini, Claude Opus, Gemini 3 Flash, Gemini 3.1 Pro · port 5173 · [Repo](https://github.com/abi/screenshot-to-code) · [▶️ Demo ↗](https://screenshottocode.com) · [🌐 Site ↗](https://screenshottocode.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/screenshot-to-code/)</sub>
 
 <a name="opencursor"></a>
-### #&#8288;145 [opencursor](https://github.com/pawanosman/opencursor) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · MIT · Oct 2026</sub>
+### #&#8288;146 [opencursor](https://github.com/pawanosman/opencursor) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · MIT · Oct 2026</sub>
 
 **AI coding agent extension for VS Code with bring-your-own models.**
 
@@ -2603,7 +2621,7 @@ OpenCursor is a VS Code extension that adds an agent chat able to read and edit 
 <sub>GPU optional · Needs VS Code 1.96+, Node.js 22 and pnpm (build from source), Ollama or llama.cpp (optional, local models), Chrome or Edge (browser tools), Docker (optional, command execution) · Models: OpenAI, Anthropic, Google Gemini, OpenRouter, xAI · [Repo](https://github.com/pawanosman/opencursor) · [🌐 Site ↗](https://marketplace.visualstudio.com/items?itemName=pkrd.ocursor) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opencursor/)</sub>
 
 <a name="omnirush-gui"></a>
-### #&#8288;146 [omnirush-gui](https://github.com/omnirush-ai/omnirush-gui) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · custom license · Nov 2026</sub>
+### #&#8288;147 [omnirush-gui](https://github.com/omnirush-ai/omnirush-gui) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · custom license · Nov 2026</sub>
 
 **Desktop coding agent app for macOS and Linux, backed by an omnirush.ai account.**
 
@@ -2621,7 +2639,7 @@ Electron-style desktop app (TypeScript) that runs a coding agent against your lo
 <sub>no GPU · Needs omnirush.ai account, gh (for pull request workflows) · Models: GPT 6 Astra, GPT 6.1 Sol, models in omnirush.ai account catalog · [Repo](https://github.com/omnirush-ai/omnirush-gui) · [🌐 Site ↗](https://omnirush.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/omnirush-gui/)</sub>
 
 <a name="monocode"></a>
-### #&#8288;147 [monocode](https://github.com/hardbeat920/monocode) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Nov 2026</sub>
+### #&#8288;148 [monocode](https://github.com/hardbeat920/monocode) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Nov 2026</sub>
 
 **Desktop GUI that runs installed coding agent CLIs in tabbed, split-pane sessions.**
 
@@ -2639,7 +2657,7 @@ Monocode is a Tauri desktop app (TypeScript/React, plus an experimental Rust + G
 <sub>no GPU · Needs At least one supported coding agent installed and logged in, Node.js 20+ and Rust toolchain (build from source) · Models: Claude Code, Codex, Cursor, Grok Build, OpenCode · [Repo](https://github.com/hardbeat920/monocode) · [📖 Docs ↗](https://github.com/hardbeat920/monocode/blob/main/docs/providers.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/monocode/)</sub>
 
 <a name="minimax-code"></a>
-### #&#8288;148 [minimax-code](https://github.com/minimax-ai/minimax-code) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Nov 2026</sub>
+### #&#8288;149 [minimax-code](https://github.com/minimax-ai/minimax-code) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Nov 2026</sub>
 
 **Terminal coding agent CLI that works with MiniMax or custom model providers.**
 
@@ -2657,7 +2675,7 @@ MiniMax Code (mcode) is a TypeScript terminal agent that reads a repo, edits fil
 <sub>no GPU · Needs Node.js 22.19+, 24.2+, 25 or 26, MiniMax account or third-party model API key, pnpm 9.12.0 (source builds only) · Models: MiniMax, OpenAI-compatible (completions, responses), Anthropic-compatible (messages) · [Repo](https://github.com/minimax-ai/minimax-code) · [📖 Docs ↗](https://agent.minimax.io/docs/cli/features) · [🌐 Site ↗](https://agent.minimax.io/docs/cli/quick-start) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/minimax-code/)</sub>
 
 <a name="cloudroom"></a>
-### #&#8288;149 [cloudroom](https://github.com/davidondrej/cloudroom) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;150 [cloudroom](https://github.com/davidondrej/cloudroom) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Dec 2026</sub>
 
 **Runs Claude Code, Codex, and other coding agent CLIs in cloud sandboxes.**
 
@@ -2675,7 +2693,7 @@ Cloudroom runs coding agent harnesses (Claude Code, Codex, Pi, OpenCode and othe
 <sub>no GPU · Needs Rust 1.89+ (build from source), Ubuntu 24.04 (self-host install script) · Models: Claude Code, Codex, Pi, OpenCode · [Repo](https://github.com/davidondrej/cloudroom) · [📖 Docs ↗](https://github.com/davidondrej/cloudroom/blob/main/core/docs/setup.md) · [🌐 Site ↗](https://www.cloudroom.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cloudroom/)</sub>
 
 <a name="ante"></a>
-### #&#8288;150 [ante](https://github.com/antigmalabs/ante) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;151 [ante](https://github.com/antigmalabs/ante) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Dec 2026</sub>
 
 **Terminal coding agent in a single Rust binary with built-in local inference.**
 
@@ -2693,7 +2711,7 @@ Ante is a terminal coding agent written in Rust, shipped as one executable with 
 <sub>GPU optional · Needs tmux (for /term only) · Models: Anthropic, OpenAI, Gemini, Grok, OpenRouter · [Repo](https://github.com/antigmalabs/ante) · [📖 Docs ↗](https://docs.antigma.ai) · [🌐 Site ↗](https://antigma.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ante/)</sub>
 
 <a name="corecoder"></a>
-### #&#8288;151 [corecoder](https://github.com/he-yufeng/corecoder) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Dec 2026</sub>
+### #&#8288;152 [corecoder](https://github.com/he-yufeng/corecoder) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Dec 2026</sub>
 
 **Minimal Python coding agent written to be read and forked.**
 
@@ -2711,7 +2729,7 @@ CoreCoder is a working terminal coding agent in about 2,816 lines of Python (1,3
 <sub>no GPU · Needs Python 3.10+, LLM API key (OpenAI-compatible) · Models: OpenAI, DeepSeek, Ollama, OmniRoute, Kimi · [Repo](https://github.com/he-yufeng/corecoder) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/corecoder/)</sub>
 
 <a name="zerostack"></a>
-### #&#8288;152 [zerostack](https://github.com/gi-dellav/zerostack) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · GPL-3.0 · Nov 2026</sub>
+### #&#8288;153 [zerostack](https://github.com/gi-dellav/zerostack) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · GPL-3.0 · Nov 2026</sub>
 
 **Terminal coding agent in Rust with permission modes and swappable prompts.**
 
@@ -2729,7 +2747,7 @@ zerostack is a terminal coding agent written in Rust, inspired by pi and opencod
 <sub>no GPU · Needs bubblewrap (optional, for --sandbox), zerobox (optional, macOS sandbox), LLM provider API key · Models: OpenRouter, OpenAI, Anthropic, Gemini, Ollama · [Repo](https://github.com/gi-dellav/zerostack) · [📖 Docs ↗](https://github.com/gi-dellav/zerostack/blob/main/docs/GET_STARTED.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/zerostack/)</sub>
 
 <a name="pideck"></a>
-### #&#8288;153 [pideck](https://github.com/ayuayue/pideck) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
+### #&#8288;154 [pideck](https://github.com/ayuayue/pideck) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
 
 **Electron desktop app for managing pi, DSH and ACP coding agent sessions.**
 
@@ -2747,7 +2765,7 @@ PiDeck is an Electron and TypeScript desktop shell that runs one `pi --mode rpc`
 <sub>no GPU · Needs pi CLI, Node.js 20+ (source builds), npm · Models: pi providers via models.json, DeepSeek models (DSH), ACP CLIs (Gemini, Claude, Codex, Kimi, Qwen, etc.), OpenAI-compatible image generation · [Repo](https://github.com/ayuayue/pideck) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pideck/)</sub>
 
 <a name="optio"></a>
-### #&#8288;154 [optio](https://github.com/jonwiggins/optio) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
+### #&#8288;155 [optio](https://github.com/jonwiggins/optio) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
 
 **Orchestrates coding agents on Kubernetes or your own machines, with mobile apps.**
 
@@ -2765,7 +2783,7 @@ Optio runs coding agents (Claude Code, Codex, Copilot, Gemini, Cursor, OpenCode 
 <sub>no GPU · Docker + Compose · Needs Kubernetes, PostgreSQL, Redis · Models: Claude Code, OpenAI Codex, GitHub Copilot, Google Gemini, Cursor · port 30310 · [Repo](https://github.com/jonwiggins/optio) · [📖 Docs ↗](https://optio.host/docs/) · [🌐 Site ↗](https://optio.host) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/optio/)</sub>
 
 <a name="pydantic-deepagents"></a>
-### #&#8288;155 [pydantic-deepagents](https://github.com/vstorm-co/pydantic-deepagents) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
+### #&#8288;156 [pydantic-deepagents](https://github.com/vstorm-co/pydantic-deepagents) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
 
 **Terminal coding assistant and Python agent framework on Pydantic AI.**
 
@@ -2781,24 +2799,6 @@ A Claude Code-style terminal assistant that works with any tool-calling model, p
 - **−** Docker sandbox needs a local Docker install; not bundled
 
 <sub>no GPU · Needs Python 3.10+, Pydantic AI, LLM provider API key or Ollama, Docker (optional, sandbox), Playwright (optional, browser) · Models: Anthropic, OpenAI, OpenRouter, Google Gemini, Ollama · README: alternative to Claude Code · [Repo](https://github.com/vstorm-co/pydantic-deepagents) · [📖 Docs ↗](https://vstorm-co.github.io/pydantic-deepagents/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pydantic-deepagents/)</sub>
-
-<a name="repoprompt-ce"></a>
-### #&#8288;156 [repoprompt-ce](https://github.com/repoprompt/repoprompt-ce) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Dec 2026</sub>
-
-**Native macOS app that builds code context and orchestrates CLI coding agents.**
-
-RepoPrompt CE is a Swift macOS app that assembles prompts from selected files, CodeMaps, file trees and Git diffs, then hands them to AI models or CLI agents. It also ships an MCP server so external MCP clients can search repos, curate context and run agent sessions. Worktrees are managed by the app, and workspaces can span multiple roots.
-
-- **+** Context Builder lets an agent pick relevant files within a token budget
-- **+** Bundled MCP server exposes repo search and context curation to external clients
-- **+** Multi-root workspaces and app-managed worktrees with .worktreeinclude file copying
-- **+** Installable as a signed, notarized app via a Homebrew cask
-- **−** Requires macOS 26 or later; no Linux or Windows support
-- **−** Building from source needs full Xcode 26 and Python 3
-- **−** Ad-hoc debug builds do not persist saved API keys across launches
-- **−** Local production build is self-signed, not notarized, and not redistributable
-
-<sub>no GPU · Needs macOS 26+, Xcode 26 (source builds), Python 3 (launcher scripts), Homebrew (optional install) · Models: unknown · [Repo](https://github.com/repoprompt/repoprompt-ce) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/repoprompt-ce/)</sub>
 
 <a name="wegent"></a>
 ### #&#8288;157 [wegent](https://github.com/wecode-ai/wegent) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 897 · Apache-2.0 · Dec 2026</sub>
@@ -2888,8 +2888,26 @@ A GitHub Action that runs Claude Code on your own runner to answer questions, re
 
 <sub>no GPU · Needs GitHub Actions runner, Claude GitHub app, Anthropic API, Amazon Bedrock, Google Vertex AI or Microsoft Foundry · Models: Claude (Anthropic API), Amazon Bedrock, Google Vertex AI, Microsoft Foundry · [Repo](https://github.com/anthropics/claude-code-action) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-action/)</sub>
 
+<a name="holyclaude"></a>
+### #&#8288;162 [holyclaude](https://github.com/coderluii/holyclaude) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Dec 2026</sub>
+
+**Claude Code with a web UI, headless Chromium and 8 AI CLIs in one image.**
+
+HolyClaude is a Docker image that runs the official Claude Code CLI behind the CloudCLI web UI on port 3001. It also ships Chromium with Xvfb and Playwright, seven other AI CLIs (Gemini, Codex, Cursor, Junie, OpenCode and others) and 50+ dev tools, supervised by s6-overlay. Full and slim variants exist for AMD64 and ARM64, with config and workspace bind-mounted.
+
+- **+** Runs the real Claude Code CLI with Max/Pro OAuth or an Anthropic API key
+- **+** Chromium, Xvfb and Playwright preconfigured, including shm_size and display setup
+- **+** Full and slim tags, pinned X.Y.Z versions, AMD64 and ARM64 images
+- **+** Config and workspace bind mounts survive container rebuilds
+- **−** Compose template needs SYS_ADMIN, SYS_PTRACE and seccomp=unconfined, a loose container profile
+- **−** Web UI should stay on localhost; remote access needs Tailscale or Cloudflare Tunnel
+- **−** Accepted upstream vulnerabilities are listed in scans rather than fixed
+- **−** Kubernetes and Helm chart support is only planned
+
+<sub>no GPU · Docker + Compose · Needs Docker, Anthropic account or API key · Models: Claude Code, Gemini CLI, OpenAI Codex, Cursor, Junie · port 3001 · [Repo](https://github.com/coderluii/holyclaude) · [📖 Docs ↗](https://github.com/CoderLuii/HolyClaude/blob/master/docs/configuration.md) · [🌐 Site ↗](https://holyclaude.coderluii.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/holyclaude/)</sub>
+
 <a name="tmuxai"></a>
-### #&#8288;162 [tmuxai](https://github.com/alvinunreal/tmuxai) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;163 [tmuxai](https://github.com/alvinunreal/tmuxai) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Nov 2026</sub>
 
 **Terminal assistant that reads your tmux panes and runs commands in an exec pane.**
 
@@ -2907,7 +2925,7 @@ TmuxAI is a Go CLI that runs inside a tmux window, captures the content of the o
 <sub>no GPU · Needs tmux, LLM provider API key · Models: openrouter, requesty, openai, azure · [Repo](https://github.com/alvinunreal/tmuxai) · [🌐 Site ↗](https://tmuxai.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tmuxai/)</sub>
 
 <a name="waku"></a>
-### #&#8288;163 [waku](https://github.com/egoist/waku) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (46) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · GPL-3.0 · Oct 2026</sub>
+### #&#8288;164 [waku](https://github.com/egoist/waku) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (46) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · GPL-3.0 · Oct 2026</sub>
 
 **Native desktop app for running local coding agent CLIs side by side.**
 
@@ -2925,7 +2943,7 @@ Waku is a Rust desktop app built on GPUI that wraps installed coding agent CLIs 
 <sub>Needs At least one supported agent CLI (Amp, Claude Code, Codex CLI, Cursor CLI, Fx, Grok Build, Kimi Code, OpenCode, Pi), Rust 1.96+ and Bun (development only) · Models: Amp, Claude Code, Codex CLI, Cursor CLI, Fx · [Repo](https://github.com/egoist/waku) · [🌐 Site ↗](https://waku.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/waku/)</sub>
 
 <a name="parallel-code"></a>
-### #&#8288;164 [parallel-code](https://github.com/johannesjo/parallel-code) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
+### #&#8288;165 [parallel-code](https://github.com/johannesjo/parallel-code) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
 
 **Desktop app that runs coding agents in parallel git worktrees.**
 
@@ -2943,7 +2961,7 @@ Electron and SolidJS desktop app that creates a branch and git worktree per task
 <sub>no GPU · Docker · Needs git, Claude Code, Codex CLI, OpenCode, Copilot CLI or Antigravity CLI, Node.js 22.12+ (build from source), Docker (optional) · Models: Claude Code, Codex CLI, OpenCode, Copilot CLI, Antigravity CLI · port 7777 · [Repo](https://github.com/johannesjo/parallel-code) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/parallel-code/)</sub>
 
 <a name="hax"></a>
-### #&#8288;165 [hax](https://github.com/oleksandrchekhovskyi/hax) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Nov 2026</sub>
+### #&#8288;166 [hax](https://github.com/oleksandrchekhovskyi/hax) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Dec 2026</sub>
 
 **Terminal coding agent in C with first-class local model support.**
 
@@ -2961,7 +2979,7 @@ hax is a coding agent that runs in the terminal as a single native C binary. It 
 <sub>no GPU · Needs libcurl, jansson, meson, ninja, pkg-config, fzf (optional) · Models: OpenAI, Anthropic, Codex, OpenRouter, OpenCode Zen/Go · [Repo](https://github.com/oleksandrchekhovskyi/hax) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hax/)</sub>
 
 <a name="termio"></a>
-### #&#8288;166 [termio](https://github.com/termio-sh/termio) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 716 · MIT · Nov 2026</sub>
+### #&#8288;167 [termio](https://github.com/termio-sh/termio) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 716 · MIT · Nov 2026</sub>
 
 **macOS terminal app that runs and monitors multiple CLI coding agents.**
 
@@ -2979,7 +2997,7 @@ Termio is a native macOS terminal (Swift) for running CLI coding agents such as 
 <sub>no GPU · Needs macOS 14+, Agent CLIs (Claude Code, Codex, etc.), SSH access to a Linux host (for remote use) · [Repo](https://github.com/termio-sh/termio) · [📖 Docs ↗](https://termio.sh/docs) · [🌐 Site ↗](https://termio.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/termio/)</sub>
 
 <a name="devoxxgenieideaplugin"></a>
-### #&#8288;167 [devoxxgenieideaplugin](https://github.com/devoxx/devoxxgenieideaplugin) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 697 · MIT · Dec 2026</sub>
+### #&#8288;168 [devoxxgenieideaplugin](https://github.com/devoxx/devoxxgenieideaplugin) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 697 · MIT · Dec 2026</sub>
 
 **IntelliJ IDEA plugin for LLM chat, agent mode and code tasks.**
 
@@ -2997,7 +3015,7 @@ DevoxxGenie is a Java IntelliJ IDEA plugin built on Langchain4J that connects th
 <sub>GPU optional · Needs IntelliJ IDEA, Ollama or another LLM provider, Gitleaks, OpenGrep, Trivy (optional) · Models: Ollama, LM Studio, GPT4All, llama.cpp, Exo · [Repo](https://github.com/devoxx/devoxxgenieideaplugin) · [📖 Docs ↗](https://genie.devoxx.com/docs/intro) · [🌐 Site ↗](https://genie.devoxx.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/devoxxgenieideaplugin/)</sub>
 
 <a name="genericagent"></a>
-### #&#8288;168 [genericagent](https://github.com/lsdefine/genericagent) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Dec 2026</sub>
+### #&#8288;169 [genericagent](https://github.com/lsdefine/genericagent) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Dec 2026</sub>
 
 **Minimal Python agent that controls browser, terminal and files, and saves skills.**
 
@@ -3015,7 +3033,7 @@ GenericAgent is a Python agent framework with a roughly 100-line agent loop and 
 <sub>no GPU · Needs Python 3.11 or 3.12, Chrome/Chromium with bundled extension, LLM API key · Models: Claude, Gemini, Kimi, MiniMax · [Repo](https://github.com/lsdefine/genericagent) · [📖 Docs ↗](https://github.com/lsdefine/GenericAgent/blob/main/docs/installation.md) · [🌐 Site ↗](https://gaagent.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/genericagent/)</sub>
 
 <a name="opencommit"></a>
-### #&#8288;169 [opencommit](https://github.com/di-sukharev/opencommit) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · MIT · Nov 2026</sub>
+### #&#8288;170 [opencommit](https://github.com/di-sukharev/opencommit) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · MIT · Nov 2026</sub>
 
 **CLI that writes git commit messages from staged diffs using an LLM.**
 
@@ -3033,7 +3051,7 @@ OpenCommit is an npm-installed CLI (`oco`) that sends your staged diff to an LLM
 <sub>no GPU · Needs Node.js, npm, git, LLM provider API key or local Ollama/llama.cpp server · Models: OpenAI, Anthropic, Azure OpenAI, Gemini, Ollama · [Repo](https://github.com/di-sukharev/opencommit) · [🌐 Site ↗](https://www.npmjs.com/package/opencommit) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opencommit/)</sub>
 
 <a name="twinny"></a>
-### #&#8288;170 [twinny](https://github.com/twinnydotdev/twinny) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Nov 2026</sub>
+### #&#8288;171 [twinny](https://github.com/twinnydotdev/twinny) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Nov 2026</sub>
 
 **VS Code extension for local-model code completion, chat, inline edit and review.**
 
@@ -3049,24 +3067,6 @@ twinny is a VS Code extension (1.93+) that provides fill-in-the-middle completio
 - **−** Maintained by a single person
 
 <sub>GPU optional · Needs VS Code 1.93+, Ollama, LM Studio, llama.cpp or other OpenAI-compatible model server, Node.js (npx) for twinny-server · Models: Ollama, LM Studio, llama.cpp, OpenAI-compatible servers, OpenAI · [Repo](https://github.com/twinnydotdev/twinny) · [📖 Docs ↗](https://docs.twinny.dev/) · [🌐 Site ↗](https://twinny.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/twinny/)</sub>
-
-<a name="holyclaude"></a>
-### #&#8288;171 [holyclaude](https://github.com/coderluii/holyclaude) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Nov 2026</sub>
-
-**Claude Code with a web UI, headless Chromium and 8 AI CLIs in one image.**
-
-HolyClaude is a Docker image that runs the official Claude Code CLI behind the CloudCLI web UI on port 3001. It also ships Chromium with Xvfb and Playwright, seven other AI CLIs (Gemini, Codex, Cursor, Junie, OpenCode and others) and 50+ dev tools, supervised by s6-overlay. Full and slim variants exist for AMD64 and ARM64, with config and workspace bind-mounted.
-
-- **+** Runs the real Claude Code CLI with Max/Pro OAuth or an Anthropic API key
-- **+** Chromium, Xvfb and Playwright preconfigured, including shm_size and display setup
-- **+** Full and slim tags, pinned X.Y.Z versions, AMD64 and ARM64 images
-- **+** Config and workspace bind mounts survive container rebuilds
-- **−** Compose template needs SYS_ADMIN, SYS_PTRACE and seccomp=unconfined, a loose container profile
-- **−** Web UI should stay on localhost; remote access needs Tailscale or Cloudflare Tunnel
-- **−** Accepted upstream vulnerabilities are listed in scans rather than fixed
-- **−** Kubernetes and Helm chart support is only planned
-
-<sub>no GPU · Docker + Compose · Needs Docker, Anthropic account or API key · Models: Claude Code, Gemini CLI, OpenAI Codex, Cursor, Junie · port 3001 · [Repo](https://github.com/coderluii/holyclaude) · [📖 Docs ↗](https://github.com/CoderLuii/HolyClaude/blob/master/docs/configuration.md) · [🌐 Site ↗](https://holyclaude.coderluii.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/holyclaude/)</sub>
 
 <a name="agent-shell"></a>
 ### #&#8288;172 [agent-shell](https://github.com/xenodium/agent-shell) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · GPL-3.0 · Nov 2026</sub>
@@ -3123,7 +3123,7 @@ Dulus is a Python terminal agent that works in your files, shell and browser on 
 <sub>GPU optional · Docker + Compose · Needs Python 3.10+, Dulus account for the desktop app · Models: 40+ providers via own API keys, local runtimes, Dulus-hosted models (paid Fuel) · [Repo](https://github.com/kevrojo/dulus) · [🌐 Site ↗](https://dulus.ai/download/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dulus/)</sub>
 
 <a name="orbital"></a>
-### #&#8288;175 [orbital](https://github.com/zqiren/orbital) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · GPL-3.0 · Nov 2026</sub>
+### #&#8288;175 [orbital](https://github.com/zqiren/orbital) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · GPL-3.0 · Dec 2026</sub>
 
 **Project agent that shares context across Claude Code, Codex and Gemini CLI.**
 
@@ -3176,26 +3176,8 @@ phi is a terminal UI coding agent written in Go that gives the model read, write
 
 <sub>no GPU · Needs LLM API key (OpenAI, Anthropic, Gemini or compatible), git, fd and ripgrep (auto-downloaded) · Models: OpenAI, OpenAI Responses, Anthropic, Gemini, OpenAI-compatible endpoints · [Repo](https://github.com/pulseaiclub/phi) · [📖 Docs ↗](https://pulseaiclub.github.io/docs/getting-started/) · [🌐 Site ↗](https://pulseaiclub.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/phi/)</sub>
 
-<a name="wesight"></a>
-### #&#8288;178 [wesight](https://github.com/freestylefly/wesight) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 978 · MIT · Nov 2026</sub>
-
-**Electron desktop console for running local coding agent CLIs in one chat UI.**
-
-WeSight is an Electron app (React, Redux Toolkit, SQLite) that installs or reuses local agent CLIs such as Claude Code, Codex, Kimi Code, OpenClaw, Hermes Agent, OpenCode, Qwen Code and DeepSeek-TUI, plus a built-in runtime. It adds a shared chat with tool and diff panels, one model-provider config, Feishu IM routing, a SkillHub marketplace, scheduled tasks, and a per-call runtime dashboard.
-
-- **+** Supports nine engines, including Claude Code, Codex, OpenCode and Qwen Code, from one workspace
-- **+** Runtime dashboard records engine, model, tokens, TTFT, TPS, tool latency and steps per call
-- **+** Can reuse existing local CLI accounts and config or manage providers centrally, including Ollama
-- **+** Signed and notarized macOS builds plus a Windows x64 installer; local data in SQLite
-- **−** Windows installer is unsigned and triggers SmartScreen warnings
-- **−** One-click CLI install is described only for macOS
-- **−** IM routing is documented only for Feishu
-- **−** Development requires Node.js >=24 <25; no Linux release is listed
-
-<sub>no GPU · Needs Node.js >=24 <25 (development), npm, Local agent CLIs (optional) · Models: OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen · port 5175 · [Repo](https://github.com/freestylefly/wesight) · [🌐 Site ↗](https://wesight.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wesight/)</sub>
-
 <a name="pi-agent-desktop"></a>
-### #&#8288;179 [pi-agent-desktop](https://github.com/abcwyc/pi-agent-desktop) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (30) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 957 · MIT · Nov 2026</sub>
+### #&#8288;178 [pi-agent-desktop](https://github.com/abcwyc/pi-agent-desktop) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (30) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 957 · MIT · Dec 2026</sub>
 
 **Desktop app for browsing and running pi agent sessions on macOS, Windows, Linux.**
 
@@ -3213,7 +3195,7 @@ Tauri desktop wrapper around the pi coding agent and the pi-web interface. It bu
 <sub>Docker + Compose · Needs pi (bundled), Microsoft WebView2 (Windows, installer fetches it), WebKitGTK 4.1 and GTK 3 (Linux) · Models: Models and OAuth/API keys configured through pi, Custom model configuration · port 30141 · [Repo](https://github.com/abcwyc/pi-agent-desktop) · [📖 Docs ↗](https://github.com/abcwyc/pi-agent-desktop/blob/main/docs/desktop-updates.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pi-agent-desktop/)</sub>
 
 <a name="cyrus"></a>
-### #&#8288;180 [cyrus](https://github.com/cyrusagents/cyrus) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 923 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;179 [cyrus](https://github.com/cyrusagents/cyrus) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 924 · Apache-2.0 · Nov 2026</sub>
 
 **Turns issues assigned in Linear, GitHub, GitLab or Slack into coding agent runs.**
 
@@ -3231,7 +3213,7 @@ Cyrus watches issues assigned to it in Linear, GitHub, GitLab or Slack, creates 
 <sub>no GPU · Needs Node.js/npm, Git, Linear, GitHub, GitLab or Slack account, GitHub or GitLab CLI for PRs/MRs, Cloudflare Tunnel (optional) · Models: Claude Code, Codex, Cursor, Gemini, Opencode · [Repo](https://github.com/cyrusagents/cyrus) · [📖 Docs ↗](https://github.com/cyrusagents/cyrus/blob/main/docs/SELF_HOSTING.md) · [🌐 Site ↗](https://app.atcyrus.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cyrus/)</sub>
 
 <a name="vtcode"></a>
-### #&#8288;181 [vtcode](https://github.com/vinhnx/vtcode) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 921 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;180 [vtcode](https://github.com/vinhnx/vtcode) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 923 · Apache-2.0 · Dec 2026</sub>
 
 **Rust terminal coding agent with a macOS desktop app.**
 
@@ -3249,7 +3231,7 @@ VT Code is a coding agent written in Rust that runs as a terminal TUI and as a n
 <sub>Docker · Needs Rust 1.100.0+ (source builds only), LLM provider API key or login · Models: OpenAI, ChatGPT login, GitHub Copilot, hosted providers, local providers · [Repo](https://github.com/vinhnx/vtcode) · [📖 Docs ↗](https://github.com/vinhnx/vtcode/blob/main/docs/index.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vtcode/)</sub>
 
 <a name="codeaf"></a>
-### #&#8288;182 [codeaf](https://github.com/agent-field/codeaf) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 880 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;181 [codeaf](https://github.com/agent-field/codeaf) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 881 · Apache-2.0 · Nov 2026</sub>
 
 **Terminal coding agent that splits requests into parallel tasks on open models.**
 
@@ -3267,7 +3249,7 @@ CodeAF is a Go coding agent that runs from one terminal window across all projec
 <sub>no GPU · Docker + Compose · Needs Provider API key (OpenRouter, DeepSeek, etc.) or Ollama, ssh for remote hosts · Models: OpenRouter, DeepSeek, GLM, Kimi, MiniMax · [Repo](https://github.com/agent-field/codeaf) · [📖 Docs ↗](https://github.com/Agent-Field/codeaf/blob/main/docs/GUIDE.md) · [🌐 Site ↗](https://agentfield.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codeaf/)</sub>
 
 <a name="ai-maestro"></a>
-### #&#8288;183 [ai-maestro](https://github.com/23blocks-os/ai-maestro) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 862 · MIT · Dec 2026</sub>
+### #&#8288;182 [ai-maestro](https://github.com/23blocks-os/ai-maestro) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 863 · MIT · Dec 2026</sub>
 
 **Dashboard for running and messaging many coding agents across machines.**
 
@@ -3285,7 +3267,7 @@ AI Maestro is a Next.js/TypeScript dashboard and service that launches and monit
 <sub>RAM ≥ 4 GB · no GPU · Docker · Needs Node.js 24, tmux, Claude Code 2.1.287+ (optional, for mods), AWS (optional, for EC2/ECS) · Models: Claude Code, Codex, Grok Build, Pi, OpenClaw · port 23000 · [Repo](https://github.com/23blocks-os/ai-maestro) · [📖 Docs ↗](https://aimaestro.sh) · [🌐 Site ↗](https://getaimaestro.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-maestro/)</sub>
 
 <a name="claw-orchestrator"></a>
-### #&#8288;184 [claw-orchestrator](https://github.com/enderfga/claw-orchestrator) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 631 · MIT · Dec 2026</sub>
+### #&#8288;183 [claw-orchestrator](https://github.com/enderfga/claw-orchestrator) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 633 · MIT · Dec 2026</sub>
 
 **Headless runtime that runs coding agent CLIs and checks results itself.**
 
@@ -3303,7 +3285,7 @@ Runs Claude Code, Codex, Antigravity, Grok Build, Cursor, OpenCode and any Agent
 <sub>no GPU · Needs Node 22+, At least one engine CLI (claude, codex, agy, grok, opencode) · Models: Claude Code, Codex, Antigravity, Grok Build, Cursor · port 18796 · [Repo](https://github.com/enderfga/claw-orchestrator) · [🌐 Site ↗](https://www.npmjs.com/package/@enderfga/claw-orchestrator) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claw-orchestrator/)</sub>
 
 <a name="runner"></a>
-### #&#8288;185 [runner](https://github.com/yicheng47/runner) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 592 · MIT · Dec 2026</sub>
+### #&#8288;184 [runner](https://github.com/yicheng47/runner) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 592 · MIT · Dec 2026</sub>
 
 **Desktop app that runs several CLI coding agents together on one task.**
 
@@ -3321,7 +3303,7 @@ Runner is a native Rust desktop app that puts Claude Code, Codex, Antigravity CL
 <sub>Needs Agent CLIs (Claude Code, Codex, Antigravity CLI, pi) · Models: Claude Code, Codex, Antigravity CLI, pi, Grok Build · [Repo](https://github.com/yicheng47/runner) · [🌐 Site ↗](https://runnersh.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/runner/)</sub>
 
 <a name="waveterm"></a>
-### #&#8288;186 [waveterm](https://github.com/wavetermdev/waveterm) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: widely used (90) · Freshness: active (96) · Maintenance: patchy (37) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;185 [waveterm](https://github.com/wavetermdev/waveterm) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: widely used (90) · Freshness: active (96) · Maintenance: patchy (37) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Oct 2026</sub>
 
 **Cross-platform terminal with a built-in AI assistant and durable SSH sessions.**
 
@@ -3339,7 +3321,7 @@ Wave is a desktop terminal for macOS, Linux and Windows that puts terminals, a f
 <sub>Models: OpenAI, Claude, Gemini, Azure, Perplexity · [Repo](https://github.com/wavetermdev/waveterm) · [📖 Docs ↗](https://docs.waveterm.dev) · [🌐 Site ↗](https://www.waveterm.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/waveterm/)</sub>
 
 <a name="rune"></a>
-### #&#8288;187 [rune](https://github.com/unstablebuild/rune) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (49) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;186 [rune](https://github.com/unstablebuild/rune) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (49) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · GPL-3.0 · Dec 2026</sub>
 
 **Native GPU-rendered IDE and terminal multiplexer with a built-in agent.**
 
@@ -3356,7 +3338,7 @@ Rune is a native IDE and terminal multiplexer written in Go, rendering with Open
 <sub>Docker · Needs headscale network (hosted by project) · [Repo](https://github.com/unstablebuild/rune) · [📖 Docs ↗](https://docs.rune.build/) · [🌐 Site ↗](https://rune.build) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rune/)</sub>
 
 <a name="ralphex"></a>
-### #&#8288;188 [ralphex](https://github.com/umputun/ralphex) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Nov 2026</sub>
+### #&#8288;187 [ralphex](https://github.com/umputun/ralphex) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Nov 2026</sub>
 
 **CLI that runs Claude Code or codex through a markdown plan, with reviews.**
 
@@ -3374,7 +3356,7 @@ ralphex is a single Go binary run from a git repository root. It reads a markdow
 <sub>no GPU · Docker + Compose · Needs Claude Code CLI or codex CLI, git · Models: Claude (via Claude Code), OpenAI codex (default gpt-5.6-sol), custom external review scripts · [Repo](https://github.com/umputun/ralphex) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ralphex/)</sub>
 
 <a name="maki"></a>
-### #&#8288;189 [maki](https://github.com/tontinton/maki) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
+### #&#8288;188 [maki](https://github.com/tontinton/maki) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
 
 **Terminal coding agent in Rust that minimizes context-window token use.**
 
@@ -3392,7 +3374,7 @@ Maki is a single-binary Rust coding agent with a ratatui TUI. It reduces token s
 <sub>no GPU · Needs rtk (optional) · Models: Anthropic, OpenAI, xAI, Google Gemini, GitHub Copilot · [Repo](https://github.com/tontinton/maki) · [📖 Docs ↗](https://maki.sh/docs) · [🌐 Site ↗](https://maki.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/maki/)</sub>
 
 <a name="gsd-pi"></a>
-### #&#8288;190 [gsd-pi](https://github.com/open-gsd/gsd-pi) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
+### #&#8288;189 [gsd-pi](https://github.com/open-gsd/gsd-pi) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
 
 **Terminal coding agent that plans and verifies work in Git worktrees.**
 
@@ -3408,6 +3390,24 @@ GSD Pi is a local-first coding agent started with the `gsd` command. It breaks w
 - **−** Web UI port and deployment details are not in the README
 
 <sub>no GPU · Docker + Compose · Needs Node.js, npm or pnpm, Git, Model provider API key, OAuth or CLI (e.g. Claude Code, cursor-agent) · Models: Claude Haiku 5.5 (default light tier), Cursor Agent (composer-2.5), Claude Code CLI, API-key and OAuth providers · [Repo](https://github.com/open-gsd/gsd-pi) · [📖 Docs ↗](https://github.com/open-gsd/gsd-pi/blob/main/docs/user-docs/getting-started.md) · [🌐 Site ↗](https://pi.opengsd.net/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gsd-pi/)</sub>
+
+<a name="wesight"></a>
+### #&#8288;190 [wesight](https://github.com/freestylefly/wesight) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 979 · MIT · Nov 2026</sub>
+
+**Electron desktop console for running local coding agent CLIs in one chat UI.**
+
+WeSight is an Electron app (React, Redux Toolkit, SQLite) that installs or reuses local agent CLIs such as Claude Code, Codex, Kimi Code, OpenClaw, Hermes Agent, OpenCode, Qwen Code and DeepSeek-TUI, plus a built-in runtime. It adds a shared chat with tool and diff panels, one model-provider config, Feishu IM routing, a SkillHub marketplace, scheduled tasks, and a per-call runtime dashboard.
+
+- **+** Supports nine engines, including Claude Code, Codex, OpenCode and Qwen Code, from one workspace
+- **+** Runtime dashboard records engine, model, tokens, TTFT, TPS, tool latency and steps per call
+- **+** Can reuse existing local CLI accounts and config or manage providers centrally, including Ollama
+- **+** Signed and notarized macOS builds plus a Windows x64 installer; local data in SQLite
+- **−** Windows installer is unsigned and triggers SmartScreen warnings
+- **−** One-click CLI install is described only for macOS
+- **−** IM routing is documented only for Feishu
+- **−** Development requires Node.js >=24 <25; no Linux release is listed
+
+<sub>no GPU · Needs Node.js >=24 <25 (development), npm, Local agent CLIs (optional) · Models: OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen · port 5175 · [Repo](https://github.com/freestylefly/wesight) · [🌐 Site ↗](https://wesight.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wesight/)</sub>
 
 <a name="pullboard"></a>
 ### #&#8288;191 [pullboard](https://github.com/pullboard-dev/pullboard) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 853 · MIT · Nov 2026</sub>
@@ -3464,7 +3464,7 @@ AgentBox is a Node CLI that copies your project and agent settings into a sandbo
 <sub>no GPU · Needs Docker, Node >=20.10, portless, Hetzner, Vercel, E2B, Daytona or DigitalOcean account (optional) · Models: Claude Code, Codex, Open Code · [Repo](https://github.com/madarco/agentbox) · [📖 Docs ↗](https://agent-box.sh/docs) · [🌐 Site ↗](https://agent-box.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/madarco-agentbox/)</sub>
 
 <a name="tmux-ide"></a>
-### #&#8288;194 [tmux-ide](https://github.com/wavyrai/tmux-ide) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 578 · MIT · Dec 2026</sub>
+### #&#8288;194 [tmux-ide](https://github.com/wavyrai/tmux-ide) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 577 · MIT · Dec 2026</sub>
 
 **Terminal app that shows status of coding agents running in tmux panes.**
 
@@ -3500,7 +3500,7 @@ golutra is a Tauri desktop app (Vue 3 and Rust) for Windows, macOS and Linux tha
 <sub>no GPU · Needs Agent CLIs of your choice (e.g. Claude Code, Codex CLI), Node.js 22.19.0+ for PI · Models: Claude Code, Codex CLI, Gemini CLI, Cursor CLI, GitHub Copilot CLI · [Repo](https://github.com/golutra/golutra) · [🌐 Site ↗](https://www.golutra.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/golutra/)</sub>
 
 <a name="inferstep-atlas"></a>
-### #&#8288;196 [inferstep/atlas](https://github.com/inferstep/atlas) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · AGPL-3.0 · Oct 2026</sub>
+### #&#8288;196 [inferstep/atlas](https://github.com/inferstep/atlas) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · AGPL-3.0 · Oct 2026</sub>
 
 **Local terminal coding agent that tests and repairs code from small GGUF models.**
 
@@ -3607,26 +3607,8 @@ ECA is a Clojure server that editors spawn with `eca server` and talk to over st
 
 <sub>no GPU · Needs LLM provider account or local Ollama, Editor plugin · Models: OpenAI, Anthropic, GitHub Copilot, Ollama, custom providers · [Repo](https://github.com/editor-code-assistant/eca) · [📖 Docs ↗](https://eca.dev/config/introduction) · [🌐 Site ↗](https://eca.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/eca/)</sub>
 
-<a name="luvus"></a>
-### #&#8288;202 [luvus](https://github.com/rizriyz/luvus) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Dec 2026</sub>
-
-**Terminal workspace that tracks and orchestrates AI coding agents across panes.**
-
-Luvus is a Rust terminal multiplexer with persistent sessions, split panes and tabs, and automatic detection of coding agents such as Claude Code, Codex, opencode and Gemini. It shows each agent's state (blocked, working, done, idle) with tokens and cost. It also adds git worktree orchestration, a Git/GitHub dashboard, SSH remote machines and an optional read-only web client.
-
-- **+** Live status for about 20 agents needs no agent-side integration
-- **+** Background server keeps panes and sessions alive, including on SSH remotes
-- **+** Worktree orchestration with task queues, quality gates and merging
-- **+** Installs by Homebrew, shell script or PowerShell on macOS, Linux, FreeBSD, Windows
-- **−** Session resume and precise hook events vary by agent; several have neither
-- **−** Web client phone access needs a separately trusted TLS tunnel
-- **−** Supervises agents you install; it does not run models itself
-- **−** Ctrl+Space conflicts with the macOS input source shortcut until disabled
-
-<sub>no GPU · Needs git, gh, ssh · [Repo](https://github.com/rizriyz/luvus) · [📖 Docs ↗](https://luvus.dev/docs/) · [🌐 Site ↗](https://luvus.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/luvus/)</sub>
-
 <a name="pi-web"></a>
-### #&#8288;203 [pi-web](https://github.com/jmfederico/pi-web) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 973 · MIT · Dec 2026</sub>
+### #&#8288;202 [pi-web](https://github.com/jmfederico/pi-web) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 973 · MIT · Dec 2026</sub>
 
 **Web UI for running Pi Coding Agent sessions on a remote machine.**
 
@@ -3644,7 +3626,7 @@ PI WEB is a Node.js runtime and browser interface for Pi Coding Agent. Sessions 
 <sub>no GPU · Docker + Compose · Needs Node.js 22.19.0+, npm, Pi Coding Agent, git, node-pty · port 8504 · [Repo](https://github.com/jmfederico/pi-web) · [📖 Docs ↗](https://pi-web.dev/install) · [🌐 Site ↗](https://pi-web.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pi-web/)</sub>
 
 <a name="pi-pocket"></a>
-### #&#8288;204 [pi-pocket](https://github.com/tannermidd/pi-pocket) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 928 · MIT · Nov 2026</sub>
+### #&#8288;203 [pi-pocket](https://github.com/tannermidd/pi-pocket) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 928 · MIT · Nov 2026</sub>
 
 **Web and phone UI for running Pi coding agent sessions on your own machine.**
 
@@ -3662,7 +3644,7 @@ Pi Pocket is a Node.js server and web app that hosts sessions of the Pi coding a
 <sub>no GPU · Docker + Compose · Needs Node.js 22.19+, Chromium-based browser (built-in browser), Git for Windows (Windows shell tools) · Models: Providers connected in-app or via existing Pi sign-in · [Repo](https://github.com/tannermidd/pi-pocket) · [📖 Docs ↗](https://tannermidd.github.io/pi-pocket/docs/) · [🌐 Site ↗](https://tannermidd.github.io/pi-pocket/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pi-pocket/)</sub>
 
 <a name="michaelkinsy-pig"></a>
-### #&#8288;205 [michaelkinsy/pig](https://github.com/michaelkinsy/pig) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 922 · MIT · Nov 2026</sub>
+### #&#8288;204 [michaelkinsy/pig](https://github.com/michaelkinsy/pig) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 925 · MIT · Nov 2026</sub>
 
 **Go port of the Pi terminal coding agent, shipped as one native binary.**
 
@@ -3680,7 +3662,7 @@ PiG reimplements Pi, a minimal terminal coding agent, in Go as a single binary t
 <sub>no GPU · Needs Provider API key or subscription login (e.g. OPENAI_API_KEY) · Models: Providers via API key or subscription login (OpenAI named as an example) · [Repo](https://github.com/michaelkinsy/pig) · [📖 Docs ↗](https://pi-in-go.dev/docs/latest) · [🌐 Site ↗](https://pi-in-go.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/michaelkinsy-pig/)</sub>
 
 <a name="juggler"></a>
-### #&#8288;206 [juggler](https://github.com/juggler-ai/juggler) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 880 · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;205 [juggler](https://github.com/juggler-ai/juggler) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 880 · AGPL-3.0 · Dec 2026</sub>
 
 **Desktop and browser workbench for inspecting and steering AI coding agents.**
 
@@ -3698,7 +3680,7 @@ Juggler is a Go-based desktop app and headless server that runs coding agents ag
 <sub>GPU optional · Needs Go 1.27+ (build only), GTK4 and WebKitGTK (Linux), Model provider API key or subscription · Models: Anthropic/Claude Code, OpenAI/Codex, GitHub Copilot, Google Gemini, Mistral · port 3939 · [Repo](https://github.com/juggler-ai/juggler) · [📖 Docs ↗](https://github.com/juggler-ai/juggler/blob/main/docs/extension_guide.md) · [🌐 Site ↗](https://juggler.studio) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/juggler/)</sub>
 
 <a name="repo2rlenv"></a>
-### #&#8288;207 [repo2rlenv](https://github.com/huggingface/repo2rlenv) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 817 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;206 [repo2rlenv](https://github.com/huggingface/repo2rlenv) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 819 · Apache-2.0 · Nov 2026</sub>
 
 **Generates verifiable Harbor RL tasks from repos, PRs and agent trajectories.**
 
@@ -3716,7 +3698,7 @@ Repo2RLEnv converts GitHub repositories, merged PRs, recorded agent sessions and
 <sub>GPU optional · Needs Python 3.12+, GitHub CLI, Harbor, Docker, Modal or Daytona, Anthropic API · Models: Anthropic (judge), LangGraph with Pi or OpenCode · [Repo](https://github.com/huggingface/repo2rlenv) · [📖 Docs ↗](https://huggingface.github.io/Repo2RLEnv/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/repo2rlenv/)</sub>
 
 <a name="alphacode"></a>
-### #&#8288;208 [alphacode](https://github.com/dragonked2/alphacode) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 714 · MIT · Dec 2026</sub>
+### #&#8288;207 [alphacode](https://github.com/dragonked2/alphacode) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 715 · MIT · Dec 2026</sub>
 
 **Rust terminal coding agent that edits files, runs tests and drives Firefox.**
 
@@ -3734,7 +3716,7 @@ AlphaCode is a terminal coding agent written in Rust. It reads a repository, pla
 <sub>no GPU · Needs Firefox with AlphaCode Browser Agent extension (optional) · Models: Claude, GPT, Gemini, DeepSeek, GitHub Copilot · [Repo](https://github.com/dragonked2/alphacode) · [🌐 Site ↗](https://alphacli.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/alphacode/)</sub>
 
 <a name="pane"></a>
-### #&#8288;209 [pane](https://github.com/greenfield-inc/pane) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 705 · custom license · Dec 2026</sub>
+### #&#8288;208 [pane](https://github.com/greenfield-inc/pane) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 706 · custom license · Dec 2026</sub>
 
 **Desktop and phone app for running many CLI coding agents in git worktrees.**
 
@@ -3752,7 +3734,7 @@ Pane is an Electron-style desktop app (TypeScript) that runs any terminal-based 
 <sub>no GPU · Docker · Needs git, Tailscale (optional, for remote), a CLI coding agent · Models: Claude Code, Codex, Cursor Agent, Aider, Goose · [Repo](https://github.com/greenfield-inc/pane) · [▶️ Demo ↗](https://runpane.com/app/) · [📖 Docs ↗](https://runpane.com/docs/remote-daemon) · [🌐 Site ↗](https://runpane.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pane/)</sub>
 
 <a name="gastown"></a>
-### #&#8288;210 [gastown](https://github.com/gastownhall/gastown) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Nov 2026</sub>
+### #&#8288;209 [gastown](https://github.com/gastownhall/gastown) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Nov 2026</sub>
 
 **Orchestrates many coding agents across git repos with persistent work state.**
 
@@ -3770,7 +3752,7 @@ Gas Town is a Go CLI (gt) that manages a workspace of git repositories ("rigs") 
 <sub>no GPU · Docker + Compose · Needs Git 2.20+, Go 1.26.2+, Beads (bd) 0.57.0+, Dolt, tmux 3.0+, sqlite3, Claude Code CLI or another agent runtime · Models: Claude Code, GitHub Copilot, Codex, Gemini, Cursor · port 8080 · [Repo](https://github.com/gastownhall/gastown) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gastown/)</sub>
 
 <a name="costrict"></a>
-### #&#8288;211 [costrict](https://github.com/zgsm-ai/costrict) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;210 [costrict](https://github.com/zgsm-ai/costrict) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Sep 2026</sub>
 
 **AI coding assistant for VS Code, JetBrains and CLI with a spec-driven workflow.**
 
@@ -3788,7 +3770,7 @@ CoStrict is an AI coding assistant that runs as a VS Code extension, a JetBrains
 <sub>Needs VS Code or JetBrains IDE · Models: Anthropic, OpenAI, OpenAI-compatible APIs, local models · [Repo](https://github.com/zgsm-ai/costrict) · [📖 Docs ↗](https://docs.costrict.ai/en/guide/installation) · [🌐 Site ↗](https://costrict.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/costrict/)</sub>
 
 <a name="codeapp"></a>
-### #&#8288;212 [codeapp](https://github.com/thebaselab/codeapp) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Nov 2026</sub>
+### #&#8288;211 [codeapp](https://github.com/thebaselab/codeapp) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Nov 2026</sub>
 
 **Native iPad code editor with local terminal, Git and built-in language runtimes.**
 
@@ -3806,7 +3788,7 @@ Code App is a Swift iPadOS app that uses monaco-editor and native code to imitat
 <sub>Needs Xcode, iPadOS · [Repo](https://github.com/thebaselab/codeapp) · [📖 Docs ↗](https://code.thebaselab.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codeapp/)</sub>
 
 <a name="nezha"></a>
-### #&#8288;213 [nezha](https://github.com/hanshuaikang/nezha) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (49) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · GPL-3.0 · Sep 2026</sub>
+### #&#8288;212 [nezha](https://github.com/hanshuaikang/nezha) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (49) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · GPL-3.0 · Sep 2026</sub>
 
 **Desktop IDE for running Claude Code and Codex sessions across multiple projects.**
 
@@ -3824,7 +3806,7 @@ Nezha is a Tauri and React desktop app that wraps the native Claude Code and Cod
 <sub>no GPU · Needs Claude Code, Codex, Git · Models: Claude Code, Codex · [Repo](https://github.com/hanshuaikang/nezha) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nezha/)</sub>
 
 <a name="sidecar"></a>
-### #&#8288;214 [sidecar](https://github.com/marcus/sidecar) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (34) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Oct 2026</sub>
+### #&#8288;213 [sidecar](https://github.com/marcus/sidecar) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (34) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Oct 2026</sub>
 
 **Terminal workspace for running coding agents beside git, files and tasks.**
 
@@ -3842,7 +3824,7 @@ Sidecar is a Go terminal UI that hosts coding agents (Claude Code, Codex, Gemini
 <sub>no GPU · Needs tmux, td (optional), sidecar-jira (optional), sidecar-github (optional), Go 1.26+ (build from source) · [Repo](https://github.com/marcus/sidecar) · [📖 Docs ↗](https://marcus.github.io/sidecar/docs/intro) · [🌐 Site ↗](https://marcus.github.io/sidecar/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sidecar/)</sub>
 
 <a name="snow-cli"></a>
-### #&#8288;215 [snow-cli](https://github.com/mayday-wpf/snow-cli) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · custom license · Nov 2026</sub>
+### #&#8288;214 [snow-cli](https://github.com/mayday-wpf/snow-cli) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · custom license · Nov 2026</sub>
 
 **Terminal coding agent with MCP, LSP, sub-agents, hooks and headless mode.**
 
@@ -3857,6 +3839,24 @@ Snow CLI is a TypeScript terminal coding agent built on Ink and installed throug
 - **−** README is mostly sponsors and relay links, with little technical overview
 
 <sub>no GPU · Needs Node.js >= 18, npm >= 8.3.0, LLM API endpoint · [Repo](https://github.com/mayday-wpf/snow-cli) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/snow-cli/)</sub>
+
+<a name="luvus"></a>
+### #&#8288;215 [luvus](https://github.com/rizriyz/luvus) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Dec 2026</sub>
+
+**Terminal workspace that tracks and orchestrates AI coding agents across panes.**
+
+Luvus is a Rust terminal multiplexer with persistent sessions, split panes and tabs, and automatic detection of coding agents such as Claude Code, Codex, opencode and Gemini. It shows each agent's state (blocked, working, done, idle) with tokens and cost. It also adds git worktree orchestration, a Git/GitHub dashboard, SSH remote machines and an optional read-only web client.
+
+- **+** Live status for about 20 agents needs no agent-side integration
+- **+** Background server keeps panes and sessions alive, including on SSH remotes
+- **+** Worktree orchestration with task queues, quality gates and merging
+- **+** Installs by Homebrew, shell script or PowerShell on macOS, Linux, FreeBSD, Windows
+- **−** Session resume and precise hook events vary by agent; several have neither
+- **−** Web client phone access needs a separately trusted TLS tunnel
+- **−** Supervises agents you install; it does not run models itself
+- **−** Ctrl+Space conflicts with the macOS input source shortcut until disabled
+
+<sub>no GPU · Needs git, gh, ssh · [Repo](https://github.com/rizriyz/luvus) · [📖 Docs ↗](https://luvus.dev/docs/) · [🌐 Site ↗](https://luvus.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/luvus/)</sub>
 
 <a name="dscode"></a>
 ### #&#8288;216 [dscode](https://github.com/qiz029/dscode) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Nov 2026</sub>
@@ -3877,7 +3877,7 @@ DSCODE is a terminal coding agent for macOS and Linux built on DeepSeek Harness.
 <sub>no GPU · Docker · Needs Git, bubblewrap (Linux), Google Chrome (browser tasks) · Models: DeepSeek, OpenAI/ChatGPT, Antigravity Gemini, OpenRouter, OpenCode Go · [Repo](https://github.com/qiz029/dscode) · [📖 Docs ↗](https://github.com/qiz029/dscode/blob/main/docs/demo.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dscode/)</sub>
 
 <a name="pi-bolt"></a>
-### #&#8288;217 [pi-bolt](https://github.com/opensec-git/pi-bolt) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 887 · MIT · Nov 2026</sub>
+### #&#8288;217 [pi-bolt](https://github.com/opensec-git/pi-bolt) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 886 · MIT · Nov 2026</sub>
 
 **Ahead-of-time compiled native build of the Pi terminal coding agent.**
 
@@ -3912,26 +3912,8 @@ Helix runs many coding agents (Claude Code, Codex, Gemini CLI, Qwen Code, any AC
 
 <sub>GPU optional · Docker + Compose · Needs Docker, PostgreSQL, Git hosting (GitHub, GitLab or Azure DevOps) · Models: OpenAI, Anthropic, Anthropic on Vertex AI, Anthropic on AWS Bedrock, vLLM · port 8080 · [Repo](https://github.com/helixml/helix) · [▶️ Demo ↗](https://app.helix.ml/) · [📖 Docs ↗](https://helix.ml/docs) · [🌐 Site ↗](https://helix.ml) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/helix/)</sub>
 
-<a name="beluga"></a>
-### #&#8288;219 [beluga](https://github.com/beluga-labs/beluga) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 609 · MIT · Dec 2026</sub>
-
-**Desktop app running one Claude Code agent per git worktree, in parallel.**
-
-Beluga is a desktop app (macOS, Linux, Windows) that creates a worktree, branch and Claude Code agent for each task and runs them side by side. It renders tables, charts and diagrams in chat and runs scheduled or event-triggered agent jobs (Sentinel). Your agent can also ask a friend's agent to act on their Mac after approval.
-
-- **+** Separate worktree, branch and agent per task; main folder stays untouched
-- **+** Scratch tab shows screenshots and test logs while the agent is still running
-- **+** Sentinel triggers on schedules or GitHub, Stripe, Sentry and webhook events; starts paused
-- **+** Friend agent requests are end-to-end encrypted, need approval, and use no server
-- **−** Requires a Claude Code login; other model providers are not mentioned
-- **−** Mac and Windows installers are unsigned or not notarized, so first launch needs an override
-- **−** macOS build is Apple Silicon only; friend features are described for Macs
-- **−** Remote use depends on SSH or a server install; no Docker setup
-
-<sub>no GPU · Needs Claude Code, Git for Windows (Windows only) · Models: Claude (via Claude Code) · [Repo](https://github.com/beluga-labs/beluga) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/beluga/)</sub>
-
 <a name="vicoa"></a>
-### #&#8288;220 [vicoa](https://github.com/vicoa-ai/vicoa) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 557 · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;219 [vicoa](https://github.com/vicoa-ai/vicoa) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 557 · AGPL-3.0 · Nov 2026</sub>
 
 **Orchestrator for running parallel coding agents across machines and phones.**
 
@@ -3949,7 +3931,7 @@ Vicoa runs coding agents such as Claude Code, Codex, OpenCode and Gemini from on
 <sub>no GPU · Compose · Needs PostgreSQL, Docker Compose (self-hosting), Node.js 18+ (npm CLI), agent CLI such as claude or codex · Models: Claude Code, Codex, OpenCode, Gemini, Cursor · [Repo](https://github.com/vicoa-ai/vicoa) · [📖 Docs ↗](https://vicoa.ai/docs) · [🌐 Site ↗](https://vicoa.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vicoa/)</sub>
 
 <a name="dev-3-0"></a>
-### #&#8288;221 [dev-3.0](https://github.com/h0x91b/dev-3.0) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (100) (each out of 100, weighted). Click for how we rank.") · ⭐ 337 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;220 [dev-3.0](https://github.com/h0x91b/dev-3.0) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (100) (each out of 100, weighted). Click for how we rank.") · ⭐ 337 · Apache-2.0 · Dec 2026</sub>
 
 **Kanban board that runs each task as a coding agent in its own git worktree.**
 
@@ -3967,7 +3949,7 @@ dev-3.0 is a desktop app (macOS, Windows) and a headless Linux CLI with a browse
 <sub>no GPU · Docker + Compose · Needs git, tmux, Homebrew (macOS/Linux install), agent CLIs (Claude Code, Codex, Gemini CLI, Cursor Agent, opencode) · Models: Claude Code, Codex, Gemini CLI, Cursor Agent, opencode · [Repo](https://github.com/h0x91b/dev-3.0) · [📖 Docs ↗](https://dev3.h0x91b.com/first-task.html) · [🌐 Site ↗](https://dev3.h0x91b.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dev-3-0/)</sub>
 
 <a name="grok-build"></a>
-### #&#8288;222 [grok-build](https://github.com/xai-org/grok-build) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;221 [grok-build](https://github.com/xai-org/grok-build) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · Apache-2.0 · Sep 2026</sub>
 
 **Terminal coding agent from SpaceXAI with a full-screen TUI, written in Rust.**
 
@@ -3985,7 +3967,7 @@ Grok Build is the source for the `grok` CLI, a full-screen terminal agent that r
 <sub>no GPU · Needs Rust toolchain (build from source), DotSlash (build from source), protoc (build from source) · [Repo](https://github.com/xai-org/grok-build) · [📖 Docs ↗](https://docs.x.ai/build/overview) · [🌐 Site ↗](https://x.ai/cli) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/grok-build/)</sub>
 
 <a name="ralph-tui"></a>
-### #&#8288;223 [ralph-tui](https://github.com/subsy/ralph-tui) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (55) · Freshness: active (98) · Maintenance: fair (51) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Nov 2026</sub>
+### #&#8288;222 [ralph-tui](https://github.com/subsy/ralph-tui) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (55) · Freshness: active (98) · Maintenance: fair (51) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Nov 2026</sub>
 
 **Terminal UI that loops coding agents through a PRD or Beads task list.**
 
@@ -4003,7 +3985,7 @@ Ralph TUI runs an autonomous loop: it picks the highest-priority task from a prd
 <sub>no GPU · Needs Bun, A supported coding agent CLI, Beads (optional), bwrap (optional, Linux sandbox) · Models: Claude Code, OpenCode, Factory Droid, Cursor CLI, Gemini CLI · port 7890 · [Repo](https://github.com/subsy/ralph-tui) · [📖 Docs ↗](https://ralph-tui.com/docs/getting-started/quick-start) · [🌐 Site ↗](https://ralph-tui.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ralph-tui/)</sub>
 
 <a name="px0"></a>
-### #&#8288;224 [px0](https://github.com/px0-ai/px0) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Dec 2026</sub>
+### #&#8288;223 [px0](https://github.com/px0-ai/px0) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Dec 2026</sub>
 
 **Browser-based IDE for reviewing PRs and diffs of AI-written code.**
 
@@ -4021,7 +4003,7 @@ px0 is a single Go binary that serves a browser UI for reviewing pull requests f
 <sub>no GPU · Docker · Needs Local AI coding CLIs (optional), Git · Models: Claude Code, Cursor Agent, Antigravity, OpenCode, Codex · [Repo](https://github.com/px0-ai/px0) · [📖 Docs ↗](https://px0.ai/docs) · [🌐 Site ↗](https://px0.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/px0/)</sub>
 
 <a name="takt"></a>
-### #&#8288;225 [takt](https://github.com/nrslib/takt) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (43) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
+### #&#8288;224 [takt](https://github.com/nrslib/takt) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (43) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
 
 **CLI that runs coding agents through YAML plan, implement, review and fix workflows.**
 
@@ -4039,7 +4021,7 @@ TAKT is a Node.js CLI that defines AI coding workflows in YAML: each step has a 
 <sub>no GPU · Docker + Compose · Needs Node.js >=22.22.0, git, Provider CLI or SDK (Claude, Codex, OpenCode, Pi, Cursor, Copilot, Kiro), gh or glab (optional), tmux (claude-terminal only) · Models: Claude Agent SDK, Claude Code CLI, Codex SDK, OpenCode, Pi · port 20525 · [Repo](https://github.com/nrslib/takt) · [📖 Docs ↗](https://github.com/nrslib/takt/blob/main/docs/tutorial.md) · [🌐 Site ↗](https://nrslib.github.io/takt/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/takt/)</sub>
 
 <a name="vibeyard"></a>
-### #&#8288;226 [vibeyard](https://github.com/elirantutia/vibeyard) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (41) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
+### #&#8288;225 [vibeyard](https://github.com/elirantutia/vibeyard) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (41) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
 
 **Desktop app for running multiple Claude Code, Codex and Gemini CLI sessions.**
 
@@ -4057,7 +4039,7 @@ Vibeyard is a desktop app that wraps Claude Code, OpenAI Codex CLI and Gemini CL
 <sub>no GPU · Needs Claude Code, Codex CLI or Gemini CLI, Node v24+ (build from source) · Models: Claude Code, OpenAI Codex CLI, Gemini CLI · [Repo](https://github.com/elirantutia/vibeyard) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vibeyard/)</sub>
 
 <a name="fanbox"></a>
-### #&#8288;227 [fanbox](https://github.com/alchaincyf/fanbox) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
+### #&#8288;226 [fanbox](https://github.com/alchaincyf/fanbox) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
 
 **Desktop file browser with embedded terminal for running and reviewing coding agents.**
 
@@ -4075,7 +4057,7 @@ FanBox is an Electron app for macOS (Apple Silicon) that pairs a local file brow
 <sub>no GPU · Needs Electron, node-pty, xterm.js, Claude Code or Codex CLI · Models: Claude Code, Codex, DeepSeek Harness, Hermes Agent, OpenClaw · port 4567 · [Repo](https://github.com/alchaincyf/fanbox) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fanbox/)</sub>
 
 <a name="gooey-pi"></a>
-### #&#8288;228 [gooey-pi](https://github.com/am-will/gooey-pi) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 985 · MIT · Oct 2026</sub>
+### #&#8288;227 [gooey-pi](https://github.com/am-will/gooey-pi) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 985 · MIT · Oct 2026</sub>
 
 **Electron desktop GUI for the Pi, OMP and Prime Agent coding harnesses.**
 
@@ -4093,7 +4075,7 @@ GooeyPi is an Electron desktop app that wraps the Pi, OMP and Prime Agent coding
 <sub>no GPU · Needs Pi, OMP or Prime Agent CLI, Node.js 24.15.0+ and npm 12.0.2+ (source builds), whisper.cpp (optional), CUA Driver (optional) · Models: Models via the Pi, OMP or Prime harness, OpenAI-compatible endpoints, OpenAI, Groq, Deepgram dictation · [Repo](https://github.com/am-will/gooey-pi) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gooey-pi/)</sub>
 
 <a name="deepseek-harness-desktop"></a>
-### #&#8288;229 [ningbainb/deepseek-harness-desktop](https://github.com/ningbainb/deepseek-harness-desktop) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 969 · BSD-3-Clause · Nov 2026</sub>
+### #&#8288;228 [ningbainb/deepseek-harness-desktop](https://github.com/ningbainb/deepseek-harness-desktop) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 974 · BSD-3-Clause · Nov 2026</sub>
 
 **Desktop client for the DeepSeek DSH runtime with Git, task board and SSH.**
 
@@ -4110,26 +4092,8 @@ Community-maintained Electron app that wraps the official DSH Runtime and Web UI
 
 <sub>Needs Git (macOS and Linux), Linux graphical session with sandbox · Models: DeepSeek, OpenAI Codex (ChatGPT OAuth), third-party APIs · [Repo](https://github.com/ningbainb/deepseek-harness-desktop) · [📖 Docs ↗](https://github.com/ningbainb/deepseek-harness-desktop/blob/HEAD/docs/desktop.md) · [🌐 Site ↗](https://1521003.xyz/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/deepseek-harness-desktop/)</sub>
 
-<a name="timon"></a>
-### #&#8288;230 [timon](https://github.com/ai-timon/timon) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 847 · AGPL-3.0 · Dec 2026</sub>
-
-**Local orchestrator that dispatches coding tasks to agent CLIs you already use.**
-
-Timon is a desktop and background-service app that splits a request into tasks and hands them to agent CLIs such as Claude Code, Codex, Copilot CLI, Grok, opencode, Pi and Hermes. Each task runs in its own git worktree and moves through code, review by a second model, and merge on a Kanban board. It runs on your own machine using your existing CLI subscriptions, with state in SQLite and permission prompts before pushes or deletions.
-
-- **+** Each task gets its own git worktree, reviewed by a second model before merge
-- **+** Uses existing agent CLI logins; the README says it never calls token-billed APIs
-- **+** Quota fallbacks move work to another backend when a subscription runs out
-- **+** Signed plugins install without a restart; SDK and templates are MIT
-- **−** Needs at least one agent CLI already installed and signed in
-- **−** Multi-user roles, groups and per-person permissions are only in the paid Pro tier
-- **−** AGPL-3.0 core; plugin exception is described in a separate LICENSING.md
-- **−** macOS build targets Apple silicon only; Windows and Linux are x64 only
-
-<sub>no GPU · Compose · Needs Node.js 22 (bundled by installer), Git, Agent CLI signed in (claude, codex, copilot, grok, opencode, pi or hermes-acp), SQLite · Models: Claude Code, Codex, GitHub Copilot CLI, Grok CLI, opencode · [Repo](https://github.com/ai-timon/timon) · [📖 Docs ↗](https://docs.timon-ai.com) · [🌐 Site ↗](https://timon-ai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/timon/)</sub>
-
 <a name="tastecode"></a>
-### #&#8288;231 [tastecode](https://github.com/leonxlnx/tastecode) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 664 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;229 [tastecode](https://github.com/leonxlnx/tastecode) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 665 · Apache-2.0 · Nov 2026</sub>
 
 **Desktop app that runs Codex, Claude Code and Grok agents with a Design Mode.**
 
@@ -4147,7 +4111,7 @@ TasteCode is a desktop workspace, written in TypeScript, that puts Codex, Claude
 <sub>Needs Codex, Claude Code or Grok CLI (signed in), Git, Node 24 LTS and pnpm (development only) · Models: Codex, Claude Code, Grok · [Repo](https://github.com/leonxlnx/tastecode) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tastecode/)</sub>
 
 <a name="ccteam"></a>
-### #&#8288;232 [ccteam](https://github.com/firstintent/ccteam) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 647 · MIT · Nov 2026</sub>
+### #&#8288;230 [ccteam](https://github.com/firstintent/ccteam) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 647 · MIT · Nov 2026</sub>
 
 **Orchestrator that lets Claude Code, Codex, Grok and Kimi sessions hire each other.**
 
@@ -4165,7 +4129,7 @@ ccteam is a Rust daemon that connects coding agent CLIs (Claude Code, Codex, Gro
 <sub>no GPU · Needs Claude Code, Codex, Grok, OpenCode, Kimi, DSH or Pi CLI (at least one), cswap (optional, Claude account switching), Node (source build and DSH plugin) · Models: Claude Code, Codex, Grok, Kimi, OpenCode · port 7331 · [Repo](https://github.com/firstintent/ccteam) · [📖 Docs ↗](https://github.com/firstintent/ccteam/blob/main/docs/usage.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ccteam/)</sub>
 
 <a name="mu"></a>
-### #&#8288;233 [mu](https://github.com/qybaihe/mu) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 627 · MIT · Nov 2026</sub>
+### #&#8288;231 [mu](https://github.com/qybaihe/mu) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 627 · MIT · Nov 2026</sub>
 
 **Coding agent that hands yes/no decisions to a small judge model.**
 
@@ -4183,7 +4147,7 @@ mu is a coding agent built on pi, shipped as an npm CLI (`mu-agent`) and a deskt
 <sub>GPU optional · Needs Node.js 22.19+, Judge provider key (TypeSafe, OpenRouter, OpenCode Zen, etc.) · Models: Jev, mude 1.0 (local, MLX), gpt-6-luna, Nemotron 3 Ultra, any LLM via pi providers · [Repo](https://github.com/qybaihe/mu) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mu/)</sub>
 
 <a name="mobius"></a>
-### #&#8288;234 [mobius](https://github.com/citizenhicks/mobius) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 624 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;232 [mobius](https://github.com/citizenhicks/mobius) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 624 · Apache-2.0 · Dec 2026</sub>
 
 **Rust runtime for coding agents with gateway, terminal client and macOS app.**
 
@@ -4200,8 +4164,26 @@ möbius is a Rust agent framework plus a headless gateway that runs coding agent
 
 <sub>no GPU · Needs Bubblewrap (Linux sandbox), cloudflared (optional, Quick Connect), Rust 1.100.0+ (cargo install) · Models: OpenAI, Codex, Anthropic, DeepSeek, Kimi · [Repo](https://github.com/citizenhicks/mobius) · [📖 Docs ↗](https://mobius.thinkingsand.dev/how) · [🌐 Site ↗](https://mobius.thinkingsand.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mobius/)</sub>
 
+<a name="beluga"></a>
+### #&#8288;233 [beluga](https://github.com/beluga-labs/beluga) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 609 · MIT · Dec 2026</sub>
+
+**Desktop app running one Claude Code agent per git worktree, in parallel.**
+
+Beluga is a desktop app (macOS, Linux, Windows) that creates a worktree, branch and Claude Code agent for each task and runs them side by side. It renders tables, charts and diagrams in chat and runs scheduled or event-triggered agent jobs (Sentinel). Your agent can also ask a friend's agent to act on their Mac after approval.
+
+- **+** Separate worktree, branch and agent per task; main folder stays untouched
+- **+** Scratch tab shows screenshots and test logs while the agent is still running
+- **+** Sentinel triggers on schedules or GitHub, Stripe, Sentry and webhook events; starts paused
+- **+** Friend agent requests are end-to-end encrypted, need approval, and use no server
+- **−** Requires a Claude Code login; other model providers are not mentioned
+- **−** Mac and Windows installers are unsigned or not notarized, so first launch needs an override
+- **−** macOS build is Apple Silicon only; friend features are described for Macs
+- **−** Remote use depends on SSH or a server install; no Docker setup
+
+<sub>no GPU · Needs Claude Code, Git for Windows (Windows only) · Models: Claude (via Claude Code) · [Repo](https://github.com/beluga-labs/beluga) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/beluga/)</sub>
+
 <a name="wmux"></a>
-### #&#8288;235 [wmux](https://github.com/openwong2kim/wmux) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 472 · MIT · Dec 2026</sub>
+### #&#8288;234 [wmux](https://github.com/openwong2kim/wmux) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 472 · MIT · Dec 2026</sub>
 
 **Desktop app that runs Claude Code, Codex and other CLI agents in parallel panes.**
 
@@ -4219,7 +4201,7 @@ wmux is an Electron desktop app for Windows and Apple Silicon macOS that runs ag
 <sub>no GPU · Docker + Compose · Needs Agent CLIs you install and sign in to yourself, git, gh (for the Git page), Node 18+ and Python 3 (build from source only) · Models: Claude Code, Codex CLI, Gemini CLI, OpenCode, Kiro CLI · [Repo](https://github.com/openwong2kim/wmux) · [📖 Docs ↗](https://github.com/openwong2kim/wmux/blob/main/docs/README.md) · [🌐 Site ↗](https://www.wmux.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wmux/)</sub>
 
 <a name="codealta"></a>
-### #&#8288;236 [codealta](https://github.com/codealta/codealta) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 378 · BSD-2-Clause · Nov 2026</sub>
+### #&#8288;235 [codealta](https://github.com/codealta/codealta) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 379 · BSD-2-Clause · Nov 2026</sub>
 
 **Desktop, TUI and CLI workspace for running coding agents across machines.**
 
@@ -4236,26 +4218,8 @@ CodeAlta is a C# agentic development environment that combines coding agent sess
 
 <sub>GPU optional · Needs Tailscale (optional), SSH (for adding fleet machines), llama.cpp (optional, local models) · Models: Claude, OpenAI Codex/ChatGPT, GitHub Copilot, Mistral Vibe, OpenCode Zen and Go · [Repo](https://github.com/codealta/codealta) · [📖 Docs ↗](https://codealta.io/docs/getting-started/) · [🌐 Site ↗](https://codealta.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codealta/)</sub>
 
-<a name="antumi"></a>
-### #&#8288;237 [antumi](https://github.com/flyhero/antumi) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 320 · Apache-2.0 · Dec 2026</sub>
-
-**Desktop app that orchestrates Claude Code, Codex and other agent CLIs on issues and chats.**
-
-Antumi is a desktop app (TypeScript, Electron-style packaging) that wraps already-installed agent CLIs such as Claude Code, Codex, Cursor, OpenCode and Gemini CLI. It syncs new issues from GitHub, Jira, Linear and Zentao and starts an investigation session for each. It can answer colleagues' code questions read-only in Feishu, Lark, DingTalk or Slack, and runs delegated, team or group-chat sessions across agents, each task in its own git worktree.
-
-- **+** Works with 12 agent CLIs, no re-login; terminal sessions can be imported and handed off
-- **+** Auto-investigates new issues from GitHub, Jira, Linear and Zentao via source plugins
-- **+** Chat-platform answering is read-only, limited to selected projects, with question and file-read logs
-- **+** Each task gets its own git worktree; delegation, team and group-chat modes mix agents
-- **−** macOS build is ad-hoc signed and Windows unsigned; macOS needs a quarantine-removal command
-- **−** Scheduled runs, auto-investigation and chat answering need the computer kept awake
-- **−** Requires at least one agent CLI installed and logged in separately
-- **−** README is primarily Chinese; mobile client is Android only and agents still run on the desktop
-
-<sub>no GPU · Needs At least one agent CLI (Claude Code, Codex, etc.), Node >= 22.13 and pnpm 12 (source builds only) · Models: Claude Code, Codex, Cursor, OpenCode, Pi · [Repo](https://github.com/flyhero/antumi) · [📖 Docs ↗](https://github.com/flyhero/antumi/blob/main/docs/GETTING-STARTED.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/antumi/)</sub>
-
 <a name="xed-editor"></a>
-### #&#8288;238 [xed-editor](https://github.com/xed-editor/xed-editor) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;236 [xed-editor](https://github.com/xed-editor/xed-editor) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · GPL-3.0 · Dec 2026</sub>
 
 **Android text and code editor with LSP, built-in terminal and extensions.**
 
@@ -4273,7 +4237,7 @@ Xed-Editor is a Kotlin text editor for Android with syntax highlighting, LSP-bas
 <sub>no GPU · Docker · Needs Android device, JDK 21 and Android SDK (to build) · [Repo](https://github.com/xed-editor/xed-editor) · [🌐 Site ↗](https://xed-editor.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/xed-editor/)</sub>
 
 <a name="empryo"></a>
-### #&#8288;239 [empryo](https://github.com/proxysoul/empryo) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (46) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · custom license · Nov 2026</sub>
+### #&#8288;237 [empryo](https://github.com/proxysoul/empryo) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (46) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · custom license · Nov 2026</sub>
 
 **Coding agent that maps your repo and edits code by symbol name.**
 
@@ -4290,7 +4254,7 @@ Empryo is a coding agent with desktop, terminal and headless modes that builds a
 <sub>[Repo](https://github.com/proxysoul/empryo) · [📖 Docs ↗](https://empryo.com/docs) · [🌐 Site ↗](https://empryo.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/empryo/)</sub>
 
 <a name="wu"></a>
-### #&#8288;240 [wu](https://github.com/dstrml/wu) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 865 · custom license · Nov 2026</sub>
+### #&#8288;238 [wu](https://github.com/dstrml/wu) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 867 · custom license · Nov 2026</sub>
 
 **Native Rust code editor forked from Zed, with built-in coding agents.**
 
@@ -4307,8 +4271,26 @@ Wu is a GPU-rendered desktop code editor written in Rust, forked from Zed and di
 
 <sub>Needs Claude Code, Codex, OpenCode · [Repo](https://github.com/dstrml/wu) · [📖 Docs ↗](https://wu.dstrml.org) · [🌐 Site ↗](https://wu.dstrml.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wu/)</sub>
 
+<a name="timon"></a>
+### #&#8288;239 [timon](https://github.com/ai-timon/timon) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 853 · AGPL-3.0 · Dec 2026</sub>
+
+**Local orchestrator that dispatches coding tasks to agent CLIs you already use.**
+
+Timon is a desktop and background-service app that splits a request into tasks and hands them to agent CLIs such as Claude Code, Codex, Copilot CLI, Grok, opencode, Pi and Hermes. Each task runs in its own git worktree and moves through code, review by a second model, and merge on a Kanban board. It runs on your own machine using your existing CLI subscriptions, with state in SQLite and permission prompts before pushes or deletions.
+
+- **+** Each task gets its own git worktree, reviewed by a second model before merge
+- **+** Uses existing agent CLI logins; the README says it never calls token-billed APIs
+- **+** Quota fallbacks move work to another backend when a subscription runs out
+- **+** Signed plugins install without a restart; SDK and templates are MIT
+- **−** Needs at least one agent CLI already installed and signed in
+- **−** Multi-user roles, groups and per-person permissions are only in the paid Pro tier
+- **−** AGPL-3.0 core; plugin exception is described in a separate LICENSING.md
+- **−** macOS build targets Apple silicon only; Windows and Linux are x64 only
+
+<sub>no GPU · Compose · Needs Node.js 22 (bundled by installer), Git, Agent CLI signed in (claude, codex, copilot, grok, opencode, pi or hermes-acp), SQLite · Models: Claude Code, Codex, GitHub Copilot CLI, Grok CLI, opencode · [Repo](https://github.com/ai-timon/timon) · [📖 Docs ↗](https://docs.timon-ai.com) · [🌐 Site ↗](https://timon-ai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/timon/)</sub>
+
 <a name="parrot-nvim"></a>
-### #&#8288;241 [parrot.nvim](https://github.com/frankroeder/parrot.nvim) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 792 · custom license · Nov 2026</sub>
+### #&#8288;240 [parrot.nvim](https://github.com/frankroeder/parrot.nvim) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 792 · custom license · Nov 2026</sub>
 
 **Neovim plugin for LLM chat buffers and inline rewrite, append and prepend edits.**
 
@@ -4326,7 +4308,7 @@ parrot.nvim is a Lua plugin for Neovim 0.11+ that streams LLM responses into nat
 <sub>no GPU · Needs Neovim 0.11+, fzf-lua (optional), ripgrep (optional), telescope.nvim (optional) · Models: OpenAI, Anthropic, Google Gemini, xAI, Ollama · [Repo](https://github.com/frankroeder/parrot.nvim) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/parrot-nvim/)</sub>
 
 <a name="distill"></a>
-### #&#8288;242 [distill](https://github.com/samuelfaj/distill) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 783 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;241 [distill](https://github.com/samuelfaj/distill) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 783 · Apache-2.0 · Nov 2026</sub>
 
 **Terminal coding agent that splits work between a main model and a cheaper worker.**
 
@@ -4344,7 +4326,7 @@ Distill is a Rust coding agent harness with a TUI. A main model plans and review
 <sub>Needs OpenRouter account, Grok, Claude or Codex subscription, or an OpenAI-compatible endpoint · Models: Grok, Claude, Codex, OpenAI-compatible models, OpenRouter · [Repo](https://github.com/samuelfaj/distill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/distill/)</sub>
 
 <a name="octomind"></a>
-### #&#8288;243 [octomind](https://github.com/muvon/octomind) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 658 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;242 [octomind](https://github.com/muvon/octomind) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 658 · Apache-2.0 · Dec 2026</sub>
 
 **Rust coding agent CLI with TOML guardrails and MCP tools.**
 
@@ -4362,7 +4344,7 @@ Octomind is a single Rust binary that gives an LLM tools to read and edit files,
 <sub>no GPU · Docker · Needs protoc (source builds only), Besydr plugin (optional), LLM provider or Octomind Cloud · Models: OpenRouter, Anthropic, OpenAI, DeepSeek, Ollama · [Repo](https://github.com/muvon/octomind) · [📖 Docs ↗](https://octomind.run/docs/) · [🌐 Site ↗](https://octomind.run) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/octomind/)</sub>
 
 <a name="shai"></a>
-### #&#8288;244 [shai](https://github.com/ovh/shai) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 634 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;243 [shai](https://github.com/ovh/shai) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 634 · Apache-2.0 · Nov 2026</sub>
 
 **Terminal coding agent with TUI, headless mode and OpenAI-compatible server.**
 
@@ -4380,7 +4362,7 @@ shai is a Rust command-line coding agent that runs as an interactive TUI, a head
 <sub>no GPU · Needs LLM provider (OVHcloud AI Endpoints, OpenAI, Anthropic, Mistral, Ollama or OpenRouter) · Models: OVHcloud AI Endpoints, OpenAI, Anthropic, Mistral, Ollama · [Repo](https://github.com/ovh/shai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shai/)</sub>
 
 <a name="openteams"></a>
-### #&#8288;245 [openteams](https://github.com/openteams-lab/openteams) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 600 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;244 [openteams](https://github.com/openteams-lab/openteams) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 600 · Apache-2.0 · Nov 2026</sub>
 
 **Desktop app that runs several coding agents in one shared session.**
 
@@ -4398,7 +4380,7 @@ openteams is a Tauri desktop app (Rust backend, React frontend) that puts multip
 <sub>no GPU · Needs Rust >= 1.75 (build), Node.js >= 18 (build), pnpm >= 8 (build), Git (worktrees) · Models: Claude Code, Codex, Gemini CLI, Qwen Code, OpenCode · [Repo](https://github.com/openteams-lab/openteams) · [📖 Docs ↗](https://doc.openteams-lab.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openteams/)</sub>
 
 <a name="agentty"></a>
-### #&#8288;246 [agentty](https://github.com/agentty-org/agentty) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 560 · MIT · Dec 2026</sub>
+### #&#8288;245 [agentty](https://github.com/agentty-org/agentty) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 560 · MIT · Dec 2026</sub>
 
 **Terminal coding agent in a single native C++ binary, with OS-level sandboxing.**
 
@@ -4415,26 +4397,26 @@ agentty is a terminal coding agent written in C++26 and shipped as one static bi
 
 <sub>no GPU · Needs Ollama (optional, local models and embeddings) · Models: Anthropic Claude, OpenAI / ChatGPT, GitHub Copilot, Kimi, DeepSeek · [Repo](https://github.com/agentty-org/agentty) · [📖 Docs ↗](https://agentty.org/docs/) · [🌐 Site ↗](https://agentty.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agentty/)</sub>
 
-<a name="mini-swe-agent"></a>
-### #&#8288;247 [mini-swe-agent](https://github.com/swe-agent/mini-swe-agent) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: weak (14) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Sep 2026</sub>
+<a name="antumi"></a>
+### #&#8288;246 [antumi](https://github.com/flyhero/antumi) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 338 · Apache-2.0 · Dec 2026</sub>
 
-**Bash-only coding agent in about 100 lines of Python.**
+**Desktop app that orchestrates Claude Code, Codex and other agent CLIs on issues and chats.**
 
-mini-swe-agent is a minimal software engineering agent from the SWE-bench and SWE-agent team. It gives the model only bash, runs each action with subprocess.run, and keeps a linear message history. It ships a `mini` CLI, batch inference for SWE-bench, a trajectory browser and Python bindings, and reports over 74% on SWE-bench Verified.
+Antumi is a desktop app (TypeScript, Electron-style packaging) that wraps already-installed agent CLIs such as Claude Code, Codex, Cursor, OpenCode and Gemini CLI. It syncs new issues from GitHub, Jira, Linear and Zentao and starts an investigation session for each. It can answer colleagues' code questions read-only in Feishu, Lark, DingTalk or Slack, and runs delegated, team or group-chat sessions across agents, each task in its own git worktree.
 
-- **+** Agent class is about 100 lines of Python, easy to read and modify
-- **+** Runs locally or in docker/podman, singularity/apptainer, bubblewrap or contree
-- **+** Works with any model via litellm, openrouter or portkey; no tool-calling required
-- **+** Linear history means the trajectory equals the messages sent to the model
-- **−** Bash is the only tool; no built-in editor, search or other specialised tools
-- **−** Each action is stateless, with no persistent shell session between commands
-- **−** v2 differs from v1, so existing users need the migration guide
-- **−** No IDE integration; interfaces are a CLI and a Python API
+- **+** Works with 12 agent CLIs, no re-login; terminal sessions can be imported and handed off
+- **+** Auto-investigates new issues from GitHub, Jira, Linear and Zentao via source plugins
+- **+** Chat-platform answering is read-only, limited to selected projects, with question and file-read logs
+- **+** Each task gets its own git worktree; delegation, team and group-chat modes mix agents
+- **−** macOS build is ad-hoc signed and Windows unsigned; macOS needs a quarantine-removal command
+- **−** Scheduled runs, auto-investigation and chat answering need the computer kept awake
+- **−** Requires at least one agent CLI installed and logged in separately
+- **−** README is primarily Chinese; mobile client is Android only and agents still run on the desktop
 
-<sub>no GPU · Needs Python, LLM provider API (litellm, openrouter or portkey) · Models: litellm, openrouter, portkey, /completion and /response endpoints · [Repo](https://github.com/swe-agent/mini-swe-agent) · [📖 Docs ↗](https://mini-swe-agent.com/latest/quickstart/) · [🌐 Site ↗](https://mini-swe-agent.com/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mini-swe-agent/)</sub>
+<sub>no GPU · Needs At least one agent CLI (Claude Code, Codex, etc.), Node >= 22.13 and pnpm 12 (source builds only) · Models: Claude Code, Codex, Cursor, OpenCode, Pi · [Repo](https://github.com/flyhero/antumi) · [📖 Docs ↗](https://github.com/flyhero/antumi/blob/main/docs/GETTING-STARTED.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/antumi/)</sub>
 
 <a name="loushang"></a>
-### #&#8288;248 [loushang](https://github.com/zhnt/loushang) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;247 [loushang](https://github.com/zhnt/loushang) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Dec 2026</sub>
 
 **Terminal coding agent with persistent sessions and method-guided delivery.**
 
@@ -4451,7 +4433,7 @@ Loushang is a Python CLI and terminal workbench, `loushang code`, that runs codi
 <sub>Needs uv, Python · [Repo](https://github.com/zhnt/loushang) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/loushang/)</sub>
 
 <a name="agent-manager"></a>
-### #&#8288;249 [agent-manager](https://github.com/wainmann/agent-manager) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 718 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;248 [agent-manager](https://github.com/wainmann/agent-manager) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 718 · Apache-2.0 · Dec 2026</sub>
 
 **Terminal UI that tracks and drives many AI coding CLI sessions in tmux.**
 
@@ -4469,7 +4451,7 @@ agent-manager is a Go terminal app that launches your installed coding CLIs (Cla
 <sub>no GPU · Needs tmux, psmux (Windows), agent CLIs you already use · Models: Claude Code, Codex, OpenCode, Grok Build, Gemini CLI · [Repo](https://github.com/wainmann/agent-manager) · [📖 Docs ↗](https://agent-manager.dev/docs/) · [🌐 Site ↗](https://agent-manager.dev/docs/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-manager/)</sub>
 
 <a name="genesis"></a>
-### #&#8288;250 [genesis](https://github.com/emi-group/genesis) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 694 · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;249 [genesis](https://github.com/emi-group/genesis) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 702 · AGPL-3.0 · Dec 2026</sub>
 
 **Recursive multi-agent coding system that builds software from one objective.**
 
@@ -4487,7 +4469,7 @@ Genesis is an Elixir/OTP runtime where manager agents split an objective into ta
 <sub>no GPU · Needs Git, LLM provider API key or OAuth subscription, Elixir 1.20.4 and Erlang/OTP 29 (source builds) · Models: OpenAI (API key), Subscription OAuth providers · port 9999 · [Repo](https://github.com/emi-group/genesis) · [📖 Docs ↗](https://genesis.evox.group/getting-started/) · [🌐 Site ↗](https://genesis.evox.group/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/genesis/)</sub>
 
 <a name="agent"></a>
-### #&#8288;251 [agentiloop/agent](https://github.com/agentiloop/agent) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 661 · custom license · Dec 2026</sub>
+### #&#8288;250 [agentiloop/agent](https://github.com/agentiloop/agent) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 660 · custom license · Dec 2026</sub>
 
 **Native macOS Swift app that runs an LLM agent loop to control your Mac.**
 
@@ -4505,7 +4487,7 @@ AgentiLoop Agent is a SwiftUI app for macOS 14.6+ that connects 23 LLM providers
 <sub>GPU optional · Needs macOS 14.6+, Xcode (source builds only), LLM provider API key or local Ollama/vLLM/LM Studio · Models: Claude, OpenAI, Codex, Gemini, Grok · [Repo](https://github.com/agentiloop/agent) · [📖 Docs ↗](https://github.com/AgentiLoop/Agent/blob/main/docs/TECHNICAL.md) · [🌐 Site ↗](https://agentiloop.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent/)</sub>
 
 <a name="diri"></a>
-### #&#8288;252 [diri](https://github.com/cristicretu/diri) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 506 · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;251 [diri](https://github.com/cristicretu/diri) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 507 · AGPL-3.0 · Nov 2026</sub>
 
 **Native Mac app that runs many coding agent CLIs side by side.**
 
@@ -4523,7 +4505,7 @@ diri is a Rust and GPUI desktop app that runs Claude Code, Codex, Cursor, Gemini
 <sub>no GPU · Needs Agent CLIs you already use, Git, SSH for remote hosts · Models: Claude Code, Codex, Cursor, Gemini, OpenCode · [Repo](https://github.com/cristicretu/diri) · [📖 Docs ↗](https://diri.sh/docs/) · [🌐 Site ↗](https://diri.sh/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/diri/)</sub>
 
 <a name="kode-cli"></a>
-### #&#8288;253 [kode-cli](https://github.com/shareai-lab/kode-cli) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;252 [kode-cli](https://github.com/shareai-lab/kode-cli) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · Apache-2.0 · Nov 2026</sub>
 
 **Terminal coding agent that edits files and runs commands across many model providers.**
 
@@ -4541,7 +4523,7 @@ Kode is a TypeScript CLI coding agent installed with npm. It reads your repo, ed
 <sub>no GPU · Docker · Needs Node.js (or standalone Bun-compiled binary), ripgrep (bundled via optionalDependencies), bubblewrap (optional, Linux sandbox) · Models: Anthropic, OpenAI-compatible endpoints · [Repo](https://github.com/shareai-lab/kode-cli) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kode-cli/)</sub>
 
 <a name="little-coder"></a>
-### #&#8288;254 [little-coder](https://github.com/itayinbarr/little-coder) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: patchy (50) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;253 [little-coder](https://github.com/itayinbarr/little-coder) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: patchy (50) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · Apache-2.0 · Sep 2026</sub>
 
 **Terminal coding agent tuned for small local models, built on pi.**
 
@@ -4559,7 +4541,7 @@ little-coder is a terminal coding agent that adds about 30 extensions and 30 ski
 <sub>GPU optional · Needs Node.js 22.19+, pi, llama.cpp, Ollama or LM Studio (for local models) · Models: llama.cpp (GGUF), Ollama, LM Studio, OpenAI-compatible servers, Anthropic · [Repo](https://github.com/itayinbarr/little-coder) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/little-coder/)</sub>
 
 <a name="longhorizon-harness"></a>
-### #&#8288;255 [longhorizon-harness](https://github.com/amap-ml/longhorizon-harness) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (50) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Dec 2026</sub>
+### #&#8288;254 [longhorizon-harness](https://github.com/amap-ml/longhorizon-harness) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (50) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Dec 2026</sub>
 
 **Manager/Executor/Auditor loop that keeps Claude Code or Codex on long tasks.**
 
@@ -4577,7 +4559,7 @@ LongHorizon-Harness wraps existing agent CLIs (Claude Code, Codex, OpenCode, Dee
 <sub>no GPU · Needs Python 3.10+, uv or pip, Node.js 20+, codex, claude, opencode or dsh CLI, computer-use plugin (optional) · Models: Claude, GPT, Qwen, DeepSeek · port 8799 · [Repo](https://github.com/amap-ml/longhorizon-harness) · [🌐 Site ↗](https://lh-harness.pages.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/longhorizon-harness/)</sub>
 
 <a name="llama-vscode"></a>
-### #&#8288;256 [llama.vscode](https://github.com/ggml-org/llama.vscode) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (45) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
+### #&#8288;255 [llama.vscode](https://github.com/ggml-org/llama.vscode) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (45) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
 
 **VS Code extension for local FIM completion, chat and agentic coding on llama.cpp.**
 
@@ -4595,7 +4577,7 @@ llama.vscode is a VS Code extension that sends fill-in-the-middle completion req
 <sub>GPU optional · Needs VS Code, llama.cpp · Models: GGUF, FIM models (Qwen2.5-Coder), gpt-oss 20B, OpenRouter, Hugging Face downloads · port 8012 · [Repo](https://github.com/ggml-org/llama.vscode) · [📖 Docs ↗](https://github.com/ggml-org/llama.vscode/wiki) · [🌐 Site ↗](https://marketplace.visualstudio.com/items?itemName=ggml-org.llama-vscode) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/llama-vscode/)</sub>
 
 <a name="agor"></a>
-### #&#8288;257 [agor](https://github.com/preset-io/agor) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (44) · Freshness: active (94) · Maintenance: patchy (49) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · custom license · Nov 2026</sub>
+### #&#8288;256 [agor](https://github.com/preset-io/agor) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (44) · Freshness: active (94) · Maintenance: patchy (49) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · custom license · Nov 2026</sub>
 
 **Web workspace for teams running coding agents on isolated git branches.**
 
@@ -4613,7 +4595,7 @@ Agor is a web workspace that runs coding-agent CLIs and SDKs (Claude Code, Codex
 <sub>no GPU · Docker + Compose · Needs Node.js >= 22.12, Git, LibSQL or Postgres, Agent CLIs/SDKs (Claude Code, Codex, Gemini, etc.) · Models: Claude Code, Codex, Gemini CLI, GitHub Copilot, OpenCode · port 5173 · [Repo](https://github.com/preset-io/agor) · [📖 Docs ↗](https://agor.live/guide/getting-started) · [🌐 Site ↗](https://agor.live/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agor/)</sub>
 
 <a name="kooky"></a>
-### #&#8288;258 [kooky](https://github.com/iamcorey/kooky) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 657 · MIT · Nov 2026</sub>
+### #&#8288;257 [kooky](https://github.com/iamcorey/kooky) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 657 · MIT · Nov 2026</sub>
 
 **macOS terminal with workspaces and status tracking for AI coding agent CLIs.**
 
@@ -4631,7 +4613,7 @@ Kooky is a native SwiftUI terminal for macOS 14+ that renders through libghostty
 <sub>Needs macOS 14+, libghostty, agent CLIs installed separately · [Repo](https://github.com/iamcorey/kooky) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kooky/)</sub>
 
 <a name="keel"></a>
-### #&#8288;259 [keel](https://github.com/xing-shuyin/keel) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 412 · MIT · Dec 2026</sub>
+### #&#8288;258 [keel](https://github.com/xing-shuyin/keel) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 413 · MIT · Dec 2026</sub>
 
 **Browser and desktop workspace for pi, Claude Code, and Codex coding agents.**
 
@@ -4649,7 +4631,7 @@ Keel (pi-web-ui) is a Node.js web workspace that hosts coding-agent engines (pi,
 <sub>no GPU · Docker + Compose · Needs Node.js 22.19.0+ · Models: pi, DSH, Claude Code, Codex · port 8787 · [Repo](https://github.com/xing-shuyin/keel) · [📖 Docs ↗](https://xing-shuyin.github.io/pi-web-ui-site/docs.html) · [🌐 Site ↗](https://xing-shuyin.github.io/pi-web-ui-site/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/keel/)</sub>
 
 <a name="claude-squad"></a>
-### #&#8288;260 [claude-squad](https://github.com/smtg-ai/claude-squad) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: patchy (35) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.9k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;259 [claude-squad](https://github.com/smtg-ai/claude-squad) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: patchy (35) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.9k · AGPL-3.0 · Nov 2026</sub>
 
 **Terminal app that runs multiple coding agents in isolated git worktrees.**
 
@@ -4667,7 +4649,7 @@ Claude Squad is a Go terminal UI that launches several agent sessions at once: C
 <sub>no GPU · Needs tmux, gh, git · Models: Claude Code, Codex, Gemini CLI, Aider · [Repo](https://github.com/smtg-ai/claude-squad) · [🌐 Site ↗](https://smtg-ai.github.io/claude-squad/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-squad/)</sub>
 
 <a name="happyclaw"></a>
-### #&#8288;261 [happyclaw](https://github.com/riba2534/happyclaw) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 849 · MIT · Dec 2026</sub>
+### #&#8288;260 [happyclaw](https://github.com/riba2534/happyclaw) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 850 · MIT · Dec 2026</sub>
 
 **Multi-user web and chat-app workbench that runs Claude Code agents long-term.**
 
@@ -4685,7 +4667,7 @@ HappyClaw wraps the Claude Agent SDK and Claude Code runtime in a multi-user Nod
 <sub>no GPU · Needs Node.js 22+, npm, GNU Make, Docker (multi-user/container workspaces), SQLite · Models: Anthropic (API key or Claude subscription), ChatGPT subscription, DeepSeek, Zhipu GLM, Kimi · port 3000 · [Repo](https://github.com/riba2534/happyclaw) · [🌐 Site ↗](https://happyclaw.cc/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/happyclaw/)</sub>
 
 <a name="altimate-code"></a>
-### #&#8288;262 [altimate-code](https://github.com/altimateai/altimate-code) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 825 · MIT · Dec 2026</sub>
+### #&#8288;261 [altimate-code](https://github.com/altimateai/altimate-code) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 825 · MIT · Dec 2026</sub>
 
 **Terminal agent for data engineering with deterministic SQL, lineage and dbt tools.**
 
@@ -4703,7 +4685,7 @@ A fork of OpenCode that adds data-engineering tooling: SQL anti-pattern detectio
 <sub>no GPU · Needs LLM provider or API key, Data warehouse credentials (optional), dbt (optional) · Models: Anthropic, OpenAI, Google Gemini, Amazon Bedrock, Azure OpenAI · [Repo](https://github.com/altimateai/altimate-code) · [▶️ Demo ↗](https://github.com/AltimateAI/dbt-pr-review-demo/pulls) · [📖 Docs ↗](https://help.altimate.ai/code) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/altimate-code/)</sub>
 
 <a name="coi"></a>
-### #&#8288;263 [coi](https://github.com/coipond/coi) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 803 · MIT · Dec 2026</sub>
+### #&#8288;262 [coi](https://github.com/coipond/coi) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 804 · MIT · Dec 2026</sub>
 
 **Runs AI coding agents in isolated Incus system containers with threat monitoring.**
 
@@ -4721,7 +4703,7 @@ coi launches coding agents (Claude Code, Codex, opencode, opencode2, pi, omp, go
 <sub>no GPU · Needs Incus, Colima/Lima (macOS) · Models: Claude Code, Codex CLI, opencode, opencode2, pi · [Repo](https://github.com/coipond/coi) · [📖 Docs ↗](https://github.com/coipond/coi/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/coi/)</sub>
 
 <a name="amux"></a>
-### #&#8288;264 [amux](https://github.com/mixpeek/amux) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 582 · custom license · Dec 2026</sub>
+### #&#8288;263 [amux](https://github.com/mixpeek/amux) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 582 · custom license · Dec 2026</sub>
 
 **Dashboard for running parallel Claude Code, Codex and Gemini CLI agents.**
 
@@ -4739,7 +4721,7 @@ amux runs multiple coding-agent CLIs (Claude Code, Codex, Gemini CLI, OpenCode, 
 <sub>no GPU · Docker · Needs tmux 3.2+, Rust, Claude Code, Codex or Gemini CLI, Tailscale (optional, remote access) · Models: Claude Code, Codex, Gemini CLI, OpenCode, Ollama · port 8824 · [Repo](https://github.com/mixpeek/amux) · [📖 Docs ↗](https://amux.io/docs/) · [🌐 Site ↗](https://amux.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/amux/)</sub>
 
 <a name="muxin"></a>
-### #&#8288;265 [muxin](https://github.com/lumarylabsllc/muxin) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 477 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;264 [muxin](https://github.com/lumarylabsllc/muxin) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 479 · Apache-2.0 · Nov 2026</sub>
 
 **Native desktop app for running agent sessions and tasks across your own machines.**
 
@@ -4757,7 +4739,7 @@ Muxin is a Rust desktop app (GPUI) for macOS, Linux and Windows that connects to
 <sub>no GPU · Needs ssh, gh (GitHub CLI), Tailscale (optional), Docker (for boxes) · Models: Claude Code, Codex, OpenCode, Gemini CLI, Amp · [Repo](https://github.com/lumarylabsllc/muxin) · [🌐 Site ↗](https://muxin.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/muxin/)</sub>
 
 <a name="ntm"></a>
-### #&#8288;266 [ntm](https://github.com/dicklesworthstone/ntm) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 471 · custom license · Dec 2026</sub>
+### #&#8288;265 [ntm](https://github.com/dicklesworthstone/ntm) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 471 · custom license · Dec 2026</sub>
 
 **tmux-based orchestrator for running multiple coding agents in parallel.**
 
@@ -4775,7 +4757,7 @@ NTM is a Go binary that spawns and manages labeled tmux sessions running several
 <sub>no GPU · Docker · Needs tmux, Claude Code / Codex / Grok Build / omp / OpenCode CLIs, br, bv, Agent Mail, cass, dcg, pt · Models: Claude Code, Codex, Antigravity CLI, Grok Build, Oh My Pi · port 7337 · [Repo](https://github.com/dicklesworthstone/ntm) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ntm/)</sub>
 
 <a name="faqfirebase-pi-desktop"></a>
-### #&#8288;267 [faqfirebase/pi-desktop](https://github.com/faqfirebase/pi-desktop) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 457 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;266 [faqfirebase/pi-desktop](https://github.com/faqfirebase/pi-desktop) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 457 · Apache-2.0 · Nov 2026</sub>
 
 **Desktop GUI for the Pi and oh-my-pi coding agents.**
 
@@ -4793,7 +4775,7 @@ Desktop app (TypeScript) that drives the Pi or oh-my-pi coding agent over Pi's R
 <sub>GPU optional · Needs Pi (@earendil-works/pi-coding-agent) or oh-my-pi, Git, Claude CLI and Codex CLI (optional, council planning) · Models: Any provider configured in Pi or OMP, Custom models via ~/.pi/agent/models.json or ~/.omp/agent/models.yml, OpenAI-compatible STT servers; Moonshine, Whisper, Parakeet for dictation · [Repo](https://github.com/faqfirebase/pi-desktop) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/faqfirebase-pi-desktop/)</sub>
 
 <a name="apexo-code"></a>
-### #&#8288;268 [apexo-code](https://github.com/cluster1900/apexo-code) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 292 · MIT · Nov 2026</sub>
+### #&#8288;267 [apexo-code](https://github.com/cluster1900/apexo-code) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 292 · MIT · Nov 2026</sub>
 
 **Terminal, web and desktop coding agent with multi-provider model support.**
 
@@ -4811,7 +4793,7 @@ Apexo is a coding agent that runs a local server shared by a terminal UI, a web 
 <sub>no GPU · Needs Bun 1.4.4 (source builds only), bubblewrap (Linux sandbox) · Models: Google Gemini, Antigravity, xAI Grok, OpenAI, Anthropic · [Repo](https://github.com/cluster1900/apexo-code) · [🌐 Site ↗](https://cluster1900.github.io/apexo-code/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/apexo-code/)</sub>
 
 <a name="continue"></a>
-### #&#8288;269 [continue](https://github.com/continuedev/continue) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: widely used (95) · Freshness: active (89) · Maintenance: weak (22) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 37k · Apache-2.0 · Jul 2026</sub>
+### #&#8288;268 [continue](https://github.com/continuedev/continue) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: widely used (95) · Freshness: active (89) · Maintenance: weak (22) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 37k · Apache-2.0 · Jul 2026</sub>
 
 **Coding agent as a CLI, VS Code extension and JetBrains plugin.**
 
@@ -4829,7 +4811,7 @@ Continue is a coding agent distributed as an npm CLI, a VS Code extension (Marke
 <sub>[Repo](https://github.com/continuedev/continue) · [📖 Docs ↗](https://docs.continue.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/continue/)</sub>
 
 <a name="opcode"></a>
-### #&#8288;270 [opcode](https://github.com/winfunc/opcode) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: widely used (90) · Freshness: recent (77) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;269 [opcode](https://github.com/winfunc/opcode) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: widely used (90) · Freshness: recent (77) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · AGPL-3.0 · Nov 2026</sub>
 
 **Tauri desktop GUI for Claude Code projects, sessions and custom agents.**
 
@@ -4846,8 +4828,44 @@ opcode is a Tauri 2 desktop app (React frontend, Rust backend, SQLite) that sits
 
 <sub>RAM ≥ 4 GB · no GPU · Needs Claude Code CLI, Rust 1.70+, Bun, Git · Models: Claude · [Repo](https://github.com/winfunc/opcode) · [🌐 Site ↗](https://asterisk.so/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opcode/)</sub>
 
+<a name="mini-swe-agent"></a>
+### #&#8288;270 [mini-swe-agent](https://github.com/swe-agent/mini-swe-agent) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: weak (3) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Sep 2026</sub>
+
+**Bash-only coding agent in about 100 lines of Python.**
+
+mini-swe-agent is a minimal software engineering agent from the SWE-bench and SWE-agent team. It gives the model only bash, runs each action with subprocess.run, and keeps a linear message history. It ships a `mini` CLI, batch inference for SWE-bench, a trajectory browser and Python bindings, and reports over 74% on SWE-bench Verified.
+
+- **+** Agent class is about 100 lines of Python, easy to read and modify
+- **+** Runs locally or in docker/podman, singularity/apptainer, bubblewrap or contree
+- **+** Works with any model via litellm, openrouter or portkey; no tool-calling required
+- **+** Linear history means the trajectory equals the messages sent to the model
+- **−** Bash is the only tool; no built-in editor, search or other specialised tools
+- **−** Each action is stateless, with no persistent shell session between commands
+- **−** v2 differs from v1, so existing users need the migration guide
+- **−** No IDE integration; interfaces are a CLI and a Python API
+
+<sub>no GPU · Needs Python, LLM provider API (litellm, openrouter or portkey) · Models: litellm, openrouter, portkey, /completion and /response endpoints · [Repo](https://github.com/swe-agent/mini-swe-agent) · [📖 Docs ↗](https://mini-swe-agent.com/latest/quickstart/) · [🌐 Site ↗](https://mini-swe-agent.com/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mini-swe-agent/)</sub>
+
+<a name="github-copilotforxcode"></a>
+### #&#8288;271 [github/copilotforxcode](https://github.com/github/copilotforxcode) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Dec 2026</sub>
+
+**GitHub Copilot chat, agent mode and completions inside Xcode.**
+
+A macOS host app plus Xcode Source Editor extension that adds GitHub Copilot inline completions, chat and an agent mode to Xcode. Agent mode can edit files, run terminal commands, search the codebase and call configured MCP tools. It requires a GitHub account and signs in with a device code flow.
+
+- **+** Lives in Xcode's Editor menu with configurable key bindings; tab accepts suggestions
+- **+** Agent mode edits files, runs terminal commands and supports user-configured MCP tools
+- **+** Installs via Homebrew cask or dmg, with in-app update checks
+- **+** MIT-licensed client with a release in August 2026
+- **−** Needs a GitHub account; the Copilot service behind it is hosted, not self-hostable
+- **−** Requires Background, Accessibility and Xcode Source Editor Extension permissions
+- **−** Xcode must be restarted after each update
+- **−** Xcode's Predictive code completion should be disabled to avoid conflicts
+
+<sub>no GPU · Needs GitHub account, GitHub Copilot service, macOS 13+, Xcode 14+ · [Repo](https://github.com/github/copilotforxcode) · [🌐 Site ↗](https://github.com/features/copilot) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/github-copilotforxcode/)</sub>
+
 <a name="overalls"></a>
-### #&#8288;271 [overalls](https://github.com/ghuntley/overalls) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (47) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
+### #&#8288;272 [overalls](https://github.com/ghuntley/overalls) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (46) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
 
 **Self-hosted persistent microVM dev machines with a built-in coding agent.**
 
@@ -4865,7 +4883,7 @@ Overalls is a self-hosted platform that runs development machines as persistent 
 <sub>Needs Firecracker, NixOS · Models: Claude Code, Codex · [Repo](https://github.com/ghuntley/overalls) · [📖 Docs ↗](https://overalls.dev/self-host/) · [🌐 Site ↗](https://overalls.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/overalls/)</sub>
 
 <a name="foreman"></a>
-### #&#8288;272 [foreman](https://github.com/thruwire/foreman) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 846 · MIT · Oct 2026</sub>
+### #&#8288;273 [foreman](https://github.com/thruwire/foreman) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 847 · MIT · Oct 2026</sub>
 
 **Supervisor that scores coding-agent runs and steers, stops, retries or finishes them.**
 
@@ -4883,7 +4901,7 @@ Foreman is a Python asyncio runtime that runs coding agents (Codex, OpenCode, He
 <sub>no GPU · Needs Python 3.11+, TypeSafe, OpenRouter or OpenAI API key, Codex CLI, OpenCode, Hermes or dcode CLI · Models: Jev (TypeSafe), OpenAI Decisions API, OpenRouter · [Repo](https://github.com/thruwire/foreman) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/foreman/)</sub>
 
 <a name="dexto"></a>
-### #&#8288;273 [dexto](https://github.com/truffle-ai/dexto) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 663 · custom license · Dec 2026</sub>
+### #&#8288;274 [dexto](https://github.com/truffle-ai/dexto) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 663 · custom license · Dec 2026</sub>
 
 **Terminal coding agent and YAML-configured agent harness with MCP support.**
 
@@ -4901,7 +4919,7 @@ Dexto is a TypeScript agent harness with a bundled coding agent that runs in the
 <sub>GPU optional · Needs Node.js 20+, LLM provider API key or Ollama, Redis (optional), PostgreSQL (optional) · Models: OpenAI, Anthropic, Google Gemini, Groq, xAI · [Repo](https://github.com/truffle-ai/dexto) · [📖 Docs ↗](https://cli.dexto.ai/docs/getting-started/intro/) · [🌐 Site ↗](https://dexto.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dexto/)</sub>
 
 <a name="claudexor"></a>
-### #&#8288;274 [claudexor](https://github.com/razzant/claudexor) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 531 · MIT · Dec 2026</sub>
+### #&#8288;275 [claudexor](https://github.com/razzant/claudexor) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 531 · MIT · Dec 2026</sub>
 
 **Local control plane that runs several coding-agent CLIs behind one interface.**
 
@@ -4918,26 +4936,8 @@ Claudexor wraps Codex CLI, Claude Code, Cursor CLI, OpenCode, Antigravity CLI, G
 
 <sub>no GPU · Needs Node.js 24.15+ (npm CLI), Git, Vendor CLI (codex, claude, cursor-agent, opencode, agy, grok) or provider API key · Models: Codex CLI, Claude Code, Cursor CLI, OpenCode, Antigravity CLI · [Repo](https://github.com/razzant/claudexor) · [🌐 Site ↗](https://claudexor.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claudexor/)</sub>
 
-<a name="aicommit2"></a>
-### #&#8288;275 [aicommit2](https://github.com/tak-bro/aicommit2) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 530 · MIT · Oct 2026</sub>
-
-**CLI that writes Git, YADM and Jujutsu commit messages using many AI providers.**
-
-aicommit2 reads your staged diff (or jj changes), sends it to one or several configured providers in parallel, and lets you pick a generated commit message in the terminal. It supports OpenAI, Anthropic, Gemini, Mistral, Groq, Bedrock, Ollama and any OpenAI-compatible API, plus conventional and gitmoji formats. It also offers a prepare-commit-msg hook, LazyGit integration, commit rewrite and an AI code review step.
-
-- **+** Queries several providers at once and lets you choose among the returned messages
-- **+** Auto-detects Git, YADM and Jujutsu repos, with flags to force one
-- **+** Installs via Homebrew, npm or Nix; interactive setup wizard for providers
-- **+** Works with local Ollama and with Claude Code or Gemini CLI subscriptions without API keys
-- **−** Large diffs fail; README advises reducing the commit size
-- **−** Watch commit mode is not supported for YADM repositories
-- **−** Homebrew build omits Copilot SDK support; npm is required for it
-- **−** Several providers (Copilot SDK, Claude Code, Gemini CLI) are marked Preview
-
-<sub>no GPU · Needs Node.js 18+ (npm install), Git 2.13+, API key or local Ollama for at least one provider · Models: OpenAI, Anthropic, Gemini, Mistral, Codestral · [Repo](https://github.com/tak-bro/aicommit2) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aicommit2/)</sub>
-
 <a name="senpi"></a>
-### #&#8288;276 [senpi](https://github.com/code-yeongyu/senpi) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 530 · MIT · Dec 2026</sub>
+### #&#8288;276 [senpi](https://github.com/code-yeongyu/senpi) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 531 · MIT · Dec 2026</sub>
 
 **Opinionated pi-mono fork: terminal coding agent with builtin extensions.**
 
@@ -4954,8 +4954,26 @@ senpi is a TypeScript monorepo that rebrands pi-mono's coding agent CLI as `senp
 
 <sub>Models: OpenAI GPT, Anthropic Claude, Google, Kimi K2.6 · [Repo](https://github.com/code-yeongyu/senpi) · [📖 Docs ↗](https://github.com/code-yeongyu/senpi/blob/main/packages/coding-agent/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/senpi/)</sub>
 
+<a name="aicommit2"></a>
+### #&#8288;277 [aicommit2](https://github.com/tak-bro/aicommit2) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 530 · MIT · Oct 2026</sub>
+
+**CLI that writes Git, YADM and Jujutsu commit messages using many AI providers.**
+
+aicommit2 reads your staged diff (or jj changes), sends it to one or several configured providers in parallel, and lets you pick a generated commit message in the terminal. It supports OpenAI, Anthropic, Gemini, Mistral, Groq, Bedrock, Ollama and any OpenAI-compatible API, plus conventional and gitmoji formats. It also offers a prepare-commit-msg hook, LazyGit integration, commit rewrite and an AI code review step.
+
+- **+** Queries several providers at once and lets you choose among the returned messages
+- **+** Auto-detects Git, YADM and Jujutsu repos, with flags to force one
+- **+** Installs via Homebrew, npm or Nix; interactive setup wizard for providers
+- **+** Works with local Ollama and with Claude Code or Gemini CLI subscriptions without API keys
+- **−** Large diffs fail; README advises reducing the commit size
+- **−** Watch commit mode is not supported for YADM repositories
+- **−** Homebrew build omits Copilot SDK support; npm is required for it
+- **−** Several providers (Copilot SDK, Claude Code, Gemini CLI) are marked Preview
+
+<sub>no GPU · Needs Node.js 18+ (npm install), Git 2.13+, API key or local Ollama for at least one provider · Models: OpenAI, Anthropic, Gemini, Mistral, Codestral · [Repo](https://github.com/tak-bro/aicommit2) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aicommit2/)</sub>
+
 <a name="orca-agent"></a>
-### #&#8288;277 [orca-agent](https://github.com/echovic/orca-agent) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 520 · MIT · Dec 2026</sub>
+### #&#8288;278 [orca-agent](https://github.com/echovic/orca-agent) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 520 · MIT · Dec 2026</sub>
 
 **Rust terminal coding agent built around DeepSeek models.**
 
@@ -4973,7 +4991,7 @@ Orca Agent is a Rust terminal coding agent that reads code, edits files, runs sh
 <sub>no GPU · Needs DeepSeek API key, ca-certificates (minimal Linux) · Models: deepseek-flash, deepseek-v4-pro · [Repo](https://github.com/echovic/orca-agent) · [📖 Docs ↗](https://orcaagent.dev/docs/) · [🌐 Site ↗](https://orcaagent.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/orca-agent/)</sub>
 
 <a name="pi-harness"></a>
-### #&#8288;278 [pi-harness](https://github.com/wangmiaozero/pi-harness) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 367 · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;279 [pi-harness](https://github.com/wangmiaozero/pi-harness) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 368 · AGPL-3.0 · Nov 2026</sub>
 
 **Desktop app for running, tracing and coordinating Pi coding agents.**
 
@@ -4991,7 +5009,7 @@ Pi-Harness is a desktop workspace built around the Pi Coding Agent, which still 
 <sub>no GPU · Needs Pi Coding Agent (bundled in installers), Node.js (bundled in installers) · Models: ChatGPT subscription sign-in, API-key providers (Pi-compatible, custom endpoints), Claude, Gemini, DeepSeek · [Repo](https://github.com/wangmiaozero/pi-harness) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pi-harness/)</sub>
 
 <a name="omp-studio"></a>
-### #&#8288;279 [omp-studio](https://github.com/the-snowpear/omp-studio) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 265 · MIT · Dec 2026</sub>
+### #&#8288;280 [omp-studio](https://github.com/the-snowpear/omp-studio) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 269 · MIT · Dec 2026</sub>
 
 **Electron desktop GUI with dockable windows for the oh-my-pi coding agent.**
 
@@ -5009,7 +5027,7 @@ OMP Studio is an Electron and React desktop app, plus a standalone web host, tha
 <sub>no GPU · Needs oh-my-pi (omp) runtime, Node.js 22+ (source), Bun (source), Git · Models: Anthropic, OpenAI, OpenRouter, LM Studio · port 8560 · [Repo](https://github.com/the-snowpear/omp-studio) · [📖 Docs ↗](https://github.com/the-snowpear/omp-studio/blob/main/docs/README.md) · [🌐 Site ↗](https://the-snowpear.github.io/omp-studio/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/omp-studio/)</sub>
 
 <a name="goraven"></a>
-### #&#8288;280 [goraven](https://github.com/8treenet/goraven) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 855 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;281 [goraven](https://github.com/8treenet/goraven) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 855 · Apache-2.0 · Nov 2026</sub>
 
 **Self-hosted multi-user agent workspace with tools, RAG and skills.**
 
@@ -5027,7 +5045,7 @@ GoRaven is a Go server with a React frontend that gives each team member an isol
 <sub>no GPU · Needs Docker · Models: OpenAI, Claude, DeepSeek, Qwen, GLM · port 8000 · [Repo](https://github.com/8treenet/goraven) · [▶️ Demo ↗](https://preview.goraven.dev) · [🌐 Site ↗](https://goraven.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/goraven/)</sub>
 
 <a name="dinotty"></a>
-### #&#8288;281 [dinotty](https://github.com/xichan96/dinotty) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 740 · MIT · Nov 2026</sub>
+### #&#8288;282 [dinotty](https://github.com/xichan96/dinotty) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 740 · MIT · Nov 2026</sub>
 
 **Self-hosted web terminal with persistent sessions for running coding agents across devices.**
 
@@ -5045,7 +5063,7 @@ Dinotty is a Rust server with a Vue 3 frontend that runs a server-side virtual t
 <sub>no GPU · Docker + Compose · port 8999 · [Repo](https://github.com/xichan96/dinotty) · [📖 Docs ↗](https://xichan96.github.io/dinotty/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dinotty/)</sub>
 
 <a name="percho"></a>
-### #&#8288;282 [percho](https://github.com/jaxton07/percho) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 555 · MIT · Dec 2026</sub>
+### #&#8288;283 [percho](https://github.com/jaxton07/percho) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 556 · MIT · Dec 2026</sub>
 
 **Electron desktop GUI for the Pi coding agent with multi-session chat.**
 
@@ -5063,7 +5081,7 @@ Percho is an Electron app that embeds the official Pi SDK (@earendil-works/pi-co
 <sub>no GPU · Needs Node.js >= 22.19 (development only), Pi coding agent SDK (@earendil-works/pi-coding-agent) · Models: Anthropic, OpenAI, Gemini, DeepSeek, Bedrock · [Repo](https://github.com/jaxton07/percho) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/percho/)</sub>
 
 <a name="wrongstack"></a>
-### #&#8288;283 [wrongstack](https://github.com/wrongstack/wrongstack) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 447 · MIT · Dec 2026</sub>
+### #&#8288;284 [wrongstack](https://github.com/wrongstack/wrongstack) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 448 · MIT · Dec 2026</sub>
 
 **Open-source TypeScript coding agent with persistent project memory and delegation.**
 
@@ -5080,7 +5098,7 @@ WrongStack is a standalone coding agent written in TypeScript, with its own kern
 <sub>Docker + Compose · Models: models.dev provider catalog, API keys, subscription sign-in, ACP agents · [Repo](https://github.com/wrongstack/wrongstack) · [🌐 Site ↗](https://wrongstack.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wrongstack/)</sub>
 
 <a name="autoloom"></a>
-### #&#8288;284 [autoloom](https://github.com/ganyuanran/autoloom) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 432 · custom license · Nov 2026</sub>
+### #&#8288;285 [autoloom](https://github.com/ganyuanran/autoloom) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 436 · custom license · Nov 2026</sub>
 
 **Windows desktop coding agent that enforces engineering-review steps during execution.**
 
@@ -5098,7 +5116,7 @@ Autoloom is an Electron desktop client for AI coding, built on DeepSeek Harness 
 <sub>no GPU · Needs Model provider API key, Node.js 22.19+ on SSH remote hosts, Bubblewrap on SSH remote hosts for restricted commands · Models: User-configured model providers (specific list unknown) · [Repo](https://github.com/ganyuanran/autoloom) · [📖 Docs ↗](https://github.com/GanyuanRan/Autoloom/blob/main/docs/README.md) · [🌐 Site ↗](https://autoloom.codes/en/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/autoloom/)</sub>
 
 <a name="kander"></a>
-### #&#8288;285 [kander](https://github.com/dualface/kander) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 341 · MIT · Nov 2026</sub>
+### #&#8288;286 [kander](https://github.com/dualface/kander) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 341 · MIT · Nov 2026</sub>
 
 **Terminal kanban that runs parallel coding agents with independent review gates.**
 
@@ -5116,7 +5134,7 @@ Kander is a Go terminal kanban board that dispatches task cards to coding agents
 <sub>no GPU · Needs Git, Codex, Claude, Grok, Cursor or Pi, tmux or herdr, GitHub CLI (optional) · Models: Codex, Claude, Grok, Cursor, Pi · [Repo](https://github.com/dualface/kander) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kander/)</sub>
 
 <a name="minuet-ai-nvim"></a>
-### #&#8288;286 [minuet-ai.nvim](https://github.com/milanglacier/minuet-ai.nvim) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (43) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · GPL-3.0 · Nov 2026</sub>
+### #&#8288;287 [minuet-ai.nvim](https://github.com/milanglacier/minuet-ai.nvim) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (43) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · GPL-3.0 · Nov 2026</sub>
 
 **LLM code completion plugin for Neovim with FIM and chat-model support.**
 
@@ -5134,7 +5152,7 @@ Minuet is a Neovim plugin that requests code completions from LLM providers (Ope
 <sub>GPU optional · Needs Neovim 0.10+, curl, LLM provider API key or local server (Ollama, llama.cpp), nvim-cmp or blink.cmp (optional) · Models: OpenAI, Claude, Gemini, Codestral, Mercury Coder · [Repo](https://github.com/milanglacier/minuet-ai.nvim) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/minuet-ai-nvim/)</sub>
 
 <a name="late-cli"></a>
-### #&#8288;287 [late-cli](https://github.com/mlhher/late-cli) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 458 · custom license · Dec 2026</sub>
+### #&#8288;288 [late-cli](https://github.com/mlhher/late-cli) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 458 · custom license · Dec 2026</sub>
 
 **Terminal coding agent that delegates work to ephemeral subagents.**
 
@@ -5151,7 +5169,7 @@ Late is a Go command-line coding agent. Its orchestrator only plans and verifies
 <sub>GPU optional · Needs llama-server (llama.cpp) for local models, Podman (optional, for late-podman sandbox) · Models: GGUF via llama-server, OpenAI-compatible APIs, DeepSeek, Claude, GPT · [Repo](https://github.com/mlhher/late-cli) · [📖 Docs ↗](https://github.com/mlhher/late-cli/blob/main/docs/quickstart.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/late-cli/)</sub>
 
 <a name="eido"></a>
-### #&#8288;288 [eido](https://github.com/tony3liu/eido) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 306 · GPL-3.0 · Nov 2026</sub>
+### #&#8288;289 [eido](https://github.com/tony3liu/eido) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 306 · GPL-3.0 · Nov 2026</sub>
 
 **Native macOS AI workspace built on Zed and the pi agent.**
 
@@ -5169,7 +5187,7 @@ Eido is a native macOS desktop app, built on the Zed editor and the unmodified p
 <sub>Needs macOS 13+ on Apple Silicon, Model provider or custom API endpoint, Poki MCP (optional, for iPhone), DeepSeek API (optional, Research & Documents) · Models: Custom API connections, gpt-image-1, gpt-image-1-mini, gpt-image-1.5, gpt-image-2.5-sunburst · [Repo](https://github.com/tony3liu/eido) · [🌐 Site ↗](https://cairno.cn/eido/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/eido/)</sub>
 
 <a name="atrex-kernel-agent"></a>
-### #&#8288;289 [atrex-kernel-agent](https://github.com/alibaba/atrex-kernel-agent) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 231 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;290 [atrex-kernel-agent](https://github.com/alibaba/atrex-kernel-agent) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 233 · Apache-2.0 · Dec 2026</sub>
 
 **Coding-agent loop that optimizes GPU kernels using profiling and measured benchmarks.**
 
@@ -5187,7 +5205,7 @@ Atrex Kernel Agent runs a coding agent (Claude, Qoder, Codex, Pi or DSH) in a pe
 <sub>GPU required · Needs Agate or OpenSSH GPU backend, Atrex-Bench, Git, Claude, Qoder, Codex, Pi or DSH coding agent · Models: Claude, Qoder, Codex, Pi, DSH · [Repo](https://github.com/alibaba/atrex-kernel-agent) · [📖 Docs ↗](https://github.com/alibaba/atrex-kernel-agent/blob/main/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/atrex-kernel-agent/)</sub>
 
 <a name="autopilot"></a>
-### #&#8288;290 [autopilot](https://github.com/directionally-local/autopilot) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 222 · MIT · Dec 2026</sub>
+### #&#8288;291 [autopilot](https://github.com/directionally-local/autopilot) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 222 · MIT · Dec 2026</sub>
 
 **Terminal coding agent for OpenRouter, Anthropic, OpenAI, Ollama and 20+ more.**
 
@@ -5205,7 +5223,7 @@ Autopilot (formerly kimiflare) is a TypeScript terminal coding agent installed v
 <sub>GPU optional · Needs Node.js 22.23.4+, LLM provider API key or free-tier GitHub sign-in · Models: OpenRouter, Anthropic, OpenAI, Gemini, Vertex AI · [Repo](https://github.com/directionally-local/autopilot) · [🌐 Site ↗](https://directionallylocal.com/autopilot/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/autopilot/)</sub>
 
 <a name="dsh-superagent-prototype"></a>
-### #&#8288;291 [dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · MIT · Oct 2026</sub>
+### #&#8288;292 [dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · MIT · Oct 2026</sub>
 
 **Agent that takes GitHub requests for one repo and replies with pull requests.**
 
@@ -5223,7 +5241,7 @@ dsh-superagent is a coding agent for a single GitHub repository, packaged as a b
 <sub>Needs DeepSeek Harness, GitHub, Feishu (optional) · [Repo](https://github.com/deepseek-ai/dsh-superagent-prototype) · [🌐 Site ↗](https://www.deepseek.com/en/harness/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-superagent-prototype/)</sub>
 
 <a name="vibetunnel"></a>
-### #&#8288;292 [vibetunnel](https://github.com/amantus-ai/vibetunnel) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (69) · Freshness: active (89) · Maintenance: weak (17) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Aug 2026</sub>
+### #&#8288;293 [vibetunnel](https://github.com/amantus-ai/vibetunnel) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (69) · Freshness: active (89) · Maintenance: weak (17) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Aug 2026</sub>
 
 **Browser-based terminal for running and monitoring CLI agents remotely.**
 
@@ -5241,7 +5259,7 @@ VibeTunnel runs a TypeScript/Node.js server that proxies terminal sessions to a 
 <sub>no GPU · Needs Node.js 22.12-24.x (npm package), Tailscale (optional), ngrok (optional), cloudflared (optional) · port 4020 · [Repo](https://github.com/amantus-ai/vibetunnel) · [📖 Docs ↗](https://docs.vibetunnel.sh) · [🌐 Site ↗](https://vibetunnel.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vibetunnel/)</sub>
 
 <a name="metaharness"></a>
-### #&#8288;293 [metaharness](https://github.com/ruvnet/metaharness) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 767 · MIT · Nov 2026</sub>
+### #&#8288;294 [metaharness](https://github.com/ruvnet/metaharness) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 767 · MIT · Nov 2026</sub>
 
 **Generator that scaffolds a repo-specific agent harness as an npm package.**
 
@@ -5259,7 +5277,7 @@ MetaHarness generates an npm-publishable agent harness for a repo from a GitHub 
 <sub>no GPU · Needs Node.js, npm · Models: Model-agnostic, GLM/Qwen LoRA tuning via weight-eft (GPU-gated) · [Repo](https://github.com/ruvnet/metaharness) · [▶️ Demo ↗](https://ruvnet.github.io/metaharness/) · [📖 Docs ↗](https://github.com/ruvnet/metaharness/blob/main/docs/USERGUIDE.md) · [🌐 Site ↗](https://ruvnet.github.io/metaharness/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/metaharness/)</sub>
 
 <a name="icode-workbench"></a>
-### #&#8288;294 [icode-workbench](https://github.com/icodehq/icode-workbench) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 202 · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;295 [icode-workbench](https://github.com/icodehq/icode-workbench) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 202 · AGPL-3.0 · Dec 2026</sub>
 
 **Desktop app for running parallel CLI coding agents in isolated Git worktrees.**
 
@@ -5277,7 +5295,7 @@ Electron desktop app that launches 44 CLI agents (Claude Code, Codex, OpenCode a
 <sub>no GPU · Needs Git, At least one agent CLI on PATH, Node 24.x and pnpm 11.16.0 (build from source) · Models: Claude Code, Codex, OpenCode, 44 CLI agents · [Repo](https://github.com/icodehq/icode-workbench) · [📖 Docs ↗](https://icodehq.vercel.app/guides/) · [🌐 Site ↗](https://icodehq.vercel.app/workbench/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/icode-workbench/)</sub>
 
 <a name="sidekick-nvim"></a>
-### #&#8288;295 [sidekick.nvim](https://github.com/folke/sidekick.nvim) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (58) · Freshness: active (94) · Maintenance: patchy (37) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;296 [sidekick.nvim](https://github.com/folke/sidekick.nvim) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (58) · Freshness: active (94) · Maintenance: patchy (37) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · Apache-2.0 · Sep 2026</sub>
 
 **Neovim plugin for Copilot next-edit suggestions and a terminal for AI CLIs.**
 
@@ -5295,7 +5313,7 @@ sidekick.nvim shows Copilot LSP "Next Edit Suggestions" as inline and block diff
 <sub>no GPU · Needs Neovim >= 0.11.2, copilot-language-server, nvim-lspconfig (lsp/copilot.lua), snacks.nvim (optional), tmux or zellij (optional), lsof and ps (optional) · Models: GitHub Copilot (Next Edit Suggestions), Claude CLI, Codex, Gemini, Grok · [Repo](https://github.com/folke/sidekick.nvim) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sidekick-nvim/)</sub>
 
 <a name="byteask-cli"></a>
-### #&#8288;296 [byteask/cli](https://github.com/byteask/cli) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 949 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;297 [byteask/cli](https://github.com/byteask/cli) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 948 · Apache-2.0 · Nov 2026</sub>
 
 **Terminal coding agent forked from Codex CLI, with C and C++ debugging tools.**
 
@@ -5313,7 +5331,7 @@ ByteAsk CLI is a Rust fork of OpenAI Codex CLI that reads your repo, runs comman
 <sub>no GPU · Needs gdb or lldb, clang-tidy, cppcheck, rr, perf · Models: OpenAI, Anthropic, Gemini, ChatGPT Plus/Pro, OpenAI-compatible endpoints (vLLM, Ollama) · [Repo](https://github.com/byteask/cli) · [📖 Docs ↗](https://github.com/ByteAsk/cli/blob/main/docs/byteask/usage.md) · [🌐 Site ↗](https://byteask.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/byteask-cli/)</sub>
 
 <a name="frame"></a>
-### #&#8288;297 [frame](https://github.com/kaanozhan/frame) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 464 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;298 [frame](https://github.com/kaanozhan/frame) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 464 · Apache-2.0 · Nov 2026</sub>
 
 **Desktop terminal IDE that keeps spec and task context in git for Claude Code and Codex.**
 
@@ -5331,7 +5349,7 @@ Frame is an Electron desktop app with up to nine PTY terminals per window, built
 <sub>no GPU · Needs Node.js 20+, Claude Code, Codex CLI or Gemini CLI, git, SSH access to a Linux server (optional, for Frame Server) · Models: Claude Code, Codex CLI, Gemini CLI · [Repo](https://github.com/kaanozhan/frame) · [🌐 Site ↗](https://frame.cool) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/frame/)</sub>
 
 <a name="bello"></a>
-### #&#8288;298 [bello](https://github.com/makson179/bello) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 451 · MIT · Nov 2026</sub>
+### #&#8288;299 [bello](https://github.com/makson179/bello) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 451 · MIT · Nov 2026</sub>
 
 **Orchestrator that wraps a coder with supervisor, reviewer and adversary models.**
 
@@ -5349,7 +5367,7 @@ Bello runs a coding task through a coder model in a disposable workspace, with o
 <sub>no GPU · Needs Python 3.11+, git, bubblewrap (Linux), Node.js 22.19+ (API providers), Codex CLI or Claude Code (subscriptions) · Models: Codex subscription, Claude Code subscription, OpenAI, Anthropic, OpenRouter · [Repo](https://github.com/makson179/bello) · [📖 Docs ↗](https://github.com/Makson179/Bello/blob/main/docs/runtime.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bello/)</sub>
 
 <a name="tim-agent"></a>
-### #&#8288;299 [tim-agent](https://github.com/tim-today/tim-agent) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 411 · MIT · Nov 2026</sub>
+### #&#8288;300 [tim-agent](https://github.com/tim-today/tim-agent) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 411 · MIT · Nov 2026</sub>
 
 **Phone-browser access to Claude Code, Codex and Gemini CLI sessions on your PC.**
 
@@ -5367,7 +5385,7 @@ Tim-Agent is a Go program that runs official coding-agent CLIs (Claude Code, Cod
 <sub>no GPU · Needs Claude Code, Codex, Gemini, Opcode or Pi CLI, Tailscale or FRP (optional, for remote access) · Models: Claude Code, OpenAI Codex, Gemini CLI, Opcode, Pi · port 20996 · [Repo](https://github.com/tim-today/tim-agent) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tim-agent/)</sub>
 
 <a name="swival"></a>
-### #&#8288;300 [swival](https://github.com/swival/swival) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 364 · MIT · Nov 2026</sub>
+### #&#8288;301 [swival](https://github.com/swival/swival) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 364 · MIT · Nov 2026</sub>
 
 **Python coding agent that works with local and hosted models.**
 
@@ -5385,7 +5403,7 @@ Swival is a command-line coding agent written in Python that runs against local 
 <sub>Needs uv or Homebrew, Python 3.14 · Models: local models, online services · [Repo](https://github.com/swival/swival) · [📖 Docs ↗](https://swival.dev/pages/getting-started.html) · [🌐 Site ↗](https://swival.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/swival/)</sub>
 
 <a name="swe-af"></a>
-### #&#8288;301 [swe-af](https://github.com/agent-field/swe-af) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;302 [swe-af](https://github.com/agent-field/swe-af) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
 
 **Multi-agent runtime that plans, codes, reviews and merges repo changes.**
 
@@ -5403,7 +5421,7 @@ SWE-AF runs on the AgentField control plane and registers a `swe-planner` node. 
 <sub>no GPU · Docker + Compose · Needs AgentField control plane (af), Python 3.12+, LLM provider API key (Anthropic, OpenRouter, OpenAI or Google), GH_TOKEN for private repos and PRs, PostgreSQL (Railway deploy) · Models: Claude, OpenRouter models, OpenAI Codex, Google, MiniMax · port 8080 · [Repo](https://github.com/agent-field/swe-af) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/swe-af/)</sub>
 
 <a name="imcodes"></a>
-### #&#8288;302 [imcodes](https://github.com/im4codes/imcodes) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: known (30) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 965 · custom license · Nov 2026</sub>
+### #&#8288;303 [imcodes](https://github.com/im4codes/imcodes) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: known (30) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 965 · custom license · Nov 2026</sub>
 
 **Web and mobile control layer for coding agents, with shared memory.**
 
@@ -5421,7 +5439,7 @@ IM.codes lets you reach terminal-based coding agents (Claude Code, Codex, Gemini
 <sub>no GPU · Compose · Needs Postgres with pgvector (server-side memory recall), Chrome DevTools Protocol (browser automation), Open Computer Use · Models: Claude Code, Codex, Gemini CLI, GitHub Copilot, Cursor · [Repo](https://github.com/im4codes/imcodes) · [▶️ Demo ↗](https://app.im.codes) · [🌐 Site ↗](https://im.codes) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/imcodes/)</sub>
 
 <a name="facadecode"></a>
-### #&#8288;303 [facadecode](https://github.com/y5ez3g/facadecode) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 626 · MIT · Dec 2026</sub>
+### #&#8288;304 [facadecode](https://github.com/y5ez3g/facadecode) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 631 · MIT · Dec 2026</sub>
 
 **VS Code extension that runs and coordinates multiple coding agent CLIs.**
 
@@ -5439,7 +5457,7 @@ Facade Code is a VS Code extension, plus a preview VS Code fork, that runs nativ
 <sub>no GPU · Needs VS Code, Claude Code, Codex, Antigravity, Muse Code, OpenCode, Pi · Models: Claude Code, Codex, Antigravity, Muse Code, OpenCode · [Repo](https://github.com/y5ez3g/facadecode) · [▶️ Demo ↗](https://facadecode.com) · [🌐 Site ↗](https://facadecode.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/facadecode/)</sub>
 
 <a name="baize"></a>
-### #&#8288;304 [baize](https://github.com/xu123-bob/baize) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 620 · MIT · Nov 2026</sub>
+### #&#8288;305 [baize](https://github.com/xu123-bob/baize) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 620 · MIT · Nov 2026</sub>
 
 **Terminal coding agent that redacts PII before sending prompts to the LLM.**
 
@@ -5457,7 +5475,7 @@ Baize is a Python CLI coding agent with bash, file editing, search, web fetch, s
 <sub>GPU optional · Needs Python 3.10+, Ollama (optional, local models), Docker (optional, web deployment), IBM SPSS Statistics (optional), Microsoft ODBC Driver 18 (optional, SQL Server) · Models: DeepSeek, Qwen, Kimi, GLM, OpenAI · [Repo](https://github.com/xu123-bob/baize) · [🌐 Site ↗](https://baize-agent-website.pages.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/baize/)</sub>
 
 <a name="hyperfide-oss"></a>
-### #&#8288;305 [hyperfide-oss](https://github.com/sidiora-labs/hyperfide-oss) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 584 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;306 [hyperfide-oss](https://github.com/sidiora-labs/hyperfide-oss) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 584 · Apache-2.0 · Nov 2026</sub>
 
 **Single-binary agent workflow engine with code graph, spec tasks and memory.**
 
@@ -5475,7 +5493,7 @@ Hyperfide is a single `hyperfide` CLI that indexes a repository into a local SQL
 <sub>no GPU · Needs Node 22.19.0 and pnpm 9.15 (dev), SQLite, Codex CLI or Claude Code (fleet), gh (fleet pr, checkpoint), OPENROUTER_API_KEY (optional, Jev), CENTRA_API_KEY (optional, changelog, recap) · Models: Codex CLI, Claude Code, OpenRouter (Jev) · [Repo](https://github.com/sidiora-labs/hyperfide-oss) · [📖 Docs ↗](https://github.com/sidiora-labs/hyperfide-oss/blob/main/docs/hyperfide/platform.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hyperfide-oss/)</sub>
 
 <a name="dlyzzt-pi-desktop"></a>
-### #&#8288;306 [dlyzzt/pi-desktop](https://github.com/dlyzzt/pi-desktop) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 366 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;307 [dlyzzt/pi-desktop](https://github.com/dlyzzt/pi-desktop) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 367 · Apache-2.0 · Nov 2026</sub>
 
 **Electron desktop app for the Pi Coding Agent with built-in browser.**
 
@@ -5493,7 +5511,7 @@ Pi Agent Desktop is an Electron and React app that wraps the Pi Coding Agent in 
 <sub>no GPU · Needs Node.js 22.19+ (source builds only), Model provider API key or OAuth login · Models: Pi Coding Agent providers (API key, subscription, OAuth), OpenRouter, OpenAI, Azure, MCP servers (stdio, Streamable HTTP) · [Repo](https://github.com/dlyzzt/pi-desktop) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dlyzzt-pi-desktop/)</sub>
 
 <a name="multi-agents"></a>
-### #&#8288;307 [multi-agents](https://github.com/bichengwang/multi-agents) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 202 · MIT · Nov 2026</sub>
+### #&#8288;308 [multi-agents](https://github.com/bichengwang/multi-agents) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 202 · MIT · Nov 2026</sub>
 
 **Runs teams of coding agents on a repo and benchmarks them against solo agents.**
 
@@ -5511,7 +5529,7 @@ A Python CLI (`multi-agents`) that runs a solo agent, a coder-reviewer loop, par
 <sub>no GPU · Needs Python 3.10+, uv, git, claude or codex CLI, Modal or Docker (benchmark only) · Models: Claude Code, Codex, OpenAI Agents SDK (LiteLLM, OpenRouter) · [Repo](https://github.com/bichengwang/multi-agents) · [📖 Docs ↗](https://bichengwang.github.io/multi-agents/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/multi-agents/)</sub>
 
 <a name="easy-agent"></a>
-### #&#8288;308 [easy-agent](https://github.com/conardli/easy-agent) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (33) · Freshness: active (100) · Maintenance: fair (55) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Nov 2026</sub>
+### #&#8288;309 [easy-agent](https://github.com/conardli/easy-agent) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (33) · Freshness: active (100) · Maintenance: fair (55) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Nov 2026</sub>
 
 **Terminal coding agent with permission rules and optional OS-level shell sandbox.**
 
@@ -5529,7 +5547,7 @@ Easy Agent (`eagent`) is a Node.js terminal agent that reads a repository, edits
 <sub>no GPU · Needs Node.js 22+, npm, model provider credentials, bubblewrap, socat, rg (Linux sandbox), rg (macOS sandbox) · Models: Anthropic, OpenAI-compatible, Gemini, Ollama and other local models · [Repo](https://github.com/conardli/easy-agent) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/easy-agent/)</sub>
 
 <a name="clawcodex"></a>
-### #&#8288;309 [clawcodex](https://github.com/agentforce314/clawcodex) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 928 · MIT · Nov 2026</sub>
+### #&#8288;310 [clawcodex](https://github.com/agentforce314/clawcodex) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 928 · MIT · Dec 2026</sub>
 
 **Python rebuild of Claude Code with TUI, web UI and desktop app.**
 
@@ -5547,7 +5565,7 @@ ClawCodex is a coding agent CLI that reads a repo, edits files and runs commands
 <sub>no GPU · Needs Python 3.10+, uv, Git Bash (Windows), LLM provider API key, Tavily API key (optional, WebSearch) · Models: DeepSeek, Anthropic Claude, OpenAI, OpenRouter, Groq · port 8081 · [Repo](https://github.com/agentforce314/clawcodex) · [🌐 Site ↗](https://clawcodex.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/clawcodex/)</sub>
 
 <a name="dao-code"></a>
-### #&#8288;310 [dao-code](https://github.com/tigicion/dao-code) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 788 · MIT · Dec 2026</sub>
+### #&#8288;311 [dao-code](https://github.com/tigicion/dao-code) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 788 · MIT · Dec 2026</sub>
 
 **Terminal coding agent tuned for DeepSeek V4 with prefix-cache-aware cost control.**
 
@@ -5565,7 +5583,7 @@ Dao Code (command `dao`) is a TypeScript terminal coding agent that reads code, 
 <sub>no GPU · Needs DeepSeek API key, Node.js >= 20 (npm install; standalone binaries need no Node) · Models: deepseek-v4-pro, deepseek-flash · [Repo](https://github.com/tigicion/dao-code) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dao-code/)</sub>
 
 <a name="mco"></a>
-### #&#8288;311 [mco](https://github.com/mco-org/mco) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 563 · MIT · Nov 2026</sub>
+### #&#8288;312 [mco](https://github.com/mco-org/mco) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 563 · MIT · Nov 2026</sub>
 
 **CLI that runs one task across several coding agents and compares raw answers.**
 
@@ -5583,7 +5601,7 @@ MCO is a Python CLI (3.10+, installed via npx) that dispatches one prompt to sel
 <sub>Needs Python 3.10+, Node.js/npx for install, Provider agent CLIs (claude, codex, gemini, pi, etc.) · Models: Claude Code, Codex CLI, Gemini CLI, OpenCode, Qwen Code · [Repo](https://github.com/mco-org/mco) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mco/)</sub>
 
 <a name="openai-sublime-text"></a>
-### #&#8288;312 [openai-sublime-text](https://github.com/yaroslavyaroslav/openai-sublime-text) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 469 · MIT · Nov 2026</sub>
+### #&#8288;313 [openai-sublime-text](https://github.com/yaroslavyaroslav/openai-sublime-text) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 469 · MIT · Nov 2026</sub>
 
 **Sublime Text plugin for chat and inline AI answers with many LLM providers.**
 
@@ -5601,7 +5619,7 @@ A Sublime Text package that sends selected text, marked files and build or LSP o
 <sub>no GPU · Needs Sublime Text build 4205+, LLM provider API key or local server (llama.cpp, ollama, llmman) · Models: OpenAI Responses, OpenAI Chat Completions, Anthropic Claude, Google Gemini, llama.cpp · [Repo](https://github.com/yaroslavyaroslav/openai-sublime-text) · [🌐 Site ↗](https://packagecontrol.io/packages/OpenAI%20completion) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openai-sublime-text/)</sub>
 
 <a name="operator-oss"></a>
-### #&#8288;313 [operator-oss](https://github.com/iishyfishyy/operator-oss) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 211 · Apache-2.0 · Oct 2026</sub>
+### #&#8288;314 [operator-oss](https://github.com/iishyfishyy/operator-oss) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 211 · Apache-2.0 · Oct 2026</sub>
 
 **Web control room running Claude Code and Codex tasks in parallel git worktrees.**
 
@@ -5618,26 +5636,26 @@ Operator is a TypeScript web app that gives each coding task its own Claude Code
 
 <sub>no GPU · Docker + Compose · Needs Node 20.9+, Claude Code CLI or Codex CLI, git · Models: Claude Code, Codex, Claude on Bedrock, custom model IDs · port 3000 · [Repo](https://github.com/iishyfishyy/operator-oss) · [📖 Docs ↗](https://github.com/iishyfishyy/operator-oss/blob/main/docs/SELF_HOSTING.md) · [🌐 Site ↗](https://getoperator.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/operator-oss/)</sub>
 
-<a name="github-copilotforxcode"></a>
-### #&#8288;314 [github/copilotforxcode](https://github.com/github/copilotforxcode) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Sep 2026</sub>
+<a name="auto-dev"></a>
+### #&#8288;315 [auto-dev](https://github.com/phodal/auto-dev) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (68) · Freshness: active (90) · Maintenance: weak (19) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MPL-2.0 · Dec 2026</sub>
 
-**GitHub Copilot chat, agent mode and completions inside Xcode.**
+**Kotlin Multiplatform coding agent for IntelliJ, VS Code, CLI, desktop and mobile.**
 
-A macOS host app plus Xcode Source Editor extension that adds GitHub Copilot inline completions, chat and an agent mode to Xcode. Agent mode can edit files, run terminal commands, search the codebase and call configured MCP tools. It requires a GitHub account and signs in with a device code flow.
+AutoDev Xiuper is an alpha multi-agent platform written in Kotlin Multiplatform. It ships a coding agent with file system, grep/glob, shell, web fetch and MCP tools, plus agents for document queries, code review, natural-language database queries and runnable artifacts. It runs as an IntelliJ IDEA plugin, VS Code extension, npm CLI, desktop and Android app, web app, and a Ktor server.
 
-- **+** Lives in Xcode's Editor menu with configurable key bindings; tab accepts suggestions
-- **+** Agent mode edits files, runs terminal commands and supports user-configured MCP tools
-- **+** Installs via Homebrew cask or dmg, with in-app update checks
-- **+** MIT-licensed client with a release in August 2026
-- **−** Needs a GitHub account; the Copilot service behind it is hosted, not self-hostable
-- **−** Requires Background, Accessibility and Xcode Source Editor Extension permissions
-- **−** Xcode must be restarted after each update
-- **−** Xcode's Predictive code completion should be disabled to avoid conflicts
+- **+** Same agent runtime across IntelliJ, VS Code, CLI, desktop, Android and web
+- **+** Reads AGENTS.md from the project hierarchy and loads Claude Skills, MCP and A2A
+- **+** Supports OpenAI, Anthropic, Google, DeepSeek and Ollama models
+- **+** Includes PR review, pre-push review and NL-to-SQL agents beyond coding
+- **−** Labelled Alpha; the web agent is experimental
+- **−** iOS requires building from source
+- **−** VS Code, iOS and landing web modules are not in the root Gradle graph
+- **−** Last tagged release is from February 2026, well behind recent commits
 
-<sub>no GPU · Needs GitHub account, GitHub Copilot service, macOS 13+, Xcode 14+ · [Repo](https://github.com/github/copilotforxcode) · [🌐 Site ↗](https://github.com/features/copilot) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/github-copilotforxcode/)</sub>
+<sub>Needs LLM provider API or Ollama, JetBrains IDE or VS Code (for plugins), npm (for CLI) · Models: OpenAI, Anthropic, Google, DeepSeek, Ollama · [Repo](https://github.com/phodal/auto-dev) · [▶️ Demo ↗](https://web.xiuper.com/) · [🌐 Site ↗](https://xiuper.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/auto-dev/)</sub>
 
 <a name="continuous-claude"></a>
-### #&#8288;315 [continuous-claude](https://github.com/anandchowdhary/continuous-claude) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (41) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Oct 2026</sub>
+### #&#8288;316 [continuous-claude](https://github.com/anandchowdhary/continuous-claude) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (41) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Oct 2026</sub>
 
 **Shell loop that runs Claude Code or Codex through branch, PR, CI and merge.**
 
@@ -5655,7 +5673,7 @@ A Bash script (with a PowerShell port) that repeatedly invokes Claude Code or Co
 <sub>no GPU · Needs Claude Code CLI or Codex CLI, GitHub CLI (gh), jq (Bash runner), Git · Models: Claude Code, Codex CLI · [Repo](https://github.com/anandchowdhary/continuous-claude) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/continuous-claude/)</sub>
 
 <a name="fractal"></a>
-### #&#8288;316 [fractal](https://github.com/plasma-ai/fractal) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 800 · Apache-2.0 · Oct 2026</sub>
+### #&#8288;317 [fractal](https://github.com/plasma-ai/fractal) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 800 · Apache-2.0 · Oct 2026</sub>
 
 **Tree of autonomous coding-agent loops, each in its own git worktree.**
 
@@ -5673,7 +5691,7 @@ Fractal runs autonomous agent loops as a tree: each node iterates toward a goal 
 <sub>no GPU · Needs git, tmux, SQLite, plasma-wiki, agent CLI (Claude Code, Codex, Grok Build, OpenCode or Oh My Pi) · Models: Claude Code, Codex, Grok Build, OpenCode, Oh My Pi · [Repo](https://github.com/plasma-ai/fractal) · [📖 Docs ↗](https://docs.plasma.ai/fractal) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fractal/)</sub>
 
 <a name="gitagent"></a>
-### #&#8288;317 [gitagent](https://github.com/open-gitagent/gitagent) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 757 · MIT · Nov 2026</sub>
+### #&#8288;318 [gitagent](https://github.com/open-gitagent/gitagent) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 758 · MIT · Nov 2026</sub>
 
 **Rust coding agent whose identity, rules, memory and skills live in a git repo.**
 
@@ -5691,7 +5709,7 @@ gitagent is a single static Rust binary that runs an LLM agent defined by files 
 <sub>no GPU · Needs LLM provider API key, git · Models: Anthropic, OpenAI (Responses API), Google Gemini, OpenRouter, Ollama · [Repo](https://github.com/open-gitagent/gitagent) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gitagent/)</sub>
 
 <a name="autokernel"></a>
-### #&#8288;318 [autokernel](https://github.com/rightnow-ai/autokernel) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (46) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
+### #&#8288;319 [autokernel](https://github.com/rightnow-ai/autokernel) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (46) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
 
 **Agent loop that profiles PyTorch models and optimizes Triton or CUDA kernels.**
 
@@ -5709,7 +5727,7 @@ AutoKernel profiles a PyTorch model with torch.profiler, extracts the top bottle
 <sub>GPU required · Needs uv, PyTorch, Triton, Coding agent (Claude, Codex or similar) · Models: PyTorch models, GPT-2, LLaMA, BERT, HuggingFace transformers (optional extra) · [Repo](https://github.com/rightnow-ai/autokernel) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/autokernel/)</sub>
 
 <a name="arbor"></a>
-### #&#8288;319 [arbor](https://github.com/ruc-nlpir/arbor) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (36) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;320 [arbor](https://github.com/ruc-nlpir/arbor) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (36) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Nov 2026</sub>
 
 **Research agent that grows a hypothesis tree to optimize code against a benchmark.**
 
@@ -5727,7 +5745,7 @@ Arbor runs a Coordinator and Executor agent loop that proposes hypotheses, edits
 <sub>no GPU · Needs Python >=3.10, Git, LLM provider API key or local model (Ollama) · Models: Anthropic, OpenAI Responses API, OpenAI-compatible via LiteLLM (DeepSeek, Gemini, Qwen, vLLM, Ollama) · port 8765 · [Repo](https://github.com/ruc-nlpir/arbor) · [▶️ Demo ↗](https://RUC-NLPIR.github.io/Arbor/demo.html) · [📖 Docs ↗](https://RUC-NLPIR.github.io/Arbor/docs/) · [🌐 Site ↗](https://RUC-NLPIR.github.io/Arbor/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/arbor/)</sub>
 
 <a name="codeagent"></a>
-### #&#8288;320 [codeagent](https://github.com/harvil1/codeagent) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (32) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Oct 2026</sub>
+### #&#8288;321 [codeagent](https://github.com/harvil1/codeagent) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (32) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Oct 2026</sub>
 
 **Terminal coding agent in Python, modeled on Claude Code, with Chinese comments.**
 
@@ -5745,7 +5763,7 @@ CodeAgent is a terminal coding assistant that reads code, edits files, runs comm
 <sub>no GPU · Needs Python 3.11+, uv, LLM API key (DeepSeek, OpenAI, Anthropic, OpenRouter or ZhipuAI) · Models: DeepSeek, OpenAI-compatible endpoints, Anthropic, OpenRouter, ZhipuAI · [Repo](https://github.com/harvil1/codeagent) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codeagent/)</sub>
 
 <a name="npcsh"></a>
-### #&#8288;321 [npcsh](https://github.com/npc-worldwide/npcsh) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 511 · MIT · Dec 2026</sub>
+### #&#8288;322 [npcsh](https://github.com/npc-worldwide/npcsh) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 510 · MIT · Dec 2026</sub>
 
 **Shell that mixes bash and natural language with composable LLM agents.**
 
@@ -5763,7 +5781,7 @@ npcsh is a Rust command-line shell that runs bash commands and natural-language 
 <sub>GPU optional · Docker + Compose · Needs Python 3.10+, npcpy, LiteLLM, Ollama, LM Studio or MLX (for local models) · Models: Ollama, LM Studio, MLX, OpenAI, Anthropic · port 5237 · [Repo](https://github.com/npc-worldwide/npcsh) · [📖 Docs ↗](https://npc-shell.readthedocs.io/) · [🌐 Site ↗](https://enpisi.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/npcsh/)</sub>
 
 <a name="smithers"></a>
-### #&#8288;322 [smithers](https://github.com/smithersai/smithers) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 453 · MIT · Dec 2026</sub>
+### #&#8288;323 [smithers](https://github.com/smithersai/smithers) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 454 · MIT · Dec 2026</sub>
 
 **Runs repo-defined flows that turn issues into tested changes for review.**
 
@@ -5780,7 +5798,7 @@ Smithers is a CLI and set of npm libraries that run flows stored beside your cod
 <sub>Needs Node.js 22.19+, Model credential required by the flow's model field, GitHub account (hosted app sign-in) · [Repo](https://github.com/smithersai/smithers) · [▶️ Demo ↗](https://smithers.sh/smithersai/smithers) · [📖 Docs ↗](https://smithers.sh/docs/) · [🌐 Site ↗](https://smithers.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/smithers/)</sub>
 
 <a name="copilotforxcode"></a>
-### #&#8288;323 [intitni/copilotforxcode](https://github.com/intitni/copilotforxcode) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (78) · Freshness: active (90) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.2k · MIT · Oct 2026</sub>
+### #&#8288;324 [intitni/copilotforxcode](https://github.com/intitni/copilotforxcode) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (78) · Freshness: active (90) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.2k · MIT · Oct 2026</sub>
 
 **Xcode source editor extension adding Copilot, Codeium and ChatGPT-based chat and edits.**
 
@@ -5796,24 +5814,6 @@ A macOS app and Xcode Source Editor Extension that adds code suggestions from Gi
 - **−** Needs a paid Copilot or Codeium account, or an OpenAI key, plus Node for Copilot
 
 <sub>no GPU · Needs Xcode, macOS, Node (for GitHub Copilot language server), GitHub Copilot, Codeium or OpenAI account · Models: GitHub Copilot, Codeium, OpenAI, other LLMs · [Repo](https://github.com/intitni/copilotforxcode) · [📖 Docs ↗](https://copilotforxcode.intii.com/wiki) · [🌐 Site ↗](https://copilotforxcode.intii.com/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/copilotforxcode/)</sub>
-
-<a name="auto-dev"></a>
-### #&#8288;324 [auto-dev](https://github.com/phodal/auto-dev) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (68) · Freshness: active (90) · Maintenance: weak (10) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MPL-2.0 · Sep 2026</sub>
-
-**Kotlin Multiplatform coding agent for IntelliJ, VS Code, CLI, desktop and mobile.**
-
-AutoDev Xiuper is an alpha multi-agent platform written in Kotlin Multiplatform. It ships a coding agent with file system, grep/glob, shell, web fetch and MCP tools, plus agents for document queries, code review, natural-language database queries and runnable artifacts. It runs as an IntelliJ IDEA plugin, VS Code extension, npm CLI, desktop and Android app, web app, and a Ktor server.
-
-- **+** Same agent runtime across IntelliJ, VS Code, CLI, desktop, Android and web
-- **+** Reads AGENTS.md from the project hierarchy and loads Claude Skills, MCP and A2A
-- **+** Supports OpenAI, Anthropic, Google, DeepSeek and Ollama models
-- **+** Includes PR review, pre-push review and NL-to-SQL agents beyond coding
-- **−** Labelled Alpha; the web agent is experimental
-- **−** iOS requires building from source
-- **−** VS Code, iOS and landing web modules are not in the root Gradle graph
-- **−** Last tagged release is from February 2026, well behind recent commits
-
-<sub>Needs LLM provider API or Ollama, JetBrains IDE or VS Code (for plugins), npm (for CLI) · Models: OpenAI, Anthropic, Google, DeepSeek, Ollama · [Repo](https://github.com/phodal/auto-dev) · [▶️ Demo ↗](https://web.xiuper.com/) · [🌐 Site ↗](https://xiuper.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/auto-dev/)</sub>
 
 <a name="aideml"></a>
 ### #&#8288;325 [aideml](https://github.com/wecoai/aideml) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (46) · Freshness: active (82) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
@@ -5870,7 +5870,7 @@ Devo is a terminal TUI/CLI and desktop agent built on a local Rust runtime. Its 
 <sub>no GPU · Needs Git for Windows (Windows only), model provider API endpoint · Models: OpenAI-compatible Chat Completions, OpenAI-compatible Responses, Anthropic Messages, DeepSeek, Qwen · [Repo](https://github.com/7df-lab/devo) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/devo/)</sub>
 
 <a name="tabby"></a>
-### #&#8288;328 [Tabby](https://github.com/tabbyml/tabby) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: widely used (94) · Freshness: recent (73) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · custom license · Jun 2026</sub>
+### #&#8288;328 [Tabby](https://github.com/tabbyml/tabby) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: widely used (94) · Freshness: recent (73) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · custom license · Jun 2026</sub>
 
 **Self-hosted code completion and chat server for IDEs.**
 
@@ -5924,7 +5924,7 @@ Eclipse Theia IDE is a packaged IDE built from a subset of Theia platform featur
 <sub>Docker · Needs Node.js, Yarn, Docker (optional) · port 3000 · [Repo](https://github.com/eclipse-theia/theia-ide) · [📖 Docs ↗](https://theia-ide.org/docs/user_getting_started/) · [🌐 Site ↗](http://www.theia-ide.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/theia-ide/)</sub>
 
 <a name="agentbox"></a>
-### #&#8288;331 [savannahfeder/agentbox](https://github.com/savannahfeder/agentbox) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 480 · GPL-3.0 · Dec 2026</sub>
+### #&#8288;331 [savannahfeder/agentbox](https://github.com/savannahfeder/agentbox) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 481 · GPL-3.0 · Dec 2026</sub>
 
 **Inbox app that runs many Claude Code and Codex agents in parallel git worktrees.**
 
@@ -6031,26 +6031,8 @@ Aidermacs is an Emacs Lisp front end for the Aider CLI. It starts per-project Ai
 
 <sub>no GPU · Needs Emacs >= 26.1, Aider or aider-ce, Transient, vterm (optional) · Models: OpenAI, Anthropic, DeepSeek, Google Gemini, OpenRouter · [Repo](https://github.com/matthewzmd/aidermacs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aidermacs/)</sub>
 
-<a name="openyak"></a>
-### #&#8288;337 [openyak](https://github.com/openyak/openyak) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 695 · Apache-2.0 · Sep 2026</sub>
-
-**Desktop GUI for Codex and Claude Code with a shared browser.**
-
-OpenYak is an Electron and React desktop app with a Rust and SQLite core that wraps Codex (App Server) and Claude Code (Claude Agent SDK) in one chat workspace. It keeps projects, tasks and transcripts locally, opens Markdown, HTML, PDF, DOCX and code in tabs, and offers a Playwright MCP browser that user and agent can both control. It is v2 alpha.
-
-- **+** Drives Codex via native App Server and Claude Code via Agent SDK, with ACP as an option
-- **+** Projects, tasks and transcripts stored locally in SQLite through a Rust core
-- **+** Persistent file tabs for Markdown, sandboxed HTML, PDF, DOCX and highlighted code
-- **+** Shared Playwright MCP browser lets you take over the agent's page and hand it back
-- **−** Alpha status; packaged installers are not available yet, so it runs from source
-- **−** Linux and Windows GUI validation is unfinished
-- **−** Shared browser flow was validated with Codex only, not Claude
-- **−** Needs Node 26, Rust 1.90 and your own Codex or Claude sign-in
-
-<sub>no GPU · Needs Node 26, Rust 1.90, Codex CLI and/or Claude Code sign-in, Google Chrome (shared browser) · Models: Codex, Claude Code · [Repo](https://github.com/openyak/openyak) · [📖 Docs ↗](https://github.com/openyak/openyak/blob/main/docs/native-agent-runtime.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openyak/)</sub>
-
 <a name="gemini-cli-desktop"></a>
-### #&#8288;338 [gemini-cli-desktop](https://github.com/piebald-ai/gemini-cli-desktop) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (12) · Freshness: active (88) · Maintenance: patchy (45) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 524 · MIT · Nov 2026</sub>
+### #&#8288;337 [gemini-cli-desktop](https://github.com/piebald-ai/gemini-cli-desktop) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (12) · Freshness: active (88) · Maintenance: patchy (45) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 524 · MIT · Nov 2026</sub>
 
 **Desktop and web GUI for Gemini CLI and Qwen Code.**
 
@@ -6068,7 +6050,7 @@ Tauri desktop app and Rocket web server that wrap Gemini CLI and Qwen Code in a 
 <sub>no GPU · Needs Gemini CLI or Qwen Code, Rust, Node.js, pnpm and just (build from source) · Models: Gemini 3 Pro/Flash, Gemini 2.5 Pro/Flash, Qwen Code, custom OpenAI providers · port 1858 · [Repo](https://github.com/piebald-ai/gemini-cli-desktop) · [🌐 Site ↗](https://piebald.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gemini-cli-desktop/)</sub>
 
 <a name="biscuit"></a>
-### #&#8288;339 [biscuit](https://github.com/tomlin7/biscuit) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 265 · MIT · Nov 2026</sub>
+### #&#8288;338 [biscuit](https://github.com/tomlin7/biscuit) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 265 · MIT · Dec 2026</sub>
 
 **Native Tkinter code editor in Python with LSP, debugger and LLM agents.**
 
@@ -6086,7 +6068,7 @@ Biscuit is a desktop code editor written in Python on Tkinter, installed from Py
 <sub>no GPU · Needs Python 3.10+, Tkinter, ripgrep · Models: Anthropic Claude (claude-4-5 opus/sonnet/haiku), Google Gemini (2-5 flash/pro) · [Repo](https://github.com/tomlin7/biscuit) · [📖 Docs ↗](https://tomlin7.github.io/biscuit) · [🌐 Site ↗](https://biscuit-extensions.github.io/marketplace/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/biscuit/)</sub>
 
 <a name="pocketflow-tutorial-codebase-knowledge"></a>
-### #&#8288;340 [pocketflow-tutorial-codebase-knowledge](https://github.com/the-pocket/pocketflow-tutorial-codebase-knowledge) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: widely used (85) · Freshness: recent (65) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · May 2026</sub>
+### #&#8288;339 [pocketflow-tutorial-codebase-knowledge](https://github.com/the-pocket/pocketflow-tutorial-codebase-knowledge) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: widely used (85) · Freshness: recent (65) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · May 2026</sub>
 
 **Python CLI that turns a GitHub repo or local codebase into a tutorial.**
 
@@ -6104,7 +6086,7 @@ A Python script built on the 100-line Pocket Flow framework. It crawls a GitHub 
 <sub>no GPU · Docker · Needs LLM API key (Gemini by default), GitHub token (optional) · Models: Gemini 2.5 Pro (default), Claude 3.7, OpenAI o1, XAI, Ollama · [Repo](https://github.com/the-pocket/pocketflow-tutorial-codebase-knowledge) · [▶️ Demo ↗](https://the-pocket.github.io/PocketFlow-Tutorial-Codebase-Knowledge/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pocketflow-tutorial-codebase-knowledge/)</sub>
 
 <a name="dmux"></a>
-### #&#8288;341 [dmux](https://github.com/standardagents/dmux) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (48) · Freshness: active (95) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Aug 2026</sub>
+### #&#8288;340 [dmux](https://github.com/standardagents/dmux) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (48) · Freshness: active (95) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Aug 2026</sub>
 
 **tmux manager that runs coding agents in separate git worktrees.**
 
@@ -6122,7 +6104,7 @@ dmux opens a tmux pane per task, each with its own git worktree and branch, and 
 <sub>no GPU · Needs tmux 3.0+, Node.js 18+, Git 2.20+, at least one agent CLI · Models: Claude Code, Codex, OpenCode, Cline CLI, Gemini CLI · [Repo](https://github.com/standardagents/dmux) · [📖 Docs ↗](https://dmux.ai) · [🌐 Site ↗](https://dmux.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dmux/)</sub>
 
 <a name="vibe-figma"></a>
-### #&#8288;342 [vibe_figma](https://github.com/vibeflowing-inc/vibe_figma) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 854 · AGPL-3.0 · Oct 2026</sub>
+### #&#8288;341 [vibe_figma](https://github.com/vibeflowing-inc/vibe_figma) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 854 · AGPL-3.0 · Oct 2026</sub>
 
 **CLI and REST API that convert Figma frames into React and Tailwind components.**
 
@@ -6139,8 +6121,26 @@ VibeFigma fetches a Figma frame through the official Figma API using a personal 
 
 <sub>no GPU · Docker · Needs Figma personal access token, Google Generative AI API key (optional, for --clean), Bun (for API server) · Models: Google Generative AI (optional code cleanup) · port 3000 · [Repo](https://github.com/vibeflowing-inc/vibe_figma) · [▶️ Demo ↗](https://ui.vibeflow.ai) · [🌐 Site ↗](https://ui.vibeflow.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vibe-figma/)</sub>
 
+<a name="openyak"></a>
+### #&#8288;342 [openyak](https://github.com/openyak/openyak) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 695 · Apache-2.0 · Sep 2026</sub>
+
+**Desktop GUI for Codex and Claude Code with a shared browser.**
+
+OpenYak is an Electron and React desktop app with a Rust and SQLite core that wraps Codex (App Server) and Claude Code (Claude Agent SDK) in one chat workspace. It keeps projects, tasks and transcripts locally, opens Markdown, HTML, PDF, DOCX and code in tabs, and offers a Playwright MCP browser that user and agent can both control. It is v2 alpha.
+
+- **+** Drives Codex via native App Server and Claude Code via Agent SDK, with ACP as an option
+- **+** Projects, tasks and transcripts stored locally in SQLite through a Rust core
+- **+** Persistent file tabs for Markdown, sandboxed HTML, PDF, DOCX and highlighted code
+- **+** Shared Playwright MCP browser lets you take over the agent's page and hand it back
+- **−** Alpha status; packaged installers are not available yet, so it runs from source
+- **−** Linux and Windows GUI validation is unfinished
+- **−** Shared browser flow was validated with Codex only, not Claude
+- **−** Needs Node 26, Rust 1.90 and your own Codex or Claude sign-in
+
+<sub>no GPU · Needs Node 26, Rust 1.90, Codex CLI and/or Claude Code sign-in, Google Chrome (shared browser) · Models: Codex, Claude Code · [Repo](https://github.com/openyak/openyak) · [📖 Docs ↗](https://github.com/openyak/openyak/blob/main/docs/native-agent-runtime.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openyak/)</sub>
+
 <a name="tura"></a>
-### #&#8288;343 [tura](https://github.com/tura-ai/tura) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 668 · AGPL-3.0 · Oct 2026</sub>
+### #&#8288;343 [tura](https://github.com/tura-ai/tura) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 667 · AGPL-3.0 · Oct 2026</sub>
 
 **Rust coding-agent runtime that batches tool calls into one command graph.**
 
@@ -6248,7 +6248,7 @@ Container Use is an MCP server and CLI, written in Go on top of Dagger, that run
 <sub>no GPU · Needs Dagger, git, MCP-compatible agent · Models: any model via MCP-compatible agents · [Repo](https://github.com/dagger/container-use) · [📖 Docs ↗](https://container-use.com/quickstart) · [🌐 Site ↗](https://container-use.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/container-use/)</sub>
 
 <a name="velocity"></a>
-### #&#8288;349 [velocity](https://github.com/ishandutta2007/velocity) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 570 · GPL-2.0 · Nov 2026</sub>
+### #&#8288;349 [velocity](https://github.com/ishandutta2007/velocity) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 569 · GPL-2.0 · Nov 2026</sub>
 
 **Web IDE for delegating coding tasks to parallel agents on any LLM.**
 
@@ -6643,7 +6643,7 @@ A Swift macOS app that works against a Hermes Agent install on the same Mac or o
 <sub>no GPU · Needs Hermes Agent, python3, hermes CLI, SSH (for remote hosts) · [Repo](https://github.com/dodo-reach/hermes-desktop) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hermes-desktop/)</sub>
 
 <a name="deeptide"></a>
-### #&#8288;371 [deeptide](https://github.com/paean-ai/deeptide) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (35) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Aug 2026</sub>
+### #&#8288;371 [deeptide](https://github.com/paean-ai/deeptide) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (34) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Aug 2026</sub>
 
 **Terminal coding agent for DeepSeek, with Rust CLI and desktop GUI.**
 
@@ -6961,8 +6961,26 @@ Design2Code takes an uploaded image of a sketch, wireframe, Figma or XD design a
 
 <sub>Needs Vercel (documented deploy target) · [Repo](https://github.com/mostafasadeghi97/design2code) · [▶️ Demo ↗](https://design2code.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/design2code/)</sub>
 
+<a name="inferoa"></a>
+### #&#8288;389 [inferoa](https://github.com/agentic-in/inferoa) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (15) · Freshness: active (80) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 570 · Apache-2.0 · Jun 2026</sub>
+
+**Terminal coding agent with a durable /loop mode and prefix-cache-aware context.**
+
+Inferoa is a TypeScript terminal (TUI) agent harness installed from npm. Its /loop command carries an objective across tasks, verification and recovery until the work is proven, while /plan and /tokenmaxxing expose plans and token and cache pressure. It builds on vLLM, vLLM Semantic Router, CodeGraph and RTK for serving, model routing and context reduction.
+
+- **+** /loop keeps objective, attempts, verification evidence and decisions across loop tasks
+- **+** Prompt epochs and deterministic tool schemas aim to preserve reusable prefix cache
+- **+** Routes models by cost, privacy and capability via vLLM Semantic Router
+- **+** npm install with interactive setup for endpoint, model and vault-backed API key
+- **−** README installs the @dev tag, which tracks main rather than a stable release
+- **−** No benchmarks or measured token or cache savings in the README
+- **−** Routing and self-hosted serving depend on separately run vLLM components
+- **−** Terminal-only interface; no web UI or editor integration described
+
+<sub>GPU optional · Needs Node.js/npm, vLLM (optional), vLLM Semantic Router (optional), vLLM Omni (optional), CodeGraph, RTK · Models: Configurable model endpoints via inferoa setup, Self-hosted vLLM, Multimodal via vLLM Omni · [Repo](https://github.com/agentic-in/inferoa) · [📖 Docs ↗](https://inferoa.agentic-in.ai/docs/intro) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/inferoa/)</sub>
+
 <a name="bivor"></a>
-### #&#8288;389 [bivor](https://github.com/ryanlab/bivor) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (1) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 197 · MIT · Aug 2026</sub>
+### #&#8288;390 [bivor](https://github.com/ryanlab/bivor) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (1) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 197 · MIT · Aug 2026</sub>
 
 **macOS desktop app for running pi coding agent sessions in parallel.**
 
@@ -6980,7 +6998,7 @@ Bivor is an Electron and React desktop app for macOS that wraps the pi coding ag
 <sub>no GPU · Needs pi coding agent SDK, Node.js >= 20 (build from source), pnpm (build from source), E2B (optional), Tavily (optional), Vercel (optional) · Models: Providers from the pi SDK catalog, Custom providers via models.json, OAuth for Claude Pro, ChatGPT, Copilot · [Repo](https://github.com/ryanlab/bivor) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bivor/)</sub>
 
 <a name="aiac"></a>
-### #&#8288;390 [aiac](https://github.com/gofireflyio/aiac) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: popular (64) · Freshness: quiet (29) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · Apache-2.0 · Mar 2026</sub>
+### #&#8288;391 [aiac](https://github.com/gofireflyio/aiac) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: popular (64) · Freshness: quiet (29) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · Apache-2.0 · Mar 2026</sub>
 
 **CLI that generates Terraform, Dockerfiles, k8s manifests and queries from prompts.**
 
@@ -6998,7 +7016,7 @@ aiac is a Go command line tool and library that sends a prompt such as "terrafor
 <sub>no GPU · Docker · Needs OpenAI API key, Amazon Bedrock account, or Ollama server · Models: OpenAI, Azure OpenAI, Amazon Bedrock, Ollama · [Repo](https://github.com/gofireflyio/aiac) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aiac/)</sub>
 
 <a name="shotgun"></a>
-### #&#8288;391 [shotgun](https://github.com/shotgun-sh/shotgun) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (20) · Freshness: recent (60) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 687 · MIT · Apr 2026</sub>
+### #&#8288;392 [shotgun](https://github.com/shotgun-sh/shotgun) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (20) · Freshness: recent (60) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 687 · MIT · Apr 2026</sub>
 
 **Terminal UI that researches your repo and writes staged specs for coding agents.**
 
@@ -7015,26 +7033,8 @@ Shotgun is a Python terminal app that indexes your repository locally with tree-
 
 <sub>no GPU · Docker · Needs uv, Python 3.11+, OpenAI, Anthropic or Gemini API key (or Shotgun credits), Context7 API key (optional) · Models: OpenAI, Anthropic, Google Gemini · [Repo](https://github.com/shotgun-sh/shotgun) · [🌐 Site ↗](https://shotgun.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shotgun/)</sub>
 
-<a name="inferoa"></a>
-### #&#8288;392 [inferoa](https://github.com/agentic-in/inferoa) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (14) · Freshness: active (80) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 570 · Apache-2.0 · Jun 2026</sub>
-
-**Terminal coding agent with a durable /loop mode and prefix-cache-aware context.**
-
-Inferoa is a TypeScript terminal (TUI) agent harness installed from npm. Its /loop command carries an objective across tasks, verification and recovery until the work is proven, while /plan and /tokenmaxxing expose plans and token and cache pressure. It builds on vLLM, vLLM Semantic Router, CodeGraph and RTK for serving, model routing and context reduction.
-
-- **+** /loop keeps objective, attempts, verification evidence and decisions across loop tasks
-- **+** Prompt epochs and deterministic tool schemas aim to preserve reusable prefix cache
-- **+** Routes models by cost, privacy and capability via vLLM Semantic Router
-- **+** npm install with interactive setup for endpoint, model and vault-backed API key
-- **−** README installs the @dev tag, which tracks main rather than a stable release
-- **−** No benchmarks or measured token or cache savings in the README
-- **−** Routing and self-hosted serving depend on separately run vLLM components
-- **−** Terminal-only interface; no web UI or editor integration described
-
-<sub>GPU optional · Needs Node.js/npm, vLLM (optional), vLLM Semantic Router (optional), vLLM Omni (optional), CodeGraph, RTK · Models: Configurable model endpoints via inferoa setup, Self-hosted vLLM, Multimodal via vLLM Omni · [Repo](https://github.com/agentic-in/inferoa) · [📖 Docs ↗](https://inferoa.agentic-in.ai/docs/intro) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/inferoa/)</sub>
-
 <a name="talkcody"></a>
-### #&#8288;393 [talkcody](https://github.com/talkcody/talkcody) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (10) · Freshness: recent (72) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 481 · MIT · May 2026</sub>
+### #&#8288;393 [talkcody](https://github.com/talkcody/talkcody) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: niche (10) · Freshness: recent (72) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 481 · MIT · May 2026</sub>
 
 **Desktop AI coding agent with parallel tasks and any model provider.**
 
@@ -7285,7 +7285,7 @@ gptstudio is an R package that adds LLM chat and text-editing addins to RStudio.
 <sub>no GPU · Needs R, RStudio, API key for chosen provider, Ollama (optional, for local models) · Models: OpenAI, Anthropic, HuggingFace, Ollama, Perplexity · [Repo](https://github.com/michelnivard/gptstudio) · [📖 Docs ↗](https://michelnivard.github.io/gptstudio/articles/openai.html) · [🌐 Site ↗](https://michelnivard.github.io/gptstudio/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gptstudio/)</sub>
 
 <a name="flame-code-vlm"></a>
-### #&#8288;407 [flame-code-vlm](https://github.com/flame-code-vlm/flame-code-vlm) <sub>score [12](../README.md#-how-we-rank "Score 12/100. Adoption: niche (14) · Freshness: quiet (26) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 564 · Apache-2.0 · Feb 2026</sub>
+### #&#8288;407 [flame-code-vlm](https://github.com/flame-code-vlm/flame-code-vlm) <sub>score [12](../README.md#-how-we-rank "Score 12/100. Adoption: niche (14) · Freshness: quiet (26) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 563 · Apache-2.0 · Feb 2026</sub>
 
 **Research code for training a screenshot-to-React vision-language model.**
 

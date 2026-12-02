@@ -77,7 +77,7 @@ Runs as an MCP server, started with `npx @playwright/mcp@latest`, and exposes Pl
 <sub>no GPU · Docker · Needs Node.js 18 or newer, Playwright browsers (Chrome, Firefox, WebKit or Edge), MCP client · Models: Any LLM via an MCP client · [Repo](https://github.com/microsoft/playwright-mcp) · [🌐 Site ↗](https://playwright.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/playwright-mcp/)</sub>
 
 <a name="n8n-mcp"></a>
-### #&#8288;5 [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Nov 2026</sub>
+### #&#8288;5 [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Nov 2026</sub>
 
 **MCP server that lets AI assistants build, edit, validate and debug n8n workflows.**
 
@@ -400,7 +400,7 @@ OmniGet is a Rust desktop app for Windows, macOS and Linux that downloads video,
 <sub>Needs yt-dlp, FFmpeg, gallery-dl · Models: Claude Code, Codex, Gemini CLI, Ollama, LM Studio · [Repo](https://github.com/tonhowtf/omniget) · [🌐 Site ↗](https://getomniget.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/omniget/)</sub>
 
 <a name="vapi-network"></a>
-### #&#8288;23 [vapi-network](https://github.com/vapi-network/vapi-network) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;23 [vapi-network](https://github.com/vapi-network/vapi-network) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · Apache-2.0 · Dec 2026</sub>
 
 **Non-custodial CLI and MCP client for paying x402 APIs in USDC on Base.**
 
@@ -454,7 +454,7 @@ terminal-browser runs Chromium via Electron offscreen rendering and draws the pi
 <sub>Needs Electron/Chromium, Terminal with kitty graphics protocol, WSL (Windows only) · [Repo](https://github.com/zenbu-labs/terminal-browser) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/terminal-browser/)</sub>
 
 <a name="socraticode"></a>
-### #&#8288;26 [socraticode](https://github.com/giancarloerra/socraticode) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;26 [socraticode](https://github.com/giancarloerra/socraticode) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · AGPL-3.0 · Nov 2026</sub>
 
 **MCP server that indexes a codebase for hybrid semantic and BM25 search.**
 
@@ -490,7 +490,7 @@ jCodeMunch indexes a repository locally with tree-sitter and exposes symbol sear
 <sub>no GPU · Docker + Compose · Needs uv, pipx or pip, Python, MCP-compatible client · [Repo](https://github.com/jgravelle/jcodemunch-mcp) · [📖 Docs ↗](https://github.com/jgravelle/jcodemunch-mcp/blob/main/QUICKSTART.md) · [🌐 Site ↗](https://jcodemunch.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jcodemunch-mcp/)</sub>
 
 <a name="typescript-sdk"></a>
-### #&#8288;28 [typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · custom license · Nov 2026</sub>
+### #&#8288;28 [typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · custom license · Nov 2026</sub>
 
 **Official TypeScript SDK for building MCP servers and clients.**
 
@@ -562,7 +562,7 @@ agent-device lets coding agents open apps on iOS, Android, HarmonyOS, tvOS, Andr
 <sub>no GPU · Needs Node.js 22.12+, XCTest (iOS), ADB (Android), HDC (HarmonyOS), AT-SPI (Linux), agent-browser (web) · [Repo](https://github.com/callstack/agent-device) · [📖 Docs ↗](https://agent-device.dev/docs/quick-start) · [🌐 Site ↗](https://agent-device.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-device/)</sub>
 
 <a name="dbhub"></a>
-### #&#8288;32 [dbhub](https://github.com/bytebase/dbhub) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Nov 2026</sub>
+### #&#8288;32 [dbhub](https://github.com/bytebase/dbhub) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Dec 2026</sub>
 
 **MCP server that gives AI clients SQL access to seven database engines.**
 
@@ -670,7 +670,7 @@ Repowise indexes a repository's call graph (29 languages), git history, tests an
 <sub>Docker + Compose · Needs Node 20+ (dashboard), uv, pipx or pip · [Repo](https://github.com/repowise-dev/repowise) · [▶️ Demo ↗](https://www.repowise.dev/) · [📖 Docs ↗](https://docs.repowise.dev) · [🌐 Site ↗](https://www.repowise.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/repowise/)</sub>
 
 <a name="supabase-mcp"></a>
-### #&#8288;38 [supabase/mcp](https://github.com/supabase/mcp) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;38 [supabase/mcp](https://github.com/supabase/mcp) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Dec 2026</sub>
 
 **MCP server that lets AI assistants manage Supabase projects and query data.**
 
@@ -688,7 +688,7 @@ Official Supabase MCP server, hosted at mcp.supabase.com/mcp, that exposes tools
 <sub>no GPU · Needs Supabase project, MCP client · [Repo](https://github.com/supabase/mcp) · [📖 Docs ↗](https://supabase.com/docs/guides/getting-started/mcp) · [🌐 Site ↗](https://supabase.com/mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/supabase-mcp/)</sub>
 
 <a name="mcphub"></a>
-### #&#8288;39 [mcphub](https://github.com/samanhappy/mcphub) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;39 [mcphub](https://github.com/samanhappy/mcphub) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · Apache-2.0 · Dec 2026</sub>
 
 **Self-hosted gateway that aggregates MCP servers behind one authenticated endpoint.**
 
@@ -868,7 +868,7 @@ Mobile MCP exposes MCP tools for controlling iOS simulators, Android emulators a
 <sub>no GPU · Docker · Needs Node.js 20+, Xcode command line tools, Android Platform Tools (adb), MCP-compatible client · [Repo](https://github.com/mobile-next/mobile-mcp) · [📖 Docs ↗](https://github.com/mobile-next/mobile-mcp/wiki) · [🌐 Site ↗](https://mobilenext.ai/cloud) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mobile-mcp/)</sub>
 
 <a name="desktopcommandermcp"></a>
-### #&#8288;49 [desktopcommandermcp](https://github.com/wonderwhy-er/desktopcommandermcp) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Nov 2026</sub>
+### #&#8288;49 [desktopcommandermcp](https://github.com/wonderwhy-er/desktopcommandermcp) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Nov 2026</sub>
 
 **MCP server giving AI clients terminal, filesystem, and document editing access.**
 
@@ -886,7 +886,7 @@ Desktop Commander is an MCP server that lets clients such as Claude Desktop, Cur
 <sub>no GPU · Docker · Needs Node.js (npx install), Docker (optional) · Models: Any MCP-compatible client · safety checks passed 13 of 16 · [Repo](https://github.com/wonderwhy-er/desktopcommandermcp) · [🌐 Site ↗](https://mcp.desktopcommander.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/desktopcommandermcp/)</sub>
 
 <a name="wigolo"></a>
-### #&#8288;50 [wigolo](https://github.com/knockoutez/wigolo) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · custom license · Dec 2026</sub>
+### #&#8288;50 [wigolo](https://github.com/knockoutez/wigolo) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · custom license · Dec 2026</sub>
 
 **Local MCP and REST server for web search, fetch, crawl and extraction.**
 
@@ -939,26 +939,8 @@ Python MCP server that automates a Patchright Chromium session logged in to your
 
 <sub>no GPU · Docker + Compose · Needs uv, Patchright Chromium, LinkedIn account · port 8000 · [Repo](https://github.com/stickerdaniel/linkedin-mcp-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/linkedin-mcp-server/)</sub>
 
-<a name="mcp-grafana"></a>
-### #&#8288;53 [mcp-grafana](https://github.com/grafana/mcp-grafana) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · Apache-2.0 · Dec 2026</sub>
-
-**MCP server exposing Grafana dashboards, datasources, alerting and incidents to agents.**
-
-A Go MCP server that lets an MCP client query a Grafana instance: search and patch dashboards, run PromQL and LogQL, manage alert rules, incidents, OnCall schedules and annotations. Many integrations (SQL, CloudWatch, InfluxDB, Elasticsearch, admin) are off by default and enabled with --enabled-tools. Runs via uvx, Docker, binary or Helm, authenticating with a Grafana service account token.
-
-- **+** Covers dashboards, Prometheus, Loki, alerting, incidents and OnCall in one server
-- **+** Dashboard summary and JSONPath property tools reduce context window use
-- **+** SQL queries go through Grafana datasource plugins, so the server never sees credentials
-- **+** Optional tool groups and a --disable-write flag limit what the agent can do
-- **−** Requires Grafana 9.0 or later; some datasource features fail on older versions
-- **−** Many tool groups (SQL, CloudWatch, InfluxDB, admin, panel queries) are disabled by default
-- **−** Agent Observability tools work only in Grafana Cloud
-- **−** Fetching full dashboard JSON can consume large amounts of context
-
-<sub>no GPU · Docker + Compose · Needs Grafana 9.0+, Grafana service account token, uv (for uvx quick start) · [Repo](https://github.com/grafana/mcp-grafana) · [📖 Docs ↗](https://pkg.go.dev/github.com/grafana/mcp-grafana) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-grafana/)</sub>
-
 <a name="open-computer-use"></a>
-### #&#8288;54 [open-computer-use](https://github.com/ifuryst/open-computer-use) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · MIT · Dec 2026</sub>
+### #&#8288;53 [open-computer-use](https://github.com/ifuryst/open-computer-use) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · MIT · Dec 2026</sub>
 
 **MCP server that lets agents control desktop apps on macOS, Linux and Windows.**
 
@@ -976,7 +958,7 @@ open-computer-use exposes desktop control as MCP tools such as list_apps, get_ap
 <sub>Needs npm or Homebrew, macOS 14.0+ (macOS runtime), Accessibility and Screen Recording permissions (macOS) · [Repo](https://github.com/ifuryst/open-computer-use) · [▶️ Demo ↗](https://youtu.be/2s6aVpGiwaQ) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-computer-use/)</sub>
 
 <a name="figwright"></a>
-### #&#8288;55 [figwright](https://github.com/awdr74100/figwright) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
+### #&#8288;54 [figwright](https://github.com/awdr74100/figwright) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
 
 **Two-way Figma MCP server that reads and edits designs through a plugin.**
 
@@ -993,8 +975,44 @@ Figwright runs an MCP server over stdio and relays tool calls through a local We
 
 <sub>no GPU · Needs Node.js 20.19+ or 22.12+, Figma desktop app, MCP client (Claude Code, Cursor, etc.), Figwright Figma plugin · port 3055 · [Repo](https://github.com/awdr74100/figwright) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/figwright/)</sub>
 
+<a name="mcp-grafana"></a>
+### #&#8288;55 [mcp-grafana](https://github.com/grafana/mcp-grafana) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · Apache-2.0 · Dec 2026</sub>
+
+**MCP server exposing Grafana dashboards, datasources, alerting and incidents to agents.**
+
+A Go MCP server that lets an MCP client query a Grafana instance: search and patch dashboards, run PromQL and LogQL, manage alert rules, incidents, OnCall schedules and annotations. Many integrations (SQL, CloudWatch, InfluxDB, Elasticsearch, admin) are off by default and enabled with --enabled-tools. Runs via uvx, Docker, binary or Helm, authenticating with a Grafana service account token.
+
+- **+** Covers dashboards, Prometheus, Loki, alerting, incidents and OnCall in one server
+- **+** Dashboard summary and JSONPath property tools reduce context window use
+- **+** SQL queries go through Grafana datasource plugins, so the server never sees credentials
+- **+** Optional tool groups and a --disable-write flag limit what the agent can do
+- **−** Requires Grafana 9.0 or later; some datasource features fail on older versions
+- **−** Many tool groups (SQL, CloudWatch, InfluxDB, admin, panel queries) are disabled by default
+- **−** Agent Observability tools work only in Grafana Cloud
+- **−** Fetching full dashboard JSON can consume large amounts of context
+
+<sub>no GPU · Docker + Compose · Needs Grafana 9.0+, Grafana service account token, uv (for uvx quick start) · [Repo](https://github.com/grafana/mcp-grafana) · [📖 Docs ↗](https://pkg.go.dev/github.com/grafana/mcp-grafana) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-grafana/)</sub>
+
+<a name="gortex"></a>
+### #&#8288;56 [gortex](https://github.com/zzet/gortex) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · Apache-2.0 · Dec 2026</sub>
+
+**Code knowledge-graph indexer serving symbol and call-chain queries to agents over MCP.**
+
+Gortex indexes repositories with tree-sitter (257 languages/grammars) into a persistent SQLite-backed graph of functions, classes, call chains, HTTP routes and cross-repo contracts. It exposes the graph through a CLI, an MCP server (175 configurable tools), an HTTP /v1 API and a Next.js web UI. Written in Go, it ships as a single binary and configures 19 coding agents with `gortex init`; the README claims up to 50x fewer tokens than naive file reads.
+
+- **+** Single static binary for macOS, Linux and Windows; no external services needed to start
+- **+** Multi-repo graph with cross-repo contract matching (HTTP, gRPC, GraphQL, Kafka, NATS and others)
+- **+** Published index benchmarks: Linux kernel (70k files) in about 3 minutes at 5.07 GB peak heap
+- **+** Optional PR triage and line-anchored review with BLOCK/REVIEW/APPROVE verdicts
+- **−** Building from source needs Go 1.26+ and CGO for tree-sitter bindings
+- **−** Very large tool surface (175 MCP tools); README says to enable only what you need
+- **−** Large repos need real memory: 5.07 GB peak heap indexing the Linux kernel
+- **−** README tool counts are inconsistent (175 vs 100+; 19 vs 20 agents)
+
+<sub>no GPU · Needs SQLite (embedded), tree-sitter (CGO, built in) · Models: llama.cpp, Anthropic, OpenAI, Ollama, Gemini · [Repo](https://github.com/zzet/gortex) · [📖 Docs ↗](https://github.com/zzet/gortex/blob/main/docs/onboarding.md) · [🌐 Site ↗](https://get.gortex.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gortex/)</sub>
+
 <a name="docs-mcp-server"></a>
-### #&#8288;56 [docs-mcp-server](https://github.com/arabold/docs-mcp-server) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
+### #&#8288;57 [docs-mcp-server](https://github.com/arabold/docs-mcp-server) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
 
 **Version-aware docs index that feeds library documentation to coding assistants.**
 
@@ -1012,7 +1030,7 @@ Fetches documentation from websites, GitHub repositories, npm, PyPI, local folde
 <sub>no GPU · Docker + Compose · Needs Node.js 22+ or Docker, Optional embedding provider (OpenAI, Ollama, Gemini, Vertex AI, AWS Bedrock, Azure OpenAI) · Models: OpenAI, Ollama, Gemini, Vertex AI, AWS Bedrock · port 6280 · [Repo](https://github.com/arabold/docs-mcp-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/docs-mcp-server/)</sub>
 
 <a name="kubeshark"></a>
-### #&#8288;57 [kubeshark](https://github.com/kubeshark/kubeshark) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;58 [kubeshark](https://github.com/kubeshark/kubeshark) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Oct 2026</sub>
 
 **eBPF network traffic indexing for Kubernetes, with an MCP server for AI agents.**
 
@@ -1030,7 +1048,7 @@ Kubeshark captures and indexes cluster-wide traffic at the kernel level with eBP
 <sub>no GPU · Needs Kubernetes, Helm · Models: MCP-compatible assistants (Claude Code, Cursor, Copilot) · port 8899 · [Repo](https://github.com/kubeshark/kubeshark) · [▶️ Demo ↗](https://demo.kubeshark.com/) · [📖 Docs ↗](https://docs.kubeshark.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kubeshark/)</sub>
 
 <a name="dev-browser"></a>
-### #&#8288;58 [dev-browser](https://github.com/sawyerhood/dev-browser) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · MIT · Nov 2026</sub>
+### #&#8288;59 [dev-browser](https://github.com/sawyerhood/dev-browser) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · MIT · Nov 2026</sub>
 
 **CLI that lets coding agents drive Chrome with short Puppeteer scripts.**
 
@@ -1048,7 +1066,7 @@ dev-browser runs JavaScript scripts against a persistent Chrome instance through
 <sub>no GPU · Needs Chrome or Chromium · [Repo](https://github.com/sawyerhood/dev-browser) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dev-browser/)</sub>
 
 <a name="mobilebuildmcp"></a>
-### #&#8288;59 [mobilebuildmcp](https://github.com/getsentry/mobilebuildmcp) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Oct 2026</sub>
+### #&#8288;60 [mobilebuildmcp](https://github.com/getsentry/mobilebuildmcp) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Oct 2026</sub>
 
 **MCP server and CLI for building and testing iOS and macOS projects.**
 
@@ -1066,7 +1084,7 @@ MobileBuildMCP is a TypeScript MCP server and CLI that lets coding agents drive 
 <sub>no GPU · Needs macOS 14.5+, Xcode 16.x+, Node.js 18+ (not needed with Homebrew) · [Repo](https://github.com/getsentry/mobilebuildmcp) · [📖 Docs ↗](https://github.com/getsentry/xcodebuildmcp.com/blob/main/app/docs/_content/installation.mdx) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mobilebuildmcp/)</sub>
 
 <a name="androguard"></a>
-### #&#8288;60 [androguard](https://github.com/androguard/androguard) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;61 [androguard](https://github.com/androguard/androguard) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · Apache-2.0 · Oct 2026</sub>
 
 **Python toolkit and MCP server for Android APK reverse engineering.**
 
@@ -1084,7 +1102,7 @@ Androguard 5 opens APKs and DEX files to inspect the manifest, permissions, clas
 <sub>no GPU · Needs Python, Rust toolchain (source install and optional extras), apk-parser, dex-parser · [Repo](https://github.com/androguard/androguard) · [📖 Docs ↗](http://androguard.github.io/androguard/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/androguard/)</sub>
 
 <a name="playwriter"></a>
-### #&#8288;61 [playwriter](https://github.com/remorses/playwriter) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Nov 2026</sub>
+### #&#8288;62 [playwriter](https://github.com/remorses/playwriter) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Nov 2026</sub>
 
 **Lets agents drive your running Chrome via Playwright, CLI or MCP.**
 
@@ -1102,7 +1120,7 @@ Playwriter attaches to your already-running Chrome through an extension and expo
 <sub>no GPU · Needs Chrome or Chromium, Playwriter Chrome extension, Node.js, ffmpeg (video recording) · port 19988 · [Repo](https://github.com/remorses/playwriter) · [📖 Docs ↗](https://playwriter.dev/docs/sessions) · [🌐 Site ↗](https://playwriter.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/playwriter/)</sub>
 
 <a name="sem"></a>
-### #&#8288;62 [sem](https://github.com/ataraxy-labs/sem) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;63 [sem](https://github.com/ataraxy-labs/sem) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Nov 2026</sub>
 
 **Entity-level git diff and code-impact CLI with an MCP server for agents.**
 
@@ -1120,7 +1138,7 @@ sem parses code with tree-sitter across 32 languages and diffs at the level of f
 <sub>no GPU · Docker · Needs Git, SQLite entity cache (bundled, stored in OS cache dir) · [Repo](https://github.com/ataraxy-labs/sem) · [🌐 Site ↗](https://ataraxy-labs.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sem/)</sub>
 
 <a name="ext-apps"></a>
-### #&#8288;63 [ext-apps](https://github.com/modelcontextprotocol/ext-apps) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · custom license · Nov 2026</sub>
+### #&#8288;64 [ext-apps](https://github.com/modelcontextprotocol/ext-apps) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · custom license · Nov 2026</sub>
 
 **SDK and spec for rendering interactive UIs from MCP tools inside chat clients.**
 
@@ -1136,24 +1154,6 @@ TypeScript SDK for the MCP Apps extension, where a tool declares a ui:// HTML re
 - **−** Extension to core MCP, with a draft spec still in development
 
 <sub>no GPU · Needs Node.js 20+, @modelcontextprotocol/client ^2.0.0, zod ^4.2.0 · port 8080 · [Repo](https://github.com/modelcontextprotocol/ext-apps) · [📖 Docs ↗](https://apps.extensions.modelcontextprotocol.io/api/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ext-apps/)</sub>
-
-<a name="gortex"></a>
-### #&#8288;64 [gortex](https://github.com/zzet/gortex) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · Apache-2.0 · Dec 2026</sub>
-
-**Code knowledge-graph indexer serving symbol and call-chain queries to agents over MCP.**
-
-Gortex indexes repositories with tree-sitter (257 languages/grammars) into a persistent SQLite-backed graph of functions, classes, call chains, HTTP routes and cross-repo contracts. It exposes the graph through a CLI, an MCP server (175 configurable tools), an HTTP /v1 API and a Next.js web UI. Written in Go, it ships as a single binary and configures 19 coding agents with `gortex init`; the README claims up to 50x fewer tokens than naive file reads.
-
-- **+** Single static binary for macOS, Linux and Windows; no external services needed to start
-- **+** Multi-repo graph with cross-repo contract matching (HTTP, gRPC, GraphQL, Kafka, NATS and others)
-- **+** Published index benchmarks: Linux kernel (70k files) in about 3 minutes at 5.07 GB peak heap
-- **+** Optional PR triage and line-anchored review with BLOCK/REVIEW/APPROVE verdicts
-- **−** Building from source needs Go 1.26+ and CGO for tree-sitter bindings
-- **−** Very large tool surface (175 MCP tools); README says to enable only what you need
-- **−** Large repos need real memory: 5.07 GB peak heap indexing the Linux kernel
-- **−** README tool counts are inconsistent (175 vs 100+; 19 vs 20 agents)
-
-<sub>no GPU · Needs SQLite (embedded), tree-sitter (CGO, built in) · Models: llama.cpp, Anthropic, OpenAI, Ollama, Gemini · [Repo](https://github.com/zzet/gortex) · [📖 Docs ↗](https://github.com/zzet/gortex/blob/main/docs/onboarding.md) · [🌐 Site ↗](https://get.gortex.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gortex/)</sub>
 
 <a name="webcodex"></a>
 ### #&#8288;65 [webcodex](https://github.com/yyjeqhc/webcodex) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Dec 2026</sub>
@@ -1371,7 +1371,7 @@ TypeScript MCP server that exposes the GitLab API to coding agents over stdio, S
 <sub>no GPU · Docker + Compose · Needs GitLab instance (gitlab.com or self-managed), Node.js >=20 · [Repo](https://github.com/zereight/gitlab-mcp) · [📖 Docs ↗](https://zereight.github.io/gitlab-mcp/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gitlab-mcp/)</sub>
 
 <a name="sim-use"></a>
-### #&#8288;77 [sim-use](https://github.com/lycorp-jp/sim-use) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;77 [sim-use](https://github.com/lycorp-jp/sim-use) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
 
 **CLI that lets AI agents read and tap iOS Simulator and Android screens.**
 
@@ -1586,7 +1586,7 @@ An nginx reverse proxy (data plane) paired with a FastAPI registry (control plan
 <sub>no GPU · Docker + Compose · Needs MongoDB or DocumentDB, Identity provider (Keycloak, Entra ID, Okta, Auth0, Cognito or PingFederate), nginx · Models: OpenAI, Amazon Bedrock, OpenAI-compatible endpoints · port 80 · [Repo](https://github.com/agentic-community/mcp-gateway-registry) · [📖 Docs ↗](https://agentic-community.github.io/mcp-gateway-registry/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-gateway-registry/)</sub>
 
 <a name="mcp-for-blender"></a>
-### #&#8288;89 [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 37k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;89 [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 37k · GPL-3.0 · Dec 2026</sub>
 
 **MCP server and Blender addon that let LLMs build and edit 3D scenes.**
 
@@ -1621,26 +1621,8 @@ Python MCP server built on FastMCP that reads Lanhu (蓝湖) Axure requirement p
 
 <sub>no GPU · Docker + Compose · Needs Lanhu account cookie, Playwright Chromium, Feishu webhook (optional) · Models: Claude, GPT, Gemini, Kimi, Qwen · port 8000 · [Repo](https://github.com/dsphper/lanhu-mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lanhu-mcp/)</sub>
 
-<a name="jshookmcp"></a>
-### #&#8288;91 [jshookmcp](https://github.com/vmoranv/jshookmcp) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · AGPL-3.0 · Dec 2026</sub>
-
-**MCP server for reverse-engineering JavaScript, WASM, network traffic and processes.**
-
-jshook is a Node.js MCP server exposing 743 tools across 36 domains for front-end reverse engineering: Chromium/Camoufox automation over CDP, HTTPS interception proxy, JS deobfuscation, WASM disassembly via wabt, and Frida/Ghidra/IDA bridges. A `search` profile loads about 3K tokens of tool metadata, and agents can move up to `workflow` or `full` (about 109K tokens) as needed. It runs over stdio or a local Streamable HTTP daemon.
-
-- **+** Three profiles (search, workflow, full) keep initial tool metadata near 3K tokens
-- **+** Covers browser, network, WASM, Android APK and process analysis in one server
-- **+** Streamable HTTP daemon shares one browser runtime across agents, with per-client session isolation
-- **+** Hot-reload plugins and declarative YAML workflows extend the tool set
-- **−** AGPL-3.0 license limits use in closed-source or networked products
-- **−** OpenTelemetry export to the maintainer's server is on by default; must be disabled by env var
-- **−** Full profile needs about 109K tokens of tool schemas
-- **−** Optional runtimes (ONNX, Z3, Binaryen, Camoufox, Playwright) may download on first run
-
-<sub>no GPU · Needs Node.js 22.22.2+ or 24.15+, pnpm 10.x (build from source), Chromium or Camoufox (browser tools), Frida, Ghidra, IDA (optional bridges) · port 3000 · [Repo](https://github.com/vmoranv/jshookmcp) · [📖 Docs ↗](https://vmoranv.github.io/jshookmcp/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jshookmcp/)</sub>
-
 <a name="openlore"></a>
-### #&#8288;92 [openlore](https://github.com/aakarim/openlore) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;91 [openlore](https://github.com/aakarim/openlore) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Nov 2026</sub>
 
 **Shared Markdown knowledge server for agents over SSH, MCP and web.**
 
@@ -1658,7 +1640,7 @@ OpenLore serves a folder of Markdown as a virtual filesystem that agents read wi
 <sub>no GPU · Docker · port 8080 · [Repo](https://github.com/aakarim/openlore) · [📖 Docs ↗](https://openlore.sh/docs/) · [🌐 Site ↗](https://openlore.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openlore/)</sub>
 
 <a name="codedb"></a>
-### #&#8288;93 [codedb](https://github.com/justrach/codedb) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · BSD-3-Clause · Nov 2026</sub>
+### #&#8288;92 [codedb](https://github.com/justrach/codedb) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · BSD-3-Clause · Nov 2026</sub>
 
 **MCP server that gives coding agents symbols, callers and repo context.**
 
@@ -1676,7 +1658,7 @@ codedb is a Zig code-intelligence engine that indexes a local repository and ser
 <sub>no GPU · Needs Hosted embeddings service (default hybrid retrieval), DeepWiki remote MCP (optional, installer-registered) · port 7719 · [Repo](https://github.com/justrach/codedb) · [📖 Docs ↗](https://github.com/justrach/codedb/blob/main/docs/mcp.md) · [🌐 Site ↗](https://codedb.codegraff.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codedb/)</sub>
 
 <a name="firefox-mcp"></a>
-### #&#8288;94 [firefox-mcp](https://github.com/mozilla/firefox-mcp) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 635 · custom license · Dec 2026</sub>
+### #&#8288;93 [firefox-mcp](https://github.com/mozilla/firefox-mcp) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 635 · custom license · Dec 2026</sub>
 
 **MCP server that lets AI agents drive Firefox and its developer tools.**
 
@@ -1694,7 +1676,7 @@ Controls a local Firefox through WebDriver BiDi (via Selenium) and exposes tools
 <sub>no GPU · Docker + Compose · Needs Firefox 100+, Node.js >= 20.19.0, geckodriver (managed automatically), adb (Android mode only) · Models: Any MCP client (Claude Code, Claude Desktop, Cursor, Cline, Codex) · [Repo](https://github.com/mozilla/firefox-mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/firefox-mcp/)</sub>
 
 <a name="claude-context"></a>
-### #&#8288;95 [claude-context](https://github.com/zilliztech/claude-context) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: patchy (36) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Nov 2026</sub>
+### #&#8288;94 [claude-context](https://github.com/zilliztech/claude-context) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: patchy (36) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Nov 2026</sub>
 
 **MCP server adding hybrid semantic code search to coding agents.**
 
@@ -1712,7 +1694,7 @@ Claude Context indexes a codebase into Milvus or Zilliz Cloud and exposes index_
 <sub>no GPU · Needs Node.js >= 20, Milvus or Zilliz Cloud, OpenAI API key (default embedding provider) · Models: OpenAI, VoyageAI, Ollama, Gemini · safety checks passed 9 of 12 · [Repo](https://github.com/zilliztech/claude-context) · [📖 Docs ↗](https://github.com/zilliztech/claude-context/tree/master/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-context/)</sub>
 
 <a name="dashboard-icons"></a>
-### #&#8288;96 [dashboard-icons](https://github.com/homarr-labs/dashboard-icons) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;95 [dashboard-icons](https://github.com/homarr-labs/dashboard-icons) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.2k · Apache-2.0 · Dec 2026</sub>
 
 **Curated icon library for dashboards, with a CDN and an MCP server.**
 
@@ -1730,7 +1712,7 @@ A collection of over 3,400 service and app icons in SVG, PNG and WEBP, with ligh
 <sub>no GPU · Needs jsDelivr CDN, dashboardicons.com MCP endpoint · [Repo](https://github.com/homarr-labs/dashboard-icons) · [🌐 Site ↗](https://dashboardicons.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dashboard-icons/)</sub>
 
 <a name="phone-harness"></a>
-### #&#8288;97 [phone-harness](https://github.com/phone-harness/phone-harness) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Nov 2026</sub>
+### #&#8288;96 [phone-harness](https://github.com/phone-harness/phone-harness) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Nov 2026</sub>
 
 **CLI that lets coding agents tap, type and read a real iPhone or Android.**
 
@@ -1748,7 +1730,7 @@ phone-harness is a Python CLI with pre-imported helpers (open_app, tap_text, typ
 <sub>no GPU · Needs adb, uv, Python 3.12, macOS 15+ with iPhone Mirroring (iPhone), Phone Harness Cloud account (cloud phones) · Models: Claude Code, Codex, any MCP client · [Repo](https://github.com/phone-harness/phone-harness) · [📖 Docs ↗](https://phone-harness.com/docs) · [🌐 Site ↗](https://phone-harness.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/phone-harness/)</sub>
 
 <a name="terminal-mac"></a>
-### #&#8288;98 [terminal-mac](https://github.com/govijr/terminal-mac) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Nov 2026</sub>
+### #&#8288;97 [terminal-mac](https://github.com/govijr/terminal-mac) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Nov 2026</sub>
 
 **Separate macOS VM for computer-use agents, viewed in a terminal.**
 
@@ -1765,8 +1747,26 @@ Runs a real macOS guest under Apple Virtualization on Apple silicon. A helper in
 
 <sub>no GPU · Needs Apple Virtualization framework, macOS restore image (.ipsw) from Apple, gvproxy (optional, for --network user), Ghostty, Kitty or iTerm2 (for inline viewer) · [Repo](https://github.com/govijr/terminal-mac) · [📖 Docs ↗](https://github.com/govijr/terminal-mac/blob/main/docs/AGENT.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/terminal-mac/)</sub>
 
+<a name="jshookmcp"></a>
+### #&#8288;98 [jshookmcp](https://github.com/vmoranv/jshookmcp) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · AGPL-3.0 · Dec 2026</sub>
+
+**MCP server for reverse-engineering JavaScript, WASM, network traffic and processes.**
+
+jshook is a Node.js MCP server exposing 743 tools across 36 domains for front-end reverse engineering: Chromium/Camoufox automation over CDP, HTTPS interception proxy, JS deobfuscation, WASM disassembly via wabt, and Frida/Ghidra/IDA bridges. A `search` profile loads about 3K tokens of tool metadata, and agents can move up to `workflow` or `full` (about 109K tokens) as needed. It runs over stdio or a local Streamable HTTP daemon.
+
+- **+** Three profiles (search, workflow, full) keep initial tool metadata near 3K tokens
+- **+** Covers browser, network, WASM, Android APK and process analysis in one server
+- **+** Streamable HTTP daemon shares one browser runtime across agents, with per-client session isolation
+- **+** Hot-reload plugins and declarative YAML workflows extend the tool set
+- **−** AGPL-3.0 license limits use in closed-source or networked products
+- **−** OpenTelemetry export to the maintainer's server is on by default; must be disabled by env var
+- **−** Full profile needs about 109K tokens of tool schemas
+- **−** Optional runtimes (ONNX, Z3, Binaryen, Camoufox, Playwright) may download on first run
+
+<sub>no GPU · Needs Node.js 22.22.2+ or 24.15+, pnpm 10.x (build from source), Chromium or Camoufox (browser tools), Frida, Ghidra, IDA (optional bridges) · port 3000 · [Repo](https://github.com/vmoranv/jshookmcp) · [📖 Docs ↗](https://vmoranv.github.io/jshookmcp/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jshookmcp/)</sub>
+
 <a name="toolkit"></a>
-### #&#8288;99 [toolkit](https://github.com/getsentry/toolkit) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (30) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 981 · custom license · Dec 2026</sub>
+### #&#8288;99 [toolkit](https://github.com/getsentry/toolkit) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 983 · custom license · Dec 2026</sub>
 
 **Sentry MCP server and CLI for debugging errors and traces from coding agents.**
 
@@ -1874,7 +1874,7 @@ A Go stdio MCP server that starts or attaches to a local MATLAB (R2021a or later
 <sub>no GPU · Needs MATLAB R2021a or later · [Repo](https://github.com/matlab/matlab-mcp-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/matlab-mcp-server/)</sub>
 
 <a name="tamery"></a>
-### #&#8288;105 [tamery](https://github.com/wannabespace/tamery) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (41) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;105 [tamery](https://github.com/wannabespace/tamery) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · AGPL-3.0 · Dec 2026</sub>
 
 **Desktop and web database client with an AI SQL assistant and MCP server.**
 
@@ -2018,7 +2018,7 @@ AgentDock is a Go MCP server (Streamable HTTP) that gives ChatGPT, Claude or Cod
 <sub>no GPU · Docker + Compose · Needs Cloudflare (optional, for public address), NexusDock (optional, for pairing) · Models: ChatGPT, Claude, Codex · port 8765 · [Repo](https://github.com/uvwt/agentdock) · [📖 Docs ↗](https://docs.nexusdock.co/agentdock/) · [🌐 Site ↗](https://www.nexusdock.co/download/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agentdock/)</sub>
 
 <a name="mcpc"></a>
-### #&#8288;113 [mcpc](https://github.com/apify/mcpc) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;113 [mcpc](https://github.com/apify/mcpc) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Dec 2026</sub>
 
 **Command-line client that maps MCP operations to shell commands.**
 
@@ -2072,7 +2072,7 @@ Exposes two MCP tools, `nix` and `nix_versions`, that query search.nixos.org, Ho
 <sub>no GPU · Needs Python 3.11+, uvx or pip, search.nixos.org, NixHub.io, FlakeHub, noogle.dev, Nix (optional, for local flake inputs and store) · port 8000 · [Repo](https://github.com/utensils/mcp-nixos) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-nixos/)</sub>
 
 <a name="yahoo-finance2"></a>
-### #&#8288;116 [yahoo-finance2](https://github.com/gadicc/yahoo-finance2) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 820 · MIT · Nov 2026</sub>
+### #&#8288;116 [yahoo-finance2](https://github.com/gadicc/yahoo-finance2) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 821 · MIT · Nov 2026</sub>
 
 **Unofficial Yahoo Finance client for Node, Bun, Deno and Cloudflare, with CLI and MCP.**
 
@@ -2090,7 +2090,7 @@ TypeScript library that queries Yahoo Finance for quotes, charts, historical dat
 <sub>no GPU · Needs Yahoo Finance (unofficial endpoints), Node 22+, Bun 1+, Deno 2+ or Cloudflare Workers · [Repo](https://github.com/gadicc/yahoo-finance2) · [▶️ Demo ↗](https://codesandbox.io/p/devbox/gxvftx) · [📖 Docs ↗](https://jsr.io/@gadicc/yahoo-finance2/doc/~/default) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yahoo-finance2/)</sub>
 
 <a name="misakanet"></a>
-### #&#8288;117 [misakanet](https://github.com/ikalus1988/misakanet) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 567 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;117 [misakanet](https://github.com/ikalus1988/misakanet) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 568 · Apache-2.0 · Dec 2026</sub>
 
 **Git-backed library of verified error fixes that coding agents search over MCP.**
 
@@ -2108,7 +2108,7 @@ MisakaNet stores failure-recovery lessons as Markdown files graded E0 to E4 by e
 <sub>no GPU · Docker · Needs Python >=3.11, Node >=18 (installer only) · [Repo](https://github.com/ikalus1988/misakanet) · [📖 Docs ↗](https://misakanet.org/install/) · [🌐 Site ↗](https://misakanet.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/misakanet/)</sub>
 
 <a name="responsively-app"></a>
-### #&#8288;118 [responsively-app](https://github.com/responsively-org/responsively-app) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (92) · Freshness: active (91) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;118 [responsively-app](https://github.com/responsively-org/responsively-app) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (92) · Freshness: active (91) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · AGPL-3.0 · Nov 2026</sub>
 
 **Desktop browser that previews a page on many device sizes at once.**
 
@@ -2144,7 +2144,7 @@ anymd converts PDF, Word, PowerPoint, Excel, EPUB, HTML, URLs, images (OCR) and 
 <sub>GPU optional · Docker · Needs Node 18+ (npx install), ffmpeg/ffprobe (audio, video), tesseract (optional OCR) · Models: Qwen3-ASR (local transcripts), local doc-VLM OCR models · [Repo](https://github.com/sylphxai/anymd) · [📖 Docs ↗](https://sylphxai.github.io/anymd/) · [🌐 Site ↗](https://sylphxai.github.io/anymd/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/anymd/)</sub>
 
 <a name="computer-use-linux"></a>
-### #&#8288;120 [computer-use-linux](https://github.com/agent-sh/computer-use-linux) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 979 · MIT · Nov 2026</sub>
+### #&#8288;120 [computer-use-linux](https://github.com/agent-sh/computer-use-linux) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 980 · MIT · Nov 2026</sub>
 
 **Rust MCP server and CLI for controlling a Linux desktop from AI agents.**
 
@@ -2162,7 +2162,7 @@ Exposes a local Linux desktop to MCP clients and a CLI: AT-SPI accessibility tre
 <sub>no GPU · Needs AT-SPI, /dev/uinput or xdg-desktop-portal RemoteDesktop, xdotool (X11), wtype or ydotool (Wayland text), glibc 2.28+ · [Repo](https://github.com/agent-sh/computer-use-linux) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/computer-use-linux/)</sub>
 
 <a name="codemap"></a>
-### #&#8288;121 [codemap](https://github.com/jordancoin/codemap) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 722 · MIT · Nov 2026</sub>
+### #&#8288;121 [codemap](https://github.com/jordancoin/codemap) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 723 · MIT · Nov 2026</sub>
 
 **Import-resolving dependency map and blast-radius checker for coding agents.**
 
@@ -2215,26 +2215,8 @@ DDGS queries several web search engines (Bing, Brave, DuckDuckGo, Google, Mojeek
 
 <sub>no GPU · Docker + Compose · Needs Python >= 3.10, FastAPI (api extra), optional HTTP/SOCKS proxy · port 4479 · [Repo](https://github.com/deedy5/ddgs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ddgs/)</sub>
 
-<a name="mcp-unity"></a>
-### #&#8288;124 [mcp-unity](https://github.com/codergamester/mcp-unity) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (49) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Oct 2026</sub>
-
-**MCP server that lets coding agents drive the Unity Editor.**
-
-A Unity package plus a Node.js MCP server that connects to the Editor over WebSocket. AI clients such as Cursor, Claude Code, Codex CLI, GitHub Copilot, Windsurf and OpenCode can manage scenes, GameObjects, components, materials and prefabs, run Unity Test Runner tests, read console logs and control play mode. It also exposes resources, prompts and a batch tool with optional rollback.
-
-- **+** About 30 tools covering scenes, GameObjects, transforms, materials, prefabs, packages and tests
-- **+** Editor Configure buttons write client configs, with project-relative variants to commit to git
-- **+** batch_execute groups multiple operations in one request with optional rollback on failure
-- **+** Read-only resources such as unity://scenes-hierarchy, unity://logs and unity://assets
-- **−** Requires Unity 6 or later
-- **−** Needs Node.js 18+ in addition to the Unity package
-- **−** Server must be started manually from the Editor window
-- **−** UPM cache path contains a hash, so configs need updating after package upgrades
-
-<sub>no GPU · Needs Unity 6 or later, Node.js 18 or later, npm 9 or later (for debugging the server) · Models: Cursor, Windsurf, Claude Code, Codex CLI, GitHub Copilot · [Repo](https://github.com/codergamester/mcp-unity) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-unity/)</sub>
-
 <a name="ida-mcp-rs"></a>
-### #&#8288;125 [ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 917 · MIT · Nov 2026</sub>
+### #&#8288;124 [ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 917 · MIT · Nov 2026</sub>
 
 **Headless IDA Pro MCP server for reverse engineering with AI agents.**
 
@@ -2252,7 +2234,7 @@ A Rust MCP server that drives IDA Pro through idalib. It exposes tools for openi
 <sub>no GPU · Needs IDA Pro 9.5, Hex-Rays decompiler (for pseudocode tools), IDAPython (for run_script) · Models: Claude Code, Codex CLI, Gemini CLI, Cursor · [Repo](https://github.com/blacktop/ida-mcp-rs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ida-mcp-rs/)</sub>
 
 <a name="coolify-mcp"></a>
-### #&#8288;126 [coolify-mcp](https://github.com/stumason/coolify-mcp) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 632 · MIT · Nov 2026</sub>
+### #&#8288;125 [coolify-mcp](https://github.com/stumason/coolify-mcp) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 632 · MIT · Nov 2026</sub>
 
 **MCP server for managing a self-hosted Coolify instance from AI clients.**
 
@@ -2270,7 +2252,7 @@ TypeScript MCP server that exposes 46 tools for Coolify v4 (v4.0 to v4.3): deplo
 <sub>no GPU · Docker · Needs Coolify v4 instance, Coolify API token, Node.js (npx) · [Repo](https://github.com/stumason/coolify-mcp) · [📖 Docs ↗](https://coolify-mcp.stumason.dev) · [🌐 Site ↗](https://coolify-mcp.stumason.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/coolify-mcp/)</sub>
 
 <a name="mcp-ssh-manager"></a>
-### #&#8288;127 [mcp-ssh-manager](https://github.com/bvisible/mcp-ssh-manager) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 559 · MIT · Dec 2026</sub>
+### #&#8288;126 [mcp-ssh-manager](https://github.com/bvisible/mcp-ssh-manager) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 559 · MIT · Dec 2026</sub>
 
 **MCP server that gives AI agents SSH access with per-server approval and audit.**
 
@@ -2288,7 +2270,7 @@ An MCP server exposing 37 tools that let Claude Code, Claude Desktop, Codex or a
 <sub>no GPU · Needs Node.js 18+ (npm install), rsync (for ssh_sync), sshpass (password-auth sync only) · Models: Claude Code, Claude Desktop, OpenAI Codex, any MCP client · [Repo](https://github.com/bvisible/mcp-ssh-manager) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-ssh-manager/)</sub>
 
 <a name="anytype-mcp"></a>
-### #&#8288;128 [anytype-mcp](https://github.com/anyproto/anytype-mcp) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 554 · MIT · Nov 2026</sub>
+### #&#8288;127 [anytype-mcp](https://github.com/anyproto/anytype-mcp) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 555 · MIT · Nov 2026</sub>
 
 **MCP server that exposes the Anytype API as tools for AI assistants.**
 
@@ -2306,7 +2288,7 @@ Converts Anytype's OpenAPI specification into MCP tools, so an MCP client can se
 <sub>no GPU · Needs Anytype app or anytype-cli with API enabled, Node.js (npx), Anytype API key · [Repo](https://github.com/anyproto/anytype-mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/anytype-mcp/)</sub>
 
 <a name="jadx-ai-mcp"></a>
-### #&#8288;129 [jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;128 [jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Dec 2026</sub>
 
 **JADX plugin that exposes Android APK decompilation to LLMs over MCP.**
 
@@ -2324,7 +2306,7 @@ A JADX plugin paired with a separate Python MCP server (jadx-mcp-server). An LLM
 <sub>no GPU · Needs JADX, Java 11+, Python 3.10+, uv, httpx, fastmcp · Models: Claude, Any MCP-capable client (Cherry Studio, LM Studio) · [Repo](https://github.com/zinja-coder/jadx-ai-mcp) · [📖 Docs ↗](https://jadx-ai-mcp.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jadx-ai-mcp/)</sub>
 
 <a name="serve-sim"></a>
-### #&#8288;130 [serve-sim](https://github.com/evanbacon/serve-sim) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;129 [serve-sim](https://github.com/evanbacon/serve-sim) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Dec 2026</sub>
 
 **Streams and controls iOS Simulators from a browser for agent tools.**
 
@@ -2342,7 +2324,7 @@ serve-sim runs a Swift helper that captures a booted iOS, iPad or Watch simulato
 <sub>Needs macOS (Apple Silicon), Xcode command line tools (xcrun simctl), Node.js 20+ · port 3200 · [Repo](https://github.com/evanbacon/serve-sim) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/serve-sim/)</sub>
 
 <a name="codexpro"></a>
-### #&#8288;131 [codexpro](https://github.com/rebel0789/codexpro) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (49) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Oct 2026</sub>
+### #&#8288;130 [codexpro](https://github.com/rebel0789/codexpro) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (49) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Oct 2026</sub>
 
 **Local MCP server that lets ChatGPT read and edit allowed repos.**
 
@@ -2360,7 +2342,7 @@ CodexPro is a Node.js MCP server that connects a ChatGPT session to repositories
 <sub>no GPU · Needs Node.js 20+, ChatGPT account with custom MCP plugins, HTTPS tunnel (Cloudflare, ngrok or Tailscale Funnel) · Models: ChatGPT · [Repo](https://github.com/rebel0789/codexpro) · [📖 Docs ↗](https://rebel0789.github.io/codexpro/) · [🌐 Site ↗](https://rebel0789.github.io/codexpro/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codexpro/)</sub>
 
 <a name="ida-mcp"></a>
-### #&#8288;132 [ida-mcp](https://github.com/hexrayssa/ida-mcp) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (45) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Oct 2026</sub>
+### #&#8288;131 [ida-mcp](https://github.com/hexrayssa/ida-mcp) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (45) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Oct 2026</sub>
 
 **Official Hex-Rays MCP server for reverse engineering binaries in IDA.**
 
@@ -2377,7 +2359,7 @@ Exposes IDA databases to MCP-capable agents over stdio or Streamable HTTP, so an
 <sub>no GPU · Needs IDA 9.4+ with idalib, Python 3.11+, uv, Git, hcli (optional) · port 8737 · [Repo](https://github.com/hexrayssa/ida-mcp) · [📖 Docs ↗](https://hcli.docs.hex-rays.com/) · [🌐 Site ↗](https://hex-rays.com/blog/hex-rays-ida-mcp-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ida-mcp/)</sub>
 
 <a name="openserp"></a>
-### #&#8288;133 [openserp](https://github.com/karust/openserp) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
+### #&#8288;132 [openserp](https://github.com/karust/openserp) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
 
 **Self-hosted web search API and MCP server over Google, Bing and other engines.**
 
@@ -2395,7 +2377,7 @@ OpenSERP loads search results for Google, Bing, Yandex, Baidu, DuckDuckGo and Ec
 <sub>no GPU · Docker + Compose · Needs Chromium, Node.js 18+ (MCP server), HTTP/SOCKS5 proxies (optional) · port 7000 · [Repo](https://github.com/karust/openserp) · [📖 Docs ↗](https://github.com/karust/openserp/blob/main/docs/openapi.yaml) · [🌐 Site ↗](https://openserp.org/cloud/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openserp/)</sub>
 
 <a name="repobrain"></a>
-### #&#8288;134 [repobrain](https://github.com/study8677/repobrain) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (39) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
+### #&#8288;133 [repobrain](https://github.com/study8677/repobrain) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (39) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
 
 **Per-module AI agents that answer codebase questions with file paths and line numbers.**
 
@@ -2413,7 +2395,7 @@ RepoBrain runs `rb-refresh` to have model agents read each code module and write
 <sub>no GPU · Docker + Compose · Needs Git, OpenAI-compatible API or headless CLI backend (e.g. Trae) · Models: OpenAI-compatible API, Headless CLI backends (Trae) · [Repo](https://github.com/study8677/repobrain) · [📖 Docs ↗](https://deepwiki.com/study8677/repobrain) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/repobrain/)</sub>
 
 <a name="coding-tools-mcp"></a>
-### #&#8288;135 [coding-tools-mcp](https://github.com/xytom/coding-tools-mcp) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;134 [coding-tools-mcp](https://github.com/xytom/coding-tools-mcp) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Oct 2026</sub>
 
 **MCP server giving chat clients and agents sandboxed file, patch, exec and git tools.**
 
@@ -2431,7 +2413,7 @@ Python MCP server that exposes 18 tools (19 in dangerous mode) for reading and s
 <sub>no GPU · Docker + Compose · Needs Python >= 3.11, uv or pipx (for the npm launcher), Docker (optional sandbox), cloudflared, ngrok or Dev Tunnel (optional remote access) · Models: Any MCP client (model-neutral) · port 8765 · [Repo](https://github.com/xytom/coding-tools-mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/coding-tools-mcp/)</sub>
 
 <a name="reddit-mcp-buddy"></a>
-### #&#8288;136 [reddit-mcp-buddy](https://github.com/karanb192/reddit-mcp-buddy) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 920 · MIT · Dec 2026</sub>
+### #&#8288;135 [reddit-mcp-buddy](https://github.com/karanb192/reddit-mcp-buddy) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 920 · MIT · Dec 2026</sub>
 
 **MCP server for browsing and searching Reddit from AI assistants.**
 
@@ -2449,7 +2431,7 @@ TypeScript MCP server that exposes Reddit browsing, search, post and comment ret
 <sub>no GPU · Docker · Needs Reddit API credentials (approved app), Node.js / npx · [Repo](https://github.com/karanb192/reddit-mcp-buddy) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/reddit-mcp-buddy/)</sub>
 
 <a name="cli-anything"></a>
-### #&#8288;137 [cli-anything](https://github.com/hkuds/cli-anything) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 69k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;136 [cli-anything](https://github.com/hkuds/cli-anything) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 70k · Apache-2.0 · Sep 2026</sub>
 
 **Generates command-line wrappers so AI agents can drive desktop and backend software.**
 
@@ -2467,7 +2449,7 @@ CLI-Anything runs a 7-phase generator inside a coding agent such as Claude Code,
 <sub>no GPU · Needs Python 3.10+, A supported AI coding agent (for generating new CLIs), Upstream apps the chosen CLI wraps (e.g. GIMP, Blender, LibreOffice) · safety checks passed 9 of 12 · [Repo](https://github.com/hkuds/cli-anything) · [📖 Docs ↗](https://arxiv.org/abs/2606.03854) · [🌐 Site ↗](https://hkuds.github.io/CLI-Anything/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cli-anything/)</sub>
 
 <a name="ghidramcp"></a>
-### #&#8288;138 [ghidramcp](https://github.com/lauriewired/ghidramcp) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;137 [ghidramcp](https://github.com/lauriewired/ghidramcp) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Oct 2026</sub>
 
 **MCP server and Ghidra plugin for LLM-driven reverse engineering.**
 
@@ -2485,7 +2467,7 @@ A Ghidra extension that runs an HTTP server inside Ghidra, plus a Python MCP ser
 <sub>no GPU · Needs Ghidra 12.1.4, uv or Python 3.10+, Java 21 (build from source), PyGhidra (headless mode) · Models: Any MCP client · port 8080 · [Repo](https://github.com/lauriewired/ghidramcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ghidramcp/)</sub>
 
 <a name="git-sim"></a>
-### #&#8288;139 [git-sim](https://github.com/initialcommit-com/git-sim) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · GPL-2.0 · Oct 2026</sub>
+### #&#8288;138 [git-sim](https://github.com/initialcommit-com/git-sim) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · GPL-2.0 · Oct 2026</sub>
 
 **Simulate and visualize Git commands as shareable graphs before running them.**
 
@@ -2503,7 +2485,7 @@ git-sim is a Python CLI that takes a Git command (merge, rebase, reset and other
 <sub>no GPU · Docker · Needs Python 3.10-3.14, Git, Manim (for --animate), libEGL, libGL, fontconfig (Linux) · [Repo](https://github.com/initialcommit-com/git-sim) · [▶️ Demo ↗](https://initialcommit.com/tools/git-sim/viewer?demo=rebase) · [🌐 Site ↗](https://initialcommit.com/tools/git-sim) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/git-sim/)</sub>
 
 <a name="mcp2cli"></a>
-### #&#8288;140 [mcp2cli](https://github.com/knowsuchagency/mcp2cli) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Nov 2026</sub>
+### #&#8288;139 [mcp2cli](https://github.com/knowsuchagency/mcp2cli) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Nov 2026</sub>
 
 **CLI that exposes MCP servers, OpenAPI specs and GraphQL endpoints as commands.**
 
@@ -2521,7 +2503,7 @@ mcp2cli builds a command-line interface at runtime from an MCP server (HTTP/SSE 
 <sub>no GPU · Needs uv, mcp Python SDK (>=1.26,<3) · [Repo](https://github.com/knowsuchagency/mcp2cli) · [🌐 Site ↗](https://www.orangecountyai.com/blog/mcp2cli-one-cli-for-every-api-zero-wasted-tokens) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp2cli/)</sub>
 
 <a name="cs"></a>
-### #&#8288;141 [cs](https://github.com/boyter/cs) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (33) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
+### #&#8288;140 [cs](https://github.com/boyter/cs) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (33) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
 
 **CLI code search that ranks results by code structure, with no index.**
 
@@ -2539,7 +2521,7 @@ cs is a Go command-line search tool that parses each matching file on the fly to
 <sub>no GPU · Needs git (optional, for --git-sync) · port 8080 · [Repo](https://github.com/boyter/cs) · [🌐 Site ↗](https://searchcode.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cs/)</sub>
 
 <a name="ok-script"></a>
-### #&#8288;142 [ok-script](https://github.com/ok-oldking/ok-script) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 877 · custom license · Dec 2026</sub>
+### #&#8288;141 [ok-script](https://github.com/ok-oldking/ok-script) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 877 · custom license · Dec 2026</sub>
 
 **Python framework and MCP server for agent-written Windows and Android automations.**
 
@@ -2557,7 +2539,7 @@ ok-script lets a coding agent connect over MCP to a running Windows app, game or
 <sub>Needs Python 3.11+, OpenCV, PySide6, adbutils, OnnxOCR, PyAppify · Models: PaddleOCR v5 via OnnxOCR, YOLO, OpenCV template matching · [Repo](https://github.com/ok-oldking/ok-script) · [🌐 Site ↗](https://ok-script.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ok-script/)</sub>
 
 <a name="oc"></a>
-### #&#8288;143 [oc](https://github.com/only-cli/oc) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 698 · MIT · Nov 2026</sub>
+### #&#8288;142 [oc](https://github.com/only-cli/oc) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 698 · MIT · Nov 2026</sub>
 
 **CLI that renders web pages as compact numbered text for coding agents.**
 
@@ -2575,7 +2557,7 @@ only-cli (`oc`) is a Node CLI that fetches a URL and prints a numbered, token-bu
 <sub>no GPU · Needs Node.js 20+, impers (libcurl-impersonate) · [Repo](https://github.com/only-cli/oc) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/oc/)</sub>
 
 <a name="1mcp-app-agent"></a>
-### #&#8288;144 [1mcp-app/agent](https://github.com/1mcp-app/agent) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 542 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;143 [1mcp-app/agent](https://github.com/1mcp-app/agent) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 543 · Apache-2.0 · Dec 2026</sub>
 
 **MCP server aggregator with a CLI mode for progressive tool discovery.**
 
@@ -2593,7 +2575,7 @@ only-cli (`oc`) is a Node CLI that fetches a URL and prints a numbered, token-bu
 <sub>no GPU · Docker + Compose · Needs Node.js (npm) · port 3050 · [Repo](https://github.com/1mcp-app/agent) · [📖 Docs ↗](https://docs.1mcp.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/1mcp-app-agent/)</sub>
 
 <a name="code2prompt"></a>
-### #&#8288;145 [code2prompt](https://github.com/mufeedvh/code2prompt) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (79) · Freshness: active (85) · Maintenance: patchy (41) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.8k · MIT · Nov 2026</sub>
+### #&#8288;144 [code2prompt](https://github.com/mufeedvh/code2prompt) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (79) · Freshness: active (85) · Maintenance: patchy (41) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.8k · MIT · Nov 2026</sub>
 
 **Rust CLI that packs a codebase into one formatted LLM prompt.**
 
@@ -2610,8 +2592,26 @@ code2prompt walks a directory, filters files with glob patterns and .gitignore r
 
 <sub>no GPU · [Repo](https://github.com/mufeedvh/code2prompt) · [📖 Docs ↗](https://code2prompt.dev/docs/welcome/) · [🌐 Site ↗](https://code2prompt.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/code2prompt/)</sub>
 
+<a name="awwwards-mcp"></a>
+### #&#8288;145 [awwwards-mcp](https://github.com/insane0777/awwwards-mcp) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Nov 2026</sub>
+
+**MCP server for Awwwards search and design analysis of any live site.**
+
+TypeScript MCP server that searches Awwwards sites by color, tag, technology or award through a local FTS5/BM25 index and returns screenshots and design details. It also runs Playwright-based captures on any URL: band maps, scroll and hover motion censuses, bundle analysis and accessibility evidence. Agents can rebuild a page, convert it to a Vite, Astro or Next.js project, and score the build against the original with verify_build.
+
+- **+** Analysis tools (band map, motion, hover, bundles) work on any URL, not only Awwwards sites
+- **+** Closes the loop: build_project exports Vite, Astro or Next.js, and verify_build scores the result
+- **+** Search runs on a local FTS5 index with BM25 ranking and 7-day caches for several tools
+- **+** Most tools return evidence rather than grades, and unknowns are reported explicitly
+- **−** Capture, motion and verify tools need Playwright; record_site_motion also needs ffmpeg-static
+- **−** Several tools are limited to personal, non-commercial use
+- **−** Requests are rate-limited (e.g. 1 request/second), so batch hydration is slow
+- **−** The README states shortlist_references adoption is unproven
+
+<sub>no GPU · Needs Playwright, ffmpeg-static, Chrome or Edge (audit_url), webcrack (optional) · [Repo](https://github.com/insane0777/awwwards-mcp) · [🌐 Site ↗](https://awwwards-mcp.vercel.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/awwwards-mcp/)</sub>
+
 <a name="figma-mcp-bridge"></a>
-### #&#8288;146 [figma-mcp-bridge](https://github.com/gethopp/figma-mcp-bridge) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 980 · MIT · Nov 2026</sub>
+### #&#8288;146 [figma-mcp-bridge](https://github.com/gethopp/figma-mcp-bridge) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 983 · MIT · Nov 2026</sub>
 
 **Figma plugin and MCP server that reads and edits live Figma files locally.**
 
@@ -2629,7 +2629,7 @@ A Figma development plugin paired with an MCP server that talks to it over WebSo
 <sub>no GPU · Needs Figma desktop app, Node.js (npx) · [Repo](https://github.com/gethopp/figma-mcp-bridge) · [▶️ Demo ↗](https://youtu.be/ouygIhFBx0g) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/figma-mcp-bridge/)</sub>
 
 <a name="mcp-proxy"></a>
-### #&#8288;147 [mcp-proxy](https://github.com/tbxark/mcp-proxy) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 749 · MIT · Nov 2026</sub>
+### #&#8288;147 [mcp-proxy](https://github.com/tbxark/mcp-proxy) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 750 · MIT · Nov 2026</sub>
 
 **Go proxy that merges many MCP servers behind one HTTP endpoint.**
 
@@ -2645,8 +2645,26 @@ MCP Proxy aggregates tools, prompts and resources from several MCP servers and s
 
 <sub>no GPU · Docker + Compose · Needs npx, uvx · port 9090 · [Repo](https://github.com/tbxark/mcp-proxy) · [🌐 Site ↗](https://tbxark.github.io/mcp-proxy) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-proxy/)</sub>
 
+<a name="jev-mcp"></a>
+### #&#8288;148 [jev-mcp](https://github.com/jkudish/jev-mcp) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 598 · MIT · Dec 2026</sub>
+
+**MCP server with twelve typed judgment tools backed by TypeSafe's Jev model.**
+
+Node.js MCP server that gives coding agents twelve tools for fast model-based checks: claim verification, prompt-injection screening, calibrated probabilities, candidate ranking, batch classification, diff review and completion gating. Each call returns typed probabilities, usually with a confidence score, in roughly 150 to 500 ms. It runs over stdio by default or as a stateless HTTP server at /mcp, and needs an API key for a Jev provider.
+
+- **+** Twelve tools cover verify, screen, rerank, classify, extract and diff review in one server
+- **+** Stateless HTTP mode with bearer-token auth, /health endpoint and concurrency cap
+- **+** Malformed model answers fail closed as invalid_response instead of passing as uncertainty
+- **+** Importable createServer() for in-process use, plus a bundled agent skill
+- **−** Every call spends a Jev provider API key; TypeSafe direct is the default
+- **−** README calls it early software with rough edges
+- **−** Server speaks plain HTTP; TLS and rate limiting must come from your proxy
+- **−** Subject-aware verify accuracy figures are a private experiment, not an independent benchmark
+
+<sub>no GPU · Needs Node.js 22+, TypeSafe API key (TYPESAFE_API_KEY) or another Jev provider · Models: jev-latest (TypeSafe Jev) · port 8080 · [Repo](https://github.com/jkudish/jev-mcp) · [📖 Docs ↗](https://docs.typesafe.ai/primitives) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jev-mcp/)</sub>
+
 <a name="mcptoon"></a>
-### #&#8288;148 [mcptoon](https://github.com/activeing123/mcptoon) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 447 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;149 [mcptoon](https://github.com/activeing123/mcptoon) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 447 · Apache-2.0 · Dec 2026</sub>
 
 **CLI that shares MCP tools and skills across agents with on-demand schemas.**
 
@@ -2664,7 +2682,7 @@ mcptoon is a Python standard-library CLI that manages MCP servers and agent skil
 <sub>no GPU · Docker · [Repo](https://github.com/activeing123/mcptoon) · [📖 Docs ↗](https://github.com/activeing123/mcptoon/blob/main/DEVELOPERS.md) · [🌐 Site ↗](https://mcptoon.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcptoon/)</sub>
 
 <a name="flocon"></a>
-### #&#8288;149 [flocon](https://github.com/openflocon/flocon) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 400 · MIT · Dec 2026</sub>
+### #&#8288;150 [flocon](https://github.com/openflocon/flocon) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 404 · MIT · Dec 2026</sub>
 
 **Desktop debugger for Android, iOS and Flutter apps with a built-in MCP server.**
 
@@ -2681,44 +2699,8 @@ Flocon is a desktop app that connects to a running mobile app through small SDKs
 
 <sub>no GPU · Needs JDK 21 (portable jar), adb (Android screenshots, recordings, deeplinks), Xcode 16+ (Swift SDK), Flutter 3.38.1+ (Flutter SDK) · port 9042 · [Repo](https://github.com/openflocon/flocon) · [📖 Docs ↗](https://openflocon.github.io/Flocon/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/flocon/)</sub>
 
-<a name="awwwards-mcp"></a>
-### #&#8288;150 [awwwards-mcp](https://github.com/insane0777/awwwards-mcp) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Nov 2026</sub>
-
-**MCP server for Awwwards search and design analysis of any live site.**
-
-TypeScript MCP server that searches Awwwards sites by color, tag, technology or award through a local FTS5/BM25 index and returns screenshots and design details. It also runs Playwright-based captures on any URL: band maps, scroll and hover motion censuses, bundle analysis and accessibility evidence. Agents can rebuild a page, convert it to a Vite, Astro or Next.js project, and score the build against the original with verify_build.
-
-- **+** Analysis tools (band map, motion, hover, bundles) work on any URL, not only Awwwards sites
-- **+** Closes the loop: build_project exports Vite, Astro or Next.js, and verify_build scores the result
-- **+** Search runs on a local FTS5 index with BM25 ranking and 7-day caches for several tools
-- **+** Most tools return evidence rather than grades, and unknowns are reported explicitly
-- **−** Capture, motion and verify tools need Playwright; record_site_motion also needs ffmpeg-static
-- **−** Several tools are limited to personal, non-commercial use
-- **−** Requests are rate-limited (e.g. 1 request/second), so batch hydration is slow
-- **−** The README states shortlist_references adoption is unproven
-
-<sub>no GPU · Needs Playwright, ffmpeg-static, Chrome or Edge (audit_url), webcrack (optional) · [Repo](https://github.com/insane0777/awwwards-mcp) · [🌐 Site ↗](https://awwwards-mcp.vercel.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/awwwards-mcp/)</sub>
-
-<a name="jev-mcp"></a>
-### #&#8288;151 [jev-mcp](https://github.com/jkudish/jev-mcp) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 598 · MIT · Dec 2026</sub>
-
-**MCP server with twelve typed judgment tools backed by TypeSafe's Jev model.**
-
-Node.js MCP server that gives coding agents twelve tools for fast model-based checks: claim verification, prompt-injection screening, calibrated probabilities, candidate ranking, batch classification, diff review and completion gating. Each call returns typed probabilities, usually with a confidence score, in roughly 150 to 500 ms. It runs over stdio by default or as a stateless HTTP server at /mcp, and needs an API key for a Jev provider.
-
-- **+** Twelve tools cover verify, screen, rerank, classify, extract and diff review in one server
-- **+** Stateless HTTP mode with bearer-token auth, /health endpoint and concurrency cap
-- **+** Malformed model answers fail closed as invalid_response instead of passing as uncertainty
-- **+** Importable createServer() for in-process use, plus a bundled agent skill
-- **−** Every call spends a Jev provider API key; TypeSafe direct is the default
-- **−** README calls it early software with rough edges
-- **−** Server speaks plain HTTP; TLS and rate limiting must come from your proxy
-- **−** Subject-aware verify accuracy figures are a private experiment, not an independent benchmark
-
-<sub>no GPU · Needs Node.js 22+, TypeSafe API key (TYPESAFE_API_KEY) or another Jev provider · Models: jev-latest (TypeSafe Jev) · port 8080 · [Repo](https://github.com/jkudish/jev-mcp) · [📖 Docs ↗](https://docs.typesafe.ai/primitives) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jev-mcp/)</sub>
-
 <a name="magic-mcp"></a>
-### #&#8288;152 [magic-mcp](https://github.com/21st-dev/magic-mcp) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · ISC · Sep 2026</sub>
+### #&#8288;151 [magic-mcp](https://github.com/21st-dev/magic-mcp) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · ISC · Sep 2026</sub>
 
 **MCP proxy that gives coding agents 21st.dev UI component search and generation.**
 
@@ -2736,7 +2718,7 @@ Formerly the Magic MCP server, this package is now a stdio proxy that forwards M
 <sub>no GPU · Docker · Needs 21st.dev API key, hosted 21st MCP server (21st.dev/api/mcp), Node.js/npx · [Repo](https://github.com/21st-dev/magic-mcp) · [📖 Docs ↗](https://21st.dev/mcp) · [🌐 Site ↗](https://21st.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/magic-mcp/)</sub>
 
 <a name="shadcn-ui-mcp-server"></a>
-### #&#8288;153 [shadcn-ui-mcp-server](https://github.com/jpisnice/shadcn-ui-mcp-server) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · MIT · Oct 2026</sub>
+### #&#8288;152 [shadcn-ui-mcp-server](https://github.com/jpisnice/shadcn-ui-mcp-server) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · MIT · Oct 2026</sub>
 
 **MCP server that gives coding agents shadcn/ui component source, demos and blocks.**
 
@@ -2753,26 +2735,26 @@ An MCP server that fetches shadcn/ui v4 component source, demos, blocks and meta
 
 <sub>no GPU · Docker + Compose · Needs GitHub API, Node.js >= 20 · port 7423 · [Repo](https://github.com/jpisnice/shadcn-ui-mcp-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shadcn-ui-mcp-server/)</sub>
 
-<a name="adobe-premiere-pro-mcp"></a>
-### #&#8288;154 [adobe_premiere_pro_mcp](https://github.com/hetpatel-11/adobe_premiere_pro_mcp) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 974 · MIT · Nov 2026</sub>
+<a name="mcp-unity"></a>
+### #&#8288;153 [mcp-unity](https://github.com/codergamester/mcp-unity) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (49) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Oct 2026</sub>
 
-**MCP server that drives Adobe Premiere Pro through a CEP panel.**
+**MCP server that lets coding agents drive the Unity Editor.**
 
-A local Node.js MCP server that exposes 283 catalog tools for editing Premiere Pro projects: ingest, sequences, timeline edits, effects, keyframes, captions, audio and export. The server generates ExtendScript, writes it to a bridge directory, and a CEP panel inside Premiere polls that directory and runs it. Only five tools are advertised by default; the rest are reached through search_tools and invoke_tool.
+A Unity package plus a Node.js MCP server that connects to the Editor over WebSocket. AI clients such as Cursor, Claude Code, Codex CLI, GitHub Copilot, Windsurf and OpenCode can manage scenes, GameObjects, components, materials and prefabs, run Unity Test Runner tests, read console logs and control play mode. It also exposes resources, prompts and a batch tool with optional rollback.
 
-- **+** 283 tools covering projects, bins, timeline trims, effects, keyframes, audio and exports
-- **+** Default tool list is five entries, with search_tools and invoke_tool to save context
-- **+** npm CLI with --install-cep and --doctor, plus Claude Code and Codex plugins
-- **+** Read-only verify_premiere_connection check before any edit
-- **−** Premiere Pro, MCP client and server must all run on the same computer
-- **−** UXP bridge is experimental; only the CEP panel is supported for production
-- **−** Premiere 26 has no scripting API to remove effects
-- **−** import_ae_comps is not advertised because .aep import can wedge the bridge
+- **+** About 30 tools covering scenes, GameObjects, transforms, materials, prefabs, packages and tests
+- **+** Editor Configure buttons write client configs, with project-relative variants to commit to git
+- **+** batch_execute groups multiple operations in one request with optional rollback on failure
+- **+** Read-only resources such as unity://scenes-hierarchy, unity://logs and unity://assets
+- **−** Requires Unity 6 or later
+- **−** Needs Node.js 18+ in addition to the Unity package
+- **−** Server must be started manually from the Editor window
+- **−** UPM cache path contains a hash, so configs need updating after package upgrades
 
-<sub>no GPU · Needs Adobe Premiere Pro 2020+, Node.js 20+, MCP Bridge (CEP) panel · Models: Any MCP client (Claude Desktop, Claude Code, Codex, GitHub Copilot in VS Code) · [Repo](https://github.com/hetpatel-11/adobe_premiere_pro_mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/adobe-premiere-pro-mcp/)</sub>
+<sub>no GPU · Needs Unity 6 or later, Node.js 18 or later, npm 9 or later (for debugging the server) · Models: Cursor, Windsurf, Claude Code, Codex CLI, GitHub Copilot · [Repo](https://github.com/codergamester/mcp-unity) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-unity/)</sub>
 
 <a name="probe"></a>
-### #&#8288;155 [probe](https://github.com/probelabs/probe) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 744 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;154 [probe](https://github.com/probelabs/probe) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 745 · Apache-2.0 · Nov 2026</sub>
 
 **AST-aware code search and extraction engine with MCP server and built-in agent.**
 
@@ -2790,7 +2772,7 @@ Probe is a Rust CLI that searches codebases with Elasticsearch-style boolean que
 <sub>no GPU · Docker + Compose · Needs Node.js (npx install path), LLM provider API key for agent mode (optional) · Models: Anthropic, OpenAI, Google, AWS Bedrock · [Repo](https://github.com/probelabs/probe) · [📖 Docs ↗](https://probelabs.com/probe) · [🌐 Site ↗](https://probelabs.com/probe) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/probe/)</sub>
 
 <a name="muvon-octocode"></a>
-### #&#8288;156 [muvon/octocode](https://github.com/muvon/octocode) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 531 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;155 [muvon/octocode](https://github.com/muvon/octocode) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 531 · Apache-2.0 · Nov 2026</sub>
 
 **Rust MCP server and CLI for semantic code search and dependency graphs.**
 
@@ -2808,7 +2790,7 @@ Octocode is a Rust CLI and MCP server that indexes a repository for hybrid vecto
 <sub>Docker · Needs protoc (source builds only), language server (optional, for LSP tools) · Models: FastEmbed (local, default), jinaai/jina-embeddings-v2-base-code, remote embedding, reranking and LLM providers (optional) · [Repo](https://github.com/muvon/octocode) · [📖 Docs ↗](https://github.com/Muvon/octocode/blob/master/doc/GETTING_STARTED.md) · [🌐 Site ↗](https://octomind.run/product/octocode) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/muvon-octocode/)</sub>
 
 <a name="tree-sitter-language-pack"></a>
-### #&#8288;157 [tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-language-pack) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 489 · MIT · Nov 2026</sub>
+### #&#8288;156 [tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-language-pack) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 489 · MIT · Nov 2026</sub>
 
 **Tree-sitter parsers for 371 languages behind one API with 15 language bindings.**
 
@@ -2826,7 +2808,7 @@ Bundles tree-sitter grammars for 371 languages and exposes them through native b
 <sub>no GPU · Docker · [Repo](https://github.com/xberg-io/tree-sitter-language-pack) · [📖 Docs ↗](https://docs.tree-sitter-language-pack.xberg.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tree-sitter-language-pack/)</sub>
 
 <a name="aci"></a>
-### #&#8288;158 [aci](https://github.com/aipotheosis-labs/aci) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;157 [aci](https://github.com/aipotheosis-labs/aci) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · Apache-2.0 · Oct 2026</sub>
 
 **Tool-calling platform exposing 600+ integrations to agents via SDK or unified MCP server.**
 
@@ -2844,7 +2826,7 @@ ACI.dev is a backend and dev portal that gives AI agents access to 600+ third-pa
 <sub>Models: Any LLM framework (framework and model agnostic) · [Repo](https://github.com/aipotheosis-labs/aci) · [▶️ Demo ↗](https://youtu.be/GSR9P53-_7E?feature=shared) · [📖 Docs ↗](https://www.aci.dev/docs) · [🌐 Site ↗](https://www.aci.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aci/)</sub>
 
 <a name="blender-ai-mcp-addon"></a>
-### #&#8288;159 [blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (46) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
+### #&#8288;158 [blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (46) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
 
 **Blender add-on with AI chat, a built-in MCP server and 21 scene tools.**
 
@@ -2861,26 +2843,26 @@ A Blender 4.2+ extension that lets an LLM inspect the scene, create and edit obj
 
 <sub>Needs Blender 4.2+, Windows x64, OpenCode (optional), Poly Haven, Sketchfab, Poly Pizza (optional) · Models: OpenAI, Anthropic Claude, Google Gemini, OpenRouter, OpenCode Zen · [Repo](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/blender-ai-mcp-addon/)</sub>
 
-<a name="memtrace-public"></a>
-### #&#8288;160 [memtrace-public](https://github.com/syncable-dev/memtrace-public) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 516 · custom license · Nov 2026</sub>
+<a name="adobe-premiere-pro-mcp"></a>
+### #&#8288;159 [adobe_premiere_pro_mcp](https://github.com/hetpatel-11/adobe_premiere_pro_mcp) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 974 · MIT · Nov 2026</sub>
 
-**Local code knowledge graph that coding agents query over MCP.**
+**MCP server that drives Adobe Premiere Pro through a CEP panel.**
 
-Memtrace parses a codebase with Tree-sitter into a local graph of symbols, call edges and version history, and exposes it to coding agents through 25+ MCP tools. It covers blast-radius analysis, temporal queries, dead-code detection and cross-repo HTTP topology, with no LLM calls during indexing. It ships as a Rust binary via npm, with skills for Claude Code, Cursor, Codex and others. It is proprietary and in private beta.
+A local Node.js MCP server that exposes 283 catalog tools for editing Premiere Pro projects: ingest, sequences, timeline edits, effects, keyframes, captions, audio and export. The server generates ExtendScript, writes it to a bridge directory, and a CEP panel inside Premiere polls that directory and runs it. Only five tools are advertised by default; the rest are reached through search_tools and invoke_tool.
 
-- **+** Indexes locally with Tree-sitter; no LLM calls, so no API cost during indexing
-- **+** Temporal tools: get_evolution with 6 scoring modes and get_timeline version history
-- **+** Installer writes MCP config and skills for Claude Code, Cursor, Codex, Windsurf, VS Code, Kiro
-- **+** Framework-aware scanners for Express, FastAPI, Django, Terraform, GitHub Actions and Postgres RLS
-- **−** Proprietary EULA, not open source; license detected as NOASSERTION
-- **−** Private beta; access is by waitlist at memtrace.io
-- **−** Benchmark numbers are self-published and compared against competitors by the vendor
-- **−** Sends license validation, node/edge counts and crash telemetry unless disabled
+- **+** 283 tools covering projects, bins, timeline trims, effects, keyframes, audio and exports
+- **+** Default tool list is five entries, with search_tools and invoke_tool to save context
+- **+** npm CLI with --install-cep and --doctor, plus Claude Code and Codex plugins
+- **+** Read-only verify_premiere_connection check before any edit
+- **−** Premiere Pro, MCP client and server must all run on the same computer
+- **−** UXP bridge is experimental; only the CEP panel is supported for production
+- **−** Premiere 26 has no scripting API to remove effects
+- **−** import_ae_comps is not advertised because .aep import can wedge the bridge
 
-<sub>RAM ≥ 8 GB · no GPU · Needs Node.js >= 18, npm · [Repo](https://github.com/syncable-dev/memtrace-public) · [📖 Docs ↗](https://www.memtrace.io/docs/getting-started) · [🌐 Site ↗](https://memtrace.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/memtrace-public/)</sub>
+<sub>no GPU · Needs Adobe Premiere Pro 2020+, Node.js 20+, MCP Bridge (CEP) panel · Models: Any MCP client (Claude Desktop, Claude Code, Codex, GitHub Copilot in VS Code) · [Repo](https://github.com/hetpatel-11/adobe_premiere_pro_mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/adobe-premiere-pro-mcp/)</sub>
 
 <a name="projectatlas"></a>
-### #&#8288;161 [projectatlas](https://github.com/styler-ai/projectatlas) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 516 · MIT · Nov 2026</sub>
+### #&#8288;160 [projectatlas](https://github.com/styler-ai/projectatlas) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 517 · MIT · Nov 2026</sub>
 
 **Local repository map and code graph for coding agents, via CLI and MCP.**
 
@@ -2896,6 +2878,24 @@ ProjectAtlas indexes a repository into a project-local SQLite database holding f
 - **−** Index needs refreshing with `atlas watch` after edits to stay current
 
 <sub>no GPU · Needs SQLite (project-local database) · [Repo](https://github.com/styler-ai/projectatlas) · [📖 Docs ↗](https://styler-ai.github.io/ProjectAtlas/) · [🌐 Site ↗](https://styler-ai.github.io/ProjectAtlas/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/projectatlas/)</sub>
+
+<a name="memtrace-public"></a>
+### #&#8288;161 [memtrace-public](https://github.com/syncable-dev/memtrace-public) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 516 · custom license · Dec 2026</sub>
+
+**Local code knowledge graph that coding agents query over MCP.**
+
+Memtrace parses a codebase with Tree-sitter into a local graph of symbols, call edges and version history, and exposes it to coding agents through 25+ MCP tools. It covers blast-radius analysis, temporal queries, dead-code detection and cross-repo HTTP topology, with no LLM calls during indexing. It ships as a Rust binary via npm, with skills for Claude Code, Cursor, Codex and others. It is proprietary and in private beta.
+
+- **+** Indexes locally with Tree-sitter; no LLM calls, so no API cost during indexing
+- **+** Temporal tools: get_evolution with 6 scoring modes and get_timeline version history
+- **+** Installer writes MCP config and skills for Claude Code, Cursor, Codex, Windsurf, VS Code, Kiro
+- **+** Framework-aware scanners for Express, FastAPI, Django, Terraform, GitHub Actions and Postgres RLS
+- **−** Proprietary EULA, not open source; license detected as NOASSERTION
+- **−** Private beta; access is by waitlist at memtrace.io
+- **−** Benchmark numbers are self-published and compared against competitors by the vendor
+- **−** Sends license validation, node/edge counts and crash telemetry unless disabled
+
+<sub>RAM ≥ 8 GB · no GPU · Needs Node.js >= 18, npm · [Repo](https://github.com/syncable-dev/memtrace-public) · [📖 Docs ↗](https://www.memtrace.io/docs/getting-started) · [🌐 Site ↗](https://memtrace.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/memtrace-public/)</sub>
 
 <a name="cursor-talk-to-figma-mcp"></a>
 ### #&#8288;162 [cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (78) · Freshness: active (86) · Maintenance: weak (17) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · MIT · Jul 2026</sub>
@@ -2934,7 +2934,7 @@ A Python MCP server that wraps the Google Search Console API as 20 tools: search
 <sub>no GPU · Docker · Needs Google Search Console API, Google Cloud project with OAuth client or service account, uv (for uvx install) · port 3001 · [Repo](https://github.com/aminforou/mcp-gsc) · [🌐 Site ↗](https://www.advancedgsc.com/mcp?utm_source=github&utm_medium=readme&utm_campaign=mcp-gsc&utm_content=hero-callout) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-gsc/)</sub>
 
 <a name="vibing-steampunk"></a>
-### #&#8288;164 [vibing-steampunk](https://github.com/oisee/vibing-steampunk) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 544 · MIT · Nov 2026</sub>
+### #&#8288;164 [vibing-steampunk](https://github.com/oisee/vibing-steampunk) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 545 · MIT · Nov 2026</sub>
 
 **MCP server and CLI giving AI agents ADT access to SAP ABAP systems.**
 
@@ -2988,7 +2988,7 @@ SDL-MCP indexes a repository into a symbol graph using tree-sitter, with optiona
 <sub>no GPU · Needs Node.js >=24, tree-sitter, SCIP (optional) · [Repo](https://github.com/glitterkill/sdl-mcp) · [📖 Docs ↗](https://github.com/glitterkill/sdl-mcp/blob/main/docs/README.md) · [🌐 Site ↗](https://www.npmjs.com/package/sdl-mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sdl-mcp/)</sub>
 
 <a name="mcp-local-rag"></a>
-### #&#8288;167 [mcp-local-rag](https://github.com/shinpr/mcp-local-rag) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 440 · MIT · Nov 2026</sub>
+### #&#8288;167 [mcp-local-rag](https://github.com/shinpr/mcp-local-rag) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 440 · MIT · Dec 2026</sub>
 
 **Local MCP server and CLI for hybrid search over PDF, DOCX, and Markdown.**
 
@@ -3041,26 +3041,8 @@ Auryn parses a codebase in 16 languages plus live SQL and Oracle schemas into a 
 
 <sub>no GPU · Needs FalkorDB (embedded or remote), Python 3.12+, .NET SDK (optional, deep C#) · port 8080 · [Repo](https://github.com/falkordb/auryn) · [🌐 Site ↗](https://www.falkordb.com/products/codegraph-auryn) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/auryn/)</sub>
 
-<a name="js-reverse-mcp"></a>
-### #&#8288;170 [js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Sep 2026</sub>
-
-**MCP server for debugging page JavaScript, breakpoints and network from an AI agent.**
-
-JS Reverse MCP exposes 24 tools that let an MCP client list and search page scripts, set breakpoints, step through code, evaluate in paused call frames, and inspect network and WebSocket traffic. Results can be saved to local files for later analysis. It drives Chrome through a maintained Patchright fork, with an optional CloakBrowser binary for sites that fingerprint browsers.
-
-- **+** Breakpoints, stepping and call-frame evaluation, including text-based breakpoints for minified code
-- **+** Exports script source and raw request data to files instead of filling chat context
-- **+** Persistent login profile by default, with --isolated for a clean profile
-- **+** --allowedRoots restricts which local directories the agent can read and write
-- **−** Without --allowedRoots, local file access is unrestricted and only a startup warning is printed
-- **−** --cloak downloads a ~200MB binary on first launch, silently unless pre-installed
-- **−** Network and debugger domains stay inactive until a tool needs them, so first-load capture needs a reload
-- **−** README is Chinese-first and carries sponsor advertising
-
-<sub>no GPU · Needs Node.js 20.19+, Google Chrome (stable), Patchright fork (@zhizhuodemao/patchright), CloakBrowser (optional) · [Repo](https://github.com/zhizhuodemao/js-reverse-mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/js-reverse-mcp/)</sub>
-
 <a name="nitrostack"></a>
-### #&#8288;171 [nitrostack](https://github.com/nitrocloudofficial/nitrostack) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;170 [nitrostack](https://github.com/nitrocloudofficial/nitrostack) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Nov 2026</sub>
 
 **TypeScript framework for building MCP servers with decorators and DI.**
 
@@ -3078,7 +3060,7 @@ NitroStack is a TypeScript framework for writing MCP servers. Tools, resources a
 <sub>no GPU · Needs Node.js >= 20.18, npm >= 9 · [Repo](https://github.com/nitrocloudofficial/nitrostack) · [📖 Docs ↗](https://docs.nitrostack.ai) · [🌐 Site ↗](https://nitrostack.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nitrostack/)</sub>
 
 <a name="mcpjungle"></a>
-### #&#8288;172 [mcpjungle](https://github.com/mcpjungle/mcpjungle) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (44) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MPL-2.0 · Nov 2026</sub>
+### #&#8288;171 [mcpjungle](https://github.com/mcpjungle/mcpjungle) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (44) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MPL-2.0 · Nov 2026</sub>
 
 **Self-hosted MCP gateway that exposes many MCP servers through one endpoint.**
 
@@ -3096,7 +3078,7 @@ MCPJungle is a Go gateway that registers stdio and Streamable HTTP MCP servers o
 <sub>no GPU · Docker + Compose · Needs Docker (optional), PostgreSQL (optional), SQLite · port 8080 · [Repo](https://github.com/mcpjungle/mcpjungle) · [📖 Docs ↗](https://docs.mcpjungle.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcpjungle/)</sub>
 
 <a name="mcp-sequentialthinking-tools"></a>
-### #&#8288;173 [mcp-sequentialthinking-tools](https://github.com/spences10/mcp-sequentialthinking-tools) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 587 · MIT · Nov 2026</sub>
+### #&#8288;172 [mcp-sequentialthinking-tools](https://github.com/spences10/mcp-sequentialthinking-tools) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 587 · MIT · Nov 2026</sub>
 
 **MCP server that stores sequential reasoning steps with branching and history.**
 
@@ -3113,26 +3095,8 @@ A TypeScript MCP server that acts as a reasoning scratchpad. It records numbered
 
 <sub>no GPU · Needs Node.js, npx · [Repo](https://github.com/spences10/mcp-sequentialthinking-tools) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-sequentialthinking-tools/)</sub>
 
-<a name="mysql-mcp-server"></a>
-### #&#8288;174 [mysql_mcp_server](https://github.com/designcomputer/mysql_mcp_server) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (40) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Oct 2026</sub>
-
-**MCP server that lets AI clients query and explore MySQL databases.**
-
-Python MCP server exposing a MySQL database through tools for running SQL, reading schema metadata and sampling table rows. It runs over stdio or SSE/HTTP, supports SSL and SSH tunneling, and offers a multi-database mode when MYSQL_DATABASE is unset. Two MCP prompts, explore_database and analyze_table, wrap the schema and sampling tools.
-
-- **+** Three tools: execute_sql, get_schema_info, get_table_sample (sample capped at 20 rows)
-- **+** Built-in SSH tunneling and SSL modes (DISABLED to VERIFY_IDENTITY) for remote databases
-- **+** Identifier whitelist on schema and sample tools; passwords and SSH keys masked in logs
-- **+** Installs from PyPI and runs via uvx; stdio and SSE transports
-- **−** execute_sql permits INSERT, UPDATE and DELETE; no read-only mode is documented
-- **−** SSE transport has no authentication and binds 0.0.0.0 by default
-- **−** Single SQL statements only; multi-statement queries like USE db; SELECT fail
-- **−** Claude hosts do not find .env; credentials must go in the MCP config env block
-
-<sub>no GPU · Docker · Needs MySQL server, uv (for uvx), SSH jump host (optional) · port 8000 · [Repo](https://github.com/designcomputer/mysql_mcp_server) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mysql-mcp-server/)</sub>
-
 <a name="mcpm-sh"></a>
-### #&#8288;175 [mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (32) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Nov 2026</sub>
+### #&#8288;173 [mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (32) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Nov 2026</sub>
 
 **CLI that installs MCP servers once and wires them into clients.**
 
@@ -3150,7 +3114,7 @@ MCPM is a Python CLI that keeps a single global list of MCP servers, installed f
 <sub>no GPU · Docker · Needs Python 3.10+ · port 6276 · [Repo](https://github.com/pathintegral-institute/mcpm.sh) · [🌐 Site ↗](https://mcpm.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcpm-sh/)</sub>
 
 <a name="mcp-google-map"></a>
-### #&#8288;176 [mcp-google-map](https://github.com/cablate/mcp-google-map) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 506 · MIT · Oct 2026</sub>
+### #&#8288;174 [mcp-google-map](https://github.com/cablate/mcp-google-map) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 506 · MIT · Oct 2026</sub>
 
 **MCP server and CLI exposing 18 read-only Google Maps tools to agents.**
 
@@ -3167,8 +3131,26 @@ Wraps Google Maps Platform (Places, Routes, Geocoding, weather, air quality, ele
 
 <sub>no GPU · Docker · Needs Node.js 22+, Google Maps Platform API key, Places API (New), Routes API, Geocoding API · port 3000 · [Repo](https://github.com/cablate/mcp-google-map) · [📖 Docs ↗](https://github.com/cablate/mcp-google-map/blob/main/skills/google-maps/references/tools-api.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-google-map/)</sub>
 
+<a name="mysql-mcp-server"></a>
+### #&#8288;175 [mysql_mcp_server](https://github.com/designcomputer/mysql_mcp_server) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (40) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Oct 2026</sub>
+
+**MCP server that lets AI clients query and explore MySQL databases.**
+
+Python MCP server exposing a MySQL database through tools for running SQL, reading schema metadata and sampling table rows. It runs over stdio or SSE/HTTP, supports SSL and SSH tunneling, and offers a multi-database mode when MYSQL_DATABASE is unset. Two MCP prompts, explore_database and analyze_table, wrap the schema and sampling tools.
+
+- **+** Three tools: execute_sql, get_schema_info, get_table_sample (sample capped at 20 rows)
+- **+** Built-in SSH tunneling and SSL modes (DISABLED to VERIFY_IDENTITY) for remote databases
+- **+** Identifier whitelist on schema and sample tools; passwords and SSH keys masked in logs
+- **+** Installs from PyPI and runs via uvx; stdio and SSE transports
+- **−** execute_sql permits INSERT, UPDATE and DELETE; no read-only mode is documented
+- **−** SSE transport has no authentication and binds 0.0.0.0 by default
+- **−** Single SQL statements only; multi-statement queries like USE db; SELECT fail
+- **−** Claude hosts do not find .env; credentials must go in the MCP config env block
+
+<sub>no GPU · Docker · Needs MySQL server, uv (for uvx), SSH jump host (optional) · port 8000 · [Repo](https://github.com/designcomputer/mysql_mcp_server) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mysql-mcp-server/)</sub>
+
 <a name="figma-context-mcp"></a>
-### #&#8288;177 [figma-context-mcp](https://github.com/glips/figma-context-mcp) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: widely used (88) · Freshness: active (82) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · MIT · Jun 2026</sub>
+### #&#8288;176 [figma-context-mcp](https://github.com/glips/figma-context-mcp) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: widely used (88) · Freshness: active (82) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · MIT · Jun 2026</sub>
 
 **MCP server that feeds simplified Figma layout and style data to coding agents.**
 
@@ -3186,7 +3168,7 @@ Framelink MCP for Figma (npm package figma-developer-mcp) is an MCP server that 
 <sub>no GPU · Needs Figma API, Figma personal access token, Node.js (npx) · safety checks passed 15 of 17 · [Repo](https://github.com/glips/figma-context-mcp) · [▶️ Demo ↗](https://youtu.be/6G9yb-LrEqg) · [📖 Docs ↗](https://www.framelink.ai/docs/quickstart) · [🌐 Site ↗](https://www.framelink.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/figma-context-mcp/)</sub>
 
 <a name="rpa"></a>
-### #&#8288;178 [rpa](https://github.com/a9t9/rpa) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (50) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · custom license · Sep 2026</sub>
+### #&#8288;177 [rpa](https://github.com/a9t9/rpa) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (50) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · custom license · Sep 2026</sub>
 
 **Browser and desktop automation extension with an MCP bridge for AI agents.**
 
@@ -3204,7 +3186,7 @@ Ui.Vision is a Manifest V3 browser extension for Chrome, Edge and Firefox that r
 <sub>Needs Chrome, Edge or Firefox, Node.js and npm (MCP bridge installer), Ui.Vision XModules (desktop automation) · [Repo](https://github.com/a9t9/rpa) · [📖 Docs ↗](https://ui.vision/ai/ai-system-prompt) · [🌐 Site ↗](https://ui.vision/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rpa/)</sub>
 
 <a name="compartment"></a>
-### #&#8288;179 [compartment](https://github.com/maxfreedompollard/compartment) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 470 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;178 [compartment](https://github.com/maxfreedompollard/compartment) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 470 · Apache-2.0 · Dec 2026</sub>
 
 **Encrypted offline memory and document vault exposed to agents over MCP.**
 
@@ -3222,7 +3204,7 @@ Compartment is a local MCP server that stores agent memories as single-claim rec
 <sub>no GPU · Docker · Models: Bundled 384-dim int8 ONNX embedding model · [Repo](https://github.com/maxfreedompollard/compartment) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/compartment/)</sub>
 
 <a name="coderunner"></a>
-### #&#8288;180 [coderunner](https://github.com/instavm/coderunner) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 902 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;179 [coderunner](https://github.com/instavm/coderunner) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 903 · Apache-2.0 · Dec 2026</sub>
 
 **Local Apple-container sandbox that runs agent Python code via MCP.**
 
@@ -3240,7 +3222,7 @@ CodeRunner runs code written by AI agents inside an Apple container VM on Apple 
 <sub>no GPU · Docker + Compose · Needs apple/container, Python 3.10+, macOS on Apple Silicon · Models: Claude Desktop, Claude Code, OpenCode, OpenAI Agents, Gemini CLI · port 8222 · [Repo](https://github.com/instavm/coderunner) · [🌐 Site ↗](https://instavm.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/coderunner/)</sub>
 
 <a name="mcp-server-neon"></a>
-### #&#8288;181 [mcp-server-neon](https://github.com/neondatabase/mcp-server-neon) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 667 · MIT · Dec 2026</sub>
+### #&#8288;180 [mcp-server-neon](https://github.com/neondatabase/mcp-server-neon) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 667 · MIT · Dec 2026</sub>
 
 **MCP server for managing Neon Postgres projects, branches and SQL from an agent.**
 
@@ -3258,7 +3240,7 @@ Remote MCP server for Neon that turns natural-language requests into Neon API ca
 <sub>no GPU · Needs Neon account, Node.js >= 18, MCP client · [Repo](https://github.com/neondatabase/mcp-server-neon) · [📖 Docs ↗](https://neon.com/docs/ai/neon-mcp-server) · [🌐 Site ↗](https://neon.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-server-neon/)</sub>
 
 <a name="home-assistant-vibecode-agent"></a>
-### #&#8288;182 [home-assistant-vibecode-agent](https://github.com/coolver/home-assistant-vibecode-agent) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 663 · MIT · Nov 2026</sub>
+### #&#8288;181 [home-assistant-vibecode-agent](https://github.com/coolver/home-assistant-vibecode-agent) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 663 · MIT · Nov 2026</sub>
 
 **Home Assistant agent and MCP server that lets AI IDEs edit and deploy configs.**
 
@@ -3276,7 +3258,7 @@ Runs as a Home Assistant add-on or standalone container and exposes a REST API o
 <sub>no GPU · Docker + Compose · Needs Home Assistant, Node.js 20+, Docker (standalone mode), Home Assistant Long-Lived Access Token (standalone mode), Git · Models: Claude Code, Cursor, VS Code, Claude Desktop, Antigravity · port 8099 · [Repo](https://github.com/coolver/home-assistant-vibecode-agent) · [🌐 Site ↗](https://coolver.github.io/home-assistant-vibecode-agent/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/home-assistant-vibecode-agent/)</sub>
 
 <a name="mcp-server-chart"></a>
-### #&#8288;183 [mcp-server-chart](https://github.com/antvis/mcp-server-chart) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (67) · Freshness: active (90) · Maintenance: weak (19) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Aug 2026</sub>
+### #&#8288;182 [mcp-server-chart](https://github.com/antvis/mcp-server-chart) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (67) · Freshness: active (90) · Maintenance: weak (19) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Aug 2026</sub>
 
 **MCP server that renders 26+ AntV chart types from tool calls.**
 
@@ -3294,7 +3276,7 @@ TypeScript MCP server exposing one tool per chart type (line, bar, pie, sankey, 
 <sub>no GPU · Docker + Compose · Needs AntV chart rendering service (antv-studio.alipay.com) or self-hosted GPT-Vis-SSR, AMap service (map tools), Node.js · port 1122 · [Repo](https://github.com/antvis/mcp-server-chart) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-server-chart/)</sub>
 
 <a name="danielgallen-mcp-server"></a>
-### #&#8288;184 [danielgallen/mcp-server](https://github.com/danielgallen/mcp-server) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (37) · Freshness: active (99) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · GPL-3.0 · Nov 2026</sub>
+### #&#8288;183 [danielgallen/mcp-server](https://github.com/danielgallen/mcp-server) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (37) · Freshness: active (99) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · GPL-3.0 · Nov 2026</sub>
 
 **Burp Suite extension that exposes Burp tools to AI clients over MCP.**
 
@@ -3312,7 +3294,7 @@ A Kotlin extension for Burp Suite that runs an MCP server inside Burp, on 127.0.
 <sub>no GPU · Needs Burp Suite, Java, jar command, Gradle · port 9876 · [Repo](https://github.com/danielgallen/mcp-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/danielgallen-mcp-server/)</sub>
 
 <a name="fetcher-mcp"></a>
-### #&#8288;185 [fetcher-mcp](https://github.com/jae-jae/fetcher-mcp) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (34) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
+### #&#8288;184 [fetcher-mcp](https://github.com/jae-jae/fetcher-mcp) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (34) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
 
 **MCP server that fetches JavaScript-rendered web pages via headless Playwright.**
 
@@ -3330,7 +3312,7 @@ Fetcher MCP exposes fetch_url, fetch_urls and browser_install tools that load pa
 <sub>no GPU · Docker + Compose · Needs Node.js, Playwright Chromium · port 3000 · [Repo](https://github.com/jae-jae/fetcher-mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fetcher-mcp/)</sub>
 
 <a name="jadx-mcp-server"></a>
-### #&#8288;186 [jadx-mcp-server](https://github.com/zinja-coder/jadx-mcp-server) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 864 · Apache-2.0 · Oct 2026</sub>
+### #&#8288;185 [jadx-mcp-server](https://github.com/zinja-coder/jadx-mcp-server) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 865 · Apache-2.0 · Oct 2026</sub>
 
 **MCP server that lets LLMs inspect decompiled Android APKs in JADX-GUI.**
 
@@ -3348,7 +3330,7 @@ A Python MCP server that forwards tool calls over HTTP to the JADX-AI-MCP plugin
 <sub>no GPU · Needs JADX-AI-MCP plugin, jadx-gui, Java 11+, Python 3.10+, uv · Models: Claude Desktop, OpenAI-compatible APIs via example client · port 8651 · [Repo](https://github.com/zinja-coder/jadx-mcp-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jadx-mcp-server/)</sub>
 
 <a name="claude-task-master"></a>
-### #&#8288;187 [claude-task-master](https://github.com/eyaltoledano/claude-task-master) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: widely used (92) · Freshness: recent (61) · Maintenance: weak (7) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · custom license · Apr 2026</sub>
+### #&#8288;186 [claude-task-master](https://github.com/eyaltoledano/claude-task-master) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: widely used (92) · Freshness: recent (61) · Maintenance: weak (7) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · custom license · Apr 2026</sub>
 
 **Task manager that turns a PRD into tasks for AI coding agents.**
 
@@ -3366,7 +3348,7 @@ Task Master runs as an MCP server or CLI (task-master) and parses a PRD into str
 <sub>no GPU · Needs Node.js, npm, AI provider API key or Claude Code/Codex CLI · Models: Anthropic, OpenAI, Google Gemini, Perplexity, xAI · safety checks passed 12 of 16 · [Repo](https://github.com/eyaltoledano/claude-task-master) · [📖 Docs ↗](https://tryhamster.com/docs/taskmaster) · [🌐 Site ↗](https://tryhamster.com/product/taskmaster) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-task-master/)</sub>
 
 <a name="automate"></a>
-### #&#8288;188 [automate](https://github.com/yuruotong1/automate) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (64) · Freshness: active (97) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Sep 2026</sub>
+### #&#8288;187 [automate](https://github.com/yuruotong1/automate) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (64) · Freshness: active (97) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Sep 2026</sub>
 
 **MCP server giving AI clients shared notes, files, reminders and memory.**
 
@@ -3382,6 +3364,24 @@ autoMate is a FastAPI service that stores notes, files, reminders and long-term 
 - **−** Wide scope (desktop control, shell, 31 SaaS APIs) enlarges the surface to secure
 
 <sub>no GPU · Docker · Needs Python, SQLite, Playwright (browser tools), OpenClaw (optional, for IM channels) · Models: OpenAI, Anthropic, Gemini, xAI Grok, Mistral · port 8765 · [Repo](https://github.com/yuruotong1/automate) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/automate/)</sub>
+
+<a name="js-reverse-mcp"></a>
+### #&#8288;188 [js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Sep 2026</sub>
+
+**MCP server for debugging page JavaScript, breakpoints and network from an AI agent.**
+
+JS Reverse MCP exposes 24 tools that let an MCP client list and search page scripts, set breakpoints, step through code, evaluate in paused call frames, and inspect network and WebSocket traffic. Results can be saved to local files for later analysis. It drives Chrome through a maintained Patchright fork, with an optional CloakBrowser binary for sites that fingerprint browsers.
+
+- **+** Breakpoints, stepping and call-frame evaluation, including text-based breakpoints for minified code
+- **+** Exports script source and raw request data to files instead of filling chat context
+- **+** Persistent login profile by default, with --isolated for a clean profile
+- **+** --allowedRoots restricts which local directories the agent can read and write
+- **−** Without --allowedRoots, local file access is unrestricted and only a startup warning is printed
+- **−** --cloak downloads a ~200MB binary on first launch, silently unless pre-installed
+- **−** Network and debugger domains stay inactive until a tool needs them, so first-load capture needs a reload
+- **−** README is Chinese-first and carries sponsor advertising
+
+<sub>no GPU · Needs Node.js 20.19+, Google Chrome (stable), Patchright fork (@zhizhuodemao/patchright), CloakBrowser (optional) · [Repo](https://github.com/zhizhuodemao/js-reverse-mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/js-reverse-mcp/)</sub>
 
 <a name="agent-browser-cli"></a>
 ### #&#8288;189 [agent-browser-cli](https://github.com/sleepinginsummer/agent-browser-cli) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 651 · MIT · Nov 2026</sub>
@@ -3456,7 +3456,7 @@ Official Qdrant MCP server exposing two tools, `qdrant-store` and `qdrant-find`,
 <sub>Docker · Needs Qdrant (server or local path), FastEmbed · Models: FastEmbed models, sentence-transformers/all-MiniLM-L6-v2 (default) · port 8000 · [Repo](https://github.com/qdrant/mcp-server-qdrant) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-server-qdrant/)</sub>
 
 <a name="x-tweet-fetcher"></a>
-### #&#8288;193 [x-tweet-fetcher](https://github.com/ythx-101/x-tweet-fetcher) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (32) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Nov 2026</sub>
+### #&#8288;193 [x-tweet-fetcher](https://github.com/ythx-101/x-tweet-fetcher) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (31) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Nov 2026</sub>
 
 **CLI and Python library that reads X/Twitter tweets and timelines without login.**
 
@@ -3491,7 +3491,7 @@ IAM Policy Autopilot statically analyzes application code (Python, Go, TypeScrip
 <sub>no GPU · Needs AWS credentials (for applying fixes and uploading policies), AWS service reference endpoint (servicereference.us-east-1.amazonaws.com), uv or pip for install · port 8001 · [Repo](https://github.com/awslabs/iam-policy-autopilot) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/iam-policy-autopilot/)</sub>
 
 <a name="kindly-web-search-mcp-server"></a>
-### #&#8288;195 [kindly-web-search-mcp-server](https://github.com/shelpuk-ai-technology-consulting/kindly-web-search-mcp-server) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 407 · MIT · Oct 2026</sub>
+### #&#8288;195 [kindly-web-search-mcp-server](https://github.com/shelpuk-ai-technology-consulting/kindly-web-search-mcp-server) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 407 · MIT · Dec 2026</sub>
 
 **MCP server that searches the web and returns full page content as Markdown.**
 
@@ -3527,7 +3527,7 @@ A local stdio MCP server that wraps DrissionPage (Chromium over CDP) and exposes
 <sub>no GPU · Needs Python 3.10+, Chrome/Chromium, DrissionPage · Models: Any MCP client (Codex, Claude Code, Claude Desktop, Cursor) · [Repo](https://github.com/jumodada/drissionpage-mcp-server) · [▶️ Demo ↗](https://drissionpage-mcp.vercel.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/drissionpage-mcp-server/)</sub>
 
 <a name="minimax-mcp"></a>
-### #&#8288;197 [minimax-mcp](https://github.com/minimax-ai/minimax-mcp) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (44) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
+### #&#8288;197 [minimax-mcp](https://github.com/minimax-ai/minimax-mcp) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (43) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
 
 **MCP server for MiniMax text-to-speech, voice cloning, image and video generation.**
 
@@ -3545,7 +3545,7 @@ Official MiniMax MCP server, run with uvx, that exposes the MiniMax API to MCP c
 <sub>no GPU · Needs MiniMax API key, uv · Models: MiniMax-H3-Image, image-01, MiniMax-Hailuo-02 · [Repo](https://github.com/minimax-ai/minimax-mcp) · [🌐 Site ↗](https://www.minimax.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/minimax-mcp/)</sub>
 
 <a name="discord-mcp"></a>
-### #&#8288;198 [discord-mcp](https://github.com/saseq/discord-mcp) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (18) · Freshness: active (93) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 631 · MIT · Oct 2026</sub>
+### #&#8288;198 [discord-mcp](https://github.com/saseq/discord-mcp) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (18) · Freshness: active (93) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 632 · MIT · Oct 2026</sub>
 
 **MCP server exposing Discord server management and messaging as tools.**
 
@@ -3778,8 +3778,26 @@ ask-search wraps a self-hosted SearxNG instance in an `ask-search` CLI and a Pyt
 
 <sub>no GPU · Needs SearxNG, Docker Compose, Python 3.8+ (MCP server 3.10+), mcp package, curl, Tavily API (optional) · port 8080 · [Repo](https://github.com/ythx-101/ask-search) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ask-search/)</sub>
 
+<a name="doris-mcp-server"></a>
+### #&#8288;211 [doris-mcp-server](https://github.com/apache/doris-mcp-server) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 361 · Apache-2.0 · Nov 2026</sub>
+
+**Read-only MCP server exposing Apache Doris catalog, query, and cluster tools.**
+
+Python MCP server that gives agents read-only access to Apache Doris over stdio or Streamable HTTP (MCP 2026-07-28). It groups 55 child capabilities into eight domain tools such as catalog, query, cluster, search and governance, discovered progressively. Queries are bounded by SQL shape, timeout, rows and bytes, and Doris RBAC stays the final authority.
+
+- **+** Eight domain tools front 55 children, keeping the tool list short for hosts
+- **+** Read-only runtime with bounded rows, bytes and timeout; Doris RBAC enforced
+- **+** Supports static tokens, JWT, OAuth/OIDC; non-loopback HTTP requires auth
+- **+** Flat exposure mode and legacy HTTP adapter cover older MCP hosts
+- **−** Package classifier is Beta despite GA protocol compatibility
+- **−** Read-only only; the doris_admin domain is reserved and not registered
+- **−** Doris-backed OAuth is process-local; ADBC is off by default
+- **−** Requires Python 3.12+ and Doris 2.0.0+ with FE MySQL port reachable
+
+<sub>no GPU · Docker + Compose · Needs Apache Doris 2.0.0+, Python 3.12+ · port 3000 · [Repo](https://github.com/apache/doris-mcp-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/doris-mcp-server/)</sub>
+
 <a name="copilot-mcp"></a>
-### #&#8288;211 [copilot-mcp](https://github.com/vikashloomba/copilot-mcp) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (10) · Freshness: recent (80) · Maintenance: weak (0) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 508 · GPL-3.0 · Jun 2026</sub>
+### #&#8288;212 [copilot-mcp](https://github.com/vikashloomba/copilot-mcp) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (10) · Freshness: recent (80) · Maintenance: weak (0) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 508 · GPL-3.0 · Jun 2026</sub>
 
 **VS Code extension to search, install and manage MCP servers and agent skills.**
 
@@ -3797,7 +3815,7 @@ Copilot MCP is a VS Code extension that adds an MCP Servers view to the Activity
 <sub>no GPU · Needs VS Code, GitHub Copilot Chat extension, skills.sh · [Repo](https://github.com/vikashloomba/copilot-mcp) · [🌐 Site ↗](https://cloudmcp.run) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/copilot-mcp/)</sub>
 
 <a name="edgeone-makers-mcp"></a>
-### #&#8288;212 [edgeone-makers-mcp](https://github.com/tencentedgeone/edgeone-makers-mcp) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (6) · Freshness: recent (79) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 440 · MIT · Jul 2026</sub>
+### #&#8288;213 [edgeone-makers-mcp](https://github.com/tencentedgeone/edgeone-makers-mcp) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (6) · Freshness: recent (79) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 440 · MIT · Jul 2026</sub>
 
 **MCP server that deploys full-stack projects to EdgeOne Makers and returns public URLs.**
 
@@ -3815,7 +3833,7 @@ A Node.js MCP server, run via npx, that lets a coding agent deploy a full-stack 
 <sub>no GPU · Needs Node.js 18+, EdgeOne Makers account (Tencent Cloud) · [Repo](https://github.com/tencentedgeone/edgeone-makers-mcp) · [📖 Docs ↗](https://pages.edgeone.ai/document/api-token) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/edgeone-makers-mcp/)</sub>
 
 <a name="mcp-odoo"></a>
-### #&#8288;213 [mcp-odoo](https://github.com/erpipe-org/mcp-odoo) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (6) · Freshness: active (98) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 438 · MIT · Aug 2026</sub>
+### #&#8288;214 [mcp-odoo](https://github.com/erpipe-org/mcp-odoo) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (6) · Freshness: active (98) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 439 · MIT · Aug 2026</sub>
 
 **MCP server exposing Odoo 16+ data to agents with gated writes.**
 
@@ -3833,7 +3851,7 @@ Python MCP server that connects to an existing Odoo 16+ database with ordinary c
 <sub>no GPU · Docker + Compose · Needs Odoo 16+ instance, uv or pip · Models: Any MCP client (Claude Code, Cursor, Claude Desktop, Codex) · [Repo](https://github.com/erpipe-org/mcp-odoo) · [📖 Docs ↗](https://github.com/erpipe-org/mcp-odoo/blob/main/docs/client-configs.md) · [🌐 Site ↗](https://erpipe.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-odoo/)</sub>
 
 <a name="flutter-skill"></a>
-### #&#8288;214 [flutter-skill](https://github.com/ai-dashboad/flutter-skill) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (5) · Freshness: active (99) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 416 · MIT · Sep 2026</sub>
+### #&#8288;215 [flutter-skill](https://github.com/ai-dashboad/flutter-skill) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (5) · Freshness: active (99) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 417 · MIT · Sep 2026</sub>
 
 **MCP server that lets AI agents tap, type and inspect running apps for E2E testing.**
 
@@ -3849,24 +3867,6 @@ flutter-skill is an MCP server (stdio) and HTTP CLI that connects AI agents such
 - **−** Tool count is very large, which can bloat agent context
 
 <sub>no GPU · Docker · Needs Node.js (npm install), Chrome (web/CDP mode), MCP-compatible AI client · [Repo](https://github.com/ai-dashboad/flutter-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/flutter-skill/)</sub>
-
-<a name="doris-mcp-server"></a>
-### #&#8288;215 [doris-mcp-server](https://github.com/apache/doris-mcp-server) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: weak (12) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 361 · Apache-2.0 · Nov 2026</sub>
-
-**Read-only MCP server exposing Apache Doris catalog, query, and cluster tools.**
-
-Python MCP server that gives agents read-only access to Apache Doris over stdio or Streamable HTTP (MCP 2026-07-28). It groups 55 child capabilities into eight domain tools such as catalog, query, cluster, search and governance, discovered progressively. Queries are bounded by SQL shape, timeout, rows and bytes, and Doris RBAC stays the final authority.
-
-- **+** Eight domain tools front 55 children, keeping the tool list short for hosts
-- **+** Read-only runtime with bounded rows, bytes and timeout; Doris RBAC enforced
-- **+** Supports static tokens, JWT, OAuth/OIDC; non-loopback HTTP requires auth
-- **+** Flat exposure mode and legacy HTTP adapter cover older MCP hosts
-- **−** Package classifier is Beta despite GA protocol compatibility
-- **−** Read-only only; the doris_admin domain is reserved and not registered
-- **−** Doris-backed OAuth is process-local; ADBC is off by default
-- **−** Requires Python 3.12+ and Doris 2.0.0+ with FE MySQL port reachable
-
-<sub>no GPU · Docker + Compose · Needs Apache Doris 2.0.0+, Python 3.12+ · port 3000 · [Repo](https://github.com/apache/doris-mcp-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/doris-mcp-server/)</sub>
 
 <a name="openapi-mcp-server"></a>
 ### #&#8288;216 [openapi-mcp-server](https://github.com/janwilmake/openapi-mcp-server) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: niche (27) · Freshness: recent (79) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 906 · MIT · Jul 2026</sub>
@@ -4013,7 +4013,7 @@ Concierge is a Python SDK that wraps an MCP server (for example FastMCP) and cha
 <sub>no GPU · Docker · Needs Python 3.9+, mcp (FastMCP) · [Repo](https://github.com/concierge-hq/concierge) · [📖 Docs ↗](https://docs.getconcierge.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/concierge/)</sub>
 
 <a name="universal-db-mcp"></a>
-### #&#8288;224 [universal-db-mcp](https://github.com/anarkh-lee/universal-db-mcp) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (29) · Freshness: recent (50) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 944 · MIT · Mar 2026</sub>
+### #&#8288;224 [universal-db-mcp](https://github.com/anarkh-lee/universal-db-mcp) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (29) · Freshness: recent (50) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 943 · MIT · Mar 2026</sub>
 
 **MCP and REST server that lets AI assistants query 17 databases.**
 
@@ -4031,7 +4031,7 @@ Node.js server that exposes MySQL, PostgreSQL, Redis, Oracle, SQL Server, MongoD
 <sub>no GPU · Docker + Compose · Needs Node.js >= 20, A target database (MySQL, PostgreSQL, etc.) · port 3000 · [Repo](https://github.com/anarkh-lee/universal-db-mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/universal-db-mcp/)</sub>
 
 <a name="claude-talk-to-figma-mcp"></a>
-### #&#8288;225 [claude-talk-to-figma-mcp](https://github.com/arinspunk/claude-talk-to-figma-mcp) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (20) · Freshness: recent (61) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 686 · MIT · Apr 2026</sub>
+### #&#8288;225 [claude-talk-to-figma-mcp](https://github.com/arinspunk/claude-talk-to-figma-mcp) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (20) · Freshness: recent (61) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 687 · MIT · Apr 2026</sub>
 
 **MCP server that lets AI agents read and edit Figma files.**
 
