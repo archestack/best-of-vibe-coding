@@ -168,20 +168,20 @@ QMD indexes markdown notes, transcripts and docs into a SQLite store and searche
 <a name="llm-app"></a>
 ### #&#8288;10 [llm-app](https://github.com/pathwaycom/serviette) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 59k · MIT · Nov 2026</sub>
 
-**YAML-configured RAG server that keeps a vector database synced with a document folder.**
+**RAG server that keeps a vector database in sync with watched documents.**
 
-serviette watches a folder or remote source (Google Drive, S3/MinIO, SharePoint, FTP/SFTP/WebDAV), parses and embeds documents with Pathway, and writes them to one of 8 vector databases. A separate stateless server hosts a web chat UI on / and a REST API under /api/v1 on port 8989, answering with cited sources. Edits and deletions in the source become upserts and deletes in the store within seconds.
+serviette indexes a folder or remote source into a vector database from one YAML file, then serves a web chat UI and a REST API (/api/v1) on port 8989 that answer with cited sources. It is built on the Pathway framework, so edits, additions and deletions to documents are reflected as upserts and deletes in the store. The indexer and server run as separate processes sharing only the database.
 
-- **+** Edits, additions and deletions propagate to the vector store as real upserts and deletes
-- **+** 8 backends: DuckDB (default, embedded), pgvector, Qdrant, Milvus, ChromaDB, Weaviate, Pinecone, MongoDB Atlas
-- **+** Indexer and server are separate processes sharing only the database; server scales horizontally
-- **+** Published benchmarks: 50 GB of text indexed at 14.65 GiB peak PSS, plus FRAMES retrieval results
-- **−** Requires a Pathway license key, free but obtained via GitHub or LinkedIn sign-in
+- **+** Eight vector backends, including embedded DuckDB as a zero-setup default
+- **+** Edits and deletions propagate to the index as real upserts and deletes
+- **+** Indexer and stateless server scale independently and share only the database
+- **+** Published benchmarks: indexing up to 50 GB of text and FRAMES retrieval accuracy
+- **−** Requires a Pathway license key, free but needed for every command
 - **−** No conversation memory or user accounts; answers one question at a time
-- **−** Default DuckDB backend is single-writer, so it suits laptops and demos only
-- **−** Local embeddings pull in PyTorch (about 0.8 GB for the CPU build)
+- **−** Embedded DuckDB backend is single-writer, so it does not distribute
+- **−** Local embeddings pull in PyTorch (about 0.8 GB CPU build)
 
-<sub>Python, OpenAI, LiteLLM, SentenceTransformers, Gemini · Needs Pathway license key, Python with pip 23.1+, OpenAI API key (optional, for generated answers), Vector database (embedded DuckDB by default) · [Repo](https://github.com/pathwaycom/serviette) · [📖 Docs ↗](https://github.com/pathwaycom/serviette/blob/main/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/llm-app/)</sub>
+<sub>Python, OpenAI, LiteLLM, SentenceTransformers, Gemini · Needs Pathway license key, OpenAI API key (optional, for answer generation), Vector database (DuckDB default; pgvector, Qdrant, Milvus, ChromaDB, Weaviate, Pinecone, MongoDB Atlas) · [Repo](https://github.com/pathwaycom/serviette) · [📖 Docs ↗](https://github.com/pathwaycom/serviette/blob/main/docs/README.md) · [🌐 Site ↗](https://pathway.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/llm-app/)</sub>
 
 <a name="zvec-grep"></a>
 ### #&#8288;11 [zvec-grep](https://github.com/zvec-ai/zvec-grep) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · Apache-2.0 · Dec 2026</sub>
@@ -276,20 +276,19 @@ Antfly is a database written in Zig that combines BM25 full-text, dense and spar
 <a name="chat-langchain"></a>
 ### #&#8288;16 [chat-langchain](https://github.com/langchain-ai/chat-langchain) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Dec 2026</sub>
 
-**LangChain docs Q&A agent with a Next.js chat frontend.**
+**LangChain docs Q&A agent with Next.js chat frontend.**
 
-Documentation assistant that answers questions about LangChain, LangGraph and LangSmith. A Python agent built with LangChain middleware and deployed as a Managed Deep Agent searches the docs through a managed MCP connector and a Pylon support knowledge base, then checks links before answering. A Next.js frontend in frontend/ provides the chat UI with Supabase auth.
+Documentation assistant that answers questions about LangChain, LangGraph and LangSmith. It searches the docs through a managed MCP connector and a Pylon support knowledge base, validates URLs in answers, and filters off-topic queries with guardrails middleware. The Python agent is deployed with Managed Deep Agents (mda), and a Next.js frontend in frontend/ provides the chat UI with Supabase auth.
 
-- **+** Production example with guardrails, link validation and retry middleware as separate modules
+- **+** Reference for a docs agent with guardrails, retry and link-check middleware
 - **+** Includes a Next.js chat UI with Supabase auth and per-user thread scoping
-- **+** Docs search goes through a managed MCP connector declared in tools/mcp.py
-- **+** MIT licensed; local dev with `mda dev .` and `npm run dev:local`
-- **−** Tied to the Managed Deep Agents runtime for deploy, identity and checkpointing
-- **−** Needs a Pylon API key and KB ID, plus Supabase for frontend auth
-- **−** Prompts and tools are specific to LangChain docs; reuse means rewriting them
-- **−** No Docker or compose files and no tagged releases
+- **+** Local dev via `mda dev .`; Anthropic key by default, other providers allowed
+- **−** Deployment depends on the Managed Deep Agents runtime, which owns identity and checkpointing
+- **−** Tied to LangChain docs and Pylon KB; other content needs rewrites
+- **−** Full setup needs Supabase and Pylon accounts
+- **−** No Docker or compose files provided
 
-<sub>Python, Anthropic (or another provider) · Needs Managed Deep Agents (mda), Supabase, Pylon, LangSmith, Anthropic API key (or another provider) · env example file · [Repo](https://github.com/langchain-ai/chat-langchain) · [📖 Docs ↗](https://docs.langchain.com/oss/python/langchain/overview) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chat-langchain/)</sub>
+<sub>Python, Anthropic (default, other providers possible) · Needs Managed Deep Agents (mda), Supabase, Pylon, Anthropic API (or other provider), LangSmith · env example file · [Repo](https://github.com/langchain-ai/chat-langchain) · [📖 Docs ↗](https://docs.langchain.com/oss/python/langchain/overview) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chat-langchain/)</sub>
 
 <a name="chat-with-your-data-solution-accelerator"></a>
 ### #&#8288;17 [chat-with-your-data-solution-accelerator](https://github.com/azure-samples/chat-with-your-data-solution-accelerator) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (36) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>

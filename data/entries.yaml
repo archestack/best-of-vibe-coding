@@ -759,25 +759,26 @@ entries:
     repo: farion1231/cc-switch
     name: cc-switch
     status: listed
-    tagline: Desktop app that switches API providers and manages MCP and Skills for coding CLIs
-    summary: CC Switch is a Tauri 2 desktop app for Windows, macOS and Linux, written in Rust. It switches API providers for Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw, Hermes Agent, Pi and MiniMax Code, so you don't hand-edit their JSON, TOML or YAML config files. It also manages MCP servers, Skills and Prompts from one place.
+    tagline: Desktop app to switch API providers and manage MCP, skills, prompts
+    summary: CC Switch is a Tauri 2 desktop app (Rust) for Windows, macOS and Linux that edits the JSON, TOML and YAML config files of coding agents such as Claude Code, Codex, Gemini CLI, OpenCode, OpenClaw and Kimi Code. It switches API providers in one click and manages MCP servers, Skills and Prompts from one UI instead of hand-edited files.
     categories:
       - skills-plugins
       - coding-agents
     strengths:
-      - Covers ten coding agents and CLIs from a single provider list
-      - Removes manual edits of JSON, TOML and YAML config files
-      - Also manages MCP servers, Skills and Prompts in the same app
-      - Native installers for Windows, macOS and Linux; MIT licensed
+      - Covers about a dozen agent CLIs and desktop apps from a single UI
+      - Native Tauri 2 app for Windows, macOS and Linux, MIT licensed
+      - Central place for MCP servers, Skills and Prompts across tools
+      - "Actively released: last release 2026-12-01"
     weaknesses:
-      - README opens with a long sponsor list of API relay services
-      - Desktop GUI only; no Docker image or headless server mode
-      - Config-file format details and proxy behavior are not described in the README excerpt
-      - Changes the config files of each supported tool, so a bug can affect all of them
+      - README opens with a long list of paid API relay sponsors
+      - Desktop-only; no Docker image or headless server mode
+      - Rewrites other tools' config files, so a bad switch can break their setup
+      - Per-tool feature coverage is unclear in the visible README
     specs:
       ram_min_gb: null
       gpu: none
-      external_deps: []
+      external_deps:
+        - Tauri 2
       model_support:
         - Claude Code
         - Claude Desktop
@@ -789,12 +790,14 @@ entries:
         - Hermes Agent
         - Pi
         - MiniMax Code
+        - Kimi Code
+        - Oh My Pi
       web_port: null
     links:
       demo: null
       website: https://ccswitch.io
       docs: https://github.com/farion1231/cc-switch/blob/main/docs/user-manual/en/README.md
-    audience: Developers who use several coding CLIs and switch between API providers
+    audience: Developers who use several coding agent CLIs and switch API providers often
     confidence: 0.8
     facts:
       stars: 158557
@@ -810,21 +813,21 @@ entries:
     repo: github/spec-kit
     name: spec-kit
     status: listed
-    tagline: Spec-driven development toolkit and CLI for AI coding agents
-    summary: Spec Kit installs a Python CLI (`specify`) that scaffolds a project with slash commands or skills for your coding agent. The core flow is constitution, specify, plan, tasks, implement, converge; bug-fixing and idea-assessment ship as optional extensions. Behavior is customized through extensions, presets, workflows, bundles and catalogs.
+    tagline: CLI that adds spec-driven workflows to AI coding agents
+    summary: "Spec Kit is a Python CLI (`specify`) that scaffolds a project with slash commands, templates and process definitions for a coding agent such as GitHub Copilot. Its core flow is spec-driven development: constitution, specify, plan, tasks, implement, converge. Bug fixing and idea assessment ship as installable extensions, and presets, workflows and bundles customize the process."
     categories:
       - skills-plugins
       - coding-agents
     strengths:
-      - Works with multiple coding agents through integrations; GitHub Copilot is the documented example
-      - Extensions, presets, workflows and bundles customize the process without forking
-      - Bug-fix and assessment extensions write reports to .specify/ directories in the repo
-      - Supports air-gapped use via local sources and self-hosted catalogs
+      - Works with multiple coding agents through per-agent integrations, not a single vendor
+      - "Layered customization: extensions, presets, workflows, bundles, and project-local template overrides"
+      - Supports air-gapped use with local sources and self-hosted catalogs
+      - Bug-fix and idea-assessment processes write Markdown reports under .specify/ for review
     weaknesses:
-      - Needs a separate supported coding agent; it does not run models itself
-      - Steps are run one at a time in agent chat, with manual review
-      - Invocation syntax differs per agent, so examples need translating
-      - Community catalog components are unaudited and need manual source review
+      - Needs a separate supported coding agent; it supplies no model or agent of its own
+      - Slash commands run one at a time in agent chat, with manual review between steps
+      - Community catalog components are not audited; source must be reviewed before install
+      - Requires Python 3.11+ and uv
     specs:
       ram_min_gb: null
       gpu: none
@@ -838,8 +841,8 @@ entries:
       demo: null
       website: null
       docs: https://github.github.io/spec-kit/
-    audience: Developers who want a structured spec-first workflow in their coding agent
-    confidence: 0.8
+    audience: Teams using coding agents who want a repeatable spec-to-code process
+    confidence: 0.85
     facts:
       stars: 153350
       license: MIT
@@ -9258,20 +9261,20 @@ entries:
     repo: vercel-labs/deepsec
     name: vercel-labs/deepsec
     status: listed
-    tagline: Agent-driven vulnerability scanner for reviewing all code in large existing repos
-    summary: deepsec runs regex matchers to find candidate sites in a repository, then has AI coding agents investigate each one and emit findings with recommendations. State lives in a `.deepsec/` folder, runs resume after interruption, and large repos can fan out across Vercel Sandbox microVMs. It supports a PR-mode diff review, revalidation of past findings, and export to JSON or markdown.
+    tagline: Agent-driven vulnerability scanner for large existing codebases
+    summary: deepsec scans a repository with regex matchers to find candidate sites, then has AI coding agents investigate each one and emit findings with recommendations. State lives in a `.deepsec/` folder added to the repo, and interrupted runs resume by skipping files already analyzed. Large monorepos can fan out across Vercel Sandbox microVMs; model calls go through Vercel AI Gateway or your own OpenAI/Anthropic key.
     categories:
       - code-review
     strengths:
-      - Interrupted runs resume and skip files already analyzed
-      - Free regex scan stage before paid AI review; `process --diff` limits review to changed files
-      - Spend and time caps via `--max-cost-usd` and `--max-duration`
-      - Bring your own OpenAI or Anthropic key, or use Vercel AI Gateway
+      - "Resumable runs: re-running the same command skips files already analyzed"
+      - Free regex scan step, with AI review limited to new candidates
+      - "`process --diff` reviews only files changed in a PR, for CI gating"
+      - Spending and time caps via `--max-cost-usd` and `--max-duration`
     weaknesses:
-      - README warns full scans of large codebases can cost thousands to tens of thousands of dollars
-      - Runs like a coding agent with full shell access; prompt injection from dependencies is a stated risk
-      - Distributed execution depends on Vercel Sandbox
-      - No tagged release; installed via npx
+      - Defaults to top models at max thinking; large scans can cost thousands of dollars
+      - Behaves like a coding agent with full shell access; prompt injection is a concern
+      - Parallel distributed execution depends on Vercel Sandbox
+      - Default model routing goes through Vercel AI Gateway unless direct-key flags are passed
     specs:
       ram_min_gb: null
       gpu: none
@@ -9290,8 +9293,8 @@ entries:
       demo: null
       website: https://deepsec.sh
       docs: https://github.com/vercel-labs/deepsec/blob/main/docs/getting-started.md
-    audience: Security and platform engineers auditing large codebases for vulnerabilities
-    confidence: 0.85
+    audience: Security and platform engineers auditing large existing repos
+    confidence: 0.8
     facts:
       stars: 8664
       license: Apache-2.0
@@ -9402,34 +9405,35 @@ entries:
     repo: moonshotai/kimi-code
     name: kimi-code
     status: listed
-    tagline: Terminal coding agent from Moonshot AI that edits code and runs shell commands
-    summary: Kimi Code CLI is a terminal coding agent that reads and edits code, runs shell commands, searches files and fetches web pages. It defaults to Moonshot AI's Kimi models via OAuth or an API key, and can be configured for other compatible providers. It also supports MCP servers, plugins, subagents, lifecycle hooks, and an ACP mode for Zed and JetBrains.
+    tagline: Terminal coding agent that edits code and runs shell commands with Kimi models
+    summary: Kimi Code CLI is a terminal coding agent written in TypeScript. It reads and edits files, runs shell commands, searches the repo and fetches web pages, using Moonshot AI's Kimi models by default or other compatible providers. It adds subagents, lifecycle hooks, MCP configuration, plugins, and an Agent Client Protocol mode (`kimi acp`) for Zed and JetBrains.
     categories:
       - coding-agents
     strengths:
-      - Installs as a single binary with one script; no Node.js required
+      - Single binary installed by script; Node.js is not required to run it
       - Built-in coder, explore and plan subagents run in isolated contexts
-      - "`kimi acp` lets Zed, JetBrains or other ACP clients drive a session"
-      - Lifecycle hooks can gate risky tool calls; MCP servers configurable via /mcp-config
+      - "`kimi acp` lets Zed, JetBrains or any ACP client drive a session"
+      - Lifecycle hooks can gate risky tool calls; MCP set up via `/mcp-config`
     weaknesses:
-      - Defaults to Moonshot AI's Kimi models; other providers need manual configuration
-      - Windows requires Git for Windows, since it uses Git Bash as its shell
-      - Terminal only; editor use depends on ACP client support
+      - Login is Kimi Code OAuth or a Moonshot AI Open Platform API key
+      - On Windows, requires Git for Windows because Git Bash is the shell
+      - Building from source needs Node.js 24.16.0 or newer and pnpm 10.33.0
+      - Install is a script piped into the shell (curl to bash, or irm to iex)
     specs:
       ram_min_gb: null
       gpu: none
       external_deps:
+        - Moonshot AI Kimi account or API key
         - Git for Windows (Windows only)
-        - Kimi Code OAuth or Moonshot AI Open Platform API key
       model_support:
-        - Moonshot AI Kimi models
+        - Kimi (Moonshot AI)
         - other compatible providers
       web_port: null
     links:
       demo: null
       website: null
       docs: https://moonshotai.github.io/kimi-code/en/
-    audience: Developers wanting a terminal coding agent for Kimi models
+    audience: Developers wanting a terminal coding agent with Kimi models, ACP and MCP support
     confidence: 0.9
     facts:
       stars: 8343
@@ -13158,37 +13162,37 @@ entries:
     repo: get-bb/bb
     name: bb
     status: listed
-    tagline: Agentic IDE with desktop app, web app, CLI and HTTP API
-    summary: bb is an agentic IDE written in TypeScript that runs work in threads you can follow live, steer, or hand off to another agent. It is driven through an Electron desktop app, a web UI on port 38886, a `bb` CLI or an HTTP API, and it uses the provider CLI you have already authenticated. It is marked as in active development, with workflows still changing.
+    tagline: Agentic IDE with desktop app, web UI, CLI and HTTP API
+    summary: bb is an agentic IDE that runs coding work in threads you can follow live, steer, or hand off to another agent. It ships as an Electron desktop app and as an npm package (npx bb-app@latest) serving a web UI on port 38886, and it drives whichever provider CLI you have already authenticated. The desktop app, web app, CLI and HTTP API all control the same instance.
     categories:
       - coding-agents
     strengths:
-      - Same functionality across desktop app, web app, CLI and HTTP API
-      - "Starts with one command: `npx bb-app@latest`"
-      - Reuses your already authenticated provider CLI instead of separate API setup
-      - Opt-out telemetry (`BB_TELEMETRY=false`) that the README says excludes message content
+      - Desktop app, web app, CLI and HTTP API all drive the same threads
+      - "Starts with one command: npx bb-app@latest, then open localhost:38886"
+      - Reuses provider CLIs you have already authenticated
+      - Worktrees with setup scripts; nightly build installs alongside stable
     weaknesses:
-      - Desktop app supports only Apple Silicon macOS; Linux and Windows builds are alpha
-      - README says workflows and surfaces are still evolving
-      - Server API is unauthenticated and permits command execution; remote modes need a trusted network
+      - Desktop app is stable only on Apple Silicon; Linux and Windows builds are alpha
+      - Server API is unauthenticated and can run commands and read files in remote modes
+      - Sends anonymous usage telemetry in production runs unless BB_TELEMETRY=false
       - Native add-ons need install scripts allowed on npm 12 or later
     specs:
       ram_min_gb: null
-      gpu: unknown
+      gpu: none
       external_deps:
-        - Node.js
-        - npm
+        - Node.js 22.19+ (source checkout)
+        - pnpm 9.15.0 (source checkout)
         - authenticated provider CLI
         - Git for Windows (native Windows)
       model_support:
-        - provider CLIs (unspecified)
+        - unknown
       web_port: 38886
     links:
       demo: null
       website: null
       docs: https://github.com/get-bb/bb/blob/main/docs/configuration.md
-    audience: Developers who want a self-run agentic IDE with a scriptable CLI and API
-    confidence: 0.7
+    audience: Developers who want a local IDE to run and steer coding agents
+    confidence: 0.8
     facts:
       stars: 6283
       license: MIT
@@ -15133,33 +15137,33 @@ entries:
     repo: millionco/react-doctor
     name: react-doctor
     status: listed
-    tagline: CLI that scans React codebases for state, performance, security and accessibility issues
-    summary: React Doctor runs deterministic checks over a React project and reports issues in state and effects, performance, architecture, security, accessibility and maintainability. It covers Next.js, Vite, Astro, TanStack, React Native and Expo. It also installs as a skill for coding agents, runs on pull requests in CI, and can record a Chrome DevTools performance trace of a running app.
+    tagline: Deterministic CLI that scans React projects for state, performance and security issues
+    summary: React Doctor is an npx-run CLI that applies deterministic rules to React code and reports problems in state and effects, performance, architecture, security, accessibility and maintainability. It covers Next.js, Vite, Astro, TanStack, React Native and Expo projects. It also installs a skill for coding agents such as Claude Code, Cursor, Codex and OpenCode, and a CI setup that reports issues each pull request introduces.
     categories:
       - code-review
       - skills-plugins
     strengths:
       - Runs with one npx command from the project root, no setup needed
-      - Deterministic rules rather than LLM-generated findings
-      - Agent skill installer supports Claude Code, Cursor, Codex and OpenCode
-      - Rules configurable in doctor.config.ts; CI installer reports issues each PR introduces
+      - Rule-based checks give repeatable results without calling an LLM
+      - Pull request CI mode reports only issues the PR introduces
+      - Rules configurable in doctor.config.ts, including custom-rules-only mode
     weaknesses:
-      - React-only; no support for other frameworks beyond the listed React stacks
-      - CLI collects crash reports and anonymous usage data unless opted out
-      - Runtime trace scan needs a running app and a Chrome DevTools trace
+      - Limited to React projects; other frameworks are not covered
+      - Collects crash reports and anonymous usage data unless opted out
+      - Fixed rule set finds only what its rules encode
+      - Runtime trace mode needs a running app and a Chrome DevTools trace
     specs:
       ram_min_gb: null
       gpu: none
       external_deps:
-        - Node.js
-        - npm
+        - Node.js (npx)
       model_support: []
       web_port: null
     links:
       demo: null
       website: null
       docs: https://react.doctor/docs
-    audience: React and React Native developers wanting code checks locally and in CI
+    audience: React and React Native developers who want automated checks locally and in CI
     confidence: 0.8
     facts:
       stars: 15228
@@ -17256,20 +17260,20 @@ entries:
     repo: homarr-labs/dashboard-icons
     name: dashboard-icons
     status: listed
-    tagline: Icon library for dashboards with CDN links and a hosted MCP server
-    summary: A collection of over 3,400 service and application logos, published as SVG, PNG and WEBP with light and dark variants, and served through jsDelivr or raw GitHub URLs. A hosted MCP server at dashboardicons.com/api/mcp lets coding agents match services in a docker-compose.yml to icons and return CDN links. It also searches the selfh.st, LobeHub and Simple Icons catalogs.
+    tagline: Curated icon library for dashboards, with a CDN and an MCP server
+    summary: A collection of over 3,400 service and app icons in SVG, PNG and WEBP, with light and dark variants, served through jsDelivr or raw GitHub links. A hosted MCP server at dashboardicons.com/api/mcp lets coding agents match services in a docker-compose.yml to icons and return CDN links. It also searches the selfh.st, LobeHub and Simple Icons catalogs.
     categories:
       - dev-mcp
     strengths:
-      - Predictable kebab-case URLs on jsDelivr; PNG and WEBP are 512px height
-      - Hosted MCP server needs no API key and works with Claude Code, Codex and Cursor
-      - MCP can match every service in a docker-compose.yml to icons in one call
-      - Used by Homarr, Homepage and Dashy
+      - Free hosted MCP endpoint, no API key, matches a whole docker-compose.yml in one call
+      - SVG source plus auto-generated 512px PNG and WEBP, with -light and -dark variants
+      - Direct CDN links via jsDelivr with a predictable kebab-case naming scheme
+      - Works with Homarr, Homepage and Dashy; setup commands given for eight agent clients
     weaknesses:
-      - Icon submissions go through the website form only; GitHub issues are not accepted
+      - MCP server is hosted by the project; self-hosting it is not described
+      - Submissions go through the website form and admin review, not GitHub issues
+      - Icons are third-party trademarks; use is for identification only
       - Approved icons go live only after a maintainer publishes them
-      - Brand icons stay subject to third-party trademark rules
-      - MCP server is hosted by the project; no self-hosting instructions in the README
     specs:
       ram_min_gb: null
       gpu: none
@@ -17282,7 +17286,7 @@ entries:
       demo: null
       website: https://dashboardicons.com
       docs: null
-    audience: Self-hosters and dashboard builders who need consistent service icons
+    audience: Self-hosters and dashboard builders who need service icons
     confidence: 0.6
     facts:
       stars: 9197
@@ -18566,41 +18570,39 @@ entries:
     repo: zinja-coder/jadx-ai-mcp
     name: jadx-ai-mcp
     status: listed
-    tagline: JADX plugin and MCP server that lets LLMs inspect decompiled Android APKs
-    summary: A JADX-GUI plugin paired with a separate Python MCP server (jadx-mcp-server). The server relays MCP tool calls over HTTP to the plugin, so an LLM client can read classes, smali, manifest and resources, search and cross-reference code, rename symbols, add comments and read debugger state in the open JADX project.
+    tagline: JADX plugin that exposes Android APK decompilation to LLMs over MCP
+    summary: A JADX plugin paired with a separate Python MCP server (jadx-mcp-server). An LLM client calls MCP tools, the server forwards them over HTTP to the plugin inside JADX-GUI, and results come back as tool output. Tools cover class and method source, smali, AndroidManifest and resources, cross-references, renaming, comments and debugger state.
     categories:
       - dev-mcp
     strengths:
-      - "About 30 MCP tools: source, smali, manifest, resources, xrefs, renaming, comments, debugger state"
-      - "One-command plugin install: jadx plugins --install github:zinja-coder:jadx-ai-mcp"
-      - Works over stdio (Claude Desktop, Cherry Studio, LM Studio) or an optional HTTP mode
-      - Plugin and MCP server can run on different machines via --jadx-host and --jadx-port
+      - "About 30 MCP tools: source, smali, manifest, resources, xrefs, rename, comments, debugger state"
+      - "One-line install: jadx plugins --install github:zinja-coder:jadx-ai-mcp"
+      - Works with Claude Desktop, Cherry Studio and LM Studio over stdio, plus an --http mode
+      - Acts on the live JADX-GUI session, including selection and debugger stack frames
     weaknesses:
-      - "Two components to set up: the JADX plugin and the separate Python MCP server"
-      - HTTP mode on non-localhost binds has no authentication, per the README's own warning
-      - Needs a running JADX-GUI session with the project open
-      - Android APK analysis only, not general code navigation
+      - "Two parts to install: the JADX plugin and a separate Python MCP server"
+      - Needs a running JADX-GUI instance; not a headless analysis tool
+      - Android APK analysis only; no other binary formats
+      - Requires Java 11+, Python 3.10+ and uv on the machine
     specs:
       ram_min_gb: null
       gpu: none
       external_deps:
-        - JADX GUI
+        - JADX
         - Java 11+
         - Python 3.10+
         - uv
-        - fastmcp
         - httpx
+        - fastmcp
       model_support:
-        - Claude Desktop
-        - Cherry Studio
-        - LM Studio
-        - any MCP client
-      web_port: 8651
+        - Claude
+        - Any MCP-capable client (Cherry Studio, LM Studio)
+      web_port: null
     links:
       demo: null
       website: null
       docs: https://jadx-ai-mcp.readthedocs.io/en/latest/
-    audience: Android reverse engineers and security researchers using LLMs with JADX
+    audience: Android reverse engineers and security researchers using JADX with an LLM client
     confidence: 0.9
     facts:
       stars: 3063
@@ -20282,19 +20284,20 @@ entries:
     repo: nano-collective/nanocoder
     name: nanocoder
     status: listed
-    tagline: Terminal coding agent that works with local or any OpenAI-compatible model
-    summary: Nanocoder is a terminal coding agent written in TypeScript, installed through npm, Homebrew or Nix. It runs against local models via Ollama or any OpenAI-compatible API, and offers interactive and non-interactive modes, MCP server configuration, skills, hooks and PR review from the CLI. It is developed by the Nano Collective, a non-profit community group.
+    tagline: Terminal coding agent for local or OpenAI-compatible models
+    summary: Nanocoder is a terminal coding agent written in TypeScript, installed through npm, Homebrew or Nix Flakes. It runs against local models via Ollama or any OpenAI-compatible API such as OpenRouter, Requesty, Anthropic and Google. It offers several modes (normal, auto-accept, yolo, plan, architect), a PR review command, and a worktree command for PR sessions.
     categories:
       - coding-agents
     strengths:
-      - "Provider-agnostic: Ollama locally, or OpenRouter, Requesty, Anthropic, Google via compatible APIs"
-      - Several modes (normal, auto-accept, yolo, plan, architect) selectable with --mode
-      - Non-interactive `run` command and `review` command for branches or PRs
-      - README states no paid tiers and no telemetry sending prompts
+      - Works with Ollama locally or any OpenAI-compatible provider, so no single vendor is required
+      - Five development modes, from normal to yolo, selectable with a --mode flag
+      - Non-interactive run command plus review command for branches or PRs
+      - Supports MCP servers, skills, lifecycle hooks, checkpointing and a per-project daemon
     weaknesses:
-      - "`nanocoder review` is diff-only and needs a TTY; output cannot be captured to a file"
-      - "`worktree` command requires Git and an authenticated gh CLI"
-      - License is reported as NOASSERTION, so terms are unclear from metadata
+      - nanocoder review is diff-only and needs a TTY; output cannot be captured to a file
+      - worktree command requires Git and an authenticated gh CLI, and leaves worktrees behind
+      - License is detected as NOASSERTION, so terms need checking before use
+      - Fullscreen mode does not keep the transcript on screen after exit
     specs:
       ram_min_gb: null
       gpu: optional
@@ -20314,8 +20317,8 @@ entries:
       demo: null
       website: https://nanocollective.org
       docs: https://docs.nanocollective.org/nanocoder/docs
-    audience: Developers who want a terminal coding agent with their choice of model
-    confidence: 0.85
+    audience: Developers who want a terminal coding agent with their own choice of model
+    confidence: 0.9
     facts:
       stars: 2594
       license: NOASSERTION
@@ -22049,20 +22052,20 @@ entries:
     repo: scaffold-eth/scaffold-eth-2
     name: scaffold-eth-2
     status: listed
-    tagline: Ethereum dapp starter with Next.js, Wagmi, Viem and Foundry or Hardhat
-    summary: Scaffold-ETH 2 generates a monorepo for building Ethereum dapps, with a Next.js frontend using RainbowKit, Wagmi and Viem and smart contracts in Foundry or Hardhat. The frontend reloads when contracts change, and a Debug Contracts page lets you call deployed functions locally. The repo includes agent config folders (.agents, .claude, .opencode, .cursor), but AI is a side feature.
+    tagline: Ethereum dapp starter with Next.js frontend and Foundry or Hardhat contracts
+    summary: Scaffold-ETH 2 is a CLI (npx create-eth@latest) that generates a dapp project with a Next.js frontend, RainbowKit, Wagmi and Viem, and either Foundry or Hardhat for smart contracts. The frontend reloads when contracts change, and a Debug Contracts page lets you call deployed contracts locally. The repository holds the CLI and templates, not a runnable app.
     categories:
       - saas-with-ai
     strengths:
-      - Contract hot reload keeps the frontend in sync with contract edits
-      - Typed React hooks wrap Wagmi for contract reads and writes
-      - Burner wallet and local faucet allow testing without external wallets
-      - Choice of Foundry or Hardhat; extensions add starter kits via create-eth
+      - Contract hot reload keeps the frontend in sync with edited smart contracts
+      - Typed React hooks wrapping Wagmi give autocompletion for contract calls
+      - Burner wallet and local faucet allow testing without a real wallet
+      - Ships .agents, .claude, .opencode and .cursor folders for coding agents
     weaknesses:
-      - Ethereum-only; no model or AI functionality beyond agent config files
-      - Needs Node >= 22.13.0 and Yarn; no Docker setup provided
-      - "Local dev needs three terminals: chain, deploy and frontend"
-      - Last tagged release is from 2024-04-16, though commits continue
+      - Ethereum only; no other chains are mentioned
+      - Requires Node 22.13.0 or newer and Yarn
+      - Last tagged release is from April 2024
+      - Needs three terminals for chain, deploy and frontend during development
     specs:
       ram_min_gb: null
       gpu: none
@@ -22077,7 +22080,7 @@ entries:
       demo: null
       website: https://scaffoldeth.io
       docs: https://docs.scaffoldeth.io
-    audience: Developers building Ethereum dapps with smart contracts and a React UI
+    audience: Developers building Ethereum dapps with Next.js and Solidity
     confidence: 0.6
     facts:
       stars: 2067
@@ -22093,35 +22096,33 @@ entries:
     repo: cbrock84/headcount
     name: headcount
     status: listed
-    tagline: Plugin marketplace of 172 business-function skills in 16 departments
-    summary: A set of 172 agent skills grouped into 16 department plugins (CEO, Technology, Security, IT Operations, Product, Marketing, Demand Generation and others), each installable on its own. Skills load when a request matches and can be called as `department:skill`. Manifests for Claude Code and ChatGPT/Codex are generated from the same tree, and each department has a subagent charter in `.claude/agents/`.
+    tagline: Plugin marketplace of 173 business and engineering skills in 16 departments
+    summary: "Headcount is a set of agent skills organized as a company: a chief executive over 16 departments (technology, security, IT operations, product, marketing and others), 173 skills in total. Each department installs separately as a plugin for Claude Code, ChatGPT/Codex, Copilot CLI, Cursor or Gemini CLI, and skills load when a request matches. The README reports that 179 of 179 test requests loaded the right skill on claude-opus-5-5."
     categories:
       - skills-plugins
     strengths:
-      - Each department installs separately, so a project loads only the skills it needs
-      - One tree generates both Claude Code and ChatGPT/Codex manifests
-      - Namespaced names like security:threat-modeling avoid skill name collisions
-      - Includes 11 worked cross-department scenarios and an agent charter per department
+      - Departments install individually; one department costs about 700 to 1,900 tokens up front
+      - Same skills packaged for Claude Code, ChatGPT/Codex, Copilot CLI, Cursor and Gemini CLI
+      - Eval cases and grading published in docs/EVALS.md; 184 cited sources listed
+      - company-onboarding writes one profile that every skill reads
     weaknesses:
-      - Most skills cover business, marketing and IT; only part is engineering-focused
-      - No tagged release, so versioning is unknown
-      - README gives no benchmarks of skill quality
-      - Install steps are shown in detail only for Claude Code
+      - Copilot, Cursor and Gemini install steps not yet run end to end, per README
+      - Only 2 of 16 departments are listed in the ChatGPT plugin directory
+      - Evals cover a single model, claude-opus-5-5
+      - Many skills cover finance, marketing and IT rather than coding
     specs:
       ram_min_gb: null
       gpu: none
       external_deps:
-        - Claude Code or ChatGPT/Codex
+        - Claude Code, ChatGPT/Codex, Copilot CLI, Cursor or Gemini CLI
       model_support:
-        - Claude Code
-        - ChatGPT
-        - Codex
+        - claude-opus-5-5 (evaluated)
       web_port: null
     links:
-      demo: null
-      website: null
+      demo: https://cbrock84.github.io/headcount/org-chart.html
+      website: https://cbrock84.github.io/headcount/skills/
       docs: null
-    audience: Claude Code or Codex users wanting role-based skill packs beyond coding
+    audience: Teams using coding agents who want department-scoped skills beyond code
     confidence: 0.85
     facts:
       stars: 2583
@@ -23728,24 +23729,24 @@ entries:
     name: edgeone-makers-tools
     status: listed
     tagline: Agent skill that teaches coding agents to build and deploy on EdgeOne Makers
-    summary: Installs a single skill, edgeone-makers-tools, into Claude Code, Cursor, Codex or CodeBuddy. Its SKILL.md routes to reference docs on demand, covering deployment, edge and cloud functions, KV and Blob storage, middleware, the CLI and agent frameworks (LangGraph, Claude SDK, OpenAI Agents, DeepAgents, CrewAI). Hooks inject the relevant skill on prompt submit and before tool use.
+    summary: Installs a single skill, edgeone-makers-tools, into Claude Code, Cursor, Codex or CodeBuddy CLI. Its SKILL.md routes to reference docs loaded on demand for deployment, Edge and Cloud Functions, KV and Blob storage, middleware, the CLI, and agent frameworks (LangGraph, Claude SDK, OpenAI Agents, DeepAgents, CrewAI). It is documentation for the agent, not a runtime.
     categories:
       - skills-plugins
     strengths:
-      - One skill in the agent's list; capabilities load from references/ only when needed
-      - Installs via npx skills, Claude Code marketplace or CodeBuddy marketplace
-      - Plugin manifests for Claude Code, Cursor and CodeBuddy in one repo
-      - Covers Node.js, Go and Python functions plus five agent frameworks
+      - One skill entry routes to 11 capability reference sets, loaded on demand
+      - Installs with `npx skills add` for Claude Code, Cursor, Codex, CodeBuddy
+      - Covers Node.js, Go and Python cloud functions plus five agent frameworks
+      - Ships plugin manifests for Claude Code, Cursor and CodeBuddy
     weaknesses:
-      - Useful only for deploying to the EdgeOne Makers platform
-      - Requires an EdgeOne account (China or Global site)
+      - Useful only with EdgeOne Makers; requires an EdgeOne account
+      - No runtime hooks, so no write-time validation or signal logging
+      - Claude marketplace build omits login-free deploy guidance; approval not guaranteed
       - No tagged releases
-      - README gives no tested agent versions or hook behavior details
     specs:
       ram_min_gb: null
       gpu: none
       external_deps:
-        - Node.js >= 16
+        - Node.js >=16
         - EdgeOne account
       model_support: []
       web_port: null
@@ -23753,7 +23754,7 @@ entries:
       demo: null
       website: https://pages.edgeone.ai/
       docs: null
-    audience: Developers using coding agents to deploy projects on EdgeOne Makers
+    audience: Developers deploying to EdgeOne with a coding agent
     confidence: 0.9
     facts:
       stars: 1840
@@ -23818,34 +23819,35 @@ entries:
     repo: besty0728/unity-skills
     name: unity-skills
     status: listed
-    tagline: Unity Editor plugin exposing 839 REST skills for AI coding agents to drive scenes
-    summary: A Unity package (2022.3+) that runs a REST server inside the Editor and ships a skills template for Claude Code, Codex, Cursor, Antigravity, OpenCode and Kimi Code. Agents call endpoints to edit scenes, prefabs, materials, scripts and packages. It adds Approval/Auto/Bypass permission modes, dry-run previews, a JSONL audit log and transactional batches with rollback.
+    tagline: Unity Editor plugin exposing 873 REST skills for AI coding agents to drive scenes
+    summary: A Unity package that runs a REST server inside the Editor and ships a skill template so agents such as Claude Code, Codex, Cursor, OpenCode, Antigravity and Kimi Code can create and edit GameObjects, assets, materials, UI and more. It adds a server-side permission system (Approval, Auto, Bypass), dry-run previews, a JSONL audit log, and snapshot-based rollback. Requires Unity 2022.3 or newer.
     categories:
       - skills-plugins
       - dev-mcp
     strengths:
-      - 839 skills across 54 categories, including Cinemachine, ProBuilder, Netcode, XR and YooAsset
-      - Three permission modes, per-skill allowlist, and JSONL audit log at Library/UnitySkillsAudit.jsonl
-      - POST /skills/batch runs as a transaction with rollback; ?mode=dryRun previews changes without writing
-      - One-click installers for six agent tools from the Unity panel; installs via UPM Git URL
+      - 873 skills across 55 categories, including Cinemachine, Netcode, XR, ShaderGraph and UI Toolkit
+      - Per-skill risk metadata, dryRun/plan modes and a JSONL audit trail at Library/UnitySkillsAudit.jsonl
+      - POST /skills/batch runs as a transaction with rollback on failure; per-task undo survives Domain Reload
+      - One-click installer for six agent tools; manual install works for any tool that reads SKILL.md
     weaknesses:
-      - Unity-only; 2022.3+ and Unity 6 are the maintained baseline
-      - Domain Reload or compilation makes the REST server briefly unavailable; retries needed
-      - Comparison table against other tools is self-reported from a 2026-07 survey
-      - Large skill surface; advisory modules and routing add context load for agents
+      - Unity-only; 2022.3+ and Unity 6 are the supported baseline, Unity 2021 is not maintained
+      - REST becomes briefly unavailable during compilation or Domain Reload, so agents must retry
+      - Quick installers exist only for six tools; others need manual copying of the skill folder
+      - Comparison table against other tools is the author's own survey, not independently verified
     specs:
       ram_min_gb: null
-      gpu: none
+      gpu: unknown
       external_deps:
         - Unity 2022.3+
-        - An AI coding agent (Claude Code, Codex, Cursor, Antigravity, OpenCode or Kimi Code)
+        - Unity Package Manager (Git URL install)
+        - An AI coding agent that supports skills
       model_support: []
       web_port: null
     links:
       demo: null
       website: null
       docs: https://deepwiki.com/Besty0728/Unity-Skills
-    audience: Unity developers who want AI coding agents to edit projects with guardrails
+    audience: Unity developers who want coding agents to edit scenes with guardrails
     confidence: 0.8
     facts:
       stars: 1980
@@ -115304,28 +115306,27 @@ entries:
     repo: pathwaycom/serviette
     name: llm-app
     status: listed
-    tagline: YAML-configured RAG server that keeps a vector database synced with a document folder
-    summary: serviette watches a folder or remote source (Google Drive, S3/MinIO, SharePoint, FTP/SFTP/WebDAV), parses and embeds documents with Pathway, and writes them to one of 8 vector databases. A separate stateless server hosts a web chat UI on / and a REST API under /api/v1 on port 8989, answering with cited sources. Edits and deletions in the source become upserts and deletes in the store within seconds.
+    tagline: RAG server that keeps a vector database in sync with watched documents
+    summary: serviette indexes a folder or remote source into a vector database from one YAML file, then serves a web chat UI and a REST API (/api/v1) on port 8989 that answer with cited sources. It is built on the Pathway framework, so edits, additions and deletions to documents are reflected as upserts and deletes in the store. The indexer and server run as separate processes sharing only the database.
     categories:
       - rag-search
     strengths:
-      - Edits, additions and deletions propagate to the vector store as real upserts and deletes
-      - "8 backends: DuckDB (default, embedded), pgvector, Qdrant, Milvus, ChromaDB, Weaviate, Pinecone, MongoDB Atlas"
-      - Indexer and server are separate processes sharing only the database; server scales horizontally
-      - "Published benchmarks: 50 GB of text indexed at 14.65 GiB peak PSS, plus FRAMES retrieval results"
+      - Eight vector backends, including embedded DuckDB as a zero-setup default
+      - Edits and deletions propagate to the index as real upserts and deletes
+      - Indexer and stateless server scale independently and share only the database
+      - "Published benchmarks: indexing up to 50 GB of text and FRAMES retrieval accuracy"
     weaknesses:
-      - Requires a Pathway license key, free but obtained via GitHub or LinkedIn sign-in
+      - Requires a Pathway license key, free but needed for every command
       - No conversation memory or user accounts; answers one question at a time
-      - Default DuckDB backend is single-writer, so it suits laptops and demos only
-      - Local embeddings pull in PyTorch (about 0.8 GB for the CPU build)
+      - Embedded DuckDB backend is single-writer, so it does not distribute
+      - Local embeddings pull in PyTorch (about 0.8 GB CPU build)
     specs:
       ram_min_gb: null
       gpu: optional
       external_deps:
         - Pathway license key
-        - Python with pip 23.1+
-        - OpenAI API key (optional, for generated answers)
-        - Vector database (embedded DuckDB by default)
+        - OpenAI API key (optional, for answer generation)
+        - Vector database (DuckDB default; pgvector, Qdrant, Milvus, ChromaDB, Weaviate, Pinecone, MongoDB Atlas)
       model_support:
         - OpenAI
         - LiteLLM
@@ -115335,9 +115336,9 @@ entries:
       web_port: 8989
     links:
       demo: null
-      website: null
+      website: https://pathway.com
       docs: https://github.com/pathwaycom/serviette/blob/main/docs/README.md
-    audience: Teams wanting live, cited Q&A over a document folder without writing code
+    audience: Teams wanting a self-hosted, always-fresh RAG chat and API over their documents
     confidence: 0.85
     facts:
       stars: 58652
@@ -115402,21 +115403,20 @@ entries:
     repo: langchain-ai/chat-langchain
     name: chat-langchain
     status: listed
-    tagline: LangChain docs Q&A agent with a Next.js chat frontend
-    summary: Documentation assistant that answers questions about LangChain, LangGraph and LangSmith. A Python agent built with LangChain middleware and deployed as a Managed Deep Agent searches the docs through a managed MCP connector and a Pylon support knowledge base, then checks links before answering. A Next.js frontend in frontend/ provides the chat UI with Supabase auth.
+    tagline: LangChain docs Q&A agent with Next.js chat frontend
+    summary: Documentation assistant that answers questions about LangChain, LangGraph and LangSmith. It searches the docs through a managed MCP connector and a Pylon support knowledge base, validates URLs in answers, and filters off-topic queries with guardrails middleware. The Python agent is deployed with Managed Deep Agents (mda), and a Next.js frontend in frontend/ provides the chat UI with Supabase auth.
     categories:
       - rag-search
       - agents
     strengths:
-      - Production example with guardrails, link validation and retry middleware as separate modules
+      - Reference for a docs agent with guardrails, retry and link-check middleware
       - Includes a Next.js chat UI with Supabase auth and per-user thread scoping
-      - Docs search goes through a managed MCP connector declared in tools/mcp.py
-      - MIT licensed; local dev with `mda dev .` and `npm run dev:local`
+      - Local dev via `mda dev .`; Anthropic key by default, other providers allowed
     weaknesses:
-      - Tied to the Managed Deep Agents runtime for deploy, identity and checkpointing
-      - Needs a Pylon API key and KB ID, plus Supabase for frontend auth
-      - Prompts and tools are specific to LangChain docs; reuse means rewriting them
-      - No Docker or compose files and no tagged releases
+      - Deployment depends on the Managed Deep Agents runtime, which owns identity and checkpointing
+      - Tied to LangChain docs and Pylon KB; other content needs rewrites
+      - Full setup needs Supabase and Pylon accounts
+      - No Docker or compose files provided
     specs:
       ram_min_gb: null
       gpu: none
@@ -115424,16 +115424,16 @@ entries:
         - Managed Deep Agents (mda)
         - Supabase
         - Pylon
+        - Anthropic API (or other provider)
         - LangSmith
-        - Anthropic API key (or another provider)
       model_support:
-        - Anthropic (or another provider)
+        - Anthropic (default, other providers possible)
       web_port: null
     links:
       demo: null
       website: null
       docs: https://docs.langchain.com/oss/python/langchain/overview
-    audience: Engineers studying a production LangChain docs agent with a web UI
+    audience: Engineers building a docs-answering agent on LangChain and Managed Deep Agents
     confidence: 0.8
     facts:
       stars: 6479
@@ -116902,20 +116902,20 @@ entries:
     name: lastsaas
     status: listed
     tagline: Go and React multi-tenant SaaS boilerplate with Stripe billing and admin UI
-    summary: LastSaaS is a SaaS starter with a Go backend and React + TypeScript frontend, backed by MongoDB. It includes multi-tenant accounts with owner/admin/user roles, JWT and OAuth login, MFA, Stripe subscriptions and credit bundles, white-label branding, API keys, outgoing webhooks, and an admin dashboard. It also ships a read-only MCP server (stdio) for querying admin data from Claude.
+    summary: LastSaaS is a SaaS starter with a Go backend, a React + TypeScript frontend and MongoDB. It covers multi-tenant accounts with owner/admin/user roles, JWT and OAuth login, MFA, Stripe subscriptions and credit bundles, white-label branding, API keys, outgoing webhooks and an admin interface. It also ships a read-only MCP server and a CLI for administration.
     categories:
       - saas-with-ai
       - agents
     strengths:
-      - "Broad built-in scope: tenants, RBAC, Stripe billing, credits, webhooks, API keys, admin UI"
-      - Go backend ships as a small container; README cites a 14MB Alpine image
-      - Read-only MCP server exposes admin data (ARR, logs, health) to Claude over stdio
-      - MIT license; includes health monitoring and product analytics dashboards out of the box
+      - MIT-licensed Go backend with multi-tenant RBAC and per-tenant billing
+      - Stripe subscriptions, per-seat pricing, trials, credit bundles, invoices and promo codes included
+      - Outgoing webhooks with 19 event types, HMAC-SHA256 signing, plus scoped lsk_ API keys
+      - Health monitoring and product analytics dashboards plus a read-only admin MCP server
     weaknesses:
-      - Requires MongoDB; no option for a relational database
+      - Requires MongoDB; no SQL database option
       - Depends on Stripe for billing and Resend for email
-      - Deployment docs target Fly.io; other hosts are not covered in the visible README
-      - AI features are limited to the admin MCP server, not an in-app model layer
+      - AI is limited to a read-only admin MCP server, not in-product AI features
+      - README gives conflicting MCP tool counts (32 in text, 26 in table)
     specs:
       ram_min_gb: null
       gpu: none
@@ -116929,8 +116929,8 @@ entries:
       demo: null
       website: https://metavert.io/lastsaas
       docs: null
-    audience: Founders wanting a Go-based multi-tenant SaaS foundation with Stripe billing
-    confidence: 0.85
+    audience: Founders forking a Go and React SaaS base with billing and multi-tenancy
+    confidence: 0.8
     facts:
       stars: 187
       license: MIT
@@ -117840,38 +117840,33 @@ entries:
     repo: vercel-labs/open-agents
     name: open-agents
     status: listed
-    tagline: Reference app for background coding agents on Vercel sandboxes
-    summary: pnpm monorepo (web app, agent, sandbox and shared packages) where a Next.js app with Better Auth (Vercel and GitHub OAuth) starts durable Workflow SDK runs that drive an agent with file, shell, search and web tools against isolated Vercel sandboxes with snapshot resume. Needs Postgres and a GitHub App for clone, push and PRs; Redis and ElevenLabs voice are optional. For teams forking a hosted coding agent on Vercel.
+    tagline: Migration notice and website source for Vercel's former cloud coding agent
+    summary: Open Agents was a Vercel Labs project for running background coding agents in the cloud. The README now says it has moved to the eve framework, and this repository holds only the site served at open-agents.dev (apps/web). The legacy agent code is reachable only through an older commit, cf865e94.
     categories:
       - app-builders
       - agents
     strengths:
-      - Agent runs as a durable workflow outside the sandbox, resumable by reconnecting
-      - GitHub App integration for repo access, auto-commit, push and PR
-      - Better Auth with Vercel and GitHub providers wired
-      - pnpm run ci covers lint, typecheck, tests and migration check
+      - README maps each Open Agents feature to its eve Coding Agent equivalent
+      - Legacy implementation stays available at a pinned commit, cf865e94
+      - Points to eve templates for Slack and GitHub coding agents
+      - MIT licensed, TypeScript
     weaknesses:
-      - Tied to Vercel Sandbox and Workflow SDK; not portable off Vercel
-      - Setup needs a Vercel OAuth app, a GitHub App and six GitHub env vars
-      - Model provider configuration is not described in the README
+      - Agent code is no longer in the default branch; only the website remains
+      - Successor eve templates run on Vercel Sandbox, Workflows and AI Gateway
+      - No release published
+      - Legacy version is not maintained here, per the migration notice
     specs:
       ram_min_gb: null
-      gpu: none
-      external_deps:
-        - PostgreSQL (Neon)
-        - Vercel Sandbox
-        - Vercel OAuth app
-        - GitHub App
-        - Redis (optional)
-        - ElevenLabs (optional)
+      gpu: unknown
+      external_deps: []
       model_support: []
-      web_port: 3000
+      web_port: null
     links:
       demo: https://open-agents.dev/
-      website: null
-      docs: null
-    audience: Teams building a hosted background coding agent on Vercel
-    confidence: 0.8
+      website: https://open-agents.dev
+      docs: https://eve.dev/docs/getting-started
+    audience: Former Open Agents users deciding whether to move to eve
+    confidence: 0.85
     facts:
       stars: 5922
       license: MIT
@@ -118156,26 +118151,25 @@ entries:
     repo: azure/agent-landing-zone
     name: agent-landing-zone
     status: listed
-    tagline: Azure Bicep landing zone for deploying enterprise agent apps on Microsoft Foundry
-    summary: Infrastructure-as-code template, deployed with Azure Developer CLI, that provisions a Zero-Trust network foundation on Azure for agent applications running on Microsoft Foundry. It can deploy the full stack with a default UI, orchestrator and optional ingestion component, infrastructure only, or a custom app on the same foundation. It is the renamed GPT-RAG project.
+    tagline: Azure landing zone for deploying enterprise agent apps on Microsoft Foundry
+    summary: Infrastructure-as-code reference deployment (azd, Bicep, PowerShell) for running AI agent applications on Microsoft Foundry in a Zero-Trust, private-network setup. It can deploy the full stack with a default app (UI, orchestrator, optional ingestion and an NL2SQL MCP server), infrastructure only, or a base for your own application. It is the successor to GPT-RAG.
     categories:
       - cloud-reference
       - agents
     strengths:
-      - "Three deploy paths: full stack, infrastructure only, or your own application"
-      - Zero-Trust network architecture with IaC-first deployment via azd
-      - Component versions pinned in manifest.json for each release
-      - Default UI, orchestrator and ingestion live in separate repos, so they can be swapped
+      - "Three deploy paths: full stack, infrastructure only, or your own app on the foundation"
+      - Private-network Zero-Trust reference architecture with Platform Hub and AI Gateway variants
+      - Component versions are pinned per release in manifest.json
+      - Optional ingestion service and MCP server with NL2SQL tools
     weaknesses:
-      - Azure-only; requires Microsoft Foundry and an Azure subscription
-      - README is a landing page; setup details live on an external docs site
-      - No Docker or compose setup for local runs
-      - Sizing, cost and RAM requirements are unknown from the README
+      - Azure only; built around Microsoft Foundry, Azure OpenAI and Azure AI Search
+      - README defers all setup steps to an external docs site
+      - Application code lives in four separate repositories, not this one
+      - Private-network design adds networking prerequisites for a quick trial
     specs:
       ram_min_gb: null
       gpu: unknown
       external_deps:
-        - Azure subscription
         - Microsoft Foundry
         - Azure OpenAI
         - Azure AI Search
@@ -118187,8 +118181,8 @@ entries:
       demo: null
       website: null
       docs: https://azure.github.io/AI-Landing-Zones/agent-landing-zone/
-    audience: Platform teams deploying secure agent apps on Azure
-    confidence: 0.7
+    audience: Platform and cloud teams deploying enterprise agent apps on Azure
+    confidence: 0.8
     facts:
       stars: 1204
       license: MIT
@@ -118960,20 +118954,20 @@ entries:
     repo: langchain-ai/open-swe
     name: Open SWE
     status: listed
-    tagline: Agent that turns issues into pull requests, reviews PRs and monitors CI
-    summary: Open SWE is a LangChain coding agent built on Deep Agents and LangGraph. It takes work from a dashboard, GitHub issues and PRs, Slack or Linear, implements changes in per-thread Linux sandboxes, and opens pull requests. It also reviews PRs, learns review preferences, and watches CI. The README says it is under active development and accepts no external issues or contributions.
+    tagline: Coding agent that implements changes, opens PRs, reviews them and monitors CI
+    summary: Robin (repo langchain-ai/open-swe) is an agent built on Deep Agents and LangGraph that investigates a codebase, implements changes in per-thread Linux sandboxes and delivers pull requests. It also reviews PRs, learns repository review preferences, and monitors CI with /baby-sit. Work starts from a dashboard, GitHub issues and PRs, Slack or Linear.
     categories:
       - coding-agents
     strengths:
-      - "Covers the full loop: implement, open PR, review, CI monitoring via /baby-sit, and follow-ups"
-      - Triggers from dashboard, GitHub, Slack, and Linear (via MCP)
-      - Models, sandbox provider, skills, and MCP servers are configurable; local execution is supported
-      - Persistent per-thread sandboxes reuse context; independent threads run in parallel
+      - "Covers the full loop: implement, open PR, review, CI monitoring, and follow-up feedback"
+      - Triggers from dashboard, GitHub issues/PRs, Slack and Linear
+      - Persistent per-thread sandboxes; follow-ups reuse thread context; subagents run in parallel
+      - Configurable models, skills, MCP tools and sandbox providers; MIT licensed
     weaknesses:
-      - Deploying as-is requires Managed Deep Agents; otherwise the README advises forking and adapting
-      - Breaking changes expected; no stability or compatibility guarantees
-      - Not accepting issues or external contributions
-      - Sandboxes normally get installation-wide GitHub App access; approvals only guard detected Git pushes
+      - Deploying as-is requires Managed Deep Agents; otherwise fork and adapt the runtime
+      - Under active development with breaking changes; no issues or outside contributions accepted
+      - Coding sandboxes normally get installation-wide GitHub App access
+      - Local execution gives no cloud sandbox isolation; vendor/ directory is not covered by MIT
     specs:
       ram_min_gb: null
       gpu: unknown
@@ -118989,8 +118983,8 @@ entries:
       demo: null
       website: null
       docs: https://github.com/langchain-ai/open-swe/blob/main/docs/INSTALLATION.md
-    audience: Teams building an internal coding agent that ships PRs from issues
-    confidence: 0.7
+    audience: Teams building an internal coding agent wired to GitHub, Slack and Linear
+    confidence: 0.8
     facts:
       stars: 11280
       license: MIT
@@ -119005,43 +118999,46 @@ entries:
     repo: open-inspect/background-agents
     name: Background Agents
     status: listed
-    tagline: Self-hosted background coding agent that runs tasks in cloud sandboxes and opens PRs
-    summary: Open-Inspect is an open-source implementation of Ramp's Inspect design. A Cloudflare Workers and Durable Objects control plane runs coding agents (OpenCode or Claude Agent harness) in sandboxes on Modal, Daytona, E2B or Vercel. Sessions start from a Next.js web UI, Slack, GitHub, Linear or webhooks, and can be scheduled or triggered by events. Commits are attributed to the prompting user.
+    tagline: Self-hosted background coding agent that runs in sandboxes and opens PRs
+    summary: Open-Inspect is an open-source implementation of Ramp's Inspect design. A Cloudflare Workers and Durable Objects control plane manages sessions, and each session runs OpenCode or the Claude Agent harness in a sandbox on Modal, Daytona, E2B or Boat. Sessions start from a Next.js web UI, Slack, GitHub, Linear or webhooks, and the agent opens PRs with commits attributed to the prompting user.
     categories:
       - coding-agents
     strengths:
-      - Triggers from web, Slack, GitHub PRs, Linear issues, webhooks, cron and Sentry alerts
-      - Multiplayer sessions with prompts attributed to authors in git commits
-      - Parallel child sessions in separate sandboxes; one session can span up to 10 repos
-      - Filesystem snapshots and prebuilt images rebuilt every 30 minutes for fast startup
+      - Triggers from web UI, Slack, GitHub PRs, Linear issues, Sentry alerts, cron and webhooks
+      - Multiplayer sessions with per-prompt git commit attribution to the prompting user
+      - Sessions can span up to 10 repos and spawn parallel child sessions in separate sandboxes
+      - Snapshots and prebuilt images rebuilt every 30 minutes speed up session startup
     weaknesses:
-      - Single-tenant only; multi-tenant needs per-tenant GitHub App installs and isolation work
-      - Requires Cloudflare plus a sandbox provider account (Modal, Daytona, E2B or Vercel)
-      - Credentials are cached on disk, so snapshots can retain them; grant removal does not revoke tokens
-      - GitLab access uses one deployment-wide PAT rather than per-session tokens
+      - Single-tenant only; multi-tenant use needs per-tenant GitHub Apps and data isolation
+      - Needs a Cloudflare account plus a sandbox provider such as Modal, Daytona or E2B
+      - Cached credentials can persist in snapshots; grant removal does not revoke issued tokens
+      - GitLab access uses one deployment-wide PAT, not per-session tokens
     specs:
       ram_min_gb: null
       gpu: none
       external_deps:
         - Cloudflare Workers
-        - Cloudflare Durable Objects
-        - Cloudflare D1
+        - Durable Objects
+        - D1
         - GitHub App
-        - Modal, Daytona, E2B or Vercel Sandbox
+        - Modal
+        - Daytona
+        - E2B
+        - Boat
       model_support:
         - Anthropic Claude
-        - OpenAI Codex (ChatGPT subscription)
-        - xAI Grok (SuperGrok)
-        - OpenCode Zen and Go
-        - Z.AI Coding Plan
+        - OpenAI Codex
+        - xAI Grok
+        - OpenCode Zen
         - DeepSeek
+        - Z.AI Coding Plan
       web_port: null
     links:
       demo: null
       website: null
       docs: https://github.com/open-inspect/background-agents/blob/main/docs/GETTING_STARTED.md
-    audience: Engineering teams self-hosting an internal background coding agent
-    confidence: 0.8
+    audience: Engineering teams self-hosting a shared background coding agent
+    confidence: 0.85
     facts:
       stars: 3519
       license: MIT

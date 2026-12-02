@@ -328,19 +328,20 @@ Bun and Vite project that runs a coding agent (Cloudflare Think) in a Durable Ob
 <a name="open-agents"></a>
 ### #&#8288;19 [open-agents](https://github.com/vercel-labs/open-agents) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · MIT · Dec 2026</sub>
 
-**Reference app for background coding agents on Vercel sandboxes.**
+**Migration notice and website source for Vercel's former cloud coding agent.**
 
-pnpm monorepo (web app, agent, sandbox and shared packages) where a Next.js app with Better Auth (Vercel and GitHub OAuth) starts durable Workflow SDK runs that drive an agent with file, shell, search and web tools against isolated Vercel sandboxes with snapshot resume. Needs Postgres and a GitHub App for clone, push and PRs; Redis and ElevenLabs voice are optional. For teams forking a hosted coding agent on Vercel.
+Open Agents was a Vercel Labs project for running background coding agents in the cloud. The README now says it has moved to the eve framework, and this repository holds only the site served at open-agents.dev (apps/web). The legacy agent code is reachable only through an older commit, cf865e94.
 
-- **+** Agent runs as a durable workflow outside the sandbox, resumable by reconnecting
-- **+** GitHub App integration for repo access, auto-commit, push and PR
-- **+** Better Auth with Vercel and GitHub providers wired
-- **+** pnpm run ci covers lint, typecheck, tests and migration check
-- **−** Tied to Vercel Sandbox and Workflow SDK; not portable off Vercel
-- **−** Setup needs a Vercel OAuth app, a GitHub App and six GitHub env vars
-- **−** Model provider configuration is not described in the README
+- **+** README maps each Open Agents feature to its eve Coding Agent equivalent
+- **+** Legacy implementation stays available at a pinned commit, cf865e94
+- **+** Points to eve templates for Slack and GitHub coding agents
+- **+** MIT licensed, TypeScript
+- **−** Agent code is no longer in the default branch; only the website remains
+- **−** Successor eve templates run on Vercel Sandbox, Workflows and AI Gateway
+- **−** No release published
+- **−** Legacy version is not maintained here, per the migration notice
 
-<sub>TypeScript · Needs PostgreSQL (Neon), Vercel Sandbox, Vercel OAuth app, GitHub App, Redis (optional), ElevenLabs (optional) · [Repo](https://github.com/vercel-labs/open-agents) · [▶️ Demo ↗](https://open-agents.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-agents/)</sub>
+<sub>TypeScript · [Repo](https://github.com/vercel-labs/open-agents) · [▶️ Demo ↗](https://open-agents.dev/) · [📖 Docs ↗](https://eve.dev/docs/getting-started) · [🌐 Site ↗](https://open-agents.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-agents/)</sub>
 
 <a name="open-lovable"></a>
 ### #&#8288;20 [open-lovable](https://github.com/firecrawl/open-lovable) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · MIT · Oct 2026</sub>
