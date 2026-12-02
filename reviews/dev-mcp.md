@@ -1714,18 +1714,18 @@ Claude Context indexes a codebase into Milvus or Zilliz Cloud and exposes index_
 <a name="dashboard-icons"></a>
 ### #&#8288;96 [dashboard-icons](https://github.com/homarr-labs/dashboard-icons) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.2k · Apache-2.0 · Dec 2026</sub>
 
-**Icon library for dashboards with CDN links and a hosted MCP server.**
+**Curated icon library for dashboards, with a CDN and an MCP server.**
 
-A collection of over 3,400 service and application logos, published as SVG, PNG and WEBP with light and dark variants, and served through jsDelivr or raw GitHub URLs. A hosted MCP server at dashboardicons.com/api/mcp lets coding agents match services in a docker-compose.yml to icons and return CDN links. It also searches the selfh.st, LobeHub and Simple Icons catalogs.
+A collection of over 3,400 service and app icons in SVG, PNG and WEBP, with light and dark variants, served through jsDelivr or raw GitHub links. A hosted MCP server at dashboardicons.com/api/mcp lets coding agents match services in a docker-compose.yml to icons and return CDN links. It also searches the selfh.st, LobeHub and Simple Icons catalogs.
 
-- **+** Predictable kebab-case URLs on jsDelivr; PNG and WEBP are 512px height
-- **+** Hosted MCP server needs no API key and works with Claude Code, Codex and Cursor
-- **+** MCP can match every service in a docker-compose.yml to icons in one call
-- **+** Used by Homarr, Homepage and Dashy
-- **−** Icon submissions go through the website form only; GitHub issues are not accepted
+- **+** Free hosted MCP endpoint, no API key, matches a whole docker-compose.yml in one call
+- **+** SVG source plus auto-generated 512px PNG and WEBP, with -light and -dark variants
+- **+** Direct CDN links via jsDelivr with a predictable kebab-case naming scheme
+- **+** Works with Homarr, Homepage and Dashy; setup commands given for eight agent clients
+- **−** MCP server is hosted by the project; self-hosting it is not described
+- **−** Submissions go through the website form and admin review, not GitHub issues
+- **−** Icons are third-party trademarks; use is for identification only
 - **−** Approved icons go live only after a maintainer publishes them
-- **−** Brand icons stay subject to third-party trademark rules
-- **−** MCP server is hosted by the project; no self-hosting instructions in the README
 
 <sub>no GPU · Needs jsDelivr CDN, dashboardicons.com MCP endpoint · [Repo](https://github.com/homarr-labs/dashboard-icons) · [🌐 Site ↗](https://dashboardicons.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dashboard-icons/)</sub>
 
@@ -2308,20 +2308,20 @@ Converts Anytype's OpenAPI specification into MCP tools, so an MCP client can se
 <a name="jadx-ai-mcp"></a>
 ### #&#8288;129 [jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Dec 2026</sub>
 
-**JADX plugin and MCP server that lets LLMs inspect decompiled Android APKs.**
+**JADX plugin that exposes Android APK decompilation to LLMs over MCP.**
 
-A JADX-GUI plugin paired with a separate Python MCP server (jadx-mcp-server). The server relays MCP tool calls over HTTP to the plugin, so an LLM client can read classes, smali, manifest and resources, search and cross-reference code, rename symbols, add comments and read debugger state in the open JADX project.
+A JADX plugin paired with a separate Python MCP server (jadx-mcp-server). An LLM client calls MCP tools, the server forwards them over HTTP to the plugin inside JADX-GUI, and results come back as tool output. Tools cover class and method source, smali, AndroidManifest and resources, cross-references, renaming, comments and debugger state.
 
-- **+** About 30 MCP tools: source, smali, manifest, resources, xrefs, renaming, comments, debugger state
-- **+** One-command plugin install: jadx plugins --install github:zinja-coder:jadx-ai-mcp
-- **+** Works over stdio (Claude Desktop, Cherry Studio, LM Studio) or an optional HTTP mode
-- **+** Plugin and MCP server can run on different machines via --jadx-host and --jadx-port
-- **−** Two components to set up: the JADX plugin and the separate Python MCP server
-- **−** HTTP mode on non-localhost binds has no authentication, per the README's own warning
-- **−** Needs a running JADX-GUI session with the project open
-- **−** Android APK analysis only, not general code navigation
+- **+** About 30 MCP tools: source, smali, manifest, resources, xrefs, rename, comments, debugger state
+- **+** One-line install: jadx plugins --install github:zinja-coder:jadx-ai-mcp
+- **+** Works with Claude Desktop, Cherry Studio and LM Studio over stdio, plus an --http mode
+- **+** Acts on the live JADX-GUI session, including selection and debugger stack frames
+- **−** Two parts to install: the JADX plugin and a separate Python MCP server
+- **−** Needs a running JADX-GUI instance; not a headless analysis tool
+- **−** Android APK analysis only; no other binary formats
+- **−** Requires Java 11+, Python 3.10+ and uv on the machine
 
-<sub>no GPU · Needs JADX GUI, Java 11+, Python 3.10+, uv, fastmcp, httpx · Models: Claude Desktop, Cherry Studio, LM Studio, any MCP client · port 8651 · [Repo](https://github.com/zinja-coder/jadx-ai-mcp) · [📖 Docs ↗](https://jadx-ai-mcp.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jadx-ai-mcp/)</sub>
+<sub>no GPU · Needs JADX, Java 11+, Python 3.10+, uv, httpx, fastmcp · Models: Claude, Any MCP-capable client (Cherry Studio, LM Studio) · [Repo](https://github.com/zinja-coder/jadx-ai-mcp) · [📖 Docs ↗](https://jadx-ai-mcp.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jadx-ai-mcp/)</sub>
 
 <a name="serve-sim"></a>
 ### #&#8288;130 [serve-sim](https://github.com/evanbacon/serve-sim) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Dec 2026</sub>

@@ -131,19 +131,20 @@ Midscene.js drives web, Android, iOS, HarmonyOS and desktop UIs from screenshots
 <a name="react-doctor"></a>
 ### #&#8288;8 [react-doctor](https://github.com/millionco/react-doctor) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · custom license · Dec 2026</sub>
 
-**CLI that scans React codebases for state, performance, security and accessibility issues.**
+**Deterministic CLI that scans React projects for state, performance and security issues.**
 
-React Doctor runs deterministic checks over a React project and reports issues in state and effects, performance, architecture, security, accessibility and maintainability. It covers Next.js, Vite, Astro, TanStack, React Native and Expo. It also installs as a skill for coding agents, runs on pull requests in CI, and can record a Chrome DevTools performance trace of a running app.
+React Doctor is an npx-run CLI that applies deterministic rules to React code and reports problems in state and effects, performance, architecture, security, accessibility and maintainability. It covers Next.js, Vite, Astro, TanStack, React Native and Expo projects. It also installs a skill for coding agents such as Claude Code, Cursor, Codex and OpenCode, and a CI setup that reports issues each pull request introduces.
 
 - **+** Runs with one npx command from the project root, no setup needed
-- **+** Deterministic rules rather than LLM-generated findings
-- **+** Agent skill installer supports Claude Code, Cursor, Codex and OpenCode
-- **+** Rules configurable in doctor.config.ts; CI installer reports issues each PR introduces
-- **−** React-only; no support for other frameworks beyond the listed React stacks
-- **−** CLI collects crash reports and anonymous usage data unless opted out
-- **−** Runtime trace scan needs a running app and a Chrome DevTools trace
+- **+** Rule-based checks give repeatable results without calling an LLM
+- **+** Pull request CI mode reports only issues the PR introduces
+- **+** Rules configurable in doctor.config.ts, including custom-rules-only mode
+- **−** Limited to React projects; other frameworks are not covered
+- **−** Collects crash reports and anonymous usage data unless opted out
+- **−** Fixed rule set finds only what its rules encode
+- **−** Runtime trace mode needs a running app and a Chrome DevTools trace
 
-<sub>no GPU · Needs Node.js, npm · [Repo](https://github.com/millionco/react-doctor) · [📖 Docs ↗](https://react.doctor/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/react-doctor/)</sub>
+<sub>no GPU · Needs Node.js (npx) · [Repo](https://github.com/millionco/react-doctor) · [📖 Docs ↗](https://react.doctor/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/react-doctor/)</sub>
 
 <a name="bend"></a>
 ### #&#8288;9 [bend](https://github.com/bendlang/bend) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · Apache-2.0 · Nov 2026</sub>
@@ -828,18 +829,18 @@ codediff.nvim is a Neovim plugin that shows VSCode-style side-by-side or inline 
 <a name="deepsec"></a>
 ### #&#8288;47 [vercel-labs/deepsec](https://github.com/vercel-labs/deepsec) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · Apache-2.0 · Nov 2026</sub>
 
-**Agent-driven vulnerability scanner for reviewing all code in large existing repos.**
+**Agent-driven vulnerability scanner for large existing codebases.**
 
-deepsec runs regex matchers to find candidate sites in a repository, then has AI coding agents investigate each one and emit findings with recommendations. State lives in a `.deepsec/` folder, runs resume after interruption, and large repos can fan out across Vercel Sandbox microVMs. It supports a PR-mode diff review, revalidation of past findings, and export to JSON or markdown.
+deepsec scans a repository with regex matchers to find candidate sites, then has AI coding agents investigate each one and emit findings with recommendations. State lives in a `.deepsec/` folder added to the repo, and interrupted runs resume by skipping files already analyzed. Large monorepos can fan out across Vercel Sandbox microVMs; model calls go through Vercel AI Gateway or your own OpenAI/Anthropic key.
 
-- **+** Interrupted runs resume and skip files already analyzed
-- **+** Free regex scan stage before paid AI review; `process --diff` limits review to changed files
-- **+** Spend and time caps via `--max-cost-usd` and `--max-duration`
-- **+** Bring your own OpenAI or Anthropic key, or use Vercel AI Gateway
-- **−** README warns full scans of large codebases can cost thousands to tens of thousands of dollars
-- **−** Runs like a coding agent with full shell access; prompt injection from dependencies is a stated risk
-- **−** Distributed execution depends on Vercel Sandbox
-- **−** No tagged release; installed via npx
+- **+** Resumable runs: re-running the same command skips files already analyzed
+- **+** Free regex scan step, with AI review limited to new candidates
+- **+** `process --diff` reviews only files changed in a PR, for CI gating
+- **+** Spending and time caps via `--max-cost-usd` and `--max-duration`
+- **−** Defaults to top models at max thinking; large scans can cost thousands of dollars
+- **−** Behaves like a coding agent with full shell access; prompt injection is a concern
+- **−** Parallel distributed execution depends on Vercel Sandbox
+- **−** Default model routing goes through Vercel AI Gateway unless direct-key flags are passed
 
 <sub>no GPU · Needs Node.js, pnpm, Vercel AI Gateway or OpenAI/Anthropic API key, Vercel Sandbox (optional) · Models: OpenAI, Anthropic, Vercel AI Gateway, custom HTTPS provider · [Repo](https://github.com/vercel-labs/deepsec) · [📖 Docs ↗](https://github.com/vercel-labs/deepsec/blob/main/docs/getting-started.md) · [🌐 Site ↗](https://deepsec.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/deepsec/)</sub>
 

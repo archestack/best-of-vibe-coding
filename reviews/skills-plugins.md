@@ -313,18 +313,18 @@ Drives NotebookLM (now Gemini Notebook) through its undocumented web endpoints, 
 <a name="spec-kit"></a>
 ### #&#8288;18 [spec-kit](https://github.com/github/spec-kit) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 153k · MIT · Dec 2026</sub>
 
-**Spec-driven development toolkit and CLI for AI coding agents.**
+**CLI that adds spec-driven workflows to AI coding agents.**
 
-Spec Kit installs a Python CLI (`specify`) that scaffolds a project with slash commands or skills for your coding agent. The core flow is constitution, specify, plan, tasks, implement, converge; bug-fixing and idea-assessment ship as optional extensions. Behavior is customized through extensions, presets, workflows, bundles and catalogs.
+Spec Kit is a Python CLI (`specify`) that scaffolds a project with slash commands, templates and process definitions for a coding agent such as GitHub Copilot. Its core flow is spec-driven development: constitution, specify, plan, tasks, implement, converge. Bug fixing and idea assessment ship as installable extensions, and presets, workflows and bundles customize the process.
 
-- **+** Works with multiple coding agents through integrations; GitHub Copilot is the documented example
-- **+** Extensions, presets, workflows and bundles customize the process without forking
-- **+** Bug-fix and assessment extensions write reports to .specify/ directories in the repo
-- **+** Supports air-gapped use via local sources and self-hosted catalogs
-- **−** Needs a separate supported coding agent; it does not run models itself
-- **−** Steps are run one at a time in agent chat, with manual review
-- **−** Invocation syntax differs per agent, so examples need translating
-- **−** Community catalog components are unaudited and need manual source review
+- **+** Works with multiple coding agents through per-agent integrations, not a single vendor
+- **+** Layered customization: extensions, presets, workflows, bundles, and project-local template overrides
+- **+** Supports air-gapped use with local sources and self-hosted catalogs
+- **+** Bug-fix and idea-assessment processes write Markdown reports under .specify/ for review
+- **−** Needs a separate supported coding agent; it supplies no model or agent of its own
+- **−** Slash commands run one at a time in agent chat, with manual review between steps
+- **−** Community catalog components are not audited; source must be reviewed before install
+- **−** Requires Python 3.11+ and uv
 
 <sub>no GPU · Needs Python 3.11+, uv, a supported AI coding agent · safety checks passed 9 of 9 · [Repo](https://github.com/github/spec-kit) · [📖 Docs ↗](https://github.github.io/spec-kit/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/spec-kit/)</sub>
 
@@ -852,20 +852,20 @@ Ponytail is a single prompt (SKILL.md, with a compact AGENTS.md) that tells a co
 <a name="cc-switch"></a>
 ### #&#8288;48 [cc-switch](https://github.com/farion1231/cc-switch) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 159k · MIT · Dec 2026</sub>
 
-**Desktop app that switches API providers and manages MCP and Skills for coding CLIs.**
+**Desktop app to switch API providers and manage MCP, skills, prompts.**
 
-CC Switch is a Tauri 2 desktop app for Windows, macOS and Linux, written in Rust. It switches API providers for Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw, Hermes Agent, Pi and MiniMax Code, so you don't hand-edit their JSON, TOML or YAML config files. It also manages MCP servers, Skills and Prompts from one place.
+CC Switch is a Tauri 2 desktop app (Rust) for Windows, macOS and Linux that edits the JSON, TOML and YAML config files of coding agents such as Claude Code, Codex, Gemini CLI, OpenCode, OpenClaw and Kimi Code. It switches API providers in one click and manages MCP servers, Skills and Prompts from one UI instead of hand-edited files.
 
-- **+** Covers ten coding agents and CLIs from a single provider list
-- **+** Removes manual edits of JSON, TOML and YAML config files
-- **+** Also manages MCP servers, Skills and Prompts in the same app
-- **+** Native installers for Windows, macOS and Linux; MIT licensed
-- **−** README opens with a long sponsor list of API relay services
-- **−** Desktop GUI only; no Docker image or headless server mode
-- **−** Config-file format details and proxy behavior are not described in the README excerpt
-- **−** Changes the config files of each supported tool, so a bug can affect all of them
+- **+** Covers about a dozen agent CLIs and desktop apps from a single UI
+- **+** Native Tauri 2 app for Windows, macOS and Linux, MIT licensed
+- **+** Central place for MCP servers, Skills and Prompts across tools
+- **+** Actively released: last release 2026-12-01
+- **−** README opens with a long list of paid API relay sponsors
+- **−** Desktop-only; no Docker image or headless server mode
+- **−** Rewrites other tools' config files, so a bad switch can break their setup
+- **−** Per-tool feature coverage is unclear in the visible README
 
-<sub>no GPU · Models: Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build · safety checks passed 3 of 4 · [Repo](https://github.com/farion1231/cc-switch) · [📖 Docs ↗](https://github.com/farion1231/cc-switch/blob/main/docs/user-manual/en/README.md) · [🌐 Site ↗](https://ccswitch.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cc-switch/)</sub>
+<sub>no GPU · Needs Tauri 2 · Models: Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build · safety checks passed 3 of 4 · [Repo](https://github.com/farion1231/cc-switch) · [📖 Docs ↗](https://github.com/farion1231/cc-switch/blob/main/docs/user-manual/en/README.md) · [🌐 Site ↗](https://ccswitch.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cc-switch/)</sub>
 
 <a name="obsidian-skills"></a>
 ### #&#8288;49 [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 56k · MIT · Nov 2026</sub>
@@ -1929,20 +1929,20 @@ CC Safety Net installs as a hook in coding agent CLIs and parses each shell comm
 <a name="unity-skills"></a>
 ### #&#8288;108 [unity-skills](https://github.com/besty0728/unity-skills) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Dec 2026</sub>
 
-**Unity Editor plugin exposing 839 REST skills for AI coding agents to drive scenes.**
+**Unity Editor plugin exposing 873 REST skills for AI coding agents to drive scenes.**
 
-A Unity package (2022.3+) that runs a REST server inside the Editor and ships a skills template for Claude Code, Codex, Cursor, Antigravity, OpenCode and Kimi Code. Agents call endpoints to edit scenes, prefabs, materials, scripts and packages. It adds Approval/Auto/Bypass permission modes, dry-run previews, a JSONL audit log and transactional batches with rollback.
+A Unity package that runs a REST server inside the Editor and ships a skill template so agents such as Claude Code, Codex, Cursor, OpenCode, Antigravity and Kimi Code can create and edit GameObjects, assets, materials, UI and more. It adds a server-side permission system (Approval, Auto, Bypass), dry-run previews, a JSONL audit log, and snapshot-based rollback. Requires Unity 2022.3 or newer.
 
-- **+** 839 skills across 54 categories, including Cinemachine, ProBuilder, Netcode, XR and YooAsset
-- **+** Three permission modes, per-skill allowlist, and JSONL audit log at Library/UnitySkillsAudit.jsonl
-- **+** POST /skills/batch runs as a transaction with rollback; ?mode=dryRun previews changes without writing
-- **+** One-click installers for six agent tools from the Unity panel; installs via UPM Git URL
-- **−** Unity-only; 2022.3+ and Unity 6 are the maintained baseline
-- **−** Domain Reload or compilation makes the REST server briefly unavailable; retries needed
-- **−** Comparison table against other tools is self-reported from a 2026-07 survey
-- **−** Large skill surface; advisory modules and routing add context load for agents
+- **+** 873 skills across 55 categories, including Cinemachine, Netcode, XR, ShaderGraph and UI Toolkit
+- **+** Per-skill risk metadata, dryRun/plan modes and a JSONL audit trail at Library/UnitySkillsAudit.jsonl
+- **+** POST /skills/batch runs as a transaction with rollback on failure; per-task undo survives Domain Reload
+- **+** One-click installer for six agent tools; manual install works for any tool that reads SKILL.md
+- **−** Unity-only; 2022.3+ and Unity 6 are the supported baseline, Unity 2021 is not maintained
+- **−** REST becomes briefly unavailable during compilation or Domain Reload, so agents must retry
+- **−** Quick installers exist only for six tools; others need manual copying of the skill folder
+- **−** Comparison table against other tools is the author's own survey, not independently verified
 
-<sub>no GPU · Needs Unity 2022.3+, An AI coding agent (Claude Code, Codex, Cursor, Antigravity, OpenCode or Kimi Code) · [Repo](https://github.com/besty0728/unity-skills) · [📖 Docs ↗](https://deepwiki.com/Besty0728/Unity-Skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/unity-skills/)</sub>
+<sub>Needs Unity 2022.3+, Unity Package Manager (Git URL install), An AI coding agent that supports skills · [Repo](https://github.com/besty0728/unity-skills) · [📖 Docs ↗](https://deepwiki.com/Besty0728/Unity-Skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/unity-skills/)</sub>
 
 <a name="superpowers"></a>
 ### #&#8288;109 [superpowers](https://github.com/obra/superpowers) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 331k · MIT · Nov 2026</sub>
@@ -7265,18 +7265,18 @@ Better Harness is a plugin and skill, run as /better-harness inside a coding age
 
 **Agent skill that teaches coding agents to build and deploy on EdgeOne Makers.**
 
-Installs a single skill, edgeone-makers-tools, into Claude Code, Cursor, Codex or CodeBuddy. Its SKILL.md routes to reference docs on demand, covering deployment, edge and cloud functions, KV and Blob storage, middleware, the CLI and agent frameworks (LangGraph, Claude SDK, OpenAI Agents, DeepAgents, CrewAI). Hooks inject the relevant skill on prompt submit and before tool use.
+Installs a single skill, edgeone-makers-tools, into Claude Code, Cursor, Codex or CodeBuddy CLI. Its SKILL.md routes to reference docs loaded on demand for deployment, Edge and Cloud Functions, KV and Blob storage, middleware, the CLI, and agent frameworks (LangGraph, Claude SDK, OpenAI Agents, DeepAgents, CrewAI). It is documentation for the agent, not a runtime.
 
-- **+** One skill in the agent's list; capabilities load from references/ only when needed
-- **+** Installs via npx skills, Claude Code marketplace or CodeBuddy marketplace
-- **+** Plugin manifests for Claude Code, Cursor and CodeBuddy in one repo
-- **+** Covers Node.js, Go and Python functions plus five agent frameworks
-- **−** Useful only for deploying to the EdgeOne Makers platform
-- **−** Requires an EdgeOne account (China or Global site)
+- **+** One skill entry routes to 11 capability reference sets, loaded on demand
+- **+** Installs with `npx skills add` for Claude Code, Cursor, Codex, CodeBuddy
+- **+** Covers Node.js, Go and Python cloud functions plus five agent frameworks
+- **+** Ships plugin manifests for Claude Code, Cursor and CodeBuddy
+- **−** Useful only with EdgeOne Makers; requires an EdgeOne account
+- **−** No runtime hooks, so no write-time validation or signal logging
+- **−** Claude marketplace build omits login-free deploy guidance; approval not guaranteed
 - **−** No tagged releases
-- **−** README gives no tested agent versions or hook behavior details
 
-<sub>no GPU · Needs Node.js >= 16, EdgeOne account · [Repo](https://github.com/tencentedgeone/edgeone-makers-tools) · [🌐 Site ↗](https://pages.edgeone.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/edgeone-makers-tools/)</sub>
+<sub>no GPU · Needs Node.js >=16, EdgeOne account · [Repo](https://github.com/tencentedgeone/edgeone-makers-tools) · [🌐 Site ↗](https://pages.edgeone.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/edgeone-makers-tools/)</sub>
 
 <a name="codex-astra-luna-orchestrator"></a>
 ### #&#8288;406 [codex-astra-luna-orchestrator](https://github.com/donvito/codex-astra-luna-orchestrator) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (48) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Oct 2026</sub>
@@ -9813,20 +9813,20 @@ Motion Prompt is a library of 240 named visual moves across ten packs: motion gr
 <a name="headcount"></a>
 ### #&#8288;547 [headcount](https://github.com/cbrock84/headcount) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Nov 2026</sub>
 
-**Plugin marketplace of 172 business-function skills in 16 departments.**
+**Plugin marketplace of 173 business and engineering skills in 16 departments.**
 
-A set of 172 agent skills grouped into 16 department plugins (CEO, Technology, Security, IT Operations, Product, Marketing, Demand Generation and others), each installable on its own. Skills load when a request matches and can be called as `department:skill`. Manifests for Claude Code and ChatGPT/Codex are generated from the same tree, and each department has a subagent charter in `.claude/agents/`.
+Headcount is a set of agent skills organized as a company: a chief executive over 16 departments (technology, security, IT operations, product, marketing and others), 173 skills in total. Each department installs separately as a plugin for Claude Code, ChatGPT/Codex, Copilot CLI, Cursor or Gemini CLI, and skills load when a request matches. The README reports that 179 of 179 test requests loaded the right skill on claude-opus-5-5.
 
-- **+** Each department installs separately, so a project loads only the skills it needs
-- **+** One tree generates both Claude Code and ChatGPT/Codex manifests
-- **+** Namespaced names like security:threat-modeling avoid skill name collisions
-- **+** Includes 11 worked cross-department scenarios and an agent charter per department
-- **−** Most skills cover business, marketing and IT; only part is engineering-focused
-- **−** No tagged release, so versioning is unknown
-- **−** README gives no benchmarks of skill quality
-- **−** Install steps are shown in detail only for Claude Code
+- **+** Departments install individually; one department costs about 700 to 1,900 tokens up front
+- **+** Same skills packaged for Claude Code, ChatGPT/Codex, Copilot CLI, Cursor and Gemini CLI
+- **+** Eval cases and grading published in docs/EVALS.md; 184 cited sources listed
+- **+** company-onboarding writes one profile that every skill reads
+- **−** Copilot, Cursor and Gemini install steps not yet run end to end, per README
+- **−** Only 2 of 16 departments are listed in the ChatGPT plugin directory
+- **−** Evals cover a single model, claude-opus-5-5
+- **−** Many skills cover finance, marketing and IT rather than coding
 
-<sub>no GPU · Needs Claude Code or ChatGPT/Codex · Models: Claude Code, ChatGPT, Codex · [Repo](https://github.com/cbrock84/headcount) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/headcount/)</sub>
+<sub>no GPU · Needs Claude Code, ChatGPT/Codex, Copilot CLI, Cursor or Gemini CLI · Models: claude-opus-5-5 (evaluated) · [Repo](https://github.com/cbrock84/headcount) · [▶️ Demo ↗](https://cbrock84.github.io/headcount/org-chart.html) · [🌐 Site ↗](https://cbrock84.github.io/headcount/skills/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/headcount/)</sub>
 
 <a name="agent-skills-platform"></a>
 ### #&#8288;548 [agent-skills-platform](https://github.com/francyjglisboa/agent-skills-platform) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Sep 2026</sub>

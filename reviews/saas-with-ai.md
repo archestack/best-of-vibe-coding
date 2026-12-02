@@ -2154,18 +2154,18 @@ Monorepo SaaS starter with a React 19 and Vite frontend, a Django 5.2 GraphQL AP
 <a name="scaffold-eth-2"></a>
 ### #&#8288;121 [scaffold-eth-2](https://github.com/scaffold-eth/scaffold-eth-2) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (45) · Freshness: recent (70) · Maintenance: fair (66) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Dec 2026</sub>
 
-**Ethereum dapp starter with Next.js, Wagmi, Viem and Foundry or Hardhat.**
+**Ethereum dapp starter with Next.js frontend and Foundry or Hardhat contracts.**
 
-Scaffold-ETH 2 generates a monorepo for building Ethereum dapps, with a Next.js frontend using RainbowKit, Wagmi and Viem and smart contracts in Foundry or Hardhat. The frontend reloads when contracts change, and a Debug Contracts page lets you call deployed functions locally. The repo includes agent config folders (.agents, .claude, .opencode, .cursor), but AI is a side feature.
+Scaffold-ETH 2 is a CLI (npx create-eth@latest) that generates a dapp project with a Next.js frontend, RainbowKit, Wagmi and Viem, and either Foundry or Hardhat for smart contracts. The frontend reloads when contracts change, and a Debug Contracts page lets you call deployed contracts locally. The repository holds the CLI and templates, not a runnable app.
 
-- **+** Contract hot reload keeps the frontend in sync with contract edits
-- **+** Typed React hooks wrap Wagmi for contract reads and writes
-- **+** Burner wallet and local faucet allow testing without external wallets
-- **+** Choice of Foundry or Hardhat; extensions add starter kits via create-eth
-- **−** Ethereum-only; no model or AI functionality beyond agent config files
-- **−** Needs Node >= 22.13.0 and Yarn; no Docker setup provided
-- **−** Local dev needs three terminals: chain, deploy and frontend
-- **−** Last tagged release is from 2024-04-16, though commits continue
+- **+** Contract hot reload keeps the frontend in sync with edited smart contracts
+- **+** Typed React hooks wrapping Wagmi give autocompletion for contract calls
+- **+** Burner wallet and local faucet allow testing without a real wallet
+- **+** Ships .agents, .claude, .opencode and .cursor folders for coding agents
+- **−** Ethereum only; no other chains are mentioned
+- **−** Requires Node 22.13.0 or newer and Yarn
+- **−** Last tagged release is from April 2024
+- **−** Needs three terminals for chain, deploy and frontend during development
 
 <sub>TypeScript · Needs Node >= 22.13.0, Yarn, Git, Foundry or Hardhat · GitHub template · [Repo](https://github.com/scaffold-eth/scaffold-eth-2) · [📖 Docs ↗](https://docs.scaffoldeth.io) · [🌐 Site ↗](https://scaffoldeth.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/scaffold-eth-2/)</sub>
 
@@ -3089,16 +3089,16 @@ Turborepo monorepo with a Next.js app, Supabase authentication, protected routes
 
 **Go and React multi-tenant SaaS boilerplate with Stripe billing and admin UI.**
 
-LastSaaS is a SaaS starter with a Go backend and React + TypeScript frontend, backed by MongoDB. It includes multi-tenant accounts with owner/admin/user roles, JWT and OAuth login, MFA, Stripe subscriptions and credit bundles, white-label branding, API keys, outgoing webhooks, and an admin dashboard. It also ships a read-only MCP server (stdio) for querying admin data from Claude.
+LastSaaS is a SaaS starter with a Go backend, a React + TypeScript frontend and MongoDB. It covers multi-tenant accounts with owner/admin/user roles, JWT and OAuth login, MFA, Stripe subscriptions and credit bundles, white-label branding, API keys, outgoing webhooks and an admin interface. It also ships a read-only MCP server and a CLI for administration.
 
-- **+** Broad built-in scope: tenants, RBAC, Stripe billing, credits, webhooks, API keys, admin UI
-- **+** Go backend ships as a small container; README cites a 14MB Alpine image
-- **+** Read-only MCP server exposes admin data (ARR, logs, health) to Claude over stdio
-- **+** MIT license; includes health monitoring and product analytics dashboards out of the box
-- **−** Requires MongoDB; no option for a relational database
+- **+** MIT-licensed Go backend with multi-tenant RBAC and per-tenant billing
+- **+** Stripe subscriptions, per-seat pricing, trials, credit bundles, invoices and promo codes included
+- **+** Outgoing webhooks with 19 event types, HMAC-SHA256 signing, plus scoped lsk_ API keys
+- **+** Health monitoring and product analytics dashboards plus a read-only admin MCP server
+- **−** Requires MongoDB; no SQL database option
 - **−** Depends on Stripe for billing and Resend for email
-- **−** Deployment docs target Fly.io; other hosts are not covered in the visible README
-- **−** AI features are limited to the admin MCP server, not an in-app model layer
+- **−** AI is limited to a read-only admin MCP server, not in-product AI features
+- **−** README gives conflicting MCP tool counts (32 in text, 26 in table)
 
 <sub>Go · Needs MongoDB, Stripe, Resend · Docker · env example file · [Repo](https://github.com/metavert-io/lastsaas) · [🌐 Site ↗](https://metavert.io/lastsaas) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lastsaas/)</sub>
 

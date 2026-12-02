@@ -402,18 +402,18 @@ Omnigent is a Python CLI and local server that wraps coding agents such as Claud
 <a name="open-swe"></a>
 ### #&#8288;23 [Open SWE](https://github.com/langchain-ai/open-swe) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
 
-**Agent that turns issues into pull requests, reviews PRs and monitors CI.**
+**Coding agent that implements changes, opens PRs, reviews them and monitors CI.**
 
-Open SWE is a LangChain coding agent built on Deep Agents and LangGraph. It takes work from a dashboard, GitHub issues and PRs, Slack or Linear, implements changes in per-thread Linux sandboxes, and opens pull requests. It also reviews PRs, learns review preferences, and watches CI. The README says it is under active development and accepts no external issues or contributions.
+Robin (repo langchain-ai/open-swe) is an agent built on Deep Agents and LangGraph that investigates a codebase, implements changes in per-thread Linux sandboxes and delivers pull requests. It also reviews PRs, learns repository review preferences, and monitors CI with /baby-sit. Work starts from a dashboard, GitHub issues and PRs, Slack or Linear.
 
-- **+** Covers the full loop: implement, open PR, review, CI monitoring via /baby-sit, and follow-ups
-- **+** Triggers from dashboard, GitHub, Slack, and Linear (via MCP)
-- **+** Models, sandbox provider, skills, and MCP servers are configurable; local execution is supported
-- **+** Persistent per-thread sandboxes reuse context; independent threads run in parallel
-- **−** Deploying as-is requires Managed Deep Agents; otherwise the README advises forking and adapting
-- **−** Breaking changes expected; no stability or compatibility guarantees
-- **−** Not accepting issues or external contributions
-- **−** Sandboxes normally get installation-wide GitHub App access; approvals only guard detected Git pushes
+- **+** Covers the full loop: implement, open PR, review, CI monitoring, and follow-up feedback
+- **+** Triggers from dashboard, GitHub issues/PRs, Slack and Linear
+- **+** Persistent per-thread sandboxes; follow-ups reuse thread context; subagents run in parallel
+- **+** Configurable models, skills, MCP tools and sandbox providers; MIT licensed
+- **−** Deploying as-is requires Managed Deep Agents; otherwise fork and adapt the runtime
+- **−** Under active development with breaking changes; no issues or outside contributions accepted
+- **−** Coding sandboxes normally get installation-wide GitHub App access
+- **−** Local execution gives no cloud sandbox isolation; vendor/ directory is not covered by MIT
 
 <sub>Docker + Compose · Needs Managed Deep Agents, LangSmith, GitHub App, Slack, Linear · [Repo](https://github.com/langchain-ai/open-swe) · [📖 Docs ↗](https://github.com/langchain-ai/open-swe/blob/main/docs/INSTALLATION.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-swe/)</sub>
 
@@ -905,20 +905,20 @@ GitButler is a Git-based version control client, written in Rust, that works in 
 <a name="bb"></a>
 ### #&#8288;51 [bb](https://github.com/get-bb/bb) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · MIT · Dec 2026</sub>
 
-**Agentic IDE with desktop app, web app, CLI and HTTP API.**
+**Agentic IDE with desktop app, web UI, CLI and HTTP API.**
 
-bb is an agentic IDE written in TypeScript that runs work in threads you can follow live, steer, or hand off to another agent. It is driven through an Electron desktop app, a web UI on port 38886, a `bb` CLI or an HTTP API, and it uses the provider CLI you have already authenticated. It is marked as in active development, with workflows still changing.
+bb is an agentic IDE that runs coding work in threads you can follow live, steer, or hand off to another agent. It ships as an Electron desktop app and as an npm package (npx bb-app@latest) serving a web UI on port 38886, and it drives whichever provider CLI you have already authenticated. The desktop app, web app, CLI and HTTP API all control the same instance.
 
-- **+** Same functionality across desktop app, web app, CLI and HTTP API
-- **+** Starts with one command: `npx bb-app@latest`
-- **+** Reuses your already authenticated provider CLI instead of separate API setup
-- **+** Opt-out telemetry (`BB_TELEMETRY=false`) that the README says excludes message content
-- **−** Desktop app supports only Apple Silicon macOS; Linux and Windows builds are alpha
-- **−** README says workflows and surfaces are still evolving
-- **−** Server API is unauthenticated and permits command execution; remote modes need a trusted network
+- **+** Desktop app, web app, CLI and HTTP API all drive the same threads
+- **+** Starts with one command: npx bb-app@latest, then open localhost:38886
+- **+** Reuses provider CLIs you have already authenticated
+- **+** Worktrees with setup scripts; nightly build installs alongside stable
+- **−** Desktop app is stable only on Apple Silicon; Linux and Windows builds are alpha
+- **−** Server API is unauthenticated and can run commands and read files in remote modes
+- **−** Sends anonymous usage telemetry in production runs unless BB_TELEMETRY=false
 - **−** Native add-ons need install scripts allowed on npm 12 or later
 
-<sub>Needs Node.js, npm, authenticated provider CLI, Git for Windows (native Windows) · Models: provider CLIs (unspecified) · port 38886 · [Repo](https://github.com/get-bb/bb) · [📖 Docs ↗](https://github.com/get-bb/bb/blob/main/docs/configuration.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bb/)</sub>
+<sub>no GPU · Needs Node.js 22.19+ (source checkout), pnpm 9.15.0 (source checkout), authenticated provider CLI, Git for Windows (native Windows) · Models: unknown · port 38886 · [Repo](https://github.com/get-bb/bb) · [📖 Docs ↗](https://github.com/get-bb/bb/blob/main/docs/configuration.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bb/)</sub>
 
 <a name="avante-nvim"></a>
 ### #&#8288;52 [avante.nvim](https://github.com/avante-corp/avante.nvim) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Dec 2026</sub>
@@ -1263,19 +1263,20 @@ ThinkRail wraps the pi coding agent in a workbench with Monaco editor tabs, term
 <a name="kimi-code"></a>
 ### #&#8288;71 [kimi-code](https://github.com/moonshotai/kimi-code) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · MIT · Dec 2026</sub>
 
-**Terminal coding agent from Moonshot AI that edits code and runs shell commands.**
+**Terminal coding agent that edits code and runs shell commands with Kimi models.**
 
-Kimi Code CLI is a terminal coding agent that reads and edits code, runs shell commands, searches files and fetches web pages. It defaults to Moonshot AI's Kimi models via OAuth or an API key, and can be configured for other compatible providers. It also supports MCP servers, plugins, subagents, lifecycle hooks, and an ACP mode for Zed and JetBrains.
+Kimi Code CLI is a terminal coding agent written in TypeScript. It reads and edits files, runs shell commands, searches the repo and fetches web pages, using Moonshot AI's Kimi models by default or other compatible providers. It adds subagents, lifecycle hooks, MCP configuration, plugins, and an Agent Client Protocol mode (`kimi acp`) for Zed and JetBrains.
 
-- **+** Installs as a single binary with one script; no Node.js required
+- **+** Single binary installed by script; Node.js is not required to run it
 - **+** Built-in coder, explore and plan subagents run in isolated contexts
-- **+** `kimi acp` lets Zed, JetBrains or other ACP clients drive a session
-- **+** Lifecycle hooks can gate risky tool calls; MCP servers configurable via /mcp-config
-- **−** Defaults to Moonshot AI's Kimi models; other providers need manual configuration
-- **−** Windows requires Git for Windows, since it uses Git Bash as its shell
-- **−** Terminal only; editor use depends on ACP client support
+- **+** `kimi acp` lets Zed, JetBrains or any ACP client drive a session
+- **+** Lifecycle hooks can gate risky tool calls; MCP set up via `/mcp-config`
+- **−** Login is Kimi Code OAuth or a Moonshot AI Open Platform API key
+- **−** On Windows, requires Git for Windows because Git Bash is the shell
+- **−** Building from source needs Node.js 24.16.0 or newer and pnpm 10.33.0
+- **−** Install is a script piped into the shell (curl to bash, or irm to iex)
 
-<sub>no GPU · Needs Git for Windows (Windows only), Kimi Code OAuth or Moonshot AI Open Platform API key · Models: Moonshot AI Kimi models, other compatible providers · [Repo](https://github.com/moonshotai/kimi-code) · [📖 Docs ↗](https://moonshotai.github.io/kimi-code/en/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kimi-code/)</sub>
+<sub>no GPU · Needs Moonshot AI Kimi account or API key, Git for Windows (Windows only) · Models: Kimi (Moonshot AI), other compatible providers · [Repo](https://github.com/moonshotai/kimi-code) · [📖 Docs ↗](https://moonshotai.github.io/kimi-code/en/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kimi-code/)</sub>
 
 <a name="coucou"></a>
 ### #&#8288;72 [coucou](https://github.com/louis-cfm/coucou) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · MIT · Dec 2026</sub>
@@ -1477,17 +1478,18 @@ Neo.mjs is a browser application engine that runs app logic, VDOM diffing, data 
 <a name="nanocoder"></a>
 ### #&#8288;83 [nanocoder](https://github.com/nano-collective/nanocoder) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · custom license · Dec 2026</sub>
 
-**Terminal coding agent that works with local or any OpenAI-compatible model.**
+**Terminal coding agent for local or OpenAI-compatible models.**
 
-Nanocoder is a terminal coding agent written in TypeScript, installed through npm, Homebrew or Nix. It runs against local models via Ollama or any OpenAI-compatible API, and offers interactive and non-interactive modes, MCP server configuration, skills, hooks and PR review from the CLI. It is developed by the Nano Collective, a non-profit community group.
+Nanocoder is a terminal coding agent written in TypeScript, installed through npm, Homebrew or Nix Flakes. It runs against local models via Ollama or any OpenAI-compatible API such as OpenRouter, Requesty, Anthropic and Google. It offers several modes (normal, auto-accept, yolo, plan, architect), a PR review command, and a worktree command for PR sessions.
 
-- **+** Provider-agnostic: Ollama locally, or OpenRouter, Requesty, Anthropic, Google via compatible APIs
-- **+** Several modes (normal, auto-accept, yolo, plan, architect) selectable with --mode
-- **+** Non-interactive `run` command and `review` command for branches or PRs
-- **+** README states no paid tiers and no telemetry sending prompts
-- **−** `nanocoder review` is diff-only and needs a TTY; output cannot be captured to a file
-- **−** `worktree` command requires Git and an authenticated gh CLI
-- **−** License is reported as NOASSERTION, so terms are unclear from metadata
+- **+** Works with Ollama locally or any OpenAI-compatible provider, so no single vendor is required
+- **+** Five development modes, from normal to yolo, selectable with a --mode flag
+- **+** Non-interactive run command plus review command for branches or PRs
+- **+** Supports MCP servers, skills, lifecycle hooks, checkpointing and a per-project daemon
+- **−** nanocoder review is diff-only and needs a TTY; output cannot be captured to a file
+- **−** worktree command requires Git and an authenticated gh CLI, and leaves worktrees behind
+- **−** License is detected as NOASSERTION, so terms need checking before use
+- **−** Fullscreen mode does not keep the transcript on screen after exit
 
 <sub>GPU optional · Needs Node.js/npm, Ollama (for local models), Git and gh CLI (worktree command) · Models: Ollama, OpenAI-compatible APIs, OpenRouter, Requesty, Anthropic · [Repo](https://github.com/nano-collective/nanocoder) · [📖 Docs ↗](https://docs.nanocollective.org/nanocoder/docs) · [🌐 Site ↗](https://nanocollective.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nanocoder/)</sub>
 
@@ -2282,20 +2284,20 @@ ccgui is a Tauri 2, React and Rust desktop app that puts eleven command-line cod
 <a name="background-agents"></a>
 ### #&#8288;128 [Background Agents](https://github.com/open-inspect/background-agents) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · MIT · Dec 2026</sub>
 
-**Self-hosted background coding agent that runs tasks in cloud sandboxes and opens PRs.**
+**Self-hosted background coding agent that runs in sandboxes and opens PRs.**
 
-Open-Inspect is an open-source implementation of Ramp's Inspect design. A Cloudflare Workers and Durable Objects control plane runs coding agents (OpenCode or Claude Agent harness) in sandboxes on Modal, Daytona, E2B or Vercel. Sessions start from a Next.js web UI, Slack, GitHub, Linear or webhooks, and can be scheduled or triggered by events. Commits are attributed to the prompting user.
+Open-Inspect is an open-source implementation of Ramp's Inspect design. A Cloudflare Workers and Durable Objects control plane manages sessions, and each session runs OpenCode or the Claude Agent harness in a sandbox on Modal, Daytona, E2B or Boat. Sessions start from a Next.js web UI, Slack, GitHub, Linear or webhooks, and the agent opens PRs with commits attributed to the prompting user.
 
-- **+** Triggers from web, Slack, GitHub PRs, Linear issues, webhooks, cron and Sentry alerts
-- **+** Multiplayer sessions with prompts attributed to authors in git commits
-- **+** Parallel child sessions in separate sandboxes; one session can span up to 10 repos
-- **+** Filesystem snapshots and prebuilt images rebuilt every 30 minutes for fast startup
-- **−** Single-tenant only; multi-tenant needs per-tenant GitHub App installs and isolation work
-- **−** Requires Cloudflare plus a sandbox provider account (Modal, Daytona, E2B or Vercel)
-- **−** Credentials are cached on disk, so snapshots can retain them; grant removal does not revoke tokens
-- **−** GitLab access uses one deployment-wide PAT rather than per-session tokens
+- **+** Triggers from web UI, Slack, GitHub PRs, Linear issues, Sentry alerts, cron and webhooks
+- **+** Multiplayer sessions with per-prompt git commit attribution to the prompting user
+- **+** Sessions can span up to 10 repos and spawn parallel child sessions in separate sandboxes
+- **+** Snapshots and prebuilt images rebuilt every 30 minutes speed up session startup
+- **−** Single-tenant only; multi-tenant use needs per-tenant GitHub Apps and data isolation
+- **−** Needs a Cloudflare account plus a sandbox provider such as Modal, Daytona or E2B
+- **−** Cached credentials can persist in snapshots; grant removal does not revoke issued tokens
+- **−** GitLab access uses one deployment-wide PAT, not per-session tokens
 
-<sub>no GPU · Compose · Needs Cloudflare Workers, Cloudflare Durable Objects, Cloudflare D1, GitHub App, Modal, Daytona, E2B or Vercel Sandbox · Models: Anthropic Claude, OpenAI Codex (ChatGPT subscription), xAI Grok (SuperGrok), OpenCode Zen and Go, Z.AI Coding Plan · [Repo](https://github.com/open-inspect/background-agents) · [📖 Docs ↗](https://github.com/open-inspect/background-agents/blob/main/docs/GETTING_STARTED.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/background-agents/)</sub>
+<sub>no GPU · Compose · Needs Cloudflare Workers, Durable Objects, D1, GitHub App, Modal, Daytona, E2B, Boat · Models: Anthropic Claude, OpenAI Codex, xAI Grok, OpenCode Zen, DeepSeek · [Repo](https://github.com/open-inspect/background-agents) · [📖 Docs ↗](https://github.com/open-inspect/background-agents/blob/main/docs/GETTING_STARTED.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/background-agents/)</sub>
 
 <a name="github-squad"></a>
 ### #&#8288;129 [github/squad](https://github.com/github/squad) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · MIT · Nov 2026</sub>

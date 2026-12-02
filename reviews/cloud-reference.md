@@ -1010,20 +1010,20 @@ django-modern-rest is a Python library for building REST APIs on top of Django. 
 <a name="azure-agent-landing-zone"></a>
 ### #&#8288;57 [agent-landing-zone](https://github.com/azure/agent-landing-zone) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
 
-**Azure Bicep landing zone for deploying enterprise agent apps on Microsoft Foundry.**
+**Azure landing zone for deploying enterprise agent apps on Microsoft Foundry.**
 
-Infrastructure-as-code template, deployed with Azure Developer CLI, that provisions a Zero-Trust network foundation on Azure for agent applications running on Microsoft Foundry. It can deploy the full stack with a default UI, orchestrator and optional ingestion component, infrastructure only, or a custom app on the same foundation. It is the renamed GPT-RAG project.
+Infrastructure-as-code reference deployment (azd, Bicep, PowerShell) for running AI agent applications on Microsoft Foundry in a Zero-Trust, private-network setup. It can deploy the full stack with a default app (UI, orchestrator, optional ingestion and an NL2SQL MCP server), infrastructure only, or a base for your own application. It is the successor to GPT-RAG.
 
-- **+** Three deploy paths: full stack, infrastructure only, or your own application
-- **+** Zero-Trust network architecture with IaC-first deployment via azd
-- **+** Component versions pinned in manifest.json for each release
-- **+** Default UI, orchestrator and ingestion live in separate repos, so they can be swapped
-- **−** Azure-only; requires Microsoft Foundry and an Azure subscription
-- **−** README is a landing page; setup details live on an external docs site
-- **−** No Docker or compose setup for local runs
-- **−** Sizing, cost and RAM requirements are unknown from the README
+- **+** Three deploy paths: full stack, infrastructure only, or your own app on the foundation
+- **+** Private-network Zero-Trust reference architecture with Platform Hub and AI Gateway variants
+- **+** Component versions are pinned per release in manifest.json
+- **+** Optional ingestion service and MCP server with NL2SQL tools
+- **−** Azure only; built around Microsoft Foundry, Azure OpenAI and Azure AI Search
+- **−** README defers all setup steps to an external docs site
+- **−** Application code lives in four separate repositories, not this one
+- **−** Private-network design adds networking prerequisites for a quick trial
 
-<sub>Python, Azure OpenAI · Needs Azure subscription, Microsoft Foundry, Azure OpenAI, Azure AI Search, Azure Developer CLI · GitHub template · [Repo](https://github.com/azure/agent-landing-zone) · [📖 Docs ↗](https://azure.github.io/AI-Landing-Zones/agent-landing-zone/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/azure-agent-landing-zone/)</sub>
+<sub>Python, Azure OpenAI · Needs Microsoft Foundry, Azure OpenAI, Azure AI Search, Azure Developer CLI · GitHub template · [Repo](https://github.com/azure/agent-landing-zone) · [📖 Docs ↗](https://azure.github.io/AI-Landing-Zones/agent-landing-zone/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/azure-agent-landing-zone/)</sub>
 
 <a name="deepkit"></a>
 ### #&#8288;58 [deepkit](https://github.com/marcj/deepkit) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Nov 2026</sub>
