@@ -519,7 +519,7 @@ entries:
     audience: Developers who want a structured plan-and-TDD workflow from their coding agent
     confidence: 0.85
     facts:
-      stars: 331982
+      stars: 332043
       license: MIT
       last_commit: 2026-11-03
       last_release: 2026-11-03
@@ -562,7 +562,7 @@ entries:
     audience: Engineers using Claude Code, Codex, Copilot or Gemini CLI on real codebases
     confidence: 0.9
     facts:
-      stars: 338374
+      stars: 338417
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-10-29
@@ -615,7 +615,7 @@ entries:
     audience: Engineers who want a preconfigured agent workflow in Claude Code or Codex
     confidence: 0.85
     facts:
-      stars: 315668
+      stars: 315700
       license: MIT
       last_commit: 2026-11-20
       last_release: 2026-10-01
@@ -660,7 +660,7 @@ entries:
     audience: Engineers inspecting a Rust coding-agent CLI harness
     confidence: 0.8
     facts:
-      stars: 194668
+      stars: 194667
       license: MIT
       last_commit: 2026-11-27
       last_release: 2026-11-27
@@ -703,7 +703,7 @@ entries:
     audience: Developers using Claude Code, Codex or similar agents who want smaller diffs
     confidence: 0.85
     facts:
-      stars: 204087
+      stars: 204128
       license: MIT
       last_commit: 2026-11-22
       last_release: 2026-10-29
@@ -746,7 +746,7 @@ entries:
     audience: Claude Code, Cursor and Codex users wanting ready-made specialist agent prompts
     confidence: 0.85
     facts:
-      stars: 172922
+      stars: 172937
       license: MIT
       last_commit: 2026-12-03
       last_release: null
@@ -800,7 +800,7 @@ entries:
     audience: Developers who use several coding agent CLIs and switch API providers often
     confidence: 0.8
     facts:
-      stars: 158956
+      stars: 158970
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -844,9 +844,9 @@ entries:
     audience: Teams using coding agents who want a repeatable spec-to-code process
     confidence: 0.85
     facts:
-      stars: 153624
+      stars: 153638
       license: MIT
-      last_commit: 2026-12-02
+      last_commit: 2026-12-03
       last_release: 2026-12-02
       has_docker: false
       has_compose: false
@@ -895,7 +895,7 @@ entries:
     audience: Founders and engineers on Claude Code wanting review, QA and ship steps
     confidence: 0.85
     facts:
-      stars: 143347
+      stars: 143353
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -938,7 +938,7 @@ entries:
     audience: Developers using AI coding assistants who want consistent UI/UX output
     confidence: 0.85
     facts:
-      stars: 158029
+      stars: 158060
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-08-13
@@ -980,7 +980,7 @@ entries:
     audience: Developers who want a terminal coding agent tied to OpenAI
     confidence: 0.8
     facts:
-      stars: 137223
+      stars: 137231
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -1029,7 +1029,7 @@ entries:
     audience: Developers using AI coding assistants on large or unfamiliar codebases
     confidence: 0.85
     facts:
-      stars: 156551
+      stars: 156568
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: 2026-12-02
@@ -1072,7 +1072,7 @@ entries:
     audience: Developers who want a Postgres backend with auth and APIs, hosted or self-run
     confidence: 0.85
     facts:
-      stars: 115819
+      stars: 115820
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-08-07
@@ -1119,7 +1119,7 @@ entries:
     audience: Developers paying per token for Claude Code, Codex or Gemini CLI sessions
     confidence: 0.8
     facts:
-      stars: 124616
+      stars: 124630
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -1162,7 +1162,7 @@ entries:
     audience: Teams with Gemini Code Assist Enterprise or paid Gemini API/Vertex keys
     confidence: 0.9
     facts:
-      stars: 109551
+      stars: 109553
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: 2026-12-02
@@ -1205,7 +1205,7 @@ entries:
     audience: Developers who want coding agents to follow a consistent engineering workflow
     confidence: 0.85
     facts:
-      stars: 122346
+      stars: 122358
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -1255,7 +1255,7 @@ entries:
     audience: Claude Code users who want session memory that persists across runs
     confidence: 0.85
     facts:
-      stars: 121526
+      stars: 121533
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: 2026-12-02
@@ -1299,7 +1299,7 @@ entries:
     audience: Developers using Claude Code, Codex or similar agents to build front ends
     confidence: 0.9
     facts:
-      stars: 125044
+      stars: 125076
       license: MIT
       last_commit: 2026-11-26
       last_release: 2026-11-07
@@ -1349,7 +1349,7 @@ entries:
     audience: Developers running several CLI coding agents in parallel on one repo
     confidence: 0.85
     facts:
-      stars: 153614
+      stars: 153744
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -1395,7 +1395,7 @@ entries:
     audience: Engineers onboarding to large codebases with Claude Code, Cursor or similar
     confidence: 0.85
     facts:
-      stars: 95290
+      stars: 95296
       license: MIT
       last_commit: 2026-11-25
       last_release: 2026-11-15
@@ -1436,7 +1436,7 @@ entries:
     audience: Developers using coding agents who want smaller shell output in context
     confidence: 0.85
     facts:
-      stars: 88658
+      stars: 88667
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-30
@@ -1479,7 +1479,7 @@ entries:
     audience: Developers using coding agents who want shareable architecture diagrams
     confidence: 0.85
     facts:
-      stars: 102835
+      stars: 102852
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -1528,7 +1528,7 @@ entries:
     audience: Frontend developers using coding agents who want better UI and CI design checks
     confidence: 0.85
     facts:
-      stars: 121349
+      stars: 121384
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -1576,7 +1576,7 @@ entries:
     audience: Claude Code and Codex users wanting multi-agent swarms and persistent memory
     confidence: 0.72
     facts:
-      stars: 82817
+      stars: 82818
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-12-01
@@ -1625,7 +1625,7 @@ entries:
     audience: Developers running coding agents on mid-to-large codebases
     confidence: 0.85
     facts:
-      stars: 79485
+      stars: 79489
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-30
@@ -1670,7 +1670,7 @@ entries:
     audience: Developers using AI coding assistants who want written specs before code
     confidence: 0.85
     facts:
-      stars: 76340
+      stars: 76346
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -1771,7 +1771,7 @@ entries:
     audience: Developers who want a terminal coding agent that orchestrates multiple models
     confidence: 0.8
     facts:
-      stars: 71305
+      stars: 71307
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -1817,7 +1817,7 @@ entries:
     audience: Developers wanting a terminal coding agent on cheaper non-OpenAI models
     confidence: 0.85
     facts:
-      stars: 69019
+      stars: 69020
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-28
@@ -1860,7 +1860,7 @@ entries:
     audience: Engineers learning Claude Code subagents, skills, hooks and workflows
     confidence: 0.8
     facts:
-      stars: 69635
+      stars: 69634
       license: MIT
       last_commit: 2026-12-03
       last_release: null
@@ -1947,7 +1947,7 @@ entries:
     audience: Developers using AI coding agents who want current library docs in context
     confidence: 0.85
     facts:
-      stars: 65822
+      stars: 65827
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -1988,7 +1988,7 @@ entries:
     audience: Coding-assistant users who want terse, action-first, numbered replies
     confidence: 0.85
     facts:
-      stars: 63870
+      stars: 63891
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-10-19
@@ -2031,7 +2031,7 @@ entries:
     audience: Developers giving coding agents browser debugging and performance tooling
     confidence: 0.9
     facts:
-      stars: 60322
+      stars: 60327
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -2075,7 +2075,7 @@ entries:
     audience: Engineers giving coding agents scripted control of GUI and desktop apps
     confidence: 0.8
     facts:
-      stars: 70331
+      stars: 70357
       license: Apache-2.0
       last_commit: 2026-09-22
       last_release: 2026-06-25
@@ -2120,7 +2120,7 @@ entries:
     audience: Developers who want LLM edits inside a git repo from the terminal
     confidence: 0.85
     facts:
-      stars: 50346
+      stars: 50347
       license: Apache-2.0
       last_commit: 2026-05-22
       last_release: 2025-08-09
@@ -2219,7 +2219,7 @@ entries:
     audience: Developers who publish polished diagrams and use an AI coding agent
     confidence: 0.85
     facts:
-      stars: 78368
+      stars: 78409
       license: MIT
       last_commit: 2026-12-01
       last_release: null
@@ -2303,7 +2303,7 @@ entries:
     audience: Developers giving coding agents structural code context via MCP
     confidence: 0.85
     facts:
-      stars: 49548
+      stars: 49549
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-10-16
@@ -2349,7 +2349,7 @@ entries:
     audience: Teams adding LLM pull request review to local workflows or CI
     confidence: 0.9
     facts:
-      stars: 58001
+      stars: 58009
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -2389,7 +2389,7 @@ entries:
     audience: Developers running several coding agents locally or over SSH
     confidence: 0.8
     facts:
-      stars: 54051
+      stars: 54060
       license: Apache-2.0
       last_commit: 2026-11-19
       last_release: 2026-10-14
@@ -2434,7 +2434,7 @@ entries:
     audience: Claude Code users learning hooks, skills, subagents and MCP setup
     confidence: 0.8
     facts:
-      stars: 47802
+      stars: 47805
       license: MIT
       last_commit: 2026-11-14
       last_release: 2026-11-12
@@ -2489,7 +2489,7 @@ entries:
     audience: Developers wanting a model-agnostic terminal coding agent with sandboxing
     confidence: 0.85
     facts:
-      stars: 41210
+      stars: 41209
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-23
@@ -2539,7 +2539,7 @@ entries:
     audience: Developers using AI coding CLIs who want reusable agents, skills and commands
     confidence: 0.9
     facts:
-      stars: 43178
+      stars: 43180
       license: MIT
       last_commit: 2026-12-02
       last_release: null
@@ -2672,7 +2672,7 @@ entries:
     audience: Self-hosters wanting a Heroku or Vercel style deploy panel on their own VPS
     confidence: 0.85
     facts:
-      stars: 38870
+      stars: 38872
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -2715,7 +2715,7 @@ entries:
     audience: Claude Code users and plugin authors who want Anthropic's first-party plugins
     confidence: 0.85
     facts:
-      stars: 49054
+      stars: 49057
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: null
@@ -2762,7 +2762,7 @@ entries:
     audience: Developers migrating or reverse-engineering sites with a coding agent
     confidence: 0.8
     facts:
-      stars: 40474
+      stars: 40486
       license: MIT
       last_commit: 2026-11-26
       last_release: 2026-11-26
@@ -2802,7 +2802,7 @@ entries:
     audience: Developers wanting a forkable open-source coding agent for VS Code or terminal
     confidence: 0.8
     facts:
-      stars: 36613
+      stars: 36615
       license: Apache-2.0
       last_commit: 2026-07-21
       last_release: 2026-06-19
@@ -2899,7 +2899,7 @@ entries:
     audience: Developers who want a terminal coding agent with IDE tooling
     confidence: 0.85
     facts:
-      stars: 40447
+      stars: 40450
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -2958,7 +2958,7 @@ entries:
     audience: Developers who want books or internal docs queryable from a coding agent
     confidence: 0.85
     facts:
-      stars: 39622
+      stars: 39626
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-11-19
@@ -3004,7 +3004,7 @@ entries:
     audience: Claude Code users who want Codex reviews and task delegation
     confidence: 0.9
     facts:
-      stars: 35656
+      stars: 35658
       license: Apache-2.0
       last_commit: 2026-07-08
       last_release: 2026-07-08
@@ -3048,7 +3048,7 @@ entries:
     audience: Developers connecting coding agents and MCP hosts to GitHub
     confidence: 0.9
     facts:
-      stars: 34935
+      stars: 34937
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-24
@@ -3092,7 +3092,7 @@ entries:
     audience: Claude Code users who want ready-made skills, agents, hooks and MCP configs
     confidence: 0.85
     facts:
-      stars: 34745
+      stars: 34747
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-10-09
@@ -3137,7 +3137,7 @@ entries:
     facts:
       stars: 32251
       license: MIT
-      last_commit: 2026-12-02
+      last_commit: 2026-12-03
       last_release: 2026-10-30
       has_docker: true
       has_compose: false
@@ -3222,7 +3222,7 @@ entries:
     audience: Developers managing shared skills across multiple coding agents
     confidence: 0.9
     facts:
-      stars: 42154
+      stars: 42170
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -3267,7 +3267,7 @@ entries:
     audience: Developers who want coding assistants to read fewer files when reviewing changes
     confidence: 0.85
     facts:
-      stars: 33034
+      stars: 33033
       license: MIT
       last_commit: 2026-11-12
       last_release: 2026-11-11
@@ -3314,7 +3314,7 @@ entries:
     audience: Claude Code users who need web slide decks without writing CSS or JS
     confidence: 0.85
     facts:
-      stars: 33636
+      stars: 33645
       license: MIT
       last_commit: 2026-06-23
       last_release: 2026-05-26
@@ -3407,7 +3407,7 @@ entries:
     audience: Developers using AI coding agents to build polished landing pages and sites
     confidence: 0.9
     facts:
-      stars: 65948
+      stars: 66007
       license: MIT
       last_commit: 2026-11-11
       last_release: null
@@ -3453,7 +3453,7 @@ entries:
     audience: Developers feeding whole codebases into ChatGPT, Claude or other LLMs
     confidence: 0.8
     facts:
-      stars: 29591
+      stars: 29592
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-11-08
@@ -3599,7 +3599,7 @@ entries:
     audience: Claude Code users who want live context and rate-limit visibility
     confidence: 0.9
     facts:
-      stars: 29352
+      stars: 29353
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-02
@@ -3647,7 +3647,7 @@ entries:
     audience: Developers wanting an open-source terminal coding agent with any model provider
     confidence: 0.85
     facts:
-      stars: 31101
+      stars: 31104
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -3699,7 +3699,7 @@ entries:
     audience: Developers who run several coding agents in parallel and review their diffs
     confidence: 0.85
     facts:
-      stars: 28903
+      stars: 28904
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-29
@@ -3741,7 +3741,7 @@ entries:
     audience: Teams giving coding agents a consistent design system via a DESIGN.md file
     confidence: 0.72
     facts:
-      stars: 29377
+      stars: 29380
       license: Apache-2.0
       last_commit: 2026-11-18
       last_release: 2026-07-27
@@ -3846,7 +3846,7 @@ entries:
     audience: Mac developers running several terminal coding agents in parallel
     confidence: 0.8
     facts:
-      stars: 29073
+      stars: 29076
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-10-27
@@ -3888,7 +3888,7 @@ entries:
     audience: Developers and teams adding domain skills to Claude Code, Codex or Cursor
     confidence: 0.85
     facts:
-      stars: 30867
+      stars: 30869
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -3931,7 +3931,7 @@ entries:
     audience: Developers running coding agents on multi-step work across branches or machines
     confidence: 0.8
     facts:
-      stars: 29348
+      stars: 29349
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-04
@@ -4022,7 +4022,7 @@ entries:
     audience: Developers wanting an open-source coding agent in their IDE or terminal
     confidence: 0.85
     facts:
-      stars: 28194
+      stars: 28196
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-27
@@ -4061,7 +4061,7 @@ entries:
     audience: Developers running long tasks in Claude Code, Codex CLI or similar coding agents
     confidence: 0.8
     facts:
-      stars: 28347
+      stars: 28348
       license: MIT
       last_commit: 2026-11-28
       last_release: 2026-11-28
@@ -4104,7 +4104,7 @@ entries:
     audience: Developers who want a terminal coding agent for local, CI or editor use
     confidence: 0.88
     facts:
-      stars: 28090
+      stars: 28093
       license: Apache-2.0
       last_commit: 2026-09-29
       last_release: null
@@ -4150,7 +4150,7 @@ entries:
     audience: Security engineers and developers auditing code with a coding agent
     confidence: 0.85
     facts:
-      stars: 81878
+      stars: 81906
       license: MIT
       last_commit: 2026-09-14
       last_release: null
@@ -4199,7 +4199,7 @@ entries:
     audience: Developers running several coding agent CLIs who want one local or remote UI
     confidence: 0.85
     facts:
-      stars: 88170
+      stars: 88231
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-26
@@ -4287,7 +4287,7 @@ entries:
     audience: Solo developers and small teams making games with Claude Code
     confidence: 0.8
     facts:
-      stars: 41874
+      stars: 41876
       license: MIT
       last_commit: 2026-11-09
       last_release: 2026-11-09
@@ -4438,7 +4438,7 @@ entries:
     audience: Developers running coding agents who hit context limits from tool output
     confidence: 0.85
     facts:
-      stars: 34718
+      stars: 34719
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -4481,7 +4481,7 @@ entries:
     audience: Claude Code users who want ready-made subagents for their projects
     confidence: 0.85
     facts:
-      stars: 26900
+      stars: 26901
       license: MIT
       last_commit: 2026-11-02
       last_release: null
@@ -4522,7 +4522,7 @@ entries:
     audience: Developers using AI coding agents who want a repeatable plan-and-review workflow
     confidence: 0.9
     facts:
-      stars: 26321
+      stars: 26323
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-30
@@ -4656,13 +4656,13 @@ entries:
     facts:
       stars: 23982
       license: MIT
-      last_commit: 2026-11-27
+      last_commit: 2026-12-03
       last_release: 2026-11-27
       has_docker: false
       has_compose: false
       is_template: false
       language: Python
-    score: 85
+    score: 86
   - id: react-starter-kit
     repo: kriasoft/react-starter-kit
     name: react-starter-kit
@@ -4828,7 +4828,7 @@ entries:
     audience: Engineers and researchers running long agent tasks from a terminal
     confidence: 0.8
     facts:
-      stars: 23005
+      stars: 23007
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -4919,7 +4919,7 @@ entries:
     audience: Chinese-speaking developers wanting ready-made agent personas for coding tools
     confidence: 0.85
     facts:
-      stars: 22500
+      stars: 22501
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-06-16
@@ -4961,7 +4961,7 @@ entries:
     audience: Engineers using coding agents on Google Cloud and Google APIs
     confidence: 0.9
     facts:
-      stars: 25520
+      stars: 25528
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: null
@@ -5047,7 +5047,7 @@ entries:
     audience: Developers running many terminal coding agents in parallel on one machine
     confidence: 0.85
     facts:
-      stars: 22279
+      stars: 22283
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -5096,7 +5096,7 @@ entries:
     audience: Developers running several coding agents across machines and devices
     confidence: 0.85
     facts:
-      stars: 26921
+      stars: 26932
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -5197,7 +5197,7 @@ entries:
     audience: Developers running 5-30 parallel coding agents across git repositories
     confidence: 0.85
     facts:
-      stars: 18985
+      stars: 18986
       license: MIT
       last_commit: 2026-11-12
       last_release: 2026-06-06
@@ -5247,7 +5247,7 @@ entries:
     audience: Claude Code and Codex users who want agents to analyze video
     confidence: 0.85
     facts:
-      stars: 22570
+      stars: 22574
       license: MIT
       last_commit: 2026-09-25
       last_release: 2026-09-25
@@ -5350,7 +5350,7 @@ entries:
     audience: Developers using coding agents to turn images into animatable Three.js
     confidence: 0.85
     facts:
-      stars: 22571
+      stars: 22576
       license: Apache-2.0
       last_commit: 2026-11-05
       last_release: 2026-11-05
@@ -5402,7 +5402,7 @@ entries:
     audience: Developers who want Codex or Claude Code to run non-default LLM providers
     confidence: 0.75
     facts:
-      stars: 18866
+      stars: 18868
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-30
@@ -5443,7 +5443,7 @@ entries:
     audience: Developers building agents through plugins, tolerant of breaking changes
     confidence: 0.55
     facts:
-      stars: 290513
+      stars: 290534
       license: MIT
       last_commit: 2026-11-28
       last_release: null
@@ -5488,7 +5488,7 @@ entries:
     audience: Developers who want a scriptable, customizable terminal coding agent
     confidence: 0.85
     facts:
-      stars: 125432
+      stars: 125446
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -5531,7 +5531,7 @@ entries:
     audience: Front-end developers and teams auditing sites or feeding rules to agents
     confidence: 0.7
     facts:
-      stars: 74916
+      stars: 74917
       license: MIT
       last_commit: 2026-10-06
       last_release: 2026-05-30
@@ -5571,7 +5571,7 @@ entries:
     audience: Developers needing a self-hosted or cloud backend for web, mobile and agent apps
     confidence: 0.85
     facts:
-      stars: 58807
+      stars: 58808
       license: BSD-3-Clause
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -5618,7 +5618,7 @@ entries:
     audience: Developers wanting a local coding agent or a Rust agent toolkit
     confidence: 0.85
     facts:
-      stars: 57270
+      stars: 57273
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-26
@@ -5662,7 +5662,7 @@ entries:
     audience: Developers giving AI coding agents repo-wide dependency and impact context
     confidence: 0.8
     facts:
-      stars: 49042
+      stars: 49045
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-09-12
@@ -5704,7 +5704,7 @@ entries:
     audience: Next.js developers who need a self-hosted CMS or content backend
     confidence: 0.6
     facts:
-      stars: 46119
+      stars: 46120
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-24
@@ -5752,7 +5752,7 @@ entries:
     audience: Security researchers and CTF players using AI coding agents
     confidence: 0.85
     facts:
-      stars: 45679
+      stars: 45683
       license: MIT
       last_commit: 2026-11-14
       last_release: 2026-08-08
@@ -5889,7 +5889,7 @@ entries:
     audience: Go and Vue developers building internal admin panels or back-office tools
     confidence: 0.8
     facts:
-      stars: 25168
+      stars: 25167
       license: Apache-2.0
       last_commit: 2026-11-20
       last_release: 2026-07-17
@@ -5934,7 +5934,7 @@ entries:
     audience: Developers using coding agents who want designs and decks generated as files
     confidence: 0.8
     facts:
-      stars: 31586
+      stars: 31587
       license: MIT
       last_commit: 2026-11-23
       last_release: 2026-11-22
@@ -6259,7 +6259,7 @@ entries:
     facts:
       stars: 16889
       license: MIT
-      last_commit: 2026-12-01
+      last_commit: 2026-12-03
       last_release: 2026-11-16
       has_docker: false
       has_compose: false
@@ -6307,7 +6307,7 @@ entries:
     audience: Developers using AI coding agents to write GSAP animations
     confidence: 0.93
     facts:
-      stars: 19486
+      stars: 19487
       license: MIT
       last_commit: 2026-04-21
       last_release: null
@@ -6395,7 +6395,7 @@ entries:
     audience: Frontend developers who want Cursor or other agents to build UI from Figma files
     confidence: 0.8
     facts:
-      stars: 16374
+      stars: 16375
       license: MIT
       last_commit: 2026-06-24
       last_release: 2026-06-18
@@ -6585,7 +6585,7 @@ entries:
     audience: Unity developers who want an AI assistant to drive the Editor over MCP
     confidence: 0.9
     facts:
-      stars: 16397
+      stars: 16399
       license: MIT
       last_commit: 2026-11-17
       last_release: 2026-10-04
@@ -6635,7 +6635,7 @@ entries:
     audience: Developers who want a launch video for their project from a coding agent
     confidence: 0.9
     facts:
-      stars: 23263
+      stars: 23272
       license: MIT
       last_commit: 2026-11-15
       last_release: 2026-11-15
@@ -6678,7 +6678,7 @@ entries:
     audience: Developers who need sandboxed code execution for agents or app builders
     confidence: 0.7
     facts:
-      stars: 15117
+      stars: 15120
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: 2026-11-30
@@ -6725,7 +6725,7 @@ entries:
     facts:
       stars: 14888
       license: AGPL-3.0
-      last_commit: 2026-12-01
+      last_commit: 2026-12-03
       last_release: 2026-11-27
       has_docker: true
       has_compose: false
@@ -6967,7 +6967,7 @@ entries:
     audience: Developers running several coding agents in parallel across one repository
     confidence: 0.85
     facts:
-      stars: 15418
+      stars: 15419
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -7014,7 +7014,7 @@ entries:
     audience: Claude Code, Cursor or Codex users wanting ready-made video and design skills
     confidence: 0.8
     facts:
-      stars: 16190
+      stars: 16195
       license: MIT
       last_commit: 2026-11-19
       last_release: 2026-11-19
@@ -7197,7 +7197,7 @@ entries:
     audience: Claude Code users doing full-stack work who want ready-made skills
     confidence: 0.9
     facts:
-      stars: 12599
+      stars: 12600
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-28
@@ -7345,7 +7345,7 @@ entries:
     audience: Mobile QA and Android developers wiring real devices into coding agents or CI
     confidence: 0.72
     facts:
-      stars: 18371
+      stars: 18373
       license: Apache-2.0
       last_commit: 2026-09-29
       last_release: null
@@ -7390,7 +7390,7 @@ entries:
     audience: Engineers using Claude Code or Codex who want diagrams generated from prompts
     confidence: 0.85
     facts:
-      stars: 12123
+      stars: 12124
       license: MIT
       last_commit: 2026-11-26
       last_release: 2026-07-17
@@ -7439,7 +7439,7 @@ entries:
     audience: Teams running coding agents on a schedule against their own repos
     confidence: 0.7
     facts:
-      stars: 11870
+      stars: 11869
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-07-20
@@ -7487,7 +7487,7 @@ entries:
     audience: Developers using coding agents for Hugging Face Hub and ML workflows
     confidence: 0.85
     facts:
-      stars: 11467
+      stars: 11469
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: null
@@ -7536,7 +7536,7 @@ entries:
     audience: Developers using Claude Code or Codex to make product promo videos
     confidence: 0.85
     facts:
-      stars: 24523
+      stars: 24541
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: 2026-09-01
@@ -7729,7 +7729,7 @@ entries:
     audience: Developers using AI coding agents who want a structured, spec-driven workflow
     confidence: 0.85
     facts:
-      stars: 12028
+      stars: 12029
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-29
@@ -7772,7 +7772,7 @@ entries:
     audience: Users of coding agents who want readable visual output instead of terminal ASCII
     confidence: 0.85
     facts:
-      stars: 11414
+      stars: 11417
       license: MIT
       last_commit: 2026-11-25
       last_release: 2026-11-25
@@ -7867,7 +7867,7 @@ entries:
     audience: Front-end devs and agencies building scroll landing pages with agents
     confidence: 0.85
     facts:
-      stars: 11427
+      stars: 11433
       license: MIT
       last_commit: 2026-07-29
       last_release: null
@@ -8058,7 +8058,7 @@ entries:
     audience: Teams using Claude Code, Cursor or Codex on shared repos
     confidence: 0.8
     facts:
-      stars: 11587
+      stars: 11586
       license: MIT
       last_commit: 2026-11-19
       last_release: null
@@ -8192,7 +8192,7 @@ entries:
     facts:
       stars: 9996
       license: MIT
-      last_commit: 2026-12-02
+      last_commit: 2026-12-03
       last_release: 2026-11-19
       has_docker: false
       has_compose: false
@@ -8344,7 +8344,7 @@ entries:
     audience: Developers wanting a local terminal and editor with BYOK or local-model agents
     confidence: 0.8
     facts:
-      stars: 9504
+      stars: 9505
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-10-16
@@ -8388,7 +8388,7 @@ entries:
     audience: Developers using coding agents who want to review plans and diffs visually
     confidence: 0.8
     facts:
-      stars: 16308
+      stars: 16314
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -8434,7 +8434,7 @@ entries:
     audience: Developers using several coding agents who want shared project memory
     confidence: 0.8
     facts:
-      stars: 16733
+      stars: 16734
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -8478,7 +8478,7 @@ entries:
     audience: Developers using coding agents who want audited, reviewable work plans
     confidence: 0.85
     facts:
-      stars: 12261
+      stars: 12263
       license: MIT
       last_commit: 2026-09-12
       last_release: null
@@ -8520,7 +8520,7 @@ entries:
     audience: Claude Code users who want multi-agent setups generated for their project
     confidence: 0.85
     facts:
-      stars: 9426
+      stars: 9427
       license: Apache-2.0
       last_commit: 2026-09-28
       last_release: null
@@ -8567,7 +8567,7 @@ entries:
     audience: Developers who need interactive explainer figures for docs and blogs
     confidence: 0.85
     facts:
-      stars: 30282
+      stars: 30289
       license: MIT
       last_commit: 2026-10-18
       last_release: 2026-10-12
@@ -8609,7 +8609,7 @@ entries:
     audience: Developers running several Claude Code or Codex agents in parallel on one repo
     confidence: 0.8
     facts:
-      stars: 12911
+      stars: 12913
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-21
@@ -8709,7 +8709,7 @@ entries:
     audience: Developers who want AI-checked branches and auto-opened PRs
     confidence: 0.85
     facts:
-      stars: 9328
+      stars: 9330
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-10-31
@@ -8761,7 +8761,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 81
+    score: 80
   - id: munder-difflin
     repo: harnessmd/munder-difflin
     name: munder-difflin
@@ -8950,7 +8950,7 @@ entries:
     audience: Developers using Google Stitch with coding agents like Claude Code or Codex
     confidence: 0.9
     facts:
-      stars: 15995
+      stars: 16024
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-05-18
@@ -9040,7 +9040,7 @@ entries:
     audience: Engineers writing web and mobile E2E tests who want agent steps with replay
     confidence: 0.8
     facts:
-      stars: 14680
+      stars: 14691
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -9131,7 +9131,7 @@ entries:
     audience: Researchers and developers wanting a simple, hackable CLI coding agent
     confidence: 0.9
     facts:
-      stars: 10285
+      stars: 10287
       license: MIT
       last_commit: 2026-09-03
       last_release: 2026-07-23
@@ -9312,7 +9312,7 @@ entries:
     audience: Security and platform engineers auditing large existing repos
     confidence: 0.8
     facts:
-      stars: 8677
+      stars: 8678
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: null
@@ -9354,7 +9354,7 @@ entries:
     audience: Front-end engineers who want their coding agent to produce better UI
     confidence: 0.85
     facts:
-      stars: 13403
+      stars: 13411
       license: MIT
       last_commit: 2026-11-19
       last_release: null
@@ -9408,7 +9408,7 @@ entries:
     audience: Developers running several terminal coding agents in parallel across repos
     confidence: 0.8
     facts:
-      stars: 9282
+      stars: 9284
       license: MIT
       last_commit: 2026-12-03
       last_release: null
@@ -9718,7 +9718,7 @@ entries:
     audience: Developers wanting memory and a set workflow in their existing coding agent
     confidence: 0.8
     facts:
-      stars: 9743
+      stars: 9744
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-11-27
@@ -9858,7 +9858,7 @@ entries:
     audience: Researchers and engineers optimizing code against a measurable score
     confidence: 0.8
     facts:
-      stars: 7931
+      stars: 7933
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-02
@@ -9987,7 +9987,7 @@ entries:
     audience: Developers using coding agents on large repos who want fewer file reads
     confidence: 0.8
     facts:
-      stars: 8456
+      stars: 8460
       license: AGPL-3.0
       last_commit: 2026-12-02
       last_release: 2026-12-02
@@ -10035,7 +10035,7 @@ entries:
     audience: Codex users with a ChatGPT subscription who want to offload planning and review
     confidence: 0.85
     facts:
-      stars: 7753
+      stars: 7752
       license: MIT
       last_commit: 2026-10-01
       last_release: 2026-10-01
@@ -10079,8 +10079,8 @@ entries:
     facts:
       stars: 7672
       license: MIT
-      last_commit: 2026-11-18
-      last_release: 2026-11-11
+      last_commit: 2026-12-03
+      last_release: 2026-12-03
       has_docker: false
       has_compose: false
       is_template: false
@@ -10498,7 +10498,7 @@ entries:
     audience: Developers using several coding agents who want persistent, shared memory
     confidence: 0.8
     facts:
-      stars: 14659
+      stars: 14660
       license: NOASSERTION
       last_commit: 2026-12-01
       last_release: 2026-03-23
@@ -10545,7 +10545,7 @@ entries:
     audience: Claude users who write prompts for coding agents, image models and LLMs
     confidence: 0.9
     facts:
-      stars: 16546
+      stars: 16552
       license: MIT
       last_commit: 2026-10-22
       last_release: null
@@ -10677,7 +10677,7 @@ entries:
     audience: Developers wanting a local desktop coding agent with plugins
     confidence: 0.85
     facts:
-      stars: 8405
+      stars: 8408
       license: LGPL-3.0
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -10685,7 +10685,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 89
+    score: 88
   - id: wave
     repo: thedevdojo/wave
     name: wave
@@ -10864,10 +10864,10 @@ entries:
     audience: Developers wanting a desktop agent client that works with many model providers
     confidence: 0.78
     facts:
-      stars: 6539
+      stars: 6540
       license: NOASSERTION
       last_commit: 2026-12-03
-      last_release: 2026-12-02
+      last_release: 2026-12-03
       has_docker: false
       has_compose: false
       is_template: false
@@ -11084,7 +11084,7 @@ entries:
     audience: Developers using several coding agents who want one shared skill library
     confidence: 0.9
     facts:
-      stars: 7926
+      stars: 7928
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-11-12
@@ -11324,7 +11324,7 @@ entries:
     audience: Developers using Cursor, Claude Code or Codex who want UI components via MCP
     confidence: 0.8
     facts:
-      stars: 6779
+      stars: 6783
       license: ISC
       last_commit: 2026-09-09
       last_release: 2026-09-09
@@ -11526,7 +11526,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 88
+    score: 87
   - id: ccg-workflow
     repo: fengshao1227/ccg-workflow
     name: ccg-workflow
@@ -11617,7 +11617,7 @@ entries:
     audience: Developers in China preparing software copyright filings with a coding agent
     confidence: 0.8
     facts:
-      stars: 6574
+      stars: 6575
       license: AGPL-3.0
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -11663,7 +11663,7 @@ entries:
     audience: iOS and Swift developers using AI coding agents to write SwiftUI
     confidence: 0.9
     facts:
-      stars: 6652
+      stars: 6653
       license: MIT
       last_commit: 2026-10-26
       last_release: 2026-10-09
@@ -11754,7 +11754,7 @@ entries:
     audience: .NET developers adding skills to Copilot, Claude Code, Cursor or Codex
     confidence: 0.9
     facts:
-      stars: 6441
+      stars: 6442
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-04-21
@@ -11798,7 +11798,7 @@ entries:
     audience: Developers who want Lottie animations generated by their coding agent
     confidence: 0.85
     facts:
-      stars: 5865
+      stars: 5866
       license: MIT
       last_commit: 2026-07-25
       last_release: 2026-06-15
@@ -11839,7 +11839,7 @@ entries:
     audience: Developers using AI coding agents who want less generic UI, copy and code
     confidence: 0.9
     facts:
-      stars: 10756
+      stars: 10759
       license: MIT
       last_commit: 2026-11-29
       last_release: 2026-11-29
@@ -12077,7 +12077,7 @@ entries:
     audience: Engineers who want graph-grounded Q&A and edits over large or polyglot repos
     confidence: 0.8
     facts:
-      stars: 5464
+      stars: 5465
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-12-01
@@ -12176,7 +12176,7 @@ entries:
     audience: Developers who want to supervise local coding agent sessions from a phone
     confidence: 0.8
     facts:
-      stars: 5522
+      stars: 5523
       license: AGPL-3.0
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -12278,7 +12278,7 @@ entries:
     audience: Teams wanting auditable workflows in their existing AI coding assistant
     confidence: 0.8
     facts:
-      stars: 6397
+      stars: 6398
       license: MIT-0
       last_commit: 2026-12-03
       last_release: 2026-11-25
@@ -12322,15 +12322,15 @@ entries:
     audience: Developers who want a terminal coding agent backed by Mistral models
     confidence: 0.85
     facts:
-      stars: 5563
+      stars: 5564
       license: Apache-2.0
-      last_commit: 2026-12-01
-      last_release: 2026-12-01
+      last_commit: 2026-12-03
+      last_release: 2026-12-03
       has_docker: false
       has_compose: false
       is_template: false
       language: Python
-    score: 80
+    score: 81
   - id: peon-ping
     repo: peonping/peon-ping
     name: peon-ping
@@ -12463,7 +12463,7 @@ entries:
     audience: Mobile and React Native developers letting coding agents verify app changes
     confidence: 0.85
     facts:
-      stars: 5614
+      stars: 5615
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -12600,7 +12600,7 @@ entries:
     audience: ChatGPT subscribers who want Codex-style local coding without the Codex CLI
     confidence: 0.72
     facts:
-      stars: 5884
+      stars: 5885
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -12980,7 +12980,7 @@ entries:
     audience: Developers wanting a self-hosted, always-on agent workspace built on kiro-cli
     confidence: 0.8
     facts:
-      stars: 5213
+      stars: 5214
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -13074,7 +13074,7 @@ entries:
     audience: Unity developers who want Claude Code, Cursor or Codex to edit their projects
     confidence: 0.85
     facts:
-      stars: 4774
+      stars: 4775
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -13117,7 +13117,7 @@ entries:
     audience: Platform teams managing shared coding agent resources across developers
     confidence: 0.75
     facts:
-      stars: 4163
+      stars: 4164
       license: Apache-2.0
       last_commit: 2026-11-14
       last_release: 2026-11-11
@@ -13165,7 +13165,7 @@ entries:
     audience: DeepSeek Harness users who want a richer terminal interface
     confidence: 0.7
     facts:
-      stars: 8644
+      stars: 8646
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-11-19
@@ -13210,7 +13210,7 @@ entries:
     audience: Developers who want a local IDE to run and steer coding agents
     confidence: 0.8
     facts:
-      stars: 6370
+      stars: 6374
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -13254,7 +13254,7 @@ entries:
     audience: Engineers adding code search and memory to agents, or replacing Elasticsearch
     confidence: 0.8
     facts:
-      stars: 23526
+      stars: 23537
       license: Apache-2.0
       last_commit: 2026-11-29
       last_release: 2026-11-23
@@ -13442,7 +13442,7 @@ entries:
     audience: Engineers building agent tool integrations or contributing API connectors
     confidence: 0.6
     facts:
-      stars: 5825
+      stars: 5826
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-03
@@ -13668,7 +13668,7 @@ entries:
     audience: Developers who use several coding agents and want one workspace
     confidence: 0.85
     facts:
-      stars: 4830
+      stars: 4832
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -13753,7 +13753,7 @@ entries:
     audience: Go developers using Claude Code, Codex, Cursor or Junie
     confidence: 0.9
     facts:
-      stars: 4028
+      stars: 4027
       license: Apache-2.0
       last_commit: 2026-09-10
       last_release: null
@@ -13974,7 +13974,7 @@ entries:
     audience: Claude Code users looking for ready-made agents, commands and hooks
     confidence: 0.9
     facts:
-      stars: 3826
+      stars: 3827
       license: MIT
       last_commit: 2026-12-03
       last_release: 2025-10-24
@@ -14106,7 +14106,7 @@ entries:
     audience: Users of Claude Code or Codex CLI who want persistent, greppable agent memory
     confidence: 0.8
     facts:
-      stars: 4051
+      stars: 4052
       license: MIT
       last_commit: 2026-11-12
       last_release: null
@@ -14213,7 +14213,7 @@ entries:
     audience: Learners and engineers who want to own design decisions while AI writes code
     confidence: 0.9
     facts:
-      stars: 4491
+      stars: 4492
       license: MIT
       last_commit: 2026-10-09
       last_release: null
@@ -14262,7 +14262,7 @@ entries:
     audience: Engineers using coding agents with NVIDIA CUDA-X, DOCA or BioNeMo software
     confidence: 0.85
     facts:
-      stars: 4320
+      stars: 4322
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: null
@@ -14403,7 +14403,7 @@ entries:
     audience: Pi coding agent users who want to lower token cost on long agent runs
     confidence: 0.85
     facts:
-      stars: 3711
+      stars: 3712
       license: MIT
       last_commit: 2026-11-20
       last_release: null
@@ -14455,7 +14455,7 @@ entries:
     facts:
       stars: 3653
       license: AGPL-3.0
-      last_commit: 2026-12-02
+      last_commit: 2026-12-03
       last_release: 2026-11-21
       has_docker: false
       has_compose: false
@@ -14551,7 +14551,7 @@ entries:
     audience: Developers using coding agents to build custom scroll-animated marketing sites
     confidence: 0.85
     facts:
-      stars: 5695
+      stars: 5696
       license: MIT
       last_commit: 2026-09-30
       last_release: null
@@ -14602,7 +14602,7 @@ entries:
     audience: Hermes Agent users who want parallel multi-model coding runs
     confidence: 0.8
     facts:
-      stars: 6286
+      stars: 6294
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -14647,7 +14647,7 @@ entries:
     audience: Developers who want a desktop coding agent tied to an omnirush.ai account
     confidence: 0.8
     facts:
-      stars: 5155
+      stars: 5156
       license: NOASSERTION
       last_commit: 2026-11-23
       last_release: 2026-12-03
@@ -14700,7 +14700,7 @@ entries:
     audience: Claude Code users who want a local fallback when usage limits run out
     confidence: 0.8
     facts:
-      stars: 3577
+      stars: 3578
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-03
@@ -14836,7 +14836,7 @@ entries:
     audience: Codex desktop users who want a shared issue board their agent can update
     confidence: 0.72
     facts:
-      stars: 3572
+      stars: 3573
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-10-21
@@ -14884,7 +14884,7 @@ entries:
     audience: Coding-agent users who want readable pages instead of long text replies
     confidence: 0.9
     facts:
-      stars: 6800
+      stars: 6801
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-24
@@ -14928,7 +14928,7 @@ entries:
     audience: Developers connecting AI assistants to Google Workspace, solo or org-wide
     confidence: 0.85
     facts:
-      stars: 3621
+      stars: 3622
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-29
@@ -15012,7 +15012,7 @@ entries:
     audience: Technical teams building a custom CRM they can self-host and extend in code
     confidence: 0.6
     facts:
-      stars: 61850
+      stars: 61854
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -15057,7 +15057,7 @@ entries:
     audience: Developers using AI coding tools who want a structured plan-to-build workflow
     confidence: 0.85
     facts:
-      stars: 56118
+      stars: 56120
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -15182,7 +15182,7 @@ entries:
     audience: React and React Native developers who want automated checks locally and in CI
     confidence: 0.8
     facts:
-      stars: 15275
+      stars: 15277
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-11-13
@@ -15267,7 +15267,7 @@ entries:
     audience: TypeScript developers building MCP servers or clients
     confidence: 0.85
     facts:
-      stars: 13858
+      stars: 13859
       license: NOASSERTION
       last_commit: 2026-11-18
       last_release: 2026-10-23
@@ -15356,7 +15356,7 @@ entries:
     audience: Go and TypeScript teams deploying backends to AWS or GCP without IaC
     confidence: 0.8
     facts:
-      stars: 12770
+      stars: 12772
       license: MPL-2.0
       last_commit: 2026-12-02
       last_release: 2026-11-23
@@ -15404,7 +15404,7 @@ entries:
       stars: 12706
       license: MIT
       last_commit: 2026-12-03
-      last_release: 2026-10-29
+      last_release: 2026-12-03
       has_docker: false
       has_compose: false
       is_template: false
@@ -15445,7 +15445,7 @@ entries:
     audience: Engineers building knowledge graphs, agent memory or graph queries on Redis
     confidence: 0.8
     facts:
-      stars: 10576
+      stars: 10577
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-11-24
@@ -15539,7 +15539,7 @@ entries:
     audience: Developers who review diffs or agent-written changes in the terminal
     confidence: 0.8
     facts:
-      stars: 9946
+      stars: 9947
       license: MIT
       last_commit: 2026-11-25
       last_release: 2026-11-11
@@ -15630,7 +15630,7 @@ entries:
     audience: Python developers building MCP-based agents and workflows
     confidence: 0.85
     facts:
-      stars: 8597
+      stars: 8598
       license: Apache-2.0
       last_commit: 2026-01-25
       last_release: 2025-05-09
@@ -15760,7 +15760,7 @@ entries:
     audience: Developers giving Claude Code, Cursor or Codex fast local codebase search
     confidence: 0.85
     facts:
-      stars: 6517
+      stars: 6518
       license: MIT
       last_commit: 2026-11-28
       last_release: 2026-11-28
@@ -15892,7 +15892,7 @@ entries:
     audience: Reverse engineers who want AI agents to analyze binaries in Ghidra
     confidence: 0.85
     facts:
-      stars: 6421
+      stars: 6422
       license: Apache-2.0
       last_commit: 2026-11-28
       last_release: 2026-11-24
@@ -16079,7 +16079,7 @@ entries:
     audience: Chinese-speaking developers using coding agents who want engineering skills
     confidence: 0.85
     facts:
-      stars: 6299
+      stars: 6301
       license: MIT
       last_commit: 2026-11-25
       last_release: 2026-11-25
@@ -16255,7 +16255,7 @@ entries:
     audience: Developers connecting MCP clients to Cloudflare accounts and docs
     confidence: 0.8
     facts:
-      stars: 4508
+      stars: 4509
       license: Apache-2.0
       last_commit: 2026-10-22
       last_release: 2026-10-22
@@ -16302,7 +16302,7 @@ entries:
     audience: Frontend developers and designers who want a site's design system as code
     confidence: 0.72
     facts:
-      stars: 5263
+      stars: 5264
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-09-23
@@ -16539,7 +16539,7 @@ entries:
     audience: Codex users on large repos who want planning and verified-completion workflows
     confidence: 0.85
     facts:
-      stars: 3973
+      stars: 3974
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-12-02
@@ -16950,7 +16950,7 @@ entries:
     audience: Engineers building shopping or back-office agents on Claude
     confidence: 0.8
     facts:
-      stars: 3564
+      stars: 3565
       license: Apache-2.0
       last_commit: 2026-08-31
       last_release: null
@@ -17081,7 +17081,7 @@ entries:
     audience: Teams with Tailwind design systems whose coding agents write UI
     confidence: 0.8
     facts:
-      stars: 3816
+      stars: 3817
       license: MIT
       last_commit: 2026-11-02
       last_release: 2026-11-02
@@ -17172,7 +17172,7 @@ entries:
     audience: Developers using AI coding agents who want consistent UI styling
     confidence: 0.85
     facts:
-      stars: 3884
+      stars: 3885
       license: MIT
       last_commit: 2026-06-28
       last_release: null
@@ -17263,7 +17263,7 @@ entries:
     audience: Claude Code users wanting persistent personal context, memory, skills
     confidence: 0.8
     facts:
-      stars: 20711
+      stars: 20713
       license: MIT
       last_commit: 2026-11-18
       last_release: 2026-10-27
@@ -17630,7 +17630,7 @@ entries:
     audience: Developers running several coding agents locally or on a VPS
     confidence: 0.8
     facts:
-      stars: 3849
+      stars: 3850
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -17813,7 +17813,7 @@ entries:
     audience: Developers using coding agents with Azure SDKs and Microsoft Foundry
     confidence: 0.85
     facts:
-      stars: 3305
+      stars: 3307
       license: MIT
       last_commit: 2026-11-20
       last_release: null
@@ -17855,7 +17855,7 @@ entries:
     audience: Developers using coding agents to build and deploy on Cloudflare
     confidence: 0.9
     facts:
-      stars: 3589
+      stars: 3590
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: null
@@ -17946,7 +17946,7 @@ entries:
     audience: Developers who want one client for several coding agents across devices
     confidence: 0.8
     facts:
-      stars: 10960
+      stars: 10961
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -17999,7 +17999,7 @@ entries:
     audience: Developers running several coding agent CLIs who want one desktop GUI
     confidence: 0.85
     facts:
-      stars: 4275
+      stars: 4274
       license: MIT
       last_commit: 2026-11-12
       last_release: 2026-10-19
@@ -18226,7 +18226,7 @@ entries:
     audience: Chinese-speaking users of Cursor, Claude Code or Codex doing papers or reports
     confidence: 0.85
     facts:
-      stars: 3258
+      stars: 3259
       license: Apache-2.0
       last_commit: 2026-11-22
       last_release: null
@@ -18581,7 +18581,7 @@ entries:
       has_compose: false
       is_template: false
       language: Markdown
-    score: 61
+    score: 57
   - id: jadx-ai-mcp
     repo: zinja-coder/jadx-ai-mcp
     name: jadx-ai-mcp
@@ -18713,7 +18713,7 @@ entries:
     audience: Developers using coding agents to build Expo / React Native mobile apps
     confidence: 0.85
     facts:
-      stars: 5757
+      stars: 5758
       license: MIT
       last_commit: 2026-11-21
       last_release: null
@@ -19136,7 +19136,7 @@ entries:
     audience: Developers using several AI coding tools who want one shared setup
     confidence: 0.9
     facts:
-      stars: 3561
+      stars: 3562
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -19275,7 +19275,7 @@ entries:
     audience: Developers using coding agents who want to cut context spent reading files
     confidence: 0.8
     facts:
-      stars: 2888
+      stars: 2889
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -19330,7 +19330,7 @@ entries:
     audience: Developers on Claude Code, Codex or similar agents wanting structured workflows
     confidence: 0.85
     facts:
-      stars: 5182
+      stars: 5185
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -19385,7 +19385,7 @@ entries:
     audience: Engineers tuning agent prompts and Skills, or self-hosting an agent runtime
     confidence: 0.72
     facts:
-      stars: 3389
+      stars: 3390
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-26
@@ -20196,7 +20196,7 @@ entries:
     audience: Solo builders using Claude Code to rebuild and rebrand an app's features
     confidence: 0.8
     facts:
-      stars: 11275
+      stars: 11287
       license: MIT
       last_commit: 2026-10-03
       last_release: null
@@ -20518,7 +20518,7 @@ entries:
     audience: Engineers using Claude Code or Codex to produce noncommercial explainer videos
     confidence: 0.85
     facts:
-      stars: 3850
+      stars: 3851
       license: NOASSERTION
       last_commit: 2026-12-02
       last_release: null
@@ -20666,7 +20666,7 @@ entries:
     audience: Obsidian users who want CLI coding agents working on their notes
     confidence: 0.8
     facts:
-      stars: 2491
+      stars: 2492
       license: Apache-2.0
       last_commit: 2026-11-15
       last_release: 2026-11-15
@@ -20948,7 +20948,7 @@ entries:
     audience: Bloggers and SEO teams already using Claude Code
     confidence: 0.85
     facts:
-      stars: 2964
+      stars: 2965
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-12-02
@@ -21041,7 +21041,7 @@ entries:
     audience: Teams using coding agents who want to audit and improve their workflow
     confidence: 0.85
     facts:
-      stars: 2491
+      stars: 2492
       license: MIT
       last_commit: 2026-11-11
       last_release: 2026-08-04
@@ -21091,7 +21091,7 @@ entries:
     audience: Developers using Claude Code, Codex or OpenCode who want project memory
     confidence: 0.82
     facts:
-      stars: 2409
+      stars: 2408
       license: AGPL-3.0
       last_commit: 2026-10-19
       last_release: 2026-10-19
@@ -21413,7 +21413,7 @@ entries:
     audience: Engineers orchestrating several coding-agent CLIs from one agent
     confidence: 0.85
     facts:
-      stars: 2695
+      stars: 2694
       license: MIT
       last_commit: 2026-12-02
       last_release: null
@@ -21741,7 +21741,7 @@ entries:
     audience: iOS and React Native developers using Cursor or Claude Code for UI QA
     confidence: 0.9
     facts:
-      stars: 2241
+      stars: 2242
       license: MIT
       last_commit: 2026-11-10
       last_release: 2026-11-10
@@ -21786,7 +21786,7 @@ entries:
     audience: Developers running several coding agents in parallel across branches or machines
     confidence: 0.85
     facts:
-      stars: 2265
+      stars: 2266
       license: MIT
       last_commit: 2026-11-28
       last_release: 2026-11-28
@@ -22330,7 +22330,7 @@ entries:
     audience: Developers wanting a terminal coding agent with MiniMax or their own model API
     confidence: 0.85
     facts:
-      stars: 2331
+      stars: 2335
       license: MIT
       last_commit: 2026-11-28
       last_release: 2026-10-31
@@ -23013,7 +23013,7 @@ entries:
     audience: Mac users managing skills and agents across several coding tools
     confidence: 0.9
     facts:
-      stars: 2121
+      stars: 2122
       license: NOASSERTION
       last_commit: 2026-08-23
       last_release: 2026-08-23
@@ -23116,7 +23116,7 @@ entries:
     audience: Developers who want Claude Code, Cursor or Codex to edit video locally
     confidence: 0.85
     facts:
-      stars: 13925
+      stars: 13938
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -23163,7 +23163,7 @@ entries:
     audience: Codex users making shareable 3D holographic cards, from game devs to designers
     confidence: 0.8
     facts:
-      stars: 2169
+      stars: 2170
       license: NOASSERTION
       last_commit: 2026-09-22
       last_release: null
@@ -23951,7 +23951,7 @@ entries:
     audience: Front-end developers and agent users who want ready-made UI motion in CSS
     confidence: 0.8
     facts:
-      stars: 6675
+      stars: 6676
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: null
@@ -23994,7 +23994,7 @@ entries:
     audience: React developers who hand UI feedback to AI coding agents
     confidence: 0.85
     facts:
-      stars: 5538
+      stars: 5539
       license: NOASSERTION
       last_commit: 2026-09-22
       last_release: 2026-09-21
@@ -24082,7 +24082,7 @@ entries:
     audience: DSH web users who want a file, Git and task workbench beside chat
     confidence: 0.8
     facts:
-      stars: 5414
+      stars: 5416
       license: MIT
       last_commit: 2026-11-29
       last_release: 2026-11-24
@@ -24225,7 +24225,7 @@ entries:
     audience: Developers and teams running several coding agents who want shared memory
     confidence: 0.8
     facts:
-      stars: 3872
+      stars: 3879
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-28
@@ -24508,7 +24508,7 @@ entries:
     audience: Claude Code users who want corrections saved as persistent rules and skills
     confidence: 0.9
     facts:
-      stars: 2006
+      stars: 2007
       license: MIT
       last_commit: 2026-10-03
       last_release: 2026-10-03
@@ -25125,7 +25125,7 @@ entries:
     audience: Developers wanting a self-controlled, provider-agnostic terminal coding agent
     confidence: 0.9
     facts:
-      stars: 1786
+      stars: 1787
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-11-17
@@ -25133,7 +25133,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 76
+    score: 75
   - id: dream-loop
     repo: achimala/dream-loop
     name: dream-loop
@@ -25262,7 +25262,7 @@ entries:
     audience: Teams running several AI coding agents who want repo-based specs and gates
     confidence: 0.8
     facts:
-      stars: 1754
+      stars: 1755
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-09-09
@@ -25499,7 +25499,7 @@ entries:
     audience: Developers building code-made films or UI sound with coding agents
     confidence: 0.7
     facts:
-      stars: 6377
+      stars: 6379
       license: MIT
       last_commit: 2026-11-20
       last_release: 2026-11-20
@@ -25647,7 +25647,7 @@ entries:
     audience: Developers running multiple CLI coding agents in parallel
     confidence: 0.8
     facts:
-      stars: 1658
+      stars: 1659
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -25864,7 +25864,7 @@ entries:
     audience: Game developers using AI coding agents with Godot, Unity, Unreal or web engines
     confidence: 0.9
     facts:
-      stars: 13046
+      stars: 13051
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-11
@@ -26597,7 +26597,7 @@ entries:
     audience: Developers using several AI coding tools who want shared rules and configs
     confidence: 0.9
     facts:
-      stars: 1679
+      stars: 1680
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -26973,7 +26973,7 @@ entries:
     audience: Claude Code users who want to hand tasks to the Codex CLI
     confidence: 0.85
     facts:
-      stars: 1488
+      stars: 1489
       license: MIT
       last_commit: 2026-10-21
       last_release: null
@@ -27016,7 +27016,7 @@ entries:
     audience: Developers using AI coding agents who want distinct UI designs, not defaults
     confidence: 0.85
     facts:
-      stars: 4234
+      stars: 4237
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -27204,7 +27204,7 @@ entries:
     audience: Claude Code users who want terse, skimmable replies
     confidence: 0.88
     facts:
-      stars: 1633
+      stars: 1634
       license: AGPL-3.0
       last_commit: 2026-10-30
       last_release: 2026-10-30
@@ -27365,7 +27365,7 @@ entries:
     audience: Developers running several coding CLIs together on one project
     confidence: 0.85
     facts:
-      stars: 1850
+      stars: 1853
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: 2026-11-24
@@ -27863,7 +27863,7 @@ entries:
     audience: Hardware engineers using AI coding agents to review KiCad designs
     confidence: 0.85
     facts:
-      stars: 1844
+      stars: 1845
       license: MIT
       last_commit: 2026-11-15
       last_release: 2026-11-15
@@ -28277,7 +28277,7 @@ entries:
     audience: Developers running coding agents in herdr who want phone or browser access
     confidence: 0.85
     facts:
-      stars: 2310
+      stars: 2311
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -28327,7 +28327,7 @@ entries:
     audience: Claude Code users who want Claude to analyze local or YouTube videos
     confidence: 0.85
     facts:
-      stars: 1553
+      stars: 1554
       license: MIT
       last_commit: 2026-10-06
       last_release: 2026-10-06
@@ -28472,7 +28472,7 @@ entries:
     audience: Developers wiring agents to third-party apps with managed per-user auth
     confidence: 0.8
     facts:
-      stars: 31413
+      stars: 31415
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -28515,7 +28515,7 @@ entries:
     audience: Engineers connecting coding agents or production agents to databases via MCP
     confidence: 0.9
     facts:
-      stars: 17048
+      stars: 17049
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-20
@@ -28704,7 +28704,7 @@ entries:
     audience: Developers who run coding agents and want reusable skills for them
     confidence: 0.85
     facts:
-      stars: 4691
+      stars: 4692
       license: MIT
       last_commit: 2026-12-03
       last_release: null
@@ -28792,7 +28792,7 @@ entries:
     audience: Developers using coding agents to build apps on the Gemini API
     confidence: 0.9
     facts:
-      stars: 5044
+      stars: 5045
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: null
@@ -28833,7 +28833,7 @@ entries:
     audience: Users of Claude Code, Cursor or Codex who want structured reasoning skills
     confidence: 0.85
     facts:
-      stars: 3962
+      stars: 3963
       license: MIT
       last_commit: 2026-11-27
       last_release: null
@@ -28978,8 +28978,8 @@ entries:
     facts:
       stars: 1497
       license: MIT
-      last_commit: 2026-12-02
-      last_release: 2026-12-02
+      last_commit: 2026-12-03
+      last_release: 2026-12-03
       has_docker: false
       has_compose: false
       is_template: false
@@ -29019,7 +29019,7 @@ entries:
     audience: pi users who want parallel sub-agents and scripted multi-agent workflows
     confidence: 0.85
     facts:
-      stars: 1521
+      stars: 1522
       license: MIT
       last_commit: 2026-11-27
       last_release: 2026-11-23
@@ -29384,7 +29384,7 @@ entries:
     audience: Pi users who want a terminal coding agent with review and subagent control
     confidence: 0.72
     facts:
-      stars: 3152
+      stars: 3153
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-27
@@ -29655,7 +29655,7 @@ entries:
     audience: Developers who want their coding agent to make launch videos and motion graphics
     confidence: 0.85
     facts:
-      stars: 3438
+      stars: 3439
       license: MIT
       last_commit: 2026-11-23
       last_release: 2026-11-23
@@ -30273,7 +30273,7 @@ entries:
     audience: Kotlin and Compose Multiplatform developers using coding agents
     confidence: 0.85
     facts:
-      stars: 2958
+      stars: 2961
       license: GPL-3.0
       last_commit: 2026-10-29
       last_release: null
@@ -30367,13 +30367,13 @@ entries:
     facts:
       stars: 1309
       license: Apache-2.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-03
       last_release: 2026-11-29
       has_docker: true
       has_compose: true
       is_template: false
       language: Go
-    score: 72
+    score: 71
   - id: paul
     repo: christopherkahler/paul
     name: paul
@@ -30639,7 +30639,7 @@ entries:
     audience: Developers running several coding agents at once, on desktop and phone
     confidence: 0.85
     facts:
-      stars: 1798
+      stars: 1799
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -30985,7 +30985,7 @@ entries:
     audience: Developers using coding agents who want automated end-to-end checks in the loop
     confidence: 0.8
     facts:
-      stars: 5245
+      stars: 5246
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-26
@@ -31076,7 +31076,7 @@ entries:
     audience: Developers giving coding agents control of their own logged-in Chrome
     confidence: 0.85
     facts:
-      stars: 4151
+      stars: 4152
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-27
@@ -31399,7 +31399,7 @@ entries:
     audience: Designers and front-end developers animating brand logos with coding agents
     confidence: 0.85
     facts:
-      stars: 2755
+      stars: 2754
       license: MIT
       last_commit: 2026-08-21
       last_release: null
@@ -31637,7 +31637,7 @@ entries:
     audience: Developers who want typed clients for sites that offer no public API
     confidence: 0.85
     facts:
-      stars: 5007
+      stars: 5014
       license: MIT
       last_commit: 2026-11-29
       last_release: 2026-11-29
@@ -31678,7 +31678,7 @@ entries:
     audience: Engineers using coding agents who want reviewed design specs before coding
     confidence: 0.88
     facts:
-      stars: 24684
+      stars: 24690
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-06
@@ -31776,7 +31776,7 @@ entries:
     audience: Claude Code or Codex users who want to automate PR workflows
     confidence: 0.85
     facts:
-      stars: 4500
+      stars: 4501
       license: MIT
       last_commit: 2026-11-11
       last_release: null
@@ -31872,7 +31872,7 @@ entries:
     facts:
       stars: 1461
       license: MIT
-      last_commit: 2026-11-29
+      last_commit: 2026-12-03
       last_release: 2026-11-26
       has_docker: false
       has_compose: false
@@ -31912,7 +31912,7 @@ entries:
     audience: Engineers writing browser tests or automation, or giving agents browser access
     confidence: 0.8
     facts:
-      stars: 101677
+      stars: 101685
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -32003,7 +32003,7 @@ entries:
       has_compose: true
       is_template: false
       language: Clojure
-    score: 89
+    score: 90
   - id: kong
     repo: kong/kong
     name: kong
@@ -32219,7 +32219,7 @@ entries:
     audience: Developers and self-hosters running multi-container stacks on Docker
     confidence: 0.5
     facts:
-      stars: 39218
+      stars: 39219
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-27
@@ -32259,7 +32259,7 @@ entries:
     audience: Go developers who want a lightweight desktop app with a web UI
     confidence: 0.4
     facts:
-      stars: 37262
+      stars: 37263
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-01
@@ -32310,7 +32310,7 @@ entries:
     audience: Engineers who want AI-generated, hand-editable architecture and flow diagrams
     confidence: 0.85
     facts:
-      stars: 37338
+      stars: 37339
       license: Apache-2.0
       last_commit: 2026-11-28
       last_release: 2026-11-28
@@ -32527,7 +32527,7 @@ entries:
     audience: 3D artists and developers driving Blender from an MCP-capable AI client
     confidence: 0.85
     facts:
-      stars: 36984
+      stars: 36997
       license: GPL-3.0
       last_commit: 2026-12-03
       last_release: null
@@ -32572,7 +32572,7 @@ entries:
     audience: Developers giving AI agents access to logged-in websites
     confidence: 0.7
     facts:
-      stars: 31575
+      stars: 31574
       license: Apache-2.0
       last_commit: 2026-11-07
       last_release: 2026-11-07
@@ -32613,7 +32613,7 @@ entries:
     audience: Web developers building React apps, including AI products on top
     confidence: 0.6
     facts:
-      stars: 143940
+      stars: 143942
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -32664,7 +32664,7 @@ entries:
     audience: Researchers using coding agents for paper writing, review and figures
     confidence: 0.85
     facts:
-      stars: 56031
+      stars: 56040
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: null
@@ -32750,7 +32750,7 @@ entries:
     audience: Finance teams and developers building Claude finance agents
     confidence: 0.85
     facts:
-      stars: 41658
+      stars: 41657
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: null
@@ -32793,7 +32793,7 @@ entries:
     audience: Developers building custom online stores, marketplaces or B2B commerce apps
     confidence: 0.6
     facts:
-      stars: 37598
+      stars: 37600
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -32885,7 +32885,7 @@ entries:
     audience: Codex and Claude Code desktop users who switch API providers on Windows or macOS
     confidence: 0.8
     facts:
-      stars: 33504
+      stars: 33505
       license: AGPL-3.0
       last_commit: 2026-12-02
       last_release: 2026-12-02
@@ -32972,7 +32972,7 @@ entries:
     audience: Frontend engineers and designers using coding agents to build polished UIs
     confidence: 0.9
     facts:
-      stars: 62387
+      stars: 62406
       license: MIT
       last_commit: 2026-12-02
       last_release: null
@@ -33063,7 +33063,7 @@ entries:
     facts:
       stars: 38828
       license: NOASSERTION
-      last_commit: 2026-12-01
+      last_commit: 2026-12-03
       last_release: 2026-11-18
       has_docker: true
       has_compose: true
@@ -33103,7 +33103,7 @@ entries:
     audience: Agent users who want reusable thinking-style skills of public figures
     confidence: 0.85
     facts:
-      stars: 39669
+      stars: 39670
       license: MIT
       last_commit: 2026-11-21
       last_release: 2026-11-17
@@ -33278,7 +33278,7 @@ entries:
     audience: Teams exploring proactive, repo-level coding agents on DeepSeek Harness
     confidence: 0.8
     facts:
-      stars: 25086
+      stars: 25091
       license: MIT
       last_commit: 2026-10-31
       last_release: null
@@ -33364,7 +33364,7 @@ entries:
     audience: Front-end developers cleaning up vibecoded UI with Claude Code or Codex
     confidence: 0.9
     facts:
-      stars: 25610
+      stars: 25643
       license: CC-BY-4.0
       last_commit: 2026-11-15
       last_release: null
@@ -33708,7 +33708,7 @@ entries:
     audience: Developers giving LLM agents browser automation through MCP clients
     confidence: 0.9
     facts:
-      stars: 40466
+      stars: 40467
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-18
@@ -33807,7 +33807,7 @@ entries:
     audience: Teams auditing and routing coding-agent spend and deploying A2A agents
     confidence: 0.6
     facts:
-      stars: 11916
+      stars: 11915
       license: NOASSERTION
       last_commit: 2026-11-28
       last_release: 2026-02-12
@@ -33910,7 +33910,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 82
+    score: 81
   - id: humanlayer-skills
     repo: humanlayer/skills
     name: humanlayer/skills
@@ -34080,7 +34080,7 @@ entries:
     audience: Python developers building API backends, including model-serving ones
     confidence: 0.8
     facts:
-      stars: 105216
+      stars: 105218
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -34120,7 +34120,7 @@ entries:
     audience: JS/TS developers replacing Node.js, npm and separate build or test tooling
     confidence: 0.6
     facts:
-      stars: 97198
+      stars: 97199
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-11-19
@@ -34205,7 +34205,7 @@ entries:
     audience: Self-hosters and platform engineers routing traffic to containerized services
     confidence: 0.6
     facts:
-      stars: 65929
+      stars: 65928
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-23
@@ -34330,7 +34330,7 @@ entries:
     audience: Frontend developers adding animated UI effects to React sites
     confidence: 0.4
     facts:
-      stars: 53346
+      stars: 53349
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: null
@@ -34538,7 +34538,7 @@ entries:
     audience: TypeScript developers building APIs for edge or serverless runtimes
     confidence: 0.8
     facts:
-      stars: 33268
+      stars: 33269
       license: MIT
       last_commit: 2026-11-26
       last_release: 2026-11-26
@@ -34579,7 +34579,7 @@ entries:
     audience: Go developers building HTTP APIs and backend services
     confidence: 0.7
     facts:
-      stars: 32885
+      stars: 32886
       license: MIT
       last_commit: 2026-11-20
       last_release: 2026-11-20
@@ -34625,7 +34625,7 @@ entries:
     audience: Backend teams needing durable orchestration for services and AI agent loops
     confidence: 0.7
     facts:
-      stars: 32532
+      stars: 32534
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -34671,7 +34671,7 @@ entries:
     audience: Engineers giving coding or computer-use agents desktops, VMs or sandboxes
     confidence: 0.75
     facts:
-      stars: 33952
+      stars: 33968
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -34752,7 +34752,7 @@ entries:
     audience: React and Next.js developers building SaaS UIs and dashboards
     confidence: 0.4
     facts:
-      stars: 31350
+      stars: 31351
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-22
@@ -34795,7 +34795,7 @@ entries:
     audience: Teams customizing Claude Cowork or Claude Code for roles like sales or legal
     confidence: 0.9
     facts:
-      stars: 37567
+      stars: 37570
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: null
@@ -34885,7 +34885,7 @@ entries:
     audience: Python developers who want to build web apps without writing JavaScript
     confidence: 0.6
     facts:
-      stars: 29062
+      stars: 29063
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-12
@@ -34936,9 +34936,9 @@ entries:
     audience: Developers using coding agents to produce short-form video ads and clips
     confidence: 0.8
     facts:
-      stars: 32275
+      stars: 32284
       license: NOASSERTION
-      last_commit: 2026-11-30
+      last_commit: 2026-12-03
       last_release: 2026-11-30
       has_docker: false
       has_compose: false
@@ -34976,7 +34976,7 @@ entries:
     audience: Developers who want one lightweight client for many databases, with MCP access
     confidence: 0.55
     facts:
-      stars: 32322
+      stars: 32328
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -35429,7 +35429,7 @@ entries:
     audience: Heavy users of CLI coding agents who hit context limits and token costs
     confidence: 0.8
     facts:
-      stars: 8990
+      stars: 8994
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-11-29
@@ -35515,7 +35515,7 @@ entries:
     audience: Teams who want coding agents to write clear docs and replies
     confidence: 0.9
     facts:
-      stars: 4772
+      stars: 4774
       license: MIT
       last_commit: 2026-11-10
       last_release: 2026-11-10
@@ -35941,7 +35941,7 @@ entries:
     audience: Engineers using coding agents for binary and app reverse engineering
     confidence: 0.9
     facts:
-      stars: 5322
+      stars: 5326
       license: MIT
       last_commit: 2026-10-17
       last_release: null
@@ -36118,7 +36118,7 @@ entries:
     audience: Mobile and React Native developers using AI coding assistants
     confidence: 0.7
     facts:
-      stars: 3289
+      stars: 3291
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -36338,7 +36338,7 @@ entries:
     audience: Engineers using coding agents who want compiler-enforced correctness rules
     confidence: 0.55
     facts:
-      stars: 26153
+      stars: 26157
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: 2026-11-06
@@ -36418,7 +36418,7 @@ entries:
     audience: Go developers building REST APIs on net/http who want a small router
     confidence: 0.6
     facts:
-      stars: 23252
+      stars: 23254
       license: MIT
       last_commit: 2026-11-07
       last_release: 2026-10-14
@@ -36458,7 +36458,7 @@ entries:
     audience: Data engineers running ELT pipelines who also want agent access via MCP
     confidence: 0.5
     facts:
-      stars: 22476
+      stars: 22477
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2025-10-15
@@ -36500,7 +36500,7 @@ entries:
     audience: Teams replacing Airtable-style tools who want self-hosted Postgres data
     confidence: 0.6
     facts:
-      stars: 22050
+      stars: 22051
       license: NOASSERTION
       last_commit: 2026-12-02
       last_release: 2026-12-03
@@ -36581,7 +36581,7 @@ entries:
     audience: TypeScript developers building typed Bun backends and APIs
     confidence: 0.6
     facts:
-      stars: 19479
+      stars: 19480
       license: MIT
       last_commit: 2026-11-11
       last_release: 2026-11-11
@@ -36675,7 +36675,7 @@ entries:
     audience: Developers who want to study software and have an agent recreate it
     confidence: 0.8
     facts:
-      stars: 47936
+      stars: 47962
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-12
@@ -36850,7 +36850,7 @@ entries:
     audience: Reverse engineers who want an LLM client to drive Ghidra
     confidence: 0.9
     facts:
-      stars: 12144
+      stars: 12146
       license: Apache-2.0
       last_commit: 2026-10-10
       last_release: 2026-10-10
@@ -36896,7 +36896,7 @@ entries:
     audience: Chinese-speaking researchers using Claude Code or Codex for papers and slides
     confidence: 0.85
     facts:
-      stars: 6483
+      stars: 6484
       license: MIT
       last_commit: 2026-05-14
       last_release: null
@@ -37002,7 +37002,7 @@ entries:
     audience: Game and creative teams using coding agents to produce media assets
     confidence: 0.85
     facts:
-      stars: 4627
+      stars: 4645
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-11-22
@@ -37010,7 +37010,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 84
+    score: 85
   - id: comet
     repo: rpamis/comet
     name: comet
@@ -37136,7 +37136,7 @@ entries:
     audience: Developers feeding existing site designs to coding agents as a design spec
     confidence: 0.8
     facts:
-      stars: 3244
+      stars: 3245
       license: MIT
       last_commit: 2026-05-25
       last_release: 2026-04-17
@@ -37266,7 +37266,7 @@ entries:
     audience: Developers using Claude Code or Codex who want to understand AI-built apps
     confidence: 0.85
     facts:
-      stars: 7532
+      stars: 7534
       license: MIT
       last_commit: 2026-11-16
       last_release: 2026-11-18
@@ -37362,7 +37362,7 @@ entries:
     audience: Claude Code users who want interactive 3D explainers of machines
     confidence: 0.85
     facts:
-      stars: 4619
+      stars: 4621
       license: MIT
       last_commit: 2026-10-31
       last_release: null
@@ -37406,7 +37406,7 @@ entries:
     audience: Developers giving MCP-capable coding agents control of their own Chrome
     confidence: 0.9
     facts:
-      stars: 7443
+      stars: 7444
       license: Apache-2.0
       last_commit: 2026-11-12
       last_release: null
@@ -37598,7 +37598,7 @@ entries:
     audience: Developers who run several CLI coding agents and want one visual workspace
     confidence: 0.7
     facts:
-      stars: 3078
+      stars: 3079
       license: NOASSERTION
       last_commit: 2026-06-16
       last_release: 2026-06-16
@@ -37947,7 +37947,7 @@ entries:
     audience: Developers adding agent-driven native UI to web or mobile apps
     confidence: 0.7
     facts:
-      stars: 19263
+      stars: 19265
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -37988,7 +37988,7 @@ entries:
     audience: Platform and DevOps engineers replacing shell scripts and CI YAML with code
     confidence: 0.35
     facts:
-      stars: 16669
+      stars: 16671
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-17
@@ -38071,7 +38071,7 @@ entries:
     audience: Developers who need to publish or test docs for OpenAPI/Swagger APIs
     confidence: 0.4
     facts:
-      stars: 16491
+      stars: 16492
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -38257,7 +38257,7 @@ entries:
     audience: Developers who want a small, hackable agent that operates their own computer
     confidence: 0.8
     facts:
-      stars: 14509
+      stars: 14508
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-10-19
@@ -38380,7 +38380,7 @@ entries:
     audience: Frontend teams building React apps on a themeable design system
     confidence: 0.45
     facts:
-      stars: 34644
+      stars: 34657
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-20
@@ -38465,7 +38465,7 @@ entries:
     audience: Self-hosters and SEO teams wanting agent-ready SEO data without a subscription
     confidence: 0.8
     facts:
-      stars: 29532
+      stars: 29538
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -38511,7 +38511,7 @@ entries:
     audience: Coding-agent users who need provenance marks removed from their own content
     confidence: 0.8
     facts:
-      stars: 29561
+      stars: 29567
       license: MIT
       last_commit: 2026-11-01
       last_release: 2026-09-03
@@ -38635,7 +38635,7 @@ entries:
     audience: Backend engineers needing reliable long-running workflows with automatic retries
     confidence: 0.7
     facts:
-      stars: 24862
+      stars: 24863
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-02
@@ -38643,7 +38643,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 87
+    score: 88
   - id: rxdb
     repo: pubkey/rxdb
     name: rxdb
@@ -38763,7 +38763,7 @@ entries:
     audience: Node.js and TypeScript developers building API backends
     confidence: 0.7
     facts:
-      stars: 77286
+      stars: 77285
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-26
@@ -38852,7 +38852,7 @@ entries:
     audience: Developers who want coding agents to follow established design principles
     confidence: 0.9
     facts:
-      stars: 3418
+      stars: 3420
       license: MIT
       last_commit: 2026-09-10
       last_release: 2026-05-04
@@ -39426,7 +39426,7 @@ entries:
     audience: Developers building native cross-platform apps with coding agents
     confidence: 0.5
     facts:
-      stars: 5813
+      stars: 5819
       license: MIT
       last_commit: 2026-12-03
       last_release: null
@@ -39566,7 +39566,7 @@ entries:
     audience: Agent builders who need site data where no public API exists
     confidence: 0.8
     facts:
-      stars: 4206
+      stars: 4208
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -39789,7 +39789,7 @@ entries:
     audience: Developers using coding agents to make promo videos and explainers
     confidence: 0.9
     facts:
-      stars: 3454
+      stars: 3459
       license: MIT
       last_commit: 2026-09-15
       last_release: null
@@ -40015,7 +40015,7 @@ entries:
     audience: Platform and DevOps engineers who want an agent to triage CI failures
     confidence: 0.7
     facts:
-      stars: 17887
+      stars: 17910
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-12-03
@@ -40232,7 +40232,7 @@ entries:
     audience: SEO practitioners and agencies using Claude Code for AI search audits
     confidence: 0.85
     facts:
-      stars: 12092
+      stars: 12093
       license: MIT
       last_commit: 2026-10-05
       last_release: null
@@ -40586,7 +40586,7 @@ entries:
     audience: Developers who work over SSH and want an AI assistant inside their terminal
     confidence: 0.8
     facts:
-      stars: 22782
+      stars: 22785
       license: Apache-2.0
       last_commit: 2026-10-05
       last_release: 2026-04-16
@@ -40666,7 +40666,7 @@ entries:
     audience: Teams building custom browser or desktop IDEs and developer tools
     confidence: 0.5
     facts:
-      stars: 21802
+      stars: 21803
       license: EPL-2.0
       last_commit: 2026-12-01
       last_release: 2026-12-02
@@ -40707,7 +40707,7 @@ entries:
     audience: Developers building voice, video or AI agent apps on self-hosted WebRTC
     confidence: 0.8
     facts:
-      stars: 22498
+      stars: 22500
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-10-25
@@ -40887,7 +40887,7 @@ entries:
     audience: Developers who want quick architecture overviews of unfamiliar repos
     confidence: 0.7
     facts:
-      stars: 19206
+      stars: 19207
       license: MIT
       last_commit: 2026-12-03
       last_release: null
@@ -41191,7 +41191,7 @@ entries:
     audience: Developers and designers using Claude to build marketing landing pages
     confidence: 0.9
     facts:
-      stars: 2826
+      stars: 2827
       license: NOASSERTION
       last_commit: 2026-11-23
       last_release: 2026-11-23
@@ -41518,7 +41518,7 @@ entries:
     audience: MATLAB and Simulink users connecting coding agents to a local MATLAB
     confidence: 0.9
     facts:
-      stars: 1910
+      stars: 1911
       license: NOASSERTION
       last_commit: 2026-11-24
       last_release: 2026-11-26
@@ -41645,7 +41645,7 @@ entries:
     audience: Teams running coding agents on several machines that need them to coordinate
     confidence: 0.8
     facts:
-      stars: 1865
+      stars: 1867
       license: Apache-2.0
       last_commit: 2026-11-22
       last_release: 2026-10-30
@@ -41695,7 +41695,7 @@ entries:
     audience: Developers who want to drive local coding agents from their phone
     confidence: 0.85
     facts:
-      stars: 2596
+      stars: 2597
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -41796,7 +41796,7 @@ entries:
     audience: Developers running Claude Code or Codex unattended with human approval
     confidence: 0.8
     facts:
-      stars: 7068
+      stars: 7075
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -41836,7 +41836,7 @@ entries:
     audience: Users of coding agents or chatbots who want a structured tutoring prompt
     confidence: 0.85
     facts:
-      stars: 14953
+      stars: 15002
       license: MIT
       last_commit: 2026-11-30
       last_release: null
@@ -42100,7 +42100,7 @@ entries:
     audience: Teams running Redis or Memcached who want more throughput on multi-core servers
     confidence: 0.8
     facts:
-      stars: 32003
+      stars: 32004
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-11-04
@@ -42686,7 +42686,7 @@ entries:
     audience: Python developers building typed HTTP APIs, including model-serving backends
     confidence: 0.7
     facts:
-      stars: 8575
+      stars: 8576
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-10-18
@@ -42729,7 +42729,7 @@ entries:
     audience: Engineers self-hosting internal workflows, jobs, tools and AI agents
     confidence: 0.8
     facts:
-      stars: 18884
+      stars: 18968
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -42773,9 +42773,9 @@ entries:
     audience: Lark/Feishu users who want to script it or let AI agents operate it
     confidence: 0.72
     facts:
-      stars: 18291
+      stars: 18290
       license: MIT
-      last_commit: 2026-11-18
+      last_commit: 2026-12-03
       last_release: 2026-11-10
       has_docker: false
       has_compose: false
@@ -42814,7 +42814,7 @@ entries:
     audience: React developers adding a customizable rich-text editor with AI features
     confidence: 0.75
     facts:
-      stars: 16730
+      stars: 16729
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -42896,7 +42896,7 @@ entries:
     audience: Frontend developers who need an admin dashboard UI built on shadcn/ui
     confidence: 0.55
     facts:
-      stars: 17067
+      stars: 17068
       license: MIT
       last_commit: 2026-11-29
       last_release: 2025-11-06
@@ -42988,7 +42988,7 @@ entries:
     audience: Developers already using terminal coding agents who want parallel tasks
     confidence: 0.85
     facts:
-      stars: 17108
+      stars: 17109
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-11-30
@@ -43030,7 +43030,7 @@ entries:
     audience: Teams self-hosting an Airtable-style database with an API
     confidence: 0.6
     facts:
-      stars: 15691
+      stars: 15690
       license: AGPL-3.0
       last_commit: 2026-09-06
       last_release: 2026-09-06
@@ -43391,7 +43391,7 @@ entries:
     audience: Developers who want their coding agent to draw architecture diagrams
     confidence: 0.85
     facts:
-      stars: 3098
+      stars: 3099
       license: MIT
       last_commit: 2026-11-24
       last_release: 2026-11-24
@@ -43483,7 +43483,7 @@ entries:
     audience: Mobile developers letting coding agents verify iOS and Android app UIs
     confidence: 0.72
     facts:
-      stars: 1567
+      stars: 1568
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: 2026-11-19
@@ -43800,7 +43800,7 @@ entries:
     facts:
       stars: 1725
       license: MIT
-      last_commit: 2026-10-28
+      last_commit: 2026-12-03
       last_release: 2026-10-28
       has_docker: false
       has_compose: false
@@ -43845,7 +43845,7 @@ entries:
     audience: Claude Code users making short animated explainers and videos
     confidence: 0.85
     facts:
-      stars: 2732
+      stars: 2734
       license: MIT
       last_commit: 2026-10-05
       last_release: null
@@ -43945,7 +43945,7 @@ entries:
     audience: Teams running multiple coding agents inside Slack, Teams or Git workflows
     confidence: 0.72
     facts:
-      stars: 1570
+      stars: 1571
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-28
@@ -43986,7 +43986,7 @@ entries:
     audience: Developers who use several coding agents and want shared, local memory
     confidence: 0.85
     facts:
-      stars: 1729
+      stars: 1730
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -44180,7 +44180,7 @@ entries:
     audience: Engineers learning or demoing Kubernetes, service mesh and gRPC microservices
     confidence: 0.8
     facts:
-      stars: 21239
+      stars: 21241
       license: Apache-2.0
       last_commit: 2026-10-27
       last_release: 2026-09-18
@@ -44745,7 +44745,7 @@ entries:
     audience: Teams self-hosting an event-driven serverless platform on Docker or Kubernetes
     confidence: 0.7
     facts:
-      stars: 6808
+      stars: 6807
       license: Apache-2.0
       last_commit: 2026-11-13
       last_release: 2024-04-07
@@ -44875,7 +44875,7 @@ entries:
     audience: Teams adding self-hosted or managed auth, SSO and RBAC to SaaS or agent apps
     confidence: 0.8
     facts:
-      stars: 15019
+      stars: 15020
       license: MPL-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-05
@@ -45014,7 +45014,7 @@ entries:
     audience: Developers wanting a free terminal coding agent without managing API keys
     confidence: 0.8
     facts:
-      stars: 14433
+      stars: 14434
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: null
@@ -45137,7 +45137,7 @@ entries:
     audience: Developers who want one database and API backend for app and agent data
     confidence: 0.85
     facts:
-      stars: 33393
+      stars: 33395
       license: NOASSERTION
       last_commit: 2026-11-17
       last_release: 2026-11-09
@@ -45447,7 +45447,7 @@ entries:
     audience: Developers using several coding agents who want one shared persona prompt
     confidence: 0.8
     facts:
-      stars: 2370
+      stars: 2374
       license: MIT
       last_commit: 2026-11-23
       last_release: 2026-11-22
@@ -46122,7 +46122,7 @@ entries:
     audience: Developers wanting a terminal coding agent with verified delivery
     confidence: 0.9
     facts:
-      stars: 1376
+      stars: 1377
       license: Apache-2.0
       last_commit: 2026-10-31
       last_release: 2026-11-22
@@ -46262,7 +46262,7 @@ entries:
     facts:
       stars: 1380
       license: MIT
-      last_commit: 2026-11-28
+      last_commit: 2026-12-03
       last_release: 2026-11-20
       has_docker: false
       has_compose: false
@@ -46301,7 +46301,7 @@ entries:
     audience: Python developers building web backends, including ones that call AI models
     confidence: 0.6
     facts:
-      stars: 91556
+      stars: 91557
       license: BSD-3-Clause
       last_commit: 2026-12-02
       last_release: null
@@ -46510,7 +46510,7 @@ entries:
     audience: Kotlin developers building HTTP services or backends for AI apps
     confidence: 0.6
     facts:
-      stars: 14586
+      stars: 14587
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: 2026-11-25
@@ -46807,7 +46807,7 @@ entries:
     audience: Developers composing multi-service apps in C# or TypeScript
     confidence: 0.45
     facts:
-      stars: 6471
+      stars: 6472
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-18
@@ -47028,7 +47028,7 @@ entries:
     audience: Game and app developers needing a self-hosted realtime social backend
     confidence: 0.85
     facts:
-      stars: 13811
+      stars: 13812
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-03
@@ -47073,7 +47073,7 @@ entries:
     audience: Writers and developers who edit drafts with a coding agent
     confidence: 0.9
     facts:
-      stars: 13987
+      stars: 13988
       license: MIT
       last_commit: 2026-09-02
       last_release: 2026-08-01
@@ -47115,7 +47115,7 @@ entries:
     audience: Chinese writers using Codex who want consistent hand-drawn illustrations
     confidence: 0.85
     facts:
-      stars: 13421
+      stars: 13423
       license: MIT
       last_commit: 2026-10-27
       last_release: 2026-05-27
@@ -47251,7 +47251,7 @@ entries:
     audience: Claude Code users who want agent-made short films in set visual styles
     confidence: 0.85
     facts:
-      stars: 24692
+      stars: 24735
       license: NOASSERTION
       last_commit: 2026-11-26
       last_release: 2026-11-12
@@ -47291,7 +47291,7 @@ entries:
     audience: Engineers self-hosting a distributed graph store for large connected datasets
     confidence: 0.7
     facts:
-      stars: 12487
+      stars: 12488
       license: Apache-2.0
       last_commit: 2026-09-08
       last_release: 2024-05-17
@@ -47669,7 +47669,7 @@ entries:
     audience: React and Next.js developers building agent chat UIs and dashboards
     confidence: 0.6
     facts:
-      stars: 1442
+      stars: 1443
       license: MIT
       last_commit: 2026-11-26
       last_release: null
@@ -48618,7 +48618,7 @@ entries:
     audience: Developers who need a local inbox to test app email, including via agents
     confidence: 0.6
     facts:
-      stars: 6168
+      stars: 6167
       license: MIT
       last_commit: 2026-09-24
       last_release: 2026-09-23
@@ -48884,7 +48884,7 @@ entries:
     audience: TypeScript developers building typed backends with REST, OpenAPI or MCP exposure
     confidence: 0.7
     facts:
-      stars: 5808
+      stars: 5809
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -49059,7 +49059,7 @@ entries:
     audience: Developers who want a desktop SQL client that agents can query over MCP
     confidence: 0.6
     facts:
-      stars: 5602
+      stars: 5603
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-26
@@ -49368,7 +49368,7 @@ entries:
     audience: Security and platform engineers scanning code for vulnerabilities
     confidence: 0.85
     facts:
-      stars: 14549
+      stars: 14552
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -49411,7 +49411,7 @@ entries:
     audience: DeepSeek Harness users who want to find, install and manage plugins
     confidence: 0.85
     facts:
-      stars: 14089
+      stars: 14091
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -49457,7 +49457,7 @@ entries:
     audience: Codex users who want to tune model instructions and measure the results
     confidence: 0.8
     facts:
-      stars: 12141
+      stars: 12144
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-09-06
@@ -49539,7 +49539,7 @@ entries:
     audience: Researchers making publication-quality plots, alone or with a coding agent
     confidence: 0.72
     facts:
-      stars: 12822
+      stars: 12823
       license: NOASSERTION
       last_commit: 2026-11-22
       last_release: null
@@ -49646,7 +49646,7 @@ entries:
     audience: Python developers building multi-agent apps, optionally with desktop or gateway
     confidence: 0.7
     facts:
-      stars: 1337
+      stars: 1338
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: 2026-09-30
@@ -49689,7 +49689,7 @@ entries:
     audience: Developers who use coding agents and want installable skills
     confidence: 0.85
     facts:
-      stars: 1641
+      stars: 1642
       license: MIT
       last_commit: 2026-11-18
       last_release: null
@@ -49931,7 +49931,7 @@ entries:
     audience: Developers using several AI coding assistants who want shared skills and agents
     confidence: 0.85
     facts:
-      stars: 1012
+      stars: 1013
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-06-24
@@ -50019,7 +50019,7 @@ entries:
     audience: Developers who switch between several coding agents on one project
     confidence: 0.8
     facts:
-      stars: 1239
+      stars: 1243
       license: GPL-3.0
       last_commit: 2026-12-02
       last_release: 2026-12-02
@@ -50257,7 +50257,7 @@ entries:
     audience: Developers who drive coding agents and want to approve behavior before code
     confidence: 0.6
     facts:
-      stars: 1256
+      stars: 1259
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -50302,7 +50302,7 @@ entries:
     audience: Developers wanting persistent agent memory and automations over MCP
     confidence: 0.6
     facts:
-      stars: 1033
+      stars: 1034
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -50592,7 +50592,7 @@ entries:
     facts:
       stars: 1205
       license: Apache-2.0
-      last_commit: 2026-12-02
+      last_commit: 2026-12-03
       last_release: 2026-09-05
       has_docker: false
       has_compose: false
@@ -50729,7 +50729,7 @@ entries:
     audience: Developers running several local coding agent sessions on the desktop
     confidence: 0.85
     facts:
-      stars: 1268
+      stars: 1267
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -50954,7 +50954,7 @@ entries:
     audience: Developers needing a free local AWS stand-in for development and CI
     confidence: 0.6
     facts:
-      stars: 5191
+      stars: 5192
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-30
@@ -51076,7 +51076,7 @@ entries:
     audience: Java and distributed-systems engineers needing an in-memory SQL data grid
     confidence: 0.7
     facts:
-      stars: 5089
+      stars: 5090
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: null
@@ -51429,7 +51429,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 63
+    score: 62
   - id: restate
     repo: restatedev/restate
     name: restate
@@ -51548,7 +51548,7 @@ entries:
     audience: React developers who want an accessible Base UI component set to build app UIs
     confidence: 0.4
     facts:
-      stars: 11280
+      stars: 11281
       license: MIT
       last_commit: 2026-11-26
       last_release: null
@@ -51678,7 +51678,7 @@ entries:
     audience: Developers and AI startups who want hosted usage-based billing and tax handling
     confidence: 0.7
     facts:
-      stars: 10530
+      stars: 10531
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -51810,7 +51810,7 @@ entries:
     audience: DeepSeek Harness users wanting task automation, remote access and ops plugins
     confidence: 0.8
     facts:
-      stars: 10726
+      stars: 10728
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-24
@@ -51855,7 +51855,7 @@ entries:
     audience: Obsidian users who work in their vault with Claude Code, Codex or OpenCode
     confidence: 0.9
     facts:
-      stars: 56014
+      stars: 56023
       license: MIT
       last_commit: 2026-11-26
       last_release: 2026-11-25
@@ -51897,7 +51897,7 @@ entries:
     audience: TypeScript developers using PostgreSQL or MongoDB who want an ORM
     confidence: 0.7
     facts:
-      stars: 47818
+      stars: 47821
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-10-19
@@ -52075,7 +52075,7 @@ entries:
     facts:
       stars: 976
       license: BSD-3-Clause
-      last_commit: 2026-12-02
+      last_commit: 2026-12-03
       last_release: 2026-12-02
       has_docker: false
       has_compose: false
@@ -52256,7 +52256,7 @@ entries:
     audience: Self-hosters and developers building persistent agents with reusable apps
     confidence: 0.7
     facts:
-      stars: 1036
+      stars: 1039
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -52898,7 +52898,7 @@ entries:
     audience: Python developers building uAgents and Agentverse agents, hackathon teams
     confidence: 0.85
     facts:
-      stars: 1559
+      stars: 1574
       license: MIT
       last_commit: 2026-11-30
       last_release: null
@@ -52992,7 +52992,7 @@ entries:
     audience: Individuals self-hosting a personal scheduling and booking page
     confidence: 0.5
     facts:
-      stars: 50568
+      stars: 50570
       license: MIT
       last_commit: 2026-11-13
       last_release: 2026-03-01
@@ -53035,9 +53035,9 @@ entries:
     audience: Developers and coding agents that work with GitHub from a terminal
     confidence: 0.4
     facts:
-      stars: 47460
+      stars: 47462
       license: MIT
-      last_commit: 2026-12-01
+      last_commit: 2026-12-03
       last_release: 2026-11-25
       has_docker: false
       has_compose: false
@@ -53075,7 +53075,7 @@ entries:
     audience: TypeScript developers building full-stack or API-backed apps
     confidence: 0.6
     facts:
-      stars: 40995
+      stars: 40996
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -53116,7 +53116,7 @@ entries:
     audience: Teams self-hosting Git, CI and artifact storage, e.g. Drone users
     confidence: 0.55
     facts:
-      stars: 39017
+      stars: 39019
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: 2026-11-26
@@ -53156,7 +53156,7 @@ entries:
     audience: Teams wanting versioned SQL data, or agent memory with branching and merge
     confidence: 0.8
     facts:
-      stars: 25044
+      stars: 25045
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -53244,7 +53244,7 @@ entries:
     facts:
       stars: 9984
       license: NOASSERTION
-      last_commit: 2026-12-02
+      last_commit: 2026-12-03
       last_release: 2026-11-24
       has_docker: false
       has_compose: false
@@ -53720,7 +53720,7 @@ entries:
     audience: Developers who want their coding agent to operate their real, logged-in browser
     confidence: 0.8
     facts:
-      stars: 10909
+      stars: 10911
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-11-30
@@ -53806,7 +53806,7 @@ entries:
     audience: Authorized red teamers, bug bounty hunters and security researchers using Claude
     confidence: 0.8
     facts:
-      stars: 11868
+      stars: 11869
       license: MIT
       last_commit: 2026-11-17
       last_release: 2026-08-30
@@ -53856,7 +53856,7 @@ entries:
     audience: Developers feeding documents into RAG or extraction pipelines in any language
     confidence: 0.7
     facts:
-      stars: 9654
+      stars: 9655
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-30
@@ -54111,7 +54111,7 @@ entries:
     audience: Engineers using coding agents who want repeatable engineering workflows
     confidence: 0.85
     facts:
-      stars: 5883
+      stars: 5888
       license: MIT
       last_commit: 2026-12-03
       last_release: null
@@ -54202,7 +54202,7 @@ entries:
     audience: Claude Code or Codex users, mainly Chinese-speaking, wanting ready-made skills
     confidence: 0.85
     facts:
-      stars: 2385
+      stars: 2386
       license: MIT
       last_commit: 2026-11-29
       last_release: null
@@ -54253,7 +54253,7 @@ entries:
     audience: Developers who run local coding CLIs from Feishu/Lark on mobile or in groups
     confidence: 0.8
     facts:
-      stars: 2290
+      stars: 2291
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -55133,7 +55133,7 @@ entries:
     audience: Developers needing embedded SQL analytics over local or remote data files
     confidence: 0.5
     facts:
-      stars: 43673
+      stars: 43674
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-20
@@ -55177,7 +55177,7 @@ entries:
       stars: 36688
       license: MIT
       last_commit: 2026-12-03
-      last_release: 2026-11-12
+      last_release: 2026-12-03
       has_docker: false
       has_compose: true
       is_template: false
@@ -55461,7 +55461,7 @@ entries:
     audience: Engineers storing and querying IoT or industrial sensor time-series data
     confidence: 0.8
     facts:
-      stars: 25221
+      stars: 25220
       license: AGPL-3.0
       last_commit: 2026-12-03
       last_release: 2026-11-30
@@ -55504,7 +55504,7 @@ entries:
     audience: Engineers storing metrics, IoT or event data in PostgreSQL
     confidence: 0.7
     facts:
-      stars: 23922
+      stars: 23921
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -55588,7 +55588,7 @@ entries:
     audience: JavaScript developers needing small local storage for CLIs, prototypes, tests
     confidence: 0.7
     facts:
-      stars: 22577
+      stars: 22576
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-12-03
@@ -55793,7 +55793,7 @@ entries:
     audience: Engineers storing tick, telemetry or metrics data who need fast time-series SQL
     confidence: 0.85
     facts:
-      stars: 17572
+      stars: 17573
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-10
@@ -56080,9 +56080,9 @@ entries:
     audience: Front-end developers using coding agents who want modern CSS and web API output
     confidence: 0.85
     facts:
-      stars: 12482
+      stars: 12488
       license: Apache-2.0
-      last_commit: 2026-12-02
+      last_commit: 2026-12-03
       last_release: null
       has_docker: false
       has_compose: false
@@ -56527,7 +56527,7 @@ entries:
     audience: Engineers wiring MCP-capable agents to a local Linux desktop
     confidence: 0.8
     facts:
-      stars: 982
+      stars: 983
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-12-02
@@ -56854,7 +56854,7 @@ entries:
     audience: Developers using Claude Code to write three.js or React Three Fiber code
     confidence: 0.93
     facts:
-      stars: 4765
+      stars: 4769
       license: MIT
       last_commit: 2026-10-19
       last_release: null
@@ -57235,7 +57235,7 @@ entries:
     audience: Java developers who want a full e-commerce codebase to study or fork
     confidence: 0.6
     facts:
-      stars: 85094
+      stars: 85095
       license: Apache-2.0
       last_commit: 2026-09-15
       last_release: 2024-03-01
@@ -57633,7 +57633,7 @@ entries:
     audience: Developers who want agents to fetch media, and users wanting a yt-dlp GUI
     confidence: 0.6
     facts:
-      stars: 14834
+      stars: 14835
       license: GPL-3.0
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -57673,7 +57673,7 @@ entries:
     audience: Teams needing a self-hosted graph and document database with built-in search
     confidence: 0.8
     facts:
-      stars: 14311
+      stars: 14310
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: null
@@ -57846,7 +57846,7 @@ entries:
     audience: Data engineers running real-time or lakehouse analytics on large datasets
     confidence: 0.6
     facts:
-      stars: 12312
+      stars: 12313
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-24
@@ -57891,7 +57891,7 @@ entries:
     audience: Engineers replacing Elasticsearch or adding hybrid search to self-hosted apps
     confidence: 0.8
     facts:
-      stars: 12113
+      stars: 12114
       license: GPL-3.0
       last_commit: 2026-12-03
       last_release: 2026-11-20
@@ -57932,7 +57932,7 @@ entries:
     audience: Go and backend developers managing database schema migrations
     confidence: 0.8
     facts:
-      stars: 11839
+      stars: 11840
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-11-25
@@ -57974,7 +57974,7 @@ entries:
     audience: Teams wanting a MongoDB-compatible API on open-source PostgreSQL
     confidence: 0.85
     facts:
-      stars: 11119
+      stars: 11118
       license: Apache-2.0
       last_commit: 2026-02-07
       last_release: 2025-11-10
@@ -58183,7 +58183,7 @@ entries:
     audience: Rust developers building web services on SQL databases
     confidence: 0.8
     facts:
-      stars: 10010
+      stars: 10011
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-09-27
@@ -58307,7 +58307,7 @@ entries:
     audience: Self-hosters replacing Heroku, Netlify or Vercel with their own servers
     confidence: 0.85
     facts:
-      stars: 67593
+      stars: 67597
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-28
@@ -58349,7 +58349,7 @@ entries:
     audience: Frontend engineers building accessible UI primitives with coding agents
     confidence: 0.55
     facts:
-      stars: 8456
+      stars: 8461
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: null
@@ -59083,7 +59083,7 @@ entries:
     audience: Developers pointing Claude Code, OpenCode or Codex at Copilot or other providers
     confidence: 0.8
     facts:
-      stars: 1142
+      stars: 1143
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -59368,7 +59368,7 @@ entries:
     audience: Developers running several coding agents in parallel on local or remote machines
     confidence: 0.85
     facts:
-      stars: 1218
+      stars: 1221
       license: AGPL-3.0
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -59455,7 +59455,7 @@ entries:
     audience: Vue developers who need a full-stack web framework as an app base
     confidence: 0.4
     facts:
-      stars: 61186
+      stars: 61185
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-11-30
@@ -59748,7 +59748,7 @@ entries:
     audience: Developers building and deploying serverless apps on AWS Lambda
     confidence: 0.6
     facts:
-      stars: 6746
+      stars: 6745
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-25
@@ -60105,7 +60105,7 @@ entries:
     audience: Teams building text-to-SQL agents over enterprise databases
     confidence: 0.8
     facts:
-      stars: 19003
+      stars: 19016
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-24
@@ -60443,7 +60443,7 @@ entries:
     audience: Developers who want Claude Code or Codex to build playable games
     confidence: 0.8
     facts:
-      stars: 7491
+      stars: 7492
       license: MIT
       last_commit: 2026-11-21
       last_release: null
@@ -60483,7 +60483,7 @@ entries:
     audience: Front-end developers using coding agents who want modern CSS and web API output
     confidence: 0.85
     facts:
-      stars: 28866
+      stars: 28873
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -60571,7 +60571,7 @@ entries:
     audience: Claude Code users running several agents in VS Code, tmux or a browser
     confidence: 0.8
     facts:
-      stars: 10526
+      stars: 10525
       license: MIT
       last_commit: 2026-11-10
       last_release: 2026-11-10
@@ -60655,7 +60655,7 @@ entries:
     audience: Developers directing coding agents who want reviewable, repo-stored task specs
     confidence: 0.8
     facts:
-      stars: 7573
+      stars: 7574
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-11-22
@@ -60883,7 +60883,7 @@ entries:
     audience: 3D artists and game devs using coding agents to automate Blender work
     confidence: 0.9
     facts:
-      stars: 4608
+      stars: 4620
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -60932,7 +60932,7 @@ entries:
     audience: Teams that want a shared workspace to assign, run and review coding-agent work
     confidence: 0.6
     facts:
-      stars: 9794
+      stars: 9800
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-26
@@ -61019,7 +61019,7 @@ entries:
     audience: Engineers migrating Node, Python, Go, Ruby, Java or C code to Rust with an agent
     confidence: 0.8
     facts:
-      stars: 13375
+      stars: 13387
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: 2026-12-02
@@ -61064,7 +61064,7 @@ entries:
     audience: Frontend developers using Claude Code who want to rebuild reference animations
     confidence: 0.85
     facts:
-      stars: 3149
+      stars: 3156
       license: MIT
       last_commit: 2026-10-31
       last_release: null
@@ -61265,7 +61265,7 @@ entries:
     audience: Developers running several coding agents on one repository
     confidence: 0.8
     facts:
-      stars: 1797
+      stars: 1801
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-27
@@ -61715,7 +61715,7 @@ entries:
     audience: TypeScript developers who want a typed SQL layer for app backends
     confidence: 0.6
     facts:
-      stars: 36533
+      stars: 36536
       license: Apache-2.0
       last_commit: 2026-11-13
       last_release: 2026-10-08
@@ -61842,7 +61842,7 @@ entries:
     audience: Swift developers building backend APIs or web services
     confidence: 0.6
     facts:
-      stars: 26233
+      stars: 26232
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-12-01
@@ -61925,7 +61925,7 @@ entries:
     audience: Elixir developers building web backends or realtime apps
     confidence: 0.6
     facts:
-      stars: 23308
+      stars: 23307
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-20
@@ -61966,7 +61966,7 @@ entries:
     audience: Node.js developers who want an MVC backend framework to build on
     confidence: 0.6
     facts:
-      stars: 19197
+      stars: 19196
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -62048,9 +62048,9 @@ entries:
     audience: Rust developers writing async database access without an ORM
     confidence: 0.6
     facts:
-      stars: 17836
+      stars: 17837
       license: Apache-2.0
-      last_commit: 2026-12-02
+      last_commit: 2026-12-03
       last_release: null
       has_docker: false
       has_compose: false
@@ -62139,7 +62139,7 @@ entries:
     audience: Go developers who want a typed ORM for large relational data models
     confidence: 0.6
     facts:
-      stars: 17244
+      stars: 17245
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-03-23
@@ -62178,7 +62178,7 @@ entries:
     audience: TypeScript and React developers wanting typed routing or full-stack SSR
     confidence: 0.35
     facts:
-      stars: 15440
+      stars: 15442
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-28
@@ -62221,7 +62221,7 @@ entries:
     facts:
       stars: 14295
       license: Apache-2.0
-      last_commit: 2026-12-01
+      last_commit: 2026-12-03
       last_release: 2026-11-13
       has_docker: false
       has_compose: true
@@ -62508,7 +62508,7 @@ entries:
     audience: Rust developers needing an embedded ordered key-value store
     confidence: 0.6
     facts:
-      stars: 9204
+      stars: 9205
       license: Apache-2.0
       last_commit: 2026-04-04
       last_release: 2021-09-12
@@ -62595,7 +62595,7 @@ entries:
     audience: Go developers building services on MongoDB
     confidence: 0.7
     facts:
-      stars: 8549
+      stars: 8550
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-19
@@ -62699,7 +62699,7 @@ entries:
     audience: Teams self-hosting coding agents with review gates on their own infrastructure
     confidence: 0.8
     facts:
-      stars: 6246
+      stars: 6249
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-11-26
@@ -62929,7 +62929,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 60
+    score: 53
   - id: capa
     repo: infragate/capa
     name: capa
@@ -63012,13 +63012,13 @@ entries:
     facts:
       stars: 691
       license: Apache-2.0
-      last_commit: 2026-11-29
+      last_commit: 2026-12-03
       last_release: 2026-10-14
       has_docker: false
       has_compose: false
       is_template: false
       language: Go
-    score: 62
+    score: 63
   - id: genesis
     repo: emi-group/genesis
     name: genesis
@@ -63141,7 +63141,7 @@ entries:
     audience: TypeScript developers building web apps that agents can also read and call
     confidence: 0.6
     facts:
-      stars: 788
+      stars: 789
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -63623,7 +63623,7 @@ entries:
     audience: Developers using several AI coding agents who want shared skills
     confidence: 0.9
     facts:
-      stars: 1071
+      stars: 1072
       license: MIT
       last_commit: 2026-09-10
       last_release: 2026-08-25
@@ -63941,7 +63941,7 @@ entries:
     audience: Claude Code users wanting a VM-isolated workspace with controlled network egress
     confidence: 0.6
     facts:
-      stars: 10229
+      stars: 10237
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -64075,7 +64075,7 @@ entries:
     audience: Developers juggling several AI coding CLIs and API providers
     confidence: 0.8
     facts:
-      stars: 5661
+      stars: 5662
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-17
@@ -64379,9 +64379,9 @@ entries:
     audience: Developers giving agents or MCP clients wallet-backed access to paid x402 APIs
     confidence: 0.7
     facts:
-      stars: 6150
+      stars: 6154
       license: Apache-2.0
-      last_commit: 2026-12-02
+      last_commit: 2026-12-03
       last_release: 2026-12-02
       has_docker: false
       has_compose: false
@@ -64469,7 +64469,7 @@ entries:
     audience: Claude Code users who day trade and want scanning, sizing and risk checks
     confidence: 0.85
     facts:
-      stars: 10787
+      stars: 10799
       license: MIT
       last_commit: 2026-10-20
       last_release: null
@@ -64570,7 +64570,7 @@ entries:
     audience: Developers running Claude Code or other CLI agents who want quick approvals
     confidence: 0.6
     facts:
-      stars: 7564
+      stars: 7565
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -64622,7 +64622,7 @@ entries:
     audience: Agent users who want to geolocate photos with scripted, auditable evidence
     confidence: 0.85
     facts:
-      stars: 8128
+      stars: 8131
       license: MIT
       last_commit: 2026-12-02
       last_release: null
@@ -64670,7 +64670,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 80
+    score: 79
   - id: deepaudit
     repo: lintsinghua/deepaudit
     name: deepaudit
@@ -64707,7 +64707,7 @@ entries:
     audience: Security engineers and teams auditing source code with LLM agents
     confidence: 0.72
     facts:
-      stars: 7392
+      stars: 7394
       license: AGPL-3.0
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -64793,7 +64793,7 @@ entries:
     audience: DeepSeek Harness users who want fewer agent interruptions, with rollback
     confidence: 0.8
     facts:
-      stars: 14931
+      stars: 14948
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -65521,7 +65521,7 @@ entries:
     audience: Developers running many Claude terminal sessions across several machines
     confidence: 0.8
     facts:
-      stars: 588
+      stars: 589
       license: NOASSERTION
       last_commit: 2026-09-07
       last_release: 2026-08-18
@@ -65890,7 +65890,7 @@ entries:
     audience: Developers using AI coding agents who want consistent UI across screens
     confidence: 0.85
     facts:
-      stars: 1078
+      stars: 1079
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-09-30
@@ -66706,7 +66706,7 @@ entries:
     audience: Developers using coding agents to make code-drawn animation and explainers
     confidence: 0.8
     facts:
-      stars: 8178
+      stars: 8184
       license: MIT
       last_commit: 2026-11-28
       last_release: 2026-11-15
@@ -66753,7 +66753,7 @@ entries:
     audience: Developers and founders who want an AI agent to draft logos and brand kits
     confidence: 0.85
     facts:
-      stars: 8435
+      stars: 8440
       license: MIT
       last_commit: 2026-11-13
       last_release: 2026-10-20
@@ -66980,7 +66980,7 @@ entries:
     audience: Bug bounty hunters and external red-teamers using Claude Code
     confidence: 0.85
     facts:
-      stars: 34024
+      stars: 34102
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-06-05
@@ -67482,7 +67482,7 @@ entries:
     audience: Self-hosters wanting an open-source Render alternative that agents can drive
     confidence: 0.8
     facts:
-      stars: 1561
+      stars: 1562
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-11-21
@@ -67532,7 +67532,7 @@ entries:
     audience: Developers wanting a lightweight terminal coding agent with model choice
     confidence: 0.85
     facts:
-      stars: 727
+      stars: 728
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -68242,7 +68242,7 @@ entries:
     audience: Laravel developers building admin panels, portals and internal tools
     confidence: 0.55
     facts:
-      stars: 32634
+      stars: 32636
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -68721,7 +68721,7 @@ entries:
     audience: Python developers building and operating AWS Lambda functions
     confidence: 0.7
     facts:
-      stars: 3305
+      stars: 3304
       license: MIT-0
       last_commit: 2026-11-25
       last_release: 2026-11-18
@@ -68770,7 +68770,7 @@ entries:
       has_compose: false
       is_template: false
       language: Dart
-    score: 71
+    score: 70
   - id: faasd
     repo: openfaas/faasd
     name: faasd
@@ -68974,7 +68974,7 @@ entries:
     audience: Chinese-speaking students and job seekers using Codex or Claude Code
     confidence: 0.85
     facts:
-      stars: 6778
+      stars: 6779
       license: MIT
       last_commit: 2026-11-17
       last_release: null
@@ -69017,9 +69017,9 @@ entries:
     audience: Next.js developers who need a filterable, sortable data table or grid
     confidence: 0.4
     facts:
-      stars: 6396
+      stars: 6397
       license: MIT
-      last_commit: 2026-12-02
+      last_commit: 2026-12-03
       last_release: null
       has_docker: false
       has_compose: true
@@ -69142,7 +69142,7 @@ entries:
     audience: Teams self-hosting an Airtable alternative for data and internal tools
     confidence: 0.8
     facts:
-      stars: 6425
+      stars: 6426
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -69185,7 +69185,7 @@ entries:
     audience: Frontend developers who need shadcn/ui admin dashboard layouts to start from
     confidence: 0.6
     facts:
-      stars: 6214
+      stars: 6215
       license: NOASSERTION
       last_commit: 2026-09-15
       last_release: null
@@ -69478,7 +69478,7 @@ entries:
     audience: Mobile developers using AI coding tools who want a pre-submit store check
     confidence: 0.82
     facts:
-      stars: 10839
+      stars: 10868
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -70439,7 +70439,7 @@ entries:
     audience: Frontend developers building a custom UI kit for their web app
     confidence: 0.4
     facts:
-      stars: 129881
+      stars: 129884
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -70574,7 +70574,7 @@ entries:
     audience: Developers wiring coding agents to real phones for app automation
     confidence: 0.7
     facts:
-      stars: 6682
+      stars: 6685
       license: MIT
       last_commit: 2026-11-21
       last_release: 2026-11-02
@@ -70708,7 +70708,7 @@ entries:
     audience: Claude Code users making animated short-form videos locally
     confidence: 0.85
     facts:
-      stars: 6057
+      stars: 6068
       license: MIT
       last_commit: 2026-11-01
       last_release: null
@@ -71103,7 +71103,7 @@ entries:
     audience: NestJS developers adding messaging, payments or Hasura integrations
     confidence: 0.4
     facts:
-      stars: 2753
+      stars: 2754
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-08
@@ -71153,7 +71153,7 @@ entries:
     audience: Developers and creators making agent-driven video, 3D and games locally
     confidence: 0.6
     facts:
-      stars: 5661
+      stars: 5663
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -71412,7 +71412,7 @@ entries:
     audience: Frontend and mobile developers handing off Figma designs to code
     confidence: 0.7
     facts:
-      stars: 5292
+      stars: 5293
       license: GPL-3.0
       last_commit: 2026-08-05
       last_release: null
@@ -71684,7 +71684,7 @@ entries:
     audience: Claude Code or Codex users making stylized code-driven animation videos
     confidence: 0.85
     facts:
-      stars: 1720
+      stars: 1722
       license: NOASSERTION
       last_commit: 2026-11-05
       last_release: null
@@ -72043,7 +72043,7 @@ entries:
     audience: Developers shipping Vietnam-facing sites or apps with AI coding agents
     confidence: 0.8
     facts:
-      stars: 519
+      stars: 520
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-11-20
@@ -73662,7 +73662,7 @@ entries:
     audience: Writers using Claude Code or similar agents to draft long Chinese fiction
     confidence: 0.85
     facts:
-      stars: 5983
+      stars: 5984
       license: MIT
       last_commit: 2026-11-25
       last_release: 2026-11-24
@@ -73704,7 +73704,7 @@ entries:
     audience: React developers adding animated AI-interface effects to chat and agent UIs
     confidence: 0.5
     facts:
-      stars: 5317
+      stars: 5318
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-09-17
@@ -73756,7 +73756,7 @@ entries:
     audience: Founders, PMs and engineers adding skills to Claude Code or similar tools
     confidence: 0.9
     facts:
-      stars: 1269
+      stars: 1270
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -74215,7 +74215,7 @@ entries:
     audience: Developers using coding agents who want visual design review
     confidence: 0.8
     facts:
-      stars: 1141
+      stars: 1142
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -74442,7 +74442,7 @@ entries:
     audience: Developers who want their coding agent to call Gemini from the shell
     confidence: 0.85
     facts:
-      stars: 4822
+      stars: 4825
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: 2026-12-02
@@ -75106,7 +75106,7 @@ entries:
     audience: Developers and designers who need exact terms to prompt AI for motion work
     confidence: 0.85
     facts:
-      stars: 2715
+      stars: 2717
       license: MIT
       last_commit: 2026-11-25
       last_release: null
@@ -75621,7 +75621,7 @@ entries:
     audience: Frontend developers who want a Linear-like project management UI to fork
     confidence: 0.6
     facts:
-      stars: 4779
+      stars: 4780
       license: MIT
       last_commit: 2026-09-04
       last_release: null
@@ -75787,7 +75787,7 @@ entries:
     audience: Developers who want a browser and coding agent side by side in the terminal
     confidence: 0.6
     facts:
-      stars: 5172
+      stars: 5174
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -75957,7 +75957,7 @@ entries:
     audience: Rust web developers and security teams wanting verified apps and agent testing
     confidence: 0.6
     facts:
-      stars: 1045
+      stars: 1047
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-28
@@ -76042,7 +76042,7 @@ entries:
     audience: Developers who want a coding agent to keep a markdown knowledge base
     confidence: 0.85
     facts:
-      stars: 2856
+      stars: 2857
       license: MIT
       last_commit: 2026-07-23
       last_release: null
@@ -76126,7 +76126,7 @@ entries:
     audience: Developers running coding agents who want a shared task board
     confidence: 0.85
     facts:
-      stars: 1443
+      stars: 1445
       license: AGPL-3.0
       last_commit: 2026-12-02
       last_release: 2026-11-29
@@ -76299,7 +76299,7 @@ entries:
     audience: Developers running several coding agents who want shared memory across them
     confidence: 0.8
     facts:
-      stars: 477
+      stars: 481
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-11-23
@@ -76673,7 +76673,7 @@ entries:
     facts:
       stars: 445
       license: Apache-2.0
-      last_commit: 2026-12-02
+      last_commit: 2026-12-03
       last_release: null
       has_docker: false
       has_compose: true
@@ -76714,7 +76714,7 @@ entries:
     audience: Developers who switch between AI coding agents and want shared local notes
     confidence: 0.8
     facts:
-      stars: 950
+      stars: 956
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -76858,7 +76858,7 @@ entries:
     facts:
       stars: 903
       license: Apache-2.0
-      last_commit: 2026-12-01
+      last_commit: 2026-12-03
       last_release: null
       has_docker: true
       has_compose: true
@@ -77693,7 +77693,7 @@ entries:
     audience: Creators using coding agents to write Seedance 2.0 video prompts
     confidence: 0.9
     facts:
-      stars: 4632
+      stars: 4633
       license: MIT
       last_commit: 2026-09-19
       last_release: null
@@ -79138,13 +79138,13 @@ entries:
     facts:
       stars: 12015
       license: MIT
-      last_commit: 2026-11-26
+      last_commit: 2026-12-03
       last_release: 2026-10-07
       has_docker: false
       has_compose: false
       is_template: false
       language: Python
-    score: 82
+    score: 83
   - id: flask-sqlalchemy
     repo: pallets-eco/flask-sqlalchemy
     name: flask-sqlalchemy
@@ -79664,7 +79664,7 @@ entries:
     audience: Claude Code users wanting research and paper-trading workflows on public filings
     confidence: 0.85
     facts:
-      stars: 2294
+      stars: 2298
       license: MIT
       last_commit: 2026-10-14
       last_release: null
@@ -79802,7 +79802,7 @@ entries:
     audience: Screenwriters and AI comic-drama studios already working inside coding agents
     confidence: 0.85
     facts:
-      stars: 5354
+      stars: 5356
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -79949,7 +79949,7 @@ entries:
     audience: React developers building dashboards and admin UIs on shadcn/ui
     confidence: 0.55
     facts:
-      stars: 4393
+      stars: 4394
       license: MIT
       last_commit: 2026-10-16
       last_release: null
@@ -81576,7 +81576,7 @@ entries:
       has_compose: false
       is_template: false
       language: null
-    score: 62
+    score: 64
   - id: robustmq
     repo: robustmq/robustmq
     name: robustmq
@@ -81927,7 +81927,7 @@ entries:
     audience: Developers and designers making launch or demo videos with a coding agent
     confidence: 0.85
     facts:
-      stars: 4743
+      stars: 4746
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-10-08
@@ -82204,7 +82204,7 @@ entries:
     audience: Self-hosters tuning local LLM inference speed on Intel, NVIDIA or other GPUs
     confidence: 0.8
     facts:
-      stars: 3181
+      stars: 3183
       license: MIT
       last_commit: 2026-11-16
       last_release: null
@@ -82479,8 +82479,8 @@ entries:
     facts:
       stars: 366
       license: MIT
-      last_commit: 2026-12-02
-      last_release: 2026-11-29
+      last_commit: 2026-12-03
+      last_release: 2026-12-03
       has_docker: false
       has_compose: false
       is_template: false
@@ -83374,7 +83374,7 @@ entries:
     audience: Educators and creators making interactive lessons or films from PDFs
     confidence: 0.8
     facts:
-      stars: 2609
+      stars: 2611
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -83902,9 +83902,9 @@ entries:
     audience: Platform teams governing MCP servers, agents and skills for coding copilots
     confidence: 0.8
     facts:
-      stars: 4270
+      stars: 4272
       license: Apache-2.0
-      last_commit: 2026-12-02
+      last_commit: 2026-12-03
       last_release: 2026-12-02
       has_docker: true
       has_compose: true
@@ -84440,7 +84440,7 @@ entries:
     audience: Developers running several coding agents in parallel on one repo
     confidence: 0.85
     facts:
-      stars: 344
+      stars: 345
       license: MIT
       last_commit: 2026-11-25
       last_release: 2026-11-25
@@ -84533,7 +84533,7 @@ entries:
     audience: FPGA and ASIC engineers using AI agents for Verilog-2001 RTL
     confidence: 0.8
     facts:
-      stars: 347
+      stars: 348
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -84541,7 +84541,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 57
+    score: 58
   - id: helixharness
     repo: didi/helixharness
     name: helixharness
@@ -85581,7 +85581,7 @@ entries:
     facts:
       stars: 3844
       license: Apache-2.0
-      last_commit: 2026-11-24
+      last_commit: 2026-12-03
       last_release: 2026-11-23
       has_docker: false
       has_compose: false
@@ -85626,7 +85626,7 @@ entries:
     audience: Writers and engineers who want coding agents to produce less AI-sounding prose
     confidence: 0.85
     facts:
-      stars: 4015
+      stars: 4016
       license: MIT
       last_commit: 2026-11-29
       last_release: 2026-11-03
@@ -85675,7 +85675,7 @@ entries:
     audience: Self-hosters wanting a personal multi-provider LLM bot inside Telegram
     confidence: 0.8
     facts:
-      stars: 3822
+      stars: 3823
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-09-15
@@ -85717,7 +85717,7 @@ entries:
     audience: Developers who want agents to call SaaS APIs through MCP without handling OAuth
     confidence: 0.8
     facts:
-      stars: 814
+      stars: 813
       license: AGPL-3.0
       last_commit: 2025-10-22
       last_release: null
@@ -85924,7 +85924,7 @@ entries:
     audience: Mobile app teams wanting AI exploratory testing across devices and locales
     confidence: 0.8
     facts:
-      stars: 3389
+      stars: 3406
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-25
@@ -85971,7 +85971,7 @@ entries:
     audience: Developers with slow Python, Node or JVM apps who want targeted Rust speedups
     confidence: 0.6
     facts:
-      stars: 5673
+      stars: 5688
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -86070,7 +86070,7 @@ entries:
     audience: Developers using Claude Code or Codex to generate Three.js 3D scenes
     confidence: 0.85
     facts:
-      stars: 1617
+      stars: 1618
       license: MIT
       last_commit: 2026-09-11
       last_release: null
@@ -86440,7 +86440,7 @@ entries:
     audience: Developers using coding agents to study and rebuild web designs
     confidence: 0.85
     facts:
-      stars: 1086
+      stars: 1088
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-11-28
@@ -86653,7 +86653,7 @@ entries:
     audience: Developers explaining AI-written or unfamiliar code in interviews or at work
     confidence: 0.85
     facts:
-      stars: 1971
+      stars: 1979
       license: MIT
       last_commit: 2026-11-19
       last_release: null
@@ -87142,7 +87142,7 @@ entries:
     audience: Python and FastAPI developers who want one model for DB tables and validation
     confidence: 0.7
     facts:
-      stars: 18757
+      stars: 18760
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-11-13
@@ -87183,7 +87183,7 @@ entries:
     audience: Teams self-hosting SSO and multi-tenant auth for SaaS or B2B apps
     confidence: 0.8
     facts:
-      stars: 15705
+      stars: 15706
       license: AGPL-3.0
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -87226,7 +87226,7 @@ entries:
     audience: Swift developers building HTTP servers and database-backed services
     confidence: 0.7
     facts:
-      stars: 13717
+      stars: 13718
       license: Apache-2.0
       last_commit: 2026-10-28
       last_release: 2016-03-21
@@ -87355,7 +87355,7 @@ entries:
     audience: PHP developers replacing Nginx/PHP-FPM, or Go developers embedding PHP
     confidence: 0.55
     facts:
-      stars: 11572
+      stars: 11573
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -87440,7 +87440,7 @@ entries:
     audience: Teams adding usage-based billing to AI or API products
     confidence: 0.7
     facts:
-      stars: 10957
+      stars: 10958
       license: AGPL-3.0
       last_commit: 2026-12-03
       last_release: 2026-11-05
@@ -87647,7 +87647,7 @@ entries:
     audience: Teams needing a centralized fine-grained permissions service for their apps
     confidence: 0.8
     facts:
-      stars: 7261
+      stars: 7262
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: 2026-11-10
@@ -87900,7 +87900,7 @@ entries:
     audience: Developers learning to prompt coding agents to make motion-design videos
     confidence: 0.8
     facts:
-      stars: 4424
+      stars: 4430
       license: MIT
       last_commit: 2026-12-02
       last_release: null
@@ -87951,7 +87951,7 @@ entries:
     audience: Agent users publishing Markdown articles to WeChat Official Accounts
     confidence: 0.8
     facts:
-      stars: 3836
+      stars: 3837
       license: NOASSERTION
       last_commit: 2026-11-27
       last_release: 2026-11-27
@@ -88091,7 +88091,7 @@ entries:
     audience: Developers embedding durable coding agents in Rust, web or native apps
     confidence: 0.7
     facts:
-      stars: 1021
+      stars: 1022
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-10-07
@@ -88568,7 +88568,7 @@ entries:
     audience: Developers who want one local desktop app for several coding agent CLIs
     confidence: 0.85
     facts:
-      stars: 671
+      stars: 672
       license: Apache-2.0
       last_commit: 2026-11-26
       last_release: 2026-11-04
@@ -89173,7 +89173,7 @@ entries:
     facts:
       stars: 784
       license: Apache-2.0
-      last_commit: 2026-12-02
+      last_commit: 2026-12-03
       last_release: 2026-12-02
       has_docker: false
       has_compose: false
@@ -89479,7 +89479,7 @@ entries:
     audience: Developers using coding agents to build analytics, admin or ops dashboards
     confidence: 0.85
     facts:
-      stars: 1273
+      stars: 1274
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -89523,7 +89523,7 @@ entries:
     audience: Users of coding agents who want less generic names, copy, posters and UI
     confidence: 0.85
     facts:
-      stars: 1173
+      stars: 1177
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-11-20
@@ -89801,7 +89801,7 @@ entries:
     audience: Developers running several coding agents who want shared tools and approvals
     confidence: 0.8
     facts:
-      stars: 510
+      stars: 511
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -90597,7 +90597,7 @@ entries:
     audience: Developers embedding office editors in a web app or giving agents document tools
     confidence: 0.8
     facts:
-      stars: 5013
+      stars: 5014
       license: AGPL-3.0
       last_commit: 2026-11-26
       last_release: 2026-12-01
@@ -91121,7 +91121,7 @@ entries:
     audience: Teams self-hosting agent execution with an API, SDKs and a management UI
     confidence: 0.8
     facts:
-      stars: 1908
+      stars: 1910
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -91915,7 +91915,7 @@ entries:
       stars: 609
       license: MIT
       last_commit: 2026-12-03
-      last_release: 2026-11-30
+      last_release: 2026-12-03
       has_docker: false
       has_compose: false
       is_template: false
@@ -91966,7 +91966,7 @@ entries:
     audience: Developers running several coding agent CLIs in VS Code
     confidence: 0.85
     facts:
-      stars: 646
+      stars: 647
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -92010,7 +92010,7 @@ entries:
     audience: DeepSeek Harness users comparing several model outputs before adopting one
     confidence: 0.85
     facts:
-      stars: 568
+      stars: 570
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-30
@@ -92230,7 +92230,7 @@ entries:
     audience: Antigravity users who want fewer agent turns and lower token quota use
     confidence: 0.85
     facts:
-      stars: 3513
+      stars: 3561
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -92497,7 +92497,7 @@ entries:
     audience: Developers using Claude Code, opencode or Codex who want project memory
     confidence: 0.85
     facts:
-      stars: 924
+      stars: 925
       license: MIT
       last_commit: 2026-05-03
       last_release: 2026-05-03
@@ -92775,7 +92775,7 @@ entries:
     audience: Vue developers building admin panels or back-office UIs
     confidence: 0.5
     facts:
-      stars: 6046
+      stars: 6045
       license: MIT
       last_commit: 2026-06-01
       last_release: 2026-03-15
@@ -93386,7 +93386,7 @@ entries:
     audience: People who post on LinkedIn and use Claude Code to draft content
     confidence: 0.9
     facts:
-      stars: 4202
+      stars: 4204
       license: MIT
       last_commit: 2026-09-07
       last_release: null
@@ -94467,7 +94467,7 @@ entries:
     facts:
       stars: 287
       license: MIT
-      last_commit: 2026-11-20
+      last_commit: 2026-12-03
       last_release: 2026-11-20
       has_docker: false
       has_compose: false
@@ -94609,7 +94609,7 @@ entries:
     audience: Developers using coding agents who want generic AI-made UI reviewed or fixed
     confidence: 0.85
     facts:
-      stars: 2541
+      stars: 2552
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-12-02
@@ -94657,7 +94657,7 @@ entries:
     audience: Claude Code, Cursor or Codex users wanting ready-made role-based skills
     confidence: 0.85
     facts:
-      stars: 297
+      stars: 298
       license: MIT
       last_commit: 2026-01-20
       last_release: null
@@ -95160,7 +95160,7 @@ entries:
     audience: Engineers embedding a key-value store backed by object storage
     confidence: 0.8
     facts:
-      stars: 3708
+      stars: 3710
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: 2026-11-07
@@ -95200,7 +95200,7 @@ entries:
     audience: Teams self-hosting consumer or B2B auth instead of Auth0, Clerk or Firebase Auth
     confidence: 0.8
     facts:
-      stars: 2167
+      stars: 2168
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -95726,7 +95726,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 87
+    score: 86
   - id: pg-graphql
     repo: supabase/pg_graphql
     name: pg_graphql
@@ -96561,7 +96561,7 @@ entries:
     audience: Developers needing an embedded Cypher graph store for apps, notebooks or agents
     confidence: 0.7
     facts:
-      stars: 714
+      stars: 717
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -98058,7 +98058,7 @@ entries:
     audience: Creative coders using Claude Code to generate short animated videos
     confidence: 0.7
     facts:
-      stars: 3438
+      stars: 3439
       license: MIT
       last_commit: 2026-09-24
       last_release: null
@@ -98237,7 +98237,7 @@ entries:
     audience: Researchers using coding agents to draft conference papers
     confidence: 0.85
     facts:
-      stars: 820
+      stars: 821
       license: NOASSERTION
       last_commit: 2026-12-02
       last_release: 2026-09-21
@@ -98931,7 +98931,7 @@ entries:
     audience: Developers using agent CLIs who want issue triage, chat Q&A, multi-agent work
     confidence: 0.85
     facts:
-      stars: 734
+      stars: 741
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -99329,9 +99329,9 @@ entries:
     audience: Developers who use the omp agent and want a windowed desktop or web UI
     confidence: 0.85
     facts:
-      stars: 276
+      stars: 277
       license: MIT
-      last_commit: 2026-12-01
+      last_commit: 2026-12-03
       last_release: 2026-12-01
       has_docker: false
       has_compose: false
@@ -100534,7 +100534,7 @@ entries:
     audience: Developers using coding agents to make Remotion product and launch videos
     confidence: 0.85
     facts:
-      stars: 2078
+      stars: 2079
       license: MIT
       last_commit: 2026-12-03
       last_release: null
@@ -100621,7 +100621,7 @@ entries:
     audience: Front-end developers needing a React admin panel UI base
     confidence: 0.5
     facts:
-      stars: 545
+      stars: 546
       license: MIT
       last_commit: 2026-11-14
       last_release: null
@@ -101725,7 +101725,7 @@ entries:
     audience: Developers using Claude Code or Codex for app design and short-form video
     confidence: 0.85
     facts:
-      stars: 391
+      stars: 393
       license: MIT
       last_commit: 2026-12-03
       last_release: null
@@ -102553,7 +102553,7 @@ entries:
     audience: Frontend developers using coding agents on Korean, Japanese or Chinese UIs
     confidence: 0.85
     facts:
-      stars: 648
+      stars: 649
       license: MIT
       last_commit: 2026-11-30
       last_release: null
@@ -102680,7 +102680,7 @@ entries:
     audience: Teams building products or agents that call customers' third-party APIs
     confidence: 0.75
     facts:
-      stars: 13377
+      stars: 13378
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-11-16
@@ -102948,7 +102948,7 @@ entries:
     audience: Antigravity users wanting usage tracking, multi-account and proxy tools
     confidence: 0.85
     facts:
-      stars: 4268
+      stars: 4282
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -102992,7 +102992,7 @@ entries:
     audience: Developers and streamers who want a desktop pet that tracks coding-agent status
     confidence: 0.6
     facts:
-      stars: 2637
+      stars: 2638
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -103257,7 +103257,7 @@ entries:
     audience: Developers running coding agents who want guardrails on risky actions
     confidence: 0.85
     facts:
-      stars: 229
+      stars: 228
       license: MIT
       last_commit: 2026-11-07
       last_release: 2026-11-07
@@ -104374,7 +104374,7 @@ entries:
     audience: Developers using several coding agents who want shared session history
     confidence: 0.8
     facts:
-      stars: 631
+      stars: 647
       license: Apache-2.0
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -104621,7 +104621,7 @@ entries:
     audience: Developers using coding agents who want a reviewable, project-local setup
     confidence: 0.85
     facts:
-      stars: 705
+      stars: 706
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-12-02
@@ -105137,7 +105137,7 @@ entries:
     audience: Teams wanting AI vulnerability scanning and auto-fix PRs in CI or terminal
     confidence: 0.85
     facts:
-      stars: 1707
+      stars: 1708
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: 2026-11-30
@@ -105183,7 +105183,7 @@ entries:
     audience: Researchers reproducing or extending world-model-guided agent improvement
     confidence: 0.7
     facts:
-      stars: 1227
+      stars: 1229
       license: Apache-2.0
       last_commit: 2026-10-13
       last_release: 2026-10-10
@@ -105667,7 +105667,7 @@ entries:
     audience: Claude Code users who want a written plan before an agent builds a project
     confidence: 0.88
     facts:
-      stars: 594
+      stars: 595
       license: MIT
       last_commit: 2026-10-25
       last_release: 2026-10-17
@@ -107047,7 +107047,7 @@ entries:
     audience: OpenCode users who want gated review and testing on AI-written code
     confidence: 0.85
     facts:
-      stars: 552
+      stars: 551
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -107708,7 +107708,7 @@ entries:
     audience: Developers and AI agent users who want ranked code search without an index
     confidence: 0.8
     facts:
-      stars: 1080
+      stars: 1081
       license: MIT
       last_commit: 2026-11-24
       last_release: 2026-09-11
@@ -107880,7 +107880,7 @@ entries:
     audience: Developers using coding agents who want research and frontend design skills
     confidence: 0.9
     facts:
-      stars: 4341
+      stars: 4354
       license: Apache-2.0
       last_commit: 2026-11-27
       last_release: null
@@ -107924,7 +107924,7 @@ entries:
     audience: Developers using Claude Code, Cursor or Codex who want verified, reviewed output
     confidence: 0.7
     facts:
-      stars: 3885
+      stars: 3907
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -107966,7 +107966,7 @@ entries:
     audience: Developers designing database schemas, alone or with a coding agent
     confidence: 0.8
     facts:
-      stars: 1762
+      stars: 1763
       license: MIT
       last_commit: 2026-11-26
       last_release: 2026-11-26
@@ -108953,7 +108953,7 @@ entries:
     audience: Developers paying for several coding-agent subscriptions
     confidence: 0.8
     facts:
-      stars: 530
+      stars: 531
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -109000,7 +109000,7 @@ entries:
     audience: Founders and developers making product launch videos with Claude Code
     confidence: 0.85
     facts:
-      stars: 574
+      stars: 575
       license: MIT
       last_commit: 2026-10-21
       last_release: 2026-10-12
@@ -109286,7 +109286,7 @@ entries:
       has_compose: false
       is_template: false
       language: Rust
-    score: 65
+    score: 64
   - id: claude-debugs-for-you
     repo: jasonjmcghee/claude-debugs-for-you
     name: claude-debugs-for-you
@@ -109824,7 +109824,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 70
+    score: 69
   - id: vibe-check-mcp-server
     repo: pv-bhat/vibe-check-mcp-server
     name: vibe-check-mcp-server
@@ -110002,7 +110002,7 @@ entries:
     audience: Full-stack developers needing a NestJS admin backend with RBAC and Vue UI
     confidence: 0.6
     facts:
-      stars: 2293
+      stars: 2294
       license: MIT
       last_commit: 2026-11-02
       last_release: 2026-10-26
@@ -110096,7 +110096,7 @@ entries:
     audience: Game developers who want a coding agent to generate assets and engine code
     confidence: 0.8
     facts:
-      stars: 1574
+      stars: 1575
       license: Apache-2.0
       last_commit: 2026-12-02
       last_release: null
@@ -110183,7 +110183,7 @@ entries:
     facts:
       stars: 1066
       license: ISC
-      last_commit: 2026-12-02
+      last_commit: 2026-12-03
       last_release: 2026-11-30
       has_docker: false
       has_compose: false
@@ -110763,7 +110763,7 @@ entries:
     audience: Developers running coding agents who want less over-engineered output
     confidence: 0.85
     facts:
-      stars: 945
+      stars: 947
       license: MIT
       last_commit: 2026-12-01
       last_release: null
@@ -111129,7 +111129,7 @@ entries:
     audience: Developers who use several coding agents and manage their system prompts
     confidence: 0.85
     facts:
-      stars: 501
+      stars: 502
       license: NOASSERTION
       last_commit: 2026-11-27
       last_release: null
@@ -112936,7 +112936,7 @@ entries:
     audience: Codex, Cursor or Claude Code users who want plainer GPT-6.2 replies
     confidence: 0.85
     facts:
-      stars: 1085
+      stars: 1086
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-11-29
@@ -113668,7 +113668,7 @@ entries:
     audience: Claude Code users who want Remotion motion-graphics videos from prompts
     confidence: 0.9
     facts:
-      stars: 1529
+      stars: 1533
       license: MIT
       last_commit: 2026-08-12
       last_release: null
@@ -113762,7 +113762,7 @@ entries:
     audience: Claude Code users who want interactive 3D explainers and films of machines
     confidence: 0.9
     facts:
-      stars: 781
+      stars: 782
       license: MIT
       last_commit: 2026-10-13
       last_release: null
@@ -114808,7 +114808,7 @@ entries:
     audience: Developers using coding agents to make paper-style 3D scenes, pages and videos
     confidence: 0.85
     facts:
-      stars: 2713
+      stars: 2727
       license: MIT
       last_commit: 2026-11-28
       last_release: null
@@ -114990,7 +114990,7 @@ entries:
     audience: Developers and designers using Claude to build scroll-animated landing pages
     confidence: 0.9
     facts:
-      stars: 466
+      stars: 468
       license: NOASSERTION
       last_commit: 2026-12-03
       last_release: 2026-11-23
@@ -115207,7 +115207,7 @@ entries:
     audience: TypeScript developers building stateful agents on Cloudflare or Celld
     confidence: 0.8
     facts:
-      stars: 511
+      stars: 512
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-15
@@ -115292,7 +115292,7 @@ entries:
     audience: DSH users who want an issue-driven task board for skill-based workflows
     confidence: 0.8
     facts:
-      stars: 447
+      stars: 448
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-01
@@ -115811,7 +115811,7 @@ entries:
     audience: JetBrains IDE users wiring Claude Code, Codex or Cursor to IDE code intelligence
     confidence: 0.9
     facts:
-      stars: 405
+      stars: 406
       license: MIT
       last_commit: 2026-12-02
       last_release: 2026-12-02
@@ -116749,7 +116749,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 25
+    score: 24
   - id: openrun
     repo: openrundev/openrun
     name: openrun
@@ -117253,7 +117253,7 @@ entries:
       stars: 387
       license: MIT
       last_commit: 2026-12-03
-      last_release: 2026-12-01
+      last_release: 2026-12-03
       has_docker: false
       has_compose: false
       is_template: false
@@ -119283,7 +119283,7 @@ entries:
     facts:
       stars: 371
       license: MIT
-      last_commit: 2026-12-02
+      last_commit: 2026-12-03
       last_release: 2026-11-29
       has_docker: false
       has_compose: false
@@ -119379,7 +119379,7 @@ entries:
     audience: Developers running several coding agents who want one UI on desktop and phone
     confidence: 0.85
     facts:
-      stars: 352
+      stars: 353
       license: AGPL-3.0
       last_commit: 2026-12-03
       last_release: 2026-12-03
@@ -119571,7 +119571,7 @@ entries:
     audience: Claude Code users who want a file tree showing what Claude touches
     confidence: 0.9
     facts:
-      stars: 517
+      stars: 518
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -119677,7 +119677,7 @@ entries:
     audience: Teams self-hosting AI pull request review on their own LLM keys
     confidence: 0.9
     facts:
-      stars: 434
+      stars: 435
       license: Apache-2.0
       last_commit: 2026-11-24
       last_release: 2026-11-09
@@ -121269,7 +121269,7 @@ entries:
     audience: Creators and marketers drafting Instagram content with Claude Code or Codex
     confidence: 0.85
     facts:
-      stars: 992
+      stars: 994
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -121456,7 +121456,7 @@ entries:
     audience: Staff producing Chinese official documents with AI coding agents
     confidence: 0.85
     facts:
-      stars: 877
+      stars: 878
       license: MIT
       last_commit: 2026-09-13
       last_release: null
@@ -121689,7 +121689,7 @@ entries:
     audience: Developers learning to build agents and tools on the Claude API
     confidence: 0.8
     facts:
-      stars: 22019
+      stars: 22023
       license: MIT
       last_commit: 2026-11-06
       last_release: null
@@ -123116,7 +123116,7 @@ entries:
     audience: Vue/Nuxt developers building a personal agent for web and Slack on Vercel
     confidence: 0.85
     facts:
-      stars: 510
+      stars: 511
       license: MIT
       last_commit: 2026-11-25
       last_release: null
@@ -124048,7 +124048,7 @@ entries:
     audience: Developers building voice agents and phone bots with Pipecat
     confidence: 0.85
     facts:
-      stars: 441
+      stars: 442
       license: BSD-2-Clause
       last_commit: 2026-11-24
       last_release: null
@@ -125506,7 +125506,7 @@ entries:
     audience: Developers wanting an open-source terminal coding agent for their repos
     confidence: 0.85
     facts:
-      stars: 230828
+      stars: 230843
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-11-17
@@ -125559,7 +125559,7 @@ entries:
     audience: Developers and teams self-hosting coding agents with automations
     confidence: 0.85
     facts:
-      stars: 94816
+      stars: 94822
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-02
@@ -125800,7 +125800,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 92
+    score: 93
   - id: open-swe
     repo: langchain-ai/open-swe
     name: Open SWE
@@ -125837,7 +125837,7 @@ entries:
     audience: Teams building an internal coding agent wired to GitHub, Slack and Linear
     confidence: 0.8
     facts:
-      stars: 11279
+      stars: 11280
       license: MIT
       last_commit: 2026-12-03
       last_release: 2026-12-01
@@ -125891,7 +125891,7 @@ entries:
     audience: Engineering teams self-hosting a shared background coding agent
     confidence: 0.85
     facts:
-      stars: 3542
+      stars: 3543
       license: MIT
       last_commit: 2026-12-03
       last_release: null
