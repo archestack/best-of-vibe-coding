@@ -22,7 +22,7 @@ Nx is a monorepo tool for TypeScript and polyglot codebases, with a core written
 <sub>no GPU · Needs Node.js, Nx Cloud (optional, for remote cache and self-healing CI) · [Repo](https://github.com/nrwl/nx) · [📖 Docs ↗](https://nx.dev/docs) · [🌐 Site ↗](https://nx.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nx/)</sub>
 
 <a name="playwright"></a>
-### 🥈 [playwright](https://github.com/microsoft/playwright) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 102k · Apache-2.0 · Dec 2026</sub>
+### 🥈 [playwright](https://github.com/microsoft/playwright) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 102k · Apache-2.0 · Dec 2026</sub>
 
 **Cross-browser automation and end-to-end test framework for Chromium, Firefox and WebKit.**
 
@@ -39,7 +39,7 @@ Playwright drives Chromium, Firefox and WebKit through one API, used for end-to-
 <sub>no GPU · Needs Node.js, Browser binaries via npx playwright install · [Repo](https://github.com/microsoft/playwright) · [📖 Docs ↗](https://playwright.dev/docs/intro) · [🌐 Site ↗](https://playwright.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/playwright/)</sub>
 
 <a name="open-code-review"></a>
-### 🥉 [open-code-review](https://github.com/alibaba/open-code-review) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 58k · Apache-2.0 · Dec 2026</sub>
+### 🥉 [alibaba/open-code-review](https://github.com/alibaba/open-code-review) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 58k · Apache-2.0 · Dec 2026</sub>
 
 **Go CLI that reviews Git diffs with an LLM agent and line-level comments.**
 
@@ -57,7 +57,7 @@ Open Code Review (`ocr`) reads a Git diff, bundles related files into sub-agent 
 <sub>no GPU · Needs Git >= 2.41, LLM provider endpoint (unless delegation mode), Node.js/npm (for npm install) · Models: Built-in and custom LLM providers, Host agent models in delegation mode · [Repo](https://github.com/alibaba/open-code-review) · [🌐 Site ↗](https://open-codereview.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-code-review/)</sub>
 
 <a name="infracost"></a>
-### #&#8288;4 [infracost](https://github.com/infracost/infracost) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;4 [infracost](https://github.com/infracost/infracost) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Dec 2026</sub>
 
 **Cloud cost estimates for Terraform and CloudFormation in the terminal, editor and PRs.**
 
@@ -93,7 +93,7 @@ PR-Agent posts AI-generated PR descriptions, reviews, code suggestions and Q&A a
 <sub>no GPU · Docker + Compose · Needs LLM provider API key (e.g. OpenAI), Git provider token · Models: OpenAI GPT, Anthropic Claude, Google Gemini, DeepSeek, Mistral · [Repo](https://github.com/the-pr-agent/pr-agent) · [📖 Docs ↗](https://docs.pr-agent.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pr-agent/)</sub>
 
 <a name="mobile-dev-inc-maestro"></a>
-### #&#8288;6 [mobile-dev-inc/maestro](https://github.com/mobile-dev-inc/maestro) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;6 [mobile-dev-inc/maestro](https://github.com/mobile-dev-inc/maestro) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Dec 2026</sub>
 
 **YAML-based UI and end-to-end test framework for Android, iOS and web.**
 
@@ -129,7 +129,7 @@ React Doctor is an npx-run CLI that applies deterministic rules to React code an
 <sub>no GPU · Needs Node.js (npx) · [Repo](https://github.com/millionco/react-doctor) · [📖 Docs ↗](https://react.doctor/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/react-doctor/)</sub>
 
 <a name="bend"></a>
-### #&#8288;8 [bend](https://github.com/bendlang/bend) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;8 [bend](https://github.com/bendlang/bend) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · Apache-2.0 · Dec 2026</sub>
 
 **Dependent-typed language where AI-written code must prove rules in LAWS.bend.**
 
@@ -147,7 +147,7 @@ Bend 2 is a Python-like language with dependent types and a proof checker, compi
 <sub>GPU optional · Needs clang 14+ (19+ for GPU calls), Metal or CUDA 12 for GPU, X11 and ALSA headers (Linux, window/audio) · [Repo](https://github.com/bendlang/bend) · [▶️ Demo ↗](https://bend-lang.com/#lab) · [🌐 Site ↗](https://bend-lang.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bend/)</sub>
 
 <a name="e2e"></a>
-### #&#8288;9 [e2e](https://github.com/tester-army/e2e) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;9 [e2e](https://github.com/tester-army/e2e) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
 
 **Agent-driven end-to-end testing for web and mobile apps.**
 
@@ -165,7 +165,7 @@ TypeScript test runner that mixes natural-language agent steps (agent.act, agent
 <sub>Needs Node.js, Playwright, agent-device · Models: Claude Code (via ACP), Codex (via ACP), API key providers, local models · [Repo](https://github.com/tester-army/e2e) · [📖 Docs ↗](https://e2e.com/docs) · [🌐 Site ↗](https://e2e.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/e2e/)</sub>
 
 <a name="phpstan"></a>
-### #&#8288;10 [phpstan](https://github.com/phpstan/phpstan) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Dec 2026</sub>
+### #&#8288;10 [phpstan](https://github.com/phpstan/phpstan) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Dec 2026</sub>
 
 **Static analyzer that finds bugs in PHP code without running it.**
 
@@ -183,7 +183,7 @@ PHPStan checks PHP code for type and logic errors before execution, using PHPDoc
 <sub>no GPU · Docker · [Repo](https://github.com/phpstan/phpstan) · [▶️ Demo ↗](https://phpstan.org/try) · [📖 Docs ↗](https://phpstan.org/user-guide/getting-started) · [🌐 Site ↗](https://phpstan.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/phpstan/)</sub>
 
 <a name="knip"></a>
-### #&#8288;11 [knip](https://github.com/webpro-nl/knip) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · ISC · Dec 2026</sub>
+### #&#8288;11 [knip](https://github.com/webpro-nl/knip) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · ISC · Dec 2026</sub>
 
 **Finds unused dependencies, exports and files in JavaScript and TypeScript projects.**
 
@@ -200,7 +200,7 @@ Knip is a linter for JavaScript and TypeScript projects that reports unused depe
 <sub>no GPU · Needs npm · [Repo](https://github.com/webpro-nl/knip) · [📖 Docs ↗](https://knip.dev/overview/getting-started) · [🌐 Site ↗](https://knip.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/knip/)</sub>
 
 <a name="no-mistakes"></a>
-### #&#8288;12 [no-mistakes](https://github.com/kunchenguid/no-mistakes) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Dec 2026</sub>
+### #&#8288;12 [no-mistakes](https://github.com/kunchenguid/no-mistakes) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Dec 2026</sub>
 
 **Local git proxy that runs an AI review, test and lint pipeline before opening a PR.**
 
@@ -217,44 +217,8 @@ no-mistakes adds a `no-mistakes` git remote in front of your real one. Pushing t
 
 <sub>Needs git, a supported coding agent CLI (claude, codex, opencode, etc.) · Models: claude, codex, grok, rovodev, opencode · [Repo](https://github.com/kunchenguid/no-mistakes) · [📖 Docs ↗](https://kunchenguid.github.io/no-mistakes/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/no-mistakes/)</sub>
 
-<a name="midscene"></a>
-### #&#8288;13 [midscene](https://github.com/web-infra-dev/midscene) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · MIT · Dec 2026</sub>
-
-**Vision-based E2E testing in natural language for web, mobile and desktop.**
-
-Midscene.js drives web, Android, iOS, HarmonyOS and desktop UIs from screenshots using a vision model, so tests are written as natural-language steps and assertions instead of selectors. Tests can be YAML cases run by Midscene Test (@midscene/test) or agent calls such as aiAct and aiAssert inside Playwright, Puppeteer, Vitest or Rstest. It produces HTML reports with screenshots and the model's decisions.
-
-- **+** Locates elements from screenshots, so canvas, icon-only buttons and cross-origin iframes need no selectors
-- **+** Same agent API across web, Android, iOS, HarmonyOS and desktop
-- **+** Step-level HTML reports with screenshots, plus summary.json for scripts and AI agents
-- **+** Works with GPT, Qwen, Doubao, DeepSeek, Gemini, Kimi, including self-hostable models
-- **−** Requires a configured vision-capable model; runs depend on model API calls or self-hosting
-- **−** Python and Java SDKs are community projects, not part of the main repo
-- **−** Assertions are model judgments, so results can vary between runs and models
-- **−** iOS needs WebDriverAgent and Android needs ADB, adding device setup
-
-<sub>Needs Vision-language model API or self-hosted model, Playwright or Puppeteer (web), ADB (Android), WebDriverAgent (iOS), HDC (HarmonyOS) · Models: GPT, Qwen, Doubao Seed, DeepSeek, Gemini · [Repo](https://github.com/web-infra-dev/midscene) · [📖 Docs ↗](https://midscenejs.com/) · [🌐 Site ↗](https://midscenejs.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/midscene/)</sub>
-
-<a name="hunk"></a>
-### #&#8288;14 [hunk](https://github.com/modem-dev/hunk) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.9k · MIT · Nov 2026</sub>
-
-**Terminal diff viewer for reviewing code changes, with inline agent notes.**
-
-Hunk is an interactive terminal diff viewer built on OpenTUI. It opens a multi-file review stream with a sidebar for Git, Jujutsu and Sapling changes, GitHub PRs (`hunk gh`), raw patches or two files, in split, unified or auto layout. A review skill lets a coding agent attach notes to a live session. It also runs as a Git pager and has a browser view.
-
-- **+** Opens Git, Jujutsu, Sapling, GitHub PRs, patches from stdin, or two plain files
-- **+** Agents can annotate a live session through the hunk-review skill
-- **+** Works as a pager for git, jj and Sapling, with watch mode
-- **+** Standalone binary via install script, Homebrew or mise; npm needs Node.js 22+
-- **−** No structural diffing; its comparison table marks this as unsupported
-- **−** No prebuilt binaries for Windows arm64 or musl Linux such as Alpine
-- **−** GitHub Enterprise is not supported by `hunk gh`
-- **−** Extension API is experimental and may break between minor releases
-
-<sub>no GPU · Needs Git (recommended), Node.js 22+ (npm install only) · [Repo](https://github.com/modem-dev/hunk) · [📖 Docs ↗](https://hunk.dev/docs/) · [🌐 Site ↗](https://hunk.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hunk/)</sub>
-
 <a name="larastan"></a>
-### #&#8288;15 [larastan](https://github.com/larastan/larastan) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Nov 2026</sub>
+### #&#8288;13 [larastan](https://github.com/larastan/larastan) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Nov 2026</sub>
 
 **PHPStan extension that finds type errors and bugs in Laravel code.**
 
@@ -272,7 +236,7 @@ Larastan is a PHPStan extension for Laravel, installed as a Composer dev depende
 <sub>no GPU · Needs PHP 8.2+, Laravel 11.15+, Composer, PHPStan · [Repo](https://github.com/larastan/larastan) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/larastan/)</sub>
 
 <a name="keploy"></a>
-### #&#8288;16 [keploy](https://github.com/keploy/keploy) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;14 [keploy](https://github.com/keploy/keploy) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · Apache-2.0 · Dec 2026</sub>
 
 **Records API traffic with eBPF and replays it as tests and mocks.**
 
@@ -289,26 +253,44 @@ Keploy records API calls, database queries and queue events by capturing traffic
 
 <sub>no GPU · Docker · [Repo](https://github.com/keploy/keploy) · [📖 Docs ↗](https://keploy.io/docs/) · [🌐 Site ↗](https://keploy.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/keploy/)</sub>
 
-<a name="codex-security"></a>
-### #&#8288;17 [codex-security](https://github.com/openai/codex-security) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
+<a name="midscene"></a>
+### #&#8288;15 [midscene](https://github.com/web-infra-dev/midscene) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · MIT · Dec 2026</sub>
 
-**Vulnerability scanner, validator and patcher with a CLI, TypeScript SDK and Codex plugin.**
+**Vision-based E2E testing in natural language for web, mobile and desktop.**
 
-Codex Security scans repositories, paths or Git diffs for vulnerabilities, validates candidate findings, generates patches and verifies existing fixes. It runs as a Codex plugin, as the `cs` CLI (`@openai/codex-security`), through a TypeScript SDK, or as a GitHub Action. Results can be exported as SARIF, JSON or CSV, or sent to Linear, Jira or GitHub.
+Midscene.js drives web, Android, iOS, HarmonyOS and desktop UIs from screenshots using a vision model, so tests are written as natural-language steps and assertions instead of selectors. Tests can be YAML cases run by Midscene Test (@midscene/test) or agent calls such as aiAct and aiAssert inside Playwright, Puppeteer, Vitest or Rstest. It produces HTML reports with screenshots and the model's decisions.
 
-- **+** Scans whole repos, selected paths, or diffs against a base revision
-- **+** Exports SARIF, JSON and CSV; integrates with Linear, Jira, GitHub and ServiceNow
-- **+** Supports OpenAI, Amazon Bedrock, OpenRouter, Fireworks AI and Cheaper Inference
-- **+** Ships a GitHub Action, SDK and Docker Compose setup for bulk scans
-- **−** Requires Node.js 22.13+/24/26 and Python 3.10+ installed
-- **−** Needs an OpenAI login or API key, or other provider credentials
-- **−** Some cyber requests and protected findings need Trusted Access for Cyber
-- **−** Local serve command and browser dashboard have been removed
+- **+** Locates elements from screenshots, so canvas, icon-only buttons and cross-origin iframes need no selectors
+- **+** Same agent API across web, Android, iOS, HarmonyOS and desktop
+- **+** Step-level HTML reports with screenshots, plus summary.json for scripts and AI agents
+- **+** Works with GPT, Qwen, Doubao, DeepSeek, Gemini, Kimi, including self-hostable models
+- **−** Requires a configured vision-capable model; runs depend on model API calls or self-hosting
+- **−** Python and Java SDKs are community projects, not part of the main repo
+- **−** Assertions are model judgments, so results can vary between runs and models
+- **−** iOS needs WebDriverAgent and Android needs ADB, adding device setup
 
-<sub>no GPU · Docker + Compose · Needs Node.js 22.13+, Python 3.10+, OpenAI API key or other provider credentials · Models: OpenAI, Amazon Bedrock, OpenRouter, Fireworks AI, Cheaper Inference · [Repo](https://github.com/openai/codex-security) · [📖 Docs ↗](https://learn.chatgpt.com/docs/security/cli) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codex-security/)</sub>
+<sub>Needs Vision-language model API or self-hosted model, Playwright or Puppeteer (web), ADB (Android), WebDriverAgent (iOS), HDC (HarmonyOS) · Models: GPT, Qwen, Doubao Seed, DeepSeek, Gemini · [Repo](https://github.com/web-infra-dev/midscene) · [📖 Docs ↗](https://midscenejs.com/) · [🌐 Site ↗](https://midscenejs.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/midscene/)</sub>
+
+<a name="hunk"></a>
+### #&#8288;16 [hunk](https://github.com/modem-dev/hunk) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.9k · MIT · Nov 2026</sub>
+
+**Terminal diff viewer for reviewing code changes, with inline agent notes.**
+
+Hunk is an interactive terminal diff viewer built on OpenTUI. It opens a multi-file review stream with a sidebar for Git, Jujutsu and Sapling changes, GitHub PRs (`hunk gh`), raw patches or two files, in split, unified or auto layout. A review skill lets a coding agent attach notes to a live session. It also runs as a Git pager and has a browser view.
+
+- **+** Opens Git, Jujutsu, Sapling, GitHub PRs, patches from stdin, or two plain files
+- **+** Agents can annotate a live session through the hunk-review skill
+- **+** Works as a pager for git, jj and Sapling, with watch mode
+- **+** Standalone binary via install script, Homebrew or mise; npm needs Node.js 22+
+- **−** No structural diffing; its comparison table marks this as unsupported
+- **−** No prebuilt binaries for Windows arm64 or musl Linux such as Alpine
+- **−** GitHub Enterprise is not supported by `hunk gh`
+- **−** Extension API is experimental and may break between minor releases
+
+<sub>no GPU · Needs Git (recommended), Node.js 22+ (npm install only) · [Repo](https://github.com/modem-dev/hunk) · [📖 Docs ↗](https://hunk.dev/docs/) · [🌐 Site ↗](https://hunk.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hunk/)</sub>
 
 <a name="mockserver-monorepo"></a>
-### #&#8288;18 [mockserver-monorepo](https://github.com/mock-server/mockserver-monorepo) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;17 [mockserver-monorepo](https://github.com/mock-server/mockserver-monorepo) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · Apache-2.0 · Dec 2026</sub>
 
 **HTTP mock server and recording proxy for testing service dependencies.**
 
@@ -325,8 +307,44 @@ MockServer mocks, proxies and records HTTP(S) dependencies on a single port, aut
 
 <sub>no GPU · Docker · Needs Java 17+ (bundled in Docker image) · Models: OpenAI, Anthropic, Gemini, Bedrock, Azure OpenAI · port 1080 · [Repo](https://github.com/mock-server/mockserver-monorepo) · [📖 Docs ↗](https://www.mock-server.com/) · [🌐 Site ↗](https://www.mock-server.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mockserver-monorepo/)</sub>
 
+<a name="codex-security"></a>
+### #&#8288;18 [codex-security](https://github.com/openai/codex-security) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
+
+**Vulnerability scanner, validator and patcher with a CLI, TypeScript SDK and Codex plugin.**
+
+Codex Security scans repositories, paths or Git diffs for vulnerabilities, validates candidate findings, generates patches and verifies existing fixes. It runs as a Codex plugin, as the `cs` CLI (`@openai/codex-security`), through a TypeScript SDK, or as a GitHub Action. Results can be exported as SARIF, JSON or CSV, or sent to Linear, Jira or GitHub.
+
+- **+** Scans whole repos, selected paths, or diffs against a base revision
+- **+** Exports SARIF, JSON and CSV; integrates with Linear, Jira, GitHub and ServiceNow
+- **+** Supports OpenAI, Amazon Bedrock, OpenRouter, Fireworks AI and Cheaper Inference
+- **+** Ships a GitHub Action, SDK and Docker Compose setup for bulk scans
+- **−** Requires Node.js 22.13+/24/26 and Python 3.10+ installed
+- **−** Needs an OpenAI login or API key, or other provider credentials
+- **−** Some cyber requests and protected findings need Trusted Access for Cyber
+- **−** Local serve command and browser dashboard have been removed
+
+<sub>no GPU · Docker + Compose · Needs Node.js 22.13+, Python 3.10+, OpenAI API key or other provider credentials · Models: OpenAI, Amazon Bedrock, OpenRouter, Fireworks AI, Cheaper Inference · [Repo](https://github.com/openai/codex-security) · [📖 Docs ↗](https://learn.chatgpt.com/docs/security/cli) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codex-security/)</sub>
+
+<a name="prek"></a>
+### #&#8288;19 [prek](https://github.com/j178/prek) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.9k · MIT · Dec 2026</sub>
+
+**Rust reimplementation of pre-commit that runs Git hooks from a single binary.**
+
+prek runs hooks such as formatters, linters and secret scanners before commit, on demand, or in CI, and installs the toolchains those hooks need. It reads existing pre-commit YAML configs as a drop-in replacement and also supports a native prek.toml. It is not an AI tool itself, though the README mentions an installable skill so agents can use it.
+
+- **+** Single Rust binary, no Python or other runtime required
+- **+** Reads existing pre-commit configs and hooks without changes
+- **+** Workspace mode for monorepos with concurrent runs of independent projects
+- **+** Uses uv for Python environments and shares toolchains across hooks
+- **−** Not AI-specific; it is a general hook runner, so it fits this list loosely
+- **−** Built-in Rust hooks cover only some common hooks, not the full pre-commit ecosystem
+- **−** Building from source needs Rust 1.97 or newer
+- **−** Native prek.toml config is not portable to the original pre-commit
+
+<sub>no GPU · Docker · [Repo](https://github.com/j178/prek) · [📖 Docs ↗](https://prek.j178.dev/) · [🌐 Site ↗](https://prek.j178.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/prek/)</sub>
+
 <a name="qawolf-cli"></a>
-### #&#8288;19 [qawolf/cli](https://github.com/qawolf/cli) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;20 [qawolf/cli](https://github.com/qawolf/cli) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Dec 2026</sub>
 
 **CLI to run, pull and inspect QA Wolf end-to-end test flows.**
 
@@ -344,7 +362,7 @@ Command-line client for the QA Wolf testing platform. It runs flows locally from
 <sub>no GPU · Needs QA Wolf account, Node.js 24.14.1+ (unless using standalone binary) · [Repo](https://github.com/qawolf/cli) · [📖 Docs ↗](https://docs.qawolf.com) · [🌐 Site ↗](https://www.qawolf.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/qawolf-cli/)</sub>
 
 <a name="pest"></a>
-### #&#8288;20 [pest](https://github.com/pestphp/pest) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Nov 2026</sub>
+### #&#8288;21 [pest](https://github.com/pestphp/pest) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Dec 2026</sub>
 
 **Testing framework for PHP projects, built for developers and AI agents.**
 
@@ -359,44 +377,8 @@ Pest is a PHP testing framework distributed through Composer and Packagist, now 
 
 <sub>no GPU · Needs PHP, Composer · [Repo](https://github.com/pestphp/pest) · [📖 Docs ↗](https://pestphp.com/docs/pest5-now-available) · [🌐 Site ↗](https://pestphp.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pest/)</sub>
 
-<a name="prek"></a>
-### #&#8288;21 [prek](https://github.com/j178/prek) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.9k · MIT · Dec 2026</sub>
-
-**Rust reimplementation of pre-commit that runs Git hooks from a single binary.**
-
-prek runs hooks such as formatters, linters and secret scanners before commit, on demand, or in CI, and installs the toolchains those hooks need. It reads existing pre-commit YAML configs as a drop-in replacement and also supports a native prek.toml. It is not an AI tool itself, though the README mentions an installable skill so agents can use it.
-
-- **+** Single Rust binary, no Python or other runtime required
-- **+** Reads existing pre-commit configs and hooks without changes
-- **+** Workspace mode for monorepos with concurrent runs of independent projects
-- **+** Uses uv for Python environments and shares toolchains across hooks
-- **−** Not AI-specific; it is a general hook runner, so it fits this list loosely
-- **−** Built-in Rust hooks cover only some common hooks, not the full pre-commit ecosystem
-- **−** Building from source needs Rust 1.97 or newer
-- **−** Native prek.toml config is not portable to the original pre-commit
-
-<sub>no GPU · Docker · [Repo](https://github.com/j178/prek) · [📖 Docs ↗](https://prek.j178.dev/) · [🌐 Site ↗](https://prek.j178.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/prek/)</sub>
-
-<a name="ginkgo"></a>
-### #&#8288;22 [ginkgo](https://github.com/onsi/ginkgo) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.1k · MIT · Dec 2026</sub>
-
-**BDD-style testing framework for Go with a spec DSL and CLI.**
-
-Ginkgo is a Go testing framework built on the standard `testing` package. It provides nestable Describe, Context and When containers, setup nodes and It subjects, and pairs with the Gomega matcher library. The `ginkgo` CLI runs suites in random order or in parallel (`ginkgo -p`), filters by label, and writes machine-readable reports. The repo also ships Claude Code skills as a plugin.
-
-- **+** Parallel spec runs with `ginkgo -p` and reproducible random ordering
-- **+** Per-spec timeouts and context cancellation help prevent hung suites
-- **+** Labels and CLI filters run subsets of specs; reports export in several machine-readable formats
-- **+** `ginkgo watch` reruns specs on file changes
-- **−** Go only; the DSL differs from plain `go test` table-driven style
-- **−** Needs the separate Gomega library for its assertion matchers
-- **−** Parallel suites require following specific patterns to avoid shared-state conflicts
-- **−** Nested closure DSL can be harder to navigate than flat Go tests
-
-<sub>no GPU · Needs Go, Gomega · [Repo](https://github.com/onsi/ginkgo) · [📖 Docs ↗](https://onsi.github.io/ginkgo/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ginkgo/)</sub>
-
 <a name="wrkflw"></a>
-### #&#8288;23 [wrkflw](https://github.com/bahdotsh/wrkflw) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Nov 2026</sub>
+### #&#8288;22 [wrkflw](https://github.com/bahdotsh/wrkflw) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Nov 2026</sub>
 
 **Validate and run GitHub Actions and GitLab CI workflows locally from a CLI.**
 
@@ -413,26 +395,26 @@ wrkflw is a Rust command-line tool that validates GitHub Actions, Gitea and GitL
 
 <sub>no GPU · Docker · Needs Docker or Podman (optional), Kubernetes cluster (optional), git (optional) · [Repo](https://github.com/bahdotsh/wrkflw) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wrkflw/)</sub>
 
-<a name="docker-android"></a>
-### #&#8288;24 [docker-android](https://github.com/budtmo/docker-android) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · custom license · Nov 2026</sub>
+<a name="ginkgo"></a>
+### #&#8288;23 [ginkgo](https://github.com/onsi/ginkgo) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.1k · MIT · Dec 2026</sub>
 
-**Android emulator in a container with web VNC, for app builds and UI tests.**
+**BDD-style testing framework for Go with a spec DSL and CLI.**
 
-Runs an Android emulator (API 28 to 34, with Samsung Galaxy and Nexus device profiles) inside Docker, viewable through a noVNC page on port 6080 and controllable from the host with adb connect. It is used to build Android projects and run Appium or Espresso UI tests, and it has a beta MCP server image. The AI-agent feature and newer Android versions are in a separate sponsor-only Pro image.
+Ginkgo is a Go testing framework built on the standard `testing` package. It provides nestable Describe, Context and When containers, setup nodes and It subjects, and pairs with the Gomega matcher library. The `ginkgo` CLI runs suites in random order or in parallel (`ginkgo -p`), filters by label, and writes machine-readable reports. The repo also ships Claude Code skills as a plugin.
 
-- **+** Separate images per Android version, 9.0 to 14.0, plus a Genymotion image
-- **+** Browser VNC on port 6080 and adb connect from the host
-- **+** Documented use cases for Appium, Jenkins, SMS simulation and cloud deployment
-- **+** Beta MCP server and Appium MCP image for agent-driven testing
-- **−** Needs /dev/kvm; runs on Ubuntu hosts only, other OSes need an Ubuntu VM
-- **−** AI agent, headless mode, proxy and Android 15+ are Pro-only, for sponsors
-- **−** Emulator state is discarded on restart unless /home/androidusr is mounted
-- **−** Normal edition includes user-behavior analytics, which Pro disables
+- **+** Parallel spec runs with `ginkgo -p` and reproducible random ordering
+- **+** Per-spec timeouts and context cancellation help prevent hung suites
+- **+** Labels and CLI filters run subsets of specs; reports export in several machine-readable formats
+- **+** `ginkgo watch` reruns specs on file changes
+- **−** Go only; the DSL differs from plain `go test` table-driven style
+- **−** Needs the separate Gomega library for its assertion matchers
+- **−** Parallel suites require following specific patterns to avoid shared-state conflicts
+- **−** Nested closure DSL can be harder to navigate than flat Go tests
 
-<sub>Docker · Needs Docker, KVM (/dev/kvm), Ubuntu host · Models: Ollama, vLLM · port 6080 · [Repo](https://github.com/budtmo/docker-android) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/docker-android/)</sub>
+<sub>no GPU · Needs Go, Gomega · [Repo](https://github.com/onsi/ginkgo) · [📖 Docs ↗](https://onsi.github.io/ginkgo/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ginkgo/)</sub>
 
 <a name="deepaudit"></a>
-### #&#8288;25 [deepaudit](https://github.com/lintsinghua/deepaudit) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;24 [deepaudit](https://github.com/lintsinghua/deepaudit) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · AGPL-3.0 · Dec 2026</sub>
 
 **Multi-agent code security auditor with sandboxed PoC verification of findings.**
 
@@ -449,8 +431,26 @@ DeepAudit runs Orchestrator, Recon, Analysis and Verification agents against an 
 
 <sub>GPU optional · Docker + Compose · Needs Docker, PostgreSQL, LLM provider or Ollama · Models: Ollama (Llama3, DeepSeek), cloud LLM APIs · [Repo](https://github.com/lintsinghua/deepaudit) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/deepaudit/)</sub>
 
+<a name="docker-android"></a>
+### #&#8288;25 [docker-android](https://github.com/budtmo/docker-android) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · custom license · Dec 2026</sub>
+
+**Android emulator in a container with web VNC, for app builds and UI tests.**
+
+Runs an Android emulator (API 28 to 34, with Samsung Galaxy and Nexus device profiles) inside Docker, viewable through a noVNC page on port 6080 and controllable from the host with adb connect. It is used to build Android projects and run Appium or Espresso UI tests, and it has a beta MCP server image. The AI-agent feature and newer Android versions are in a separate sponsor-only Pro image.
+
+- **+** Separate images per Android version, 9.0 to 14.0, plus a Genymotion image
+- **+** Browser VNC on port 6080 and adb connect from the host
+- **+** Documented use cases for Appium, Jenkins, SMS simulation and cloud deployment
+- **+** Beta MCP server and Appium MCP image for agent-driven testing
+- **−** Needs /dev/kvm; runs on Ubuntu hosts only, other OSes need an Ubuntu VM
+- **−** AI agent, headless mode, proxy and Android 15+ are Pro-only, for sponsors
+- **−** Emulator state is discarded on restart unless /home/androidusr is mounted
+- **−** Normal edition includes user-behavior analytics, which Pro disables
+
+<sub>Docker · Needs Docker, KVM (/dev/kvm), Ubuntu host · Models: Ollama, vLLM · port 6080 · [Repo](https://github.com/budtmo/docker-android) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/docker-android/)</sub>
+
 <a name="testsprite-cli"></a>
-### #&#8288;26 [testsprite-cli](https://github.com/testsprite/testsprite-cli) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;26 [testsprite-cli](https://github.com/testsprite/testsprite-cli) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · Apache-2.0 · Nov 2026</sub>
 
 **CLI that runs cloud end-to-end tests on your app and feeds failures to coding agents.**
 
@@ -468,7 +468,7 @@ Official CLI for the TestSprite testing service. You write test plans as JSON in
 <sub>no GPU · Needs TestSprite cloud account and API key, Node.js 20.19+, 22.13+ or 24+ · [Repo](https://github.com/testsprite/testsprite-cli) · [🌐 Site ↗](https://www.testsprite.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/testsprite-cli/)</sub>
 
 <a name="pr-lens"></a>
-### #&#8288;27 [pr-lens](https://github.com/coldteadotai/pr-lens) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Nov 2026</sub>
+### #&#8288;27 [pr-lens](https://github.com/coldteadotai/pr-lens) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (50) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Dec 2026</sub>
 
 **Architecture and data-flow maps for pull requests, posted as a PR comment.**
 
@@ -486,7 +486,7 @@ PR Lens reads a pull request diff and draws the touched components and the calls
 <sub>no GPU · Needs GitHub App, GitHub Actions, GitLab CI or Bitbucket Pipelines, LLM provider API key (Action, GitLab, CLI), Node.js / npx · Models: Gemini (default), OpenAI, OpenAI-compatible /chat/completions endpoints · [Repo](https://github.com/coldteadotai/pr-lens) · [▶️ Demo ↗](https://prlens.dev/gallery) · [🌐 Site ↗](https://prlens.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pr-lens/)</sub>
 
 <a name="tflint"></a>
-### #&#8288;28 [tflint](https://github.com/terraform-linters/tflint) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · MPL-2.0 · Dec 2026</sub>
+### #&#8288;28 [tflint](https://github.com/terraform-linters/tflint) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · MPL-2.0 · Dec 2026</sub>
 
 **Pluggable linter for Terraform configurations.**
 
@@ -503,26 +503,8 @@ TFLint is a Go command-line linter for Terraform code. The core is a plugin fram
 
 <sub>no GPU · Docker · Needs GitHub (plugin download via tflint --init) · [Repo](https://github.com/terraform-linters/tflint) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tflint/)</sub>
 
-<a name="front-end-checklist"></a>
-### #&#8288;29 [front-end-checklist](https://github.com/thedaviddias/front-end-checklist) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (98) · Freshness: active (99) · Maintenance: patchy (33) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 75k · MIT · Oct 2026</sub>
-
-**Front-end rules checklist with an MCP server for agent code review.**
-
-A corpus of 386 English front-end rules across 11 categories (HTML, CSS, JavaScript, performance, accessibility, SEO, security, images, testing, privacy, i18n), each with a priority level, remediation guidance and verification steps. It is readable on the website or in the README, and a hosted MCP server and installable skills let agents review code or audit public URLs against the same rules.
-
-- **+** 386 rules with Critical/High/Medium/Low priorities, grouped into 11 categories
-- **+** Hosted MCP server exposes 11 tools, including review_code, search_rules and audit_url
-- **+** Skills install with `npx skills add frontendchecklist/skills`, global or per rule
-- **+** MIT licensed; rules also usable as a plain README checklist without any tooling
-- **−** Content repo, not a linter: findings come from an agent applying the rules
-- **−** audit_url only handles public https:// pages
-- **−** Security, privacy and i18n categories are thin (22, 5 and 5 rules)
-- **−** MCP tool discovery can be lazy in some clients; the prompt must name the server
-
-<sub>no GPU · Needs MCP-compatible client, pnpm (for contributing) · safety checks passed 14 of 16 · [Repo](https://github.com/thedaviddias/front-end-checklist) · [📖 Docs ↗](https://frontendchecklist.io/mcp) · [🌐 Site ↗](https://frontendchecklist.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/front-end-checklist/)</sub>
-
 <a name="testkube"></a>
-### #&#8288;30 [testkube](https://github.com/kubeshop/testkube) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (38) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · custom license · Dec 2026</sub>
+### #&#8288;29 [testkube](https://github.com/kubeshop/testkube) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · custom license · Dec 2026</sub>
 
 **Kubernetes-native runner that executes any test tool as a workflow in-cluster.**
 
@@ -539,8 +521,26 @@ Testkube runs API, E2E, performance, security and infrastructure tests as TestWo
 
 <sub>no GPU · Needs Kubernetes, Helm · [Repo](https://github.com/kubeshop/testkube) · [📖 Docs ↗](https://docs.testkube.io/) · [🌐 Site ↗](https://testkube.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/testkube/)</sub>
 
+<a name="front-end-checklist"></a>
+### #&#8288;30 [front-end-checklist](https://github.com/thedaviddias/front-end-checklist) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (99) · Freshness: active (99) · Maintenance: patchy (33) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 75k · MIT · Oct 2026</sub>
+
+**Front-end rules checklist with an MCP server for agent code review.**
+
+A corpus of 386 English front-end rules across 11 categories (HTML, CSS, JavaScript, performance, accessibility, SEO, security, images, testing, privacy, i18n), each with a priority level, remediation guidance and verification steps. It is readable on the website or in the README, and a hosted MCP server and installable skills let agents review code or audit public URLs against the same rules.
+
+- **+** 386 rules with Critical/High/Medium/Low priorities, grouped into 11 categories
+- **+** Hosted MCP server exposes 11 tools, including review_code, search_rules and audit_url
+- **+** Skills install with `npx skills add frontendchecklist/skills`, global or per rule
+- **+** MIT licensed; rules also usable as a plain README checklist without any tooling
+- **−** Content repo, not a linter: findings come from an agent applying the rules
+- **−** audit_url only handles public https:// pages
+- **−** Security, privacy and i18n categories are thin (22, 5 and 5 rules)
+- **−** MCP tool discovery can be lazy in some clients; the prompt must name the server
+
+<sub>no GPU · Needs MCP-compatible client, pnpm (for contributing) · safety checks passed 14 of 16 · [Repo](https://github.com/thedaviddias/front-end-checklist) · [📖 Docs ↗](https://frontendchecklist.io/mcp) · [🌐 Site ↗](https://frontendchecklist.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/front-end-checklist/)</sub>
+
 <a name="solopi"></a>
-### #&#8288;31 [solopi](https://github.com/alipay/solopi) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;31 [solopi](https://github.com/alipay/solopi) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · Apache-2.0 · Dec 2026</sub>
 
 **Mobile app test automation with Android record/replay and an agent execution harness.**
 
@@ -558,7 +558,7 @@ SoloPi records and replays UI flows on real Android devices, usually without add
 <sub>Needs adb, Node.js 22.14.0 (Desktop), npm, Python 3.9+, Android device with USB debugging · [Repo](https://github.com/alipay/solopi) · [🌐 Site ↗](https://www.solopi.cn/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/solopi/)</sub>
 
 <a name="reticle"></a>
-### #&#8288;32 [reticle](https://github.com/reticlehq/reticle) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;32 [reticle](https://github.com/reticlehq/reticle) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
 
 **MCP tools that let coding agents verify a running app and return pass, fail or unknown.**
 
@@ -576,7 +576,7 @@ Reticle adds a dev-only SDK to your web or desktop app and exposes reticle_* MCP
 <sub>no GPU · Needs Node 20.11+, Chromium browser, MCP-capable coding agent · port 4400 · [Repo](https://github.com/reticlehq/reticle) · [▶️ Demo ↗](https://player.mux.com/ap7hnnu4j36BRV6wEcop1NZVpJTjVSedxpW1AaXdD3I) · [📖 Docs ↗](https://docs.reticle.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/reticle/)</sub>
 
 <a name="super-linter"></a>
-### #&#8288;33 [super-linter](https://github.com/super-linter/super-linter) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Nov 2026</sub>
+### #&#8288;33 [super-linter](https://github.com/super-linter/super-linter) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Nov 2026</sub>
 
 **Bundle of linters and formatters for many languages, run in CI.**
 
@@ -594,7 +594,7 @@ Super-linter packages linters and formatters for dozens of languages and file ty
 <sub>no GPU · Docker · Needs Docker or other OCI-compatible container runtime · [Repo](https://github.com/super-linter/super-linter) · [🌐 Site ↗](https://github.com/marketplace/actions/super-linter) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/super-linter/)</sub>
 
 <a name="crit"></a>
-### #&#8288;34 [crit](https://github.com/tomasz-tomczyk/crit) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
+### #&#8288;34 [crit](https://github.com/tomasz-tomczyk/crit) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (36) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
 
 **Browser UI for commenting on a coding agent's plans, diffs and running apps.**
 
@@ -612,7 +612,7 @@ Crit is a single Go binary that opens a local browser review UI for markdown pla
 <sub>no GPU · Needs git, gh (GitHub PR sync), glab (GitLab MR sync), a coding agent CLI · [Repo](https://github.com/tomasz-tomczyk/crit) · [🌐 Site ↗](https://crit.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/crit/)</sub>
 
 <a name="wemake-python-styleguide"></a>
-### #&#8288;35 [wemake-python-styleguide](https://github.com/wemake-services/wemake-python-styleguide) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Nov 2026</sub>
+### #&#8288;35 [wemake-python-styleguide](https://github.com/wemake-services/wemake-python-styleguide) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Nov 2026</sub>
 
 **Strict flake8 plugin that enforces simple, uniform Python and flags complex code.**
 
@@ -630,7 +630,7 @@ wemake-python-styleguide is a flake8 plugin with WPS-prefixed rules for code com
 <sub>no GPU · Docker · Needs flake8, ruff (recommended companion) · [Repo](https://github.com/wemake-services/wemake-python-styleguide) · [▶️ Demo ↗](https://wps.orsinium.dev) · [📖 Docs ↗](https://wemake-python-styleguide.rtfd.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wemake-python-styleguide/)</sub>
 
 <a name="kodus-ai"></a>
-### #&#8288;36 [kodus-ai](https://github.com/kodustech/kodus-ai) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (38) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · custom license · Dec 2026</sub>
+### #&#8288;36 [kodus-ai](https://github.com/kodustech/kodus-ai) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · custom license · Dec 2026</sub>
 
 **AI pull request reviewer for GitHub, GitLab, Bitbucket, Azure DevOps and Forgejo.**
 
@@ -648,7 +648,7 @@ Kodus reviews pull requests with an LLM you configure (bring your own key for Op
 <sub>RAM ≥ 8 GB · no GPU · Docker + Compose · Needs Docker, LLM provider API key or OpenAI-compatible endpoint · Models: OpenAI, Anthropic, Google Gemini, Vertex AI, Novita · [Repo](https://github.com/kodustech/kodus-ai) · [📖 Docs ↗](https://docs.kodus.io) · [🌐 Site ↗](https://kodus.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kodus-ai/)</sub>
 
 <a name="mobile-agent-testers"></a>
-### #&#8288;37 [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Dec 2026</sub>
+### #&#8288;37 [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Dec 2026</sub>
 
 **Parallel Claude Code agents test mobile apps on emulators in GitHub Actions.**
 
@@ -666,7 +666,7 @@ A GitHub template repo that runs up to 20 Claude Code agents in parallel, each o
 <sub>no GPU · Needs GitHub Actions, gh CLI, Claude Code, Anthropic API key or Claude subscription, AXe, android-emulator-runner · Models: Claude, Claude Haiku, OpenRouter, DeepSeek, Kimi · [Repo](https://github.com/pierridotite/mobile-agent-testers) · [▶️ Demo ↗](https://pierridotite.github.io/mobile-agent-testers/) · [📖 Docs ↗](https://github.com/pierridotite/mobile-agent-testers/blob/main/docs/configuration.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mobile-agent-testers/)</sub>
 
 <a name="git-lrc"></a>
-### #&#8288;38 [git-lrc](https://github.com/hexmostech/git-lrc) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (34) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · custom license · Nov 2026</sub>
+### #&#8288;38 [git-lrc](https://github.com/hexmostech/git-lrc) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (37) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · custom license · Nov 2026</sub>
 
 **Git pre-commit hook that runs an AI review on each staged diff.**
 
@@ -684,7 +684,7 @@ git-lrc is a Go CLI that hooks into git commit and sends the staged diff to an A
 <sub>no GPU · Needs LiveReview account (Hexmos sign-in), Gemini API key or other AI provider key, codebase-memory-mcp (optional, auto-installed for risk scoring) · Models: Gemini, OpenAI, Claude, DeepSeek, OpenRouter · [Repo](https://github.com/hexmostech/git-lrc) · [🌐 Site ↗](https://hexmos.com/livereview/git-lrc/pricing/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/git-lrc/)</sub>
 
 <a name="alumnium"></a>
-### #&#8288;39 [alumnium](https://github.com/alumnium-hq/alumnium) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Dec 2026</sub>
+### #&#8288;39 [alumnium](https://github.com/alumnium-hq/alumnium) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Dec 2026</sub>
 
 **AI-driven end-to-end test library and MCP server for web and mobile apps.**
 
@@ -700,26 +700,26 @@ Alumnium wraps Selenium, Playwright, Appium or Maestro so tests can be written a
 
 <sub>Docker · Needs LLM provider API key (OpenAI in examples), Selenium, Playwright, Appium or Maestro · Models: OpenAI · [Repo](https://github.com/alumnium-hq/alumnium) · [📖 Docs ↗](https://alumnium.ai/docs/) · [🌐 Site ↗](https://alumnium.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/alumnium/)</sub>
 
-<a name="0security"></a>
-### #&#8288;40 [0security](https://github.com/0sec-labs/0security) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+<a name="codediff-nvim"></a>
+### #&#8288;40 [codediff.nvim](https://github.com/esmuellert/codediff.nvim) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Dec 2026</sub>
 
-**CLI and web console that scans code for vulnerabilities and opens fix PRs.**
+**Neovim diff viewer for reviewing coding-agent changes as they land.**
 
-0security is a single-binary CLI that runs a static scan (foxguard) and then has a model review the code, keeping one list of findings. It opens one branch and pull request per fix after running your tests. It also audits dependencies via SBOM and checks AI apps, MCP servers and agent configs. It uses your own model keys, with an optional local web console and a GitHub Action for PR checks.
+codediff.nvim is a Neovim plugin that shows VSCode-style side-by-side or inline diffs with line- and character-level highlighting. It watches the repository so changes made by a background coding agent appear live, and lets you stage, unstage or discard files and hunks. It also covers revision, PR and history review, plus merge conflict resolution per block or whole file.
 
-- **+** One branch and PR per fix, tests run first, never pushes to the base branch
-- **+** Imports SARIF and GitHub alerts, so other scanners' findings share one triage list
-- **+** Any model provider with your own key; can run with no outbound network except the model
-- **+** CI templates for GitHub, GitLab, Bitbucket, Jenkins and Azure Pipelines
-- **−** Signed evidence, shared findings, SAML, SCIM and audit logs need the enterprise license
-- **−** Default scan stops at a $5 model budget, so large repos need a higher limit
-- **−** Installed by piping a curl script into bash; Docker install is only in external docs
-- **−** enterprise/ directory is under a separate license and needs a key in production
+- **+** Explorer auto-refreshes via file watching with polling fallback, so agent edits show up live
+- **+** Stage, unstage or discard per file or per hunk from the review view
+- **+** Prebuilt diff library downloads automatically; no compiler needed
+- **+** Built-in merge conflict view with per-block and whole-file accept keymaps
+- **−** Works only inside Neovim; no standalone or GUI mode
+- **−** Gutter signs require Neovim 0.10 or newer
+- **−** Core diff is a native library downloaded from GitHub releases on first use
+- **−** Line stats and move detection are off by default and must be enabled
 
-<sub>no GPU · Docker + Compose · Needs Model provider API key (e.g. OPENAI_API_KEY), foxguard (installed by installer) · Models: OpenAI, any model provider (see docs) · [Repo](https://github.com/0sec-labs/0security) · [📖 Docs ↗](https://docs.0.security/) · [🌐 Site ↗](https://0.security/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/0security/)</sub>
+<sub>no GPU · Needs Neovim 0.7+ (0.10+ recommended), Git, curl or wget (PowerShell on Windows) · [Repo](https://github.com/esmuellert/codediff.nvim) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codediff-nvim/)</sub>
 
 <a name="pinact"></a>
-### #&#8288;41 [pinact](https://github.com/suzuki-shunsuke/pinact) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Nov 2026</sub>
+### #&#8288;41 [pinact](https://github.com/suzuki-shunsuke/pinact) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (32) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Nov 2026</sub>
 
 **CLI that pins GitHub Actions and reusable workflows to commit SHAs.**
 
@@ -737,7 +737,7 @@ pinact rewrites `uses:` references in GitHub workflow and action files to full c
 <sub>no GPU · Needs GitHub API (not needed with --no-api), GitHub access token (recommended) · [Repo](https://github.com/suzuki-shunsuke/pinact) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pinact/)</sub>
 
 <a name="revdiff"></a>
-### #&#8288;42 [revdiff](https://github.com/umputun/revdiff) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 976 · MIT · Dec 2026</sub>
+### #&#8288;42 [revdiff](https://github.com/umputun/revdiff) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 977 · MIT · Dec 2026</sub>
 
 **Terminal diff reviewer that outputs line annotations for AI coding agents.**
 
@@ -754,8 +754,26 @@ revdiff is a Go TUI that shows a file tree and a syntax-highlighted diff for git
 
 <sub>no GPU · Needs git, hg or jj (optional with --only or --stdin) · [Repo](https://github.com/umputun/revdiff) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/revdiff/)</sub>
 
+<a name="0security"></a>
+### #&#8288;43 [0security](https://github.com/0sec-labs/0security) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+
+**CLI and web console that scans code for vulnerabilities and opens fix PRs.**
+
+0security is a single-binary CLI that runs a static scan (foxguard) and then has a model review the code, keeping one list of findings. It opens one branch and pull request per fix after running your tests. It also audits dependencies via SBOM and checks AI apps, MCP servers and agent configs. It uses your own model keys, with an optional local web console and a GitHub Action for PR checks.
+
+- **+** One branch and PR per fix, tests run first, never pushes to the base branch
+- **+** Imports SARIF and GitHub alerts, so other scanners' findings share one triage list
+- **+** Any model provider with your own key; can run with no outbound network except the model
+- **+** CI templates for GitHub, GitLab, Bitbucket, Jenkins and Azure Pipelines
+- **−** Signed evidence, shared findings, SAML, SCIM and audit logs need the enterprise license
+- **−** Default scan stops at a $5 model budget, so large repos need a higher limit
+- **−** Installed by piping a curl script into bash; Docker install is only in external docs
+- **−** enterprise/ directory is under a separate license and needs a key in production
+
+<sub>no GPU · Docker + Compose · Needs Model provider API key (e.g. OPENAI_API_KEY), foxguard (installed by installer) · Models: OpenAI, any model provider (see docs) · [Repo](https://github.com/0sec-labs/0security) · [📖 Docs ↗](https://docs.0.security/) · [🌐 Site ↗](https://0.security/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/0security/)</sub>
+
 <a name="memlab"></a>
-### #&#8288;43 [memlab](https://github.com/meta/memlab) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · MIT · Dec 2026</sub>
+### #&#8288;44 [memlab](https://github.com/meta/memlab) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · MIT · Dec 2026</sub>
 
 **JavaScript memory leak finder using Puppeteer scenarios and heap snapshot analysis.**
 
@@ -773,7 +791,7 @@ memlab runs a Puppeteer scenario against a web page, compares V8 heap snapshots 
 <sub>no GPU · Needs Node.js 16+, Puppeteer · [Repo](https://github.com/meta/memlab) · [📖 Docs ↗](https://meta.github.io/memlab/docs/intro) · [🌐 Site ↗](https://meta.github.io/memlab) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/memlab/)</sub>
 
 <a name="anything-analyzer"></a>
-### #&#8288;44 [anything-analyzer](https://github.com/mouseww/anything-analyzer) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;45 [anything-analyzer](https://github.com/mouseww/anything-analyzer) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · Apache-2.0 · Nov 2026</sub>
 
 **Desktop app that captures HTTP traffic and has an LLM reverse-engineer the API.**
 
@@ -790,8 +808,26 @@ Electron app that captures requests from an embedded Chrome browser (CDP) and fr
 
 <sub>Needs LLM API key (OpenAI, Anthropic or compatible), Node.js >= 18 and pnpm (source build only) · Models: OpenAI, Anthropic, Custom OpenAI-compatible APIs · [Repo](https://github.com/mouseww/anything-analyzer) · [📖 Docs ↗](https://github.com/Mouseww/anything-analyzer/blob/main/USAGE.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/anything-analyzer/)</sub>
 
+<a name="perch"></a>
+### #&#8288;46 [perch](https://github.com/lakeday-org/perch) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 306 · MIT · Nov 2026</sub>
+
+**CLI that scans code for bugs and security issues using decision models.**
+
+Perch is a Node.js CLI that walks a codebase and asks a decision model about each method, then reports ranked findings such as off-by-one errors, inverted conditions and unhandled nulls. It supports custom semantic lint rules in perch.yaml and installs skill or rule files for Claude Code, Codex, Pi and Cursor. Scans run through Perch Cloud by default, or against other System One-format endpoints or OpenAI's Decisions API.
+
+- **+** Custom natural-language lint rules in perch.yaml, scoped by glob and per method
+- **+** Caches decisions, so rerunning on unchanged code costs nothing
+- **+** Model endpoint is configurable via PERCH_BASE_URL, PERCH_API_KEY and PERCH_MODEL_ID
+- **+** Publishes benchmark runs for ReviewBench and Greptile with per-PR cost figures
+- **−** Default path needs a Perch Cloud login; only the first $5 is free
+- **−** Benchmark credit is for flagging the method, not a line comment, so not like-for-like
+- **−** Recall varies by model: 40.0% with OpenAI Decisions vs 7.9% with Jev on ReviewBench
+- **−** Needs decision-model APIs; local model use is not documented
+
+<sub>no GPU · Needs Node.js, Perch Cloud or a System One / OpenAI Decisions API endpoint · Models: Jev, Liquid AI d1, OpenAI gpt-6-luna, DiffusionGemma Jev, SemiF · [Repo](https://github.com/lakeday-org/perch) · [📖 Docs ↗](https://docs.perchscan.com) · [🌐 Site ↗](https://perchscan.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/perch/)</sub>
+
 <a name="vibe-shield"></a>
-### #&#8288;45 [vibe-shield](https://github.com/avivgerz-hue/vibe-shield) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (100) (each out of 100, weighted). Click for how we rank.") · ⭐ 86 · MIT · Nov 2026</sub>
+### #&#8288;47 [vibe-shield](https://github.com/avivgerz-hue/vibe-shield) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (100) (each out of 100, weighted). Click for how we rank.") · ⭐ 86 · MIT · Nov 2026</sub>
 
 **Static security scanner for AI-written code, with agent skill and MCP setup.**
 
@@ -808,44 +844,8 @@ vibe-shield is a TypeScript CLI that statically scans a repo for exposed secrets
 
 <sub>no GPU · Docker · Needs Node.js >=18.17.0, Git (for init) · [Repo](https://github.com/avivgerz-hue/vibe-shield) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vibe-shield/)</sub>
 
-<a name="codediff-nvim"></a>
-### #&#8288;46 [codediff.nvim](https://github.com/esmuellert/codediff.nvim) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (37) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
-
-**Neovim diff viewer for reviewing coding-agent changes as they land.**
-
-codediff.nvim is a Neovim plugin that shows VSCode-style side-by-side or inline diffs with line- and character-level highlighting. It watches the repository so changes made by a background coding agent appear live, and lets you stage, unstage or discard files and hunks. It also covers revision, PR and history review, plus merge conflict resolution per block or whole file.
-
-- **+** Explorer auto-refreshes via file watching with polling fallback, so agent edits show up live
-- **+** Stage, unstage or discard per file or per hunk from the review view
-- **+** Prebuilt diff library downloads automatically; no compiler needed
-- **+** Built-in merge conflict view with per-block and whole-file accept keymaps
-- **−** Works only inside Neovim; no standalone or GUI mode
-- **−** Gutter signs require Neovim 0.10 or newer
-- **−** Core diff is a native library downloaded from GitHub releases on first use
-- **−** Line stats and move detection are off by default and must be enabled
-
-<sub>no GPU · Needs Neovim 0.7+ (0.10+ recommended), Git, curl or wget (PowerShell on Windows) · [Repo](https://github.com/esmuellert/codediff.nvim) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codediff-nvim/)</sub>
-
-<a name="deepsec"></a>
-### #&#8288;47 [vercel-labs/deepsec](https://github.com/vercel-labs/deepsec) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · Apache-2.0 · Nov 2026</sub>
-
-**Agent-driven vulnerability scanner for large existing codebases.**
-
-deepsec scans a repository with regex matchers to find candidate sites, then has AI coding agents investigate each one and emit findings with recommendations. State lives in a `.deepsec/` folder added to the repo, and interrupted runs resume by skipping files already analyzed. Large monorepos can fan out across Vercel Sandbox microVMs; model calls go through Vercel AI Gateway or your own OpenAI/Anthropic key.
-
-- **+** Resumable runs: re-running the same command skips files already analyzed
-- **+** Free regex scan step, with AI review limited to new candidates
-- **+** `process --diff` reviews only files changed in a PR, for CI gating
-- **+** Spending and time caps via `--max-cost-usd` and `--max-duration`
-- **−** Defaults to top models at max thinking; large scans can cost thousands of dollars
-- **−** Behaves like a coding agent with full shell access; prompt injection is a concern
-- **−** Parallel distributed execution depends on Vercel Sandbox
-- **−** Default model routing goes through Vercel AI Gateway unless direct-key flags are passed
-
-<sub>no GPU · Needs Node.js, pnpm, Vercel AI Gateway or OpenAI/Anthropic API key, Vercel Sandbox (optional) · Models: OpenAI, Anthropic, Vercel AI Gateway, custom HTTPS provider · [Repo](https://github.com/vercel-labs/deepsec) · [📖 Docs ↗](https://github.com/vercel-labs/deepsec/blob/main/docs/getting-started.md) · [🌐 Site ↗](https://deepsec.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/deepsec/)</sub>
-
 <a name="mantis"></a>
-### #&#8288;48 [mantis](https://github.com/google/mantis) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;48 [mantis](https://github.com/google/mantis) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Dec 2026</sub>
 
 **Agent skills and ADK harness that scan code for vulnerabilities and draft patches.**
 
@@ -863,7 +863,7 @@ Mantis is a set of agent skills plus a Python reference harness built on Google 
 <sub>no GPU · Needs Python 3.12-3.14, LLM provider credentials, Docker, Podman or buildah (optional, for sandbox), SQLite · Models: Vertex AI Gemini, Gemini API, Anthropic, OpenAI, OpenAI-compatible endpoints via LiteLLM · [Repo](https://github.com/google/mantis) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mantis/)</sub>
 
 <a name="openqodex"></a>
-### #&#8288;49 [openqodex](https://github.com/openqodex/openqodex) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;49 [openqodex](https://github.com/openqodex/openqodex) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
 
 **Local pre-push code review for coding agents, using scanners and model reviewers.**
 
@@ -881,7 +881,7 @@ OpenQodex reviews unpushed commits and uncommitted changes on your machine. It r
 <sub>no GPU · Needs Node 22+, git, Claude Code or Codex (logged in), osv.dev (network) · Models: Claude Code, Codex · [Repo](https://github.com/openqodex/openqodex) · [📖 Docs ↗](https://github.com/openqodex/openqodex/blob/main/docs/index.md) · [🌐 Site ↗](https://openqodex.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openqodex/)</sub>
 
 <a name="pyscn"></a>
-### #&#8288;50 [pyscn](https://github.com/ludo-technologies/pyscn) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
+### #&#8288;50 [pyscn](https://github.com/ludo-technologies/pyscn) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
 
 **Static code quality analyzer for Python with a 0-100 score and HTML report.**
 
@@ -898,8 +898,26 @@ pyscn is a Go CLI that parses Python with tree-sitter and reports dead code, dup
 
 <sub>no GPU · [Repo](https://github.com/ludo-technologies/pyscn) · [📖 Docs ↗](https://docs.codescan.dev/pyscn/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pyscn/)</sub>
 
+<a name="deepsec"></a>
+### #&#8288;51 [vercel-labs/deepsec](https://github.com/vercel-labs/deepsec) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · Apache-2.0 · Nov 2026</sub>
+
+**Agent-driven vulnerability scanner for large existing codebases.**
+
+deepsec scans a repository with regex matchers to find candidate sites, then has AI coding agents investigate each one and emit findings with recommendations. State lives in a `.deepsec/` folder added to the repo, and interrupted runs resume by skipping files already analyzed. Large monorepos can fan out across Vercel Sandbox microVMs; model calls go through Vercel AI Gateway or your own OpenAI/Anthropic key.
+
+- **+** Resumable runs: re-running the same command skips files already analyzed
+- **+** Free regex scan step, with AI review limited to new candidates
+- **+** `process --diff` reviews only files changed in a PR, for CI gating
+- **+** Spending and time caps via `--max-cost-usd` and `--max-duration`
+- **−** Defaults to top models at max thinking; large scans can cost thousands of dollars
+- **−** Behaves like a coding agent with full shell access; prompt injection is a concern
+- **−** Parallel distributed execution depends on Vercel Sandbox
+- **−** Default model routing goes through Vercel AI Gateway unless direct-key flags are passed
+
+<sub>no GPU · Needs Node.js, pnpm, Vercel AI Gateway or OpenAI/Anthropic API key, Vercel Sandbox (optional) · Models: OpenAI, Anthropic, Vercel AI Gateway, custom HTTPS provider · [Repo](https://github.com/vercel-labs/deepsec) · [📖 Docs ↗](https://github.com/vercel-labs/deepsec/blob/main/docs/getting-started.md) · [🌐 Site ↗](https://deepsec.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/deepsec/)</sub>
+
 <a name="openswarm"></a>
-### #&#8288;51 [openswarm](https://github.com/intrect-io/openswarm) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 871 · MIT · Nov 2026</sub>
+### #&#8288;52 [openswarm](https://github.com/intrect-io/openswarm) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 871 · MIT · Nov 2026</sub>
 
 **CLI and GitHub Action that reviews, fixes and verifies diffs before a PR.**
 
@@ -917,7 +935,7 @@ OpenSwarm reviews a working-tree or PR diff with an LLM, can fix confirmed findi
 <sub>GPU optional · Docker + Compose · Needs Node.js 22, bubblewrap (Linux verification), gh CLI, Linear (optional), LLM provider or API key · Models: OpenAI Codex/GPT, OpenRouter models, Atlas Cloud, Ollama, LM Studio · [Repo](https://github.com/intrect-io/openswarm) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openswarm/)</sub>
 
 <a name="renderlint"></a>
-### #&#8288;52 [renderlint](https://github.com/ngocanhnckh/renderlint) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 815 · MIT · Nov 2026</sub>
+### #&#8288;53 [renderlint](https://github.com/ngocanhnckh/renderlint) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 816 · MIT · Dec 2026</sub>
 
 **Browser-based linter that finds visual UI defects and fails the build.**
 
@@ -935,7 +953,7 @@ renderlint opens your app in a real browser at phone, tablet and desktop widths,
 <sub>no GPU · Needs Node.js >= 18.17, headless browser · [Repo](https://github.com/ngocanhnckh/renderlint) · [📖 Docs ↗](https://renderlint.yitec.net/get-started/) · [🌐 Site ↗](https://renderlint.yitec.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/renderlint/)</sub>
 
 <a name="squawk"></a>
-### #&#8288;53 [squawk](https://github.com/sbdchd/squawk) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;54 [squawk](https://github.com/sbdchd/squawk) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
 
 **Linter, formatter and language server for Postgres migrations and SQL.**
 
@@ -952,7 +970,7 @@ Squawk is a Rust CLI that checks Postgres SQL migrations for operations that tak
 <sub>no GPU · Docker · [Repo](https://github.com/sbdchd/squawk) · [▶️ Demo ↗](https://play.squawkhq.com) · [📖 Docs ↗](https://squawkhq.com/docs/rules) · [🌐 Site ↗](https://squawkhq.com/docs/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/squawk/)</sub>
 
 <a name="slopo"></a>
-### #&#8288;54 [slopo](https://github.com/rafal-qa/slopo) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 835 · AGPL-3.0 · Oct 2026</sub>
+### #&#8288;55 [slopo](https://github.com/rafal-qa/slopo) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 835 · AGPL-3.0 · Oct 2026</sub>
 
 **CLI that finds semantically similar code across a codebase using embeddings.**
 
@@ -969,26 +987,8 @@ Slopo indexes source code into function and block units, embeds them with a conf
 
 <sub>GPU optional · Needs uv, Python 3.14, SQLite, git (for review), embedding provider (Jina AI, Voyage AI, Ollama or LiteLLM-supported) · Models: jina-code-embeddings-0.5b, voyage-4-large, jina-embeddings-v2-base-code (Ollama), LiteLLM providers, OpenAI-compatible servers · [Repo](https://github.com/rafal-qa/slopo) · [▶️ Demo ↗](https://slopo.dev/#demo-claude) · [🌐 Site ↗](https://slopo.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/slopo/)</sub>
 
-<a name="ai-review"></a>
-### #&#8288;55 [ai-review](https://github.com/nikita-filonov/ai-review) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 620 · Apache-2.0 · Nov 2026</sub>
-
-**CI tool that posts LLM review comments on pull and merge requests.**
-
-AI Review is a Python CLI (PyPI package xai-review) that runs in CI and posts inline comments, summary reviews and threaded replies on pull or merge requests. It works with OpenAI, Claude, Gemini, Ollama, Bedrock, OpenRouter and Azure OpenAI, and with GitLab, GitHub, Bitbucket, Azure DevOps and Gitea. An optional agent mode lets the model explore the repo with shell commands before reviewing.
-
-- **+** Supports seven LLM providers, including local Ollama for offline reviews
-- **+** Covers GitLab, GitHub, Bitbucket Cloud and Server, Azure DevOps and Gitea
-- **+** Separate commands for inline, context, summary and reply reviews
-- **+** Configurable through YAML, JSON or environment variables, with prompt templates
-- **−** Sends code to the configured LLM provider unless Ollama is used
-- **−** Agent mode runs shell commands (ls, cat, rg, git) in the CI environment
-- **−** Requires a full git checkout (fetch-depth 0 / GIT_DEPTH 0)
-- **−** Review quality depends on the chosen model and prompts; no benchmarks given
-
-<sub>no GPU · Docker · Needs LLM provider API or Ollama, VCS API token (GitLab, GitHub, Bitbucket, Azure DevOps or Gitea) · Models: OpenAI, Claude, Gemini, Ollama, Bedrock · [Repo](https://github.com/nikita-filonov/ai-review) · [📖 Docs ↗](https://github.com/Nikita-Filonov/ai-review/tree/main/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-review/)</sub>
-
 <a name="inlang"></a>
-### #&#8288;56 [inlang](https://github.com/generaltranslation/inlang) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (43) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Dec 2026</sub>
+### #&#8288;56 [inlang](https://github.com/generaltranslation/inlang) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (45) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Dec 2026</sub>
 
 **Git-based translation management with a CLI check for agents and CI.**
 
@@ -1005,44 +1005,26 @@ inlang keeps translations as plain files in your Git repo, described by a projec
 
 <sub>no GPU · Needs Git, Node.js (npx), GitHub account for Fink · [Repo](https://github.com/generaltranslation/inlang) · [📖 Docs ↗](https://inlang.com/docs) · [🌐 Site ↗](https://inlang.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/inlang/)</sub>
 
-<a name="codegpt"></a>
-### #&#8288;57 [codegpt](https://github.com/appleboy/codegpt) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (35) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Sep 2026</sub>
+<a name="ai-review"></a>
+### #&#8288;57 [ai-review](https://github.com/nikita-filonov/ai-review) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 621 · Apache-2.0 · Nov 2026</sub>
 
-**Go CLI that writes git commit messages and code reviews from diffs.**
+**CI tool that posts LLM review comments on pull and merge requests.**
 
-CodeGPT is a Go command-line tool that reads your git diff and generates conventional-commit messages or short code review summaries. It installs a git prepare-commit-msg hook and talks to OpenAI, Azure OpenAI, Gemini, Anthropic, Groq, Ollama, OpenRouter or a LiteLLM proxy. Prompts are editable templates, and API keys can come from the OS keyring or a shell helper command.
+AI Review is a Python CLI (PyPI package xai-review) that runs in CI and posts inline comments, summary reviews and threaded replies on pull or merge requests. It works with OpenAI, Claude, Gemini, Ollama, Bedrock, OpenRouter and Azure OpenAI, and with GitLab, GitHub, Bitbucket, Azure DevOps and Gitea. An optional agent mode lets the model explore the repo with shell commands before reviewing.
 
-- **+** Supports eight provider options, including local Ollama and a LiteLLM proxy
-- **+** Installs a prepare-commit-msg hook so messages are generated during git commit
-- **+** Prompt templates are editable files, loaded with `codegpt prompt --load`
-- **+** API key helper command pulls keys from 1Password, AWS or GCP secret stores
-- **−** Only commit messages and brief reviews; it does not edit code or run commands
-- **−** Default max_tokens is 300, which can truncate longer outputs
-- **−** Output language options are limited (en, zh-tw, zh-cn, ja)
-- **−** No Docker image; install is by script, binary, Homebrew, Chocolatey or go install
+- **+** Supports seven LLM providers, including local Ollama for offline reviews
+- **+** Covers GitLab, GitHub, Bitbucket Cloud and Server, Azure DevOps and Gitea
+- **+** Separate commands for inline, context, summary and reply reviews
+- **+** Configurable through YAML, JSON or environment variables, with prompt templates
+- **−** Sends code to the configured LLM provider unless Ollama is used
+- **−** Agent mode runs shell commands (ls, cat, rg, git) in the CI environment
+- **−** Requires a full git checkout (fetch-depth 0 / GIT_DEPTH 0)
+- **−** Review quality depends on the chosen model and prompts; no benchmarks given
 
-<sub>no GPU · Docker · Needs git, API key for an LLM provider, or a local Ollama server · Models: OpenAI (gpt-5, gpt-4o, gpt-4), Azure OpenAI, Gemini, Anthropic, Ollama · [Repo](https://github.com/appleboy/codegpt) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codegpt/)</sub>
-
-<a name="pre-commit-hooks"></a>
-### #&#8288;58 [pre-commit-hooks](https://github.com/pre-commit/pre-commit-hooks) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (69) · Freshness: recent (75) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · MIT · Nov 2026</sub>
-
-**Collection of file-hygiene and syntax-check hooks for the pre-commit framework.**
-
-A set of hooks for pre-commit that run on staged files before a commit. They check JSON, YAML, TOML, XML and Python syntax, detect private keys and AWS credentials, block large files and merge-conflict markers, and fix whitespace, line endings and file endings. Configured through .pre-commit-config.yaml or installed with pip. It has no AI features; it is rule-based commit-time linting.
-
-- **+** Many single-purpose hooks; enable only the ones you need by hook id
-- **+** Several hooks autofix files: whitespace, EOF, line endings, JSON formatting, requirements sorting
-- **+** Checks for private keys and AWS credentials before commit
-- **+** Also installable standalone with pip install pre-commit-hooks
-- **−** No AI features; rule-based checks only, so it fits this list loosely
-- **−** Normal use requires the pre-commit framework
-- **−** Several hooks are Python-specific (check-ast, debug-statements, name-tests-test)
-- **−** file-contents-sorter removes blank lines and ignores comments
-
-<sub>no GPU · Needs pre-commit, git, git-lfs (optional, >=2.2.1) · [Repo](https://github.com/pre-commit/pre-commit-hooks) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pre-commit-hooks/)</sub>
+<sub>no GPU · Docker · Needs LLM provider API or Ollama, VCS API token (GitLab, GitHub, Bitbucket, Azure DevOps or Gitea) · Models: OpenAI, Claude, Gemini, Ollama, Bedrock · [Repo](https://github.com/nikita-filonov/ai-review) · [📖 Docs ↗](https://github.com/Nikita-Filonov/ai-review/tree/main/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-review/)</sub>
 
 <a name="sourcery"></a>
-### #&#8288;59 [sourcery](https://github.com/sourcery-ai/sourcery) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (42) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Sep 2026</sub>
+### #&#8288;58 [sourcery](https://github.com/sourcery-ai/sourcery) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Sep 2026</sub>
 
 **Hosted GitHub pull request reviewer with IDE assistant plugins.**
 
@@ -1059,8 +1041,26 @@ Sourcery is a GitHub App that reviews pull requests and posts a change summary, 
 
 <sub>no GPU · Needs GitHub App, OpenAI API, Anthropic API · Models: OpenAI, Anthropic · [Repo](https://github.com/sourcery-ai/sourcery) · [📖 Docs ↗](https://docs.sourcery.ai/) · [🌐 Site ↗](https://sourcery.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sourcery/)</sub>
 
+<a name="codegpt"></a>
+### #&#8288;59 [codegpt](https://github.com/appleboy/codegpt) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Sep 2026</sub>
+
+**Go CLI that writes git commit messages and code reviews from diffs.**
+
+CodeGPT is a Go command-line tool that reads your git diff and generates conventional-commit messages or short code review summaries. It installs a git prepare-commit-msg hook and talks to OpenAI, Azure OpenAI, Gemini, Anthropic, Groq, Ollama, OpenRouter or a LiteLLM proxy. Prompts are editable templates, and API keys can come from the OS keyring or a shell helper command.
+
+- **+** Supports eight provider options, including local Ollama and a LiteLLM proxy
+- **+** Installs a prepare-commit-msg hook so messages are generated during git commit
+- **+** Prompt templates are editable files, loaded with `codegpt prompt --load`
+- **+** API key helper command pulls keys from 1Password, AWS or GCP secret stores
+- **−** Only commit messages and brief reviews; it does not edit code or run commands
+- **−** Default max_tokens is 300, which can truncate longer outputs
+- **−** Output language options are limited (en, zh-tw, zh-cn, ja)
+- **−** No Docker image; install is by script, binary, Homebrew, Chocolatey or go install
+
+<sub>no GPU · Docker · Needs git, API key for an LLM provider, or a local Ollama server · Models: OpenAI (gpt-5, gpt-4o, gpt-4), Azure OpenAI, Gemini, Anthropic, Ollama · [Repo](https://github.com/appleboy/codegpt) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codegpt/)</sub>
+
 <a name="gito"></a>
-### #&#8288;60 [gito](https://github.com/nayjest/gito) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 483 · MIT · Nov 2026</sub>
+### #&#8288;60 [gito](https://github.com/nayjest/gito) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 483 · MIT · Nov 2026</sub>
 
 **AI code reviewer for GitHub and GitLab pull requests and local diffs.**
 
@@ -1077,8 +1077,26 @@ Gito is a Python CLI that sends pull request or local branch changes to an LLM a
 
 <sub>GPU optional · Needs Python 3.11-3.13, Git, LLM provider API key or local model server · Models: OpenAI-compatible APIs, Anthropic, Google, Ollama, vLLM · [Repo](https://github.com/nayjest/gito) · [📖 Docs ↗](https://github.com/Nayjest/Gito/tree/main/documentation) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gito/)</sub>
 
+<a name="pre-commit-hooks"></a>
+### #&#8288;61 [pre-commit-hooks](https://github.com/pre-commit/pre-commit-hooks) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (71) · Freshness: recent (75) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · MIT · Nov 2026</sub>
+
+**Collection of file-hygiene and syntax-check hooks for the pre-commit framework.**
+
+A set of hooks for pre-commit that run on staged files before a commit. They check JSON, YAML, TOML, XML and Python syntax, detect private keys and AWS credentials, block large files and merge-conflict markers, and fix whitespace, line endings and file endings. Configured through .pre-commit-config.yaml or installed with pip. It has no AI features; it is rule-based commit-time linting.
+
+- **+** Many single-purpose hooks; enable only the ones you need by hook id
+- **+** Several hooks autofix files: whitespace, EOF, line endings, JSON formatting, requirements sorting
+- **+** Checks for private keys and AWS credentials before commit
+- **+** Also installable standalone with pip install pre-commit-hooks
+- **−** No AI features; rule-based checks only, so it fits this list loosely
+- **−** Normal use requires the pre-commit framework
+- **−** Several hooks are Python-specific (check-ast, debug-statements, name-tests-test)
+- **−** file-contents-sorter removes blank lines and ignores comments
+
+<sub>no GPU · Needs pre-commit, git, git-lfs (optional, >=2.2.1) · [Repo](https://github.com/pre-commit/pre-commit-hooks) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pre-commit-hooks/)</sub>
+
 <a name="truecourse"></a>
-### #&#8288;61 [truecourse](https://github.com/truecourse-ai/truecourse) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 537 · MIT · Oct 2026</sub>
+### #&#8288;62 [truecourse](https://github.com/truecourse-ai/truecourse) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 537 · MIT · Oct 2026</sub>
 
 **Generates Playwright tests from product docs to find where docs and product disagree.**
 
@@ -1095,8 +1113,26 @@ TrueCourse reads PRDs, ADRs, READMEs and doc sites, extracts a corpus of claims,
 
 <sub>no GPU · Docker + Compose · Needs Postgres, Claude Code CLI, Playwright with Chromium, Docker Compose, PostHog telemetry (can be disabled) · Models: claude-opus-5-5 (default, via Claude Code) · port 3000 · [Repo](https://github.com/truecourse-ai/truecourse) · [📖 Docs ↗](https://docs.truecourse.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/truecourse/)</sub>
 
+<a name="genai-code-review"></a>
+### #&#8288;63 [genai-code-review](https://github.com/cirolini/genai-code-review) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 373 · MIT · Sep 2026</sub>
+
+**GitHub Action that posts a capped number of LLM review comments on pull requests.**
+
+Reviews pull request diffs with an LLM (Gemini, OpenAI, Anthropic, or any OpenAI-compatible server) and posts inline comments as one grouped review plus a sticky summary. Findings are ranked by severity and capped by `max_comments` (default 5); held-back findings and unreviewed files are listed in the summary. Setup is one workflow file with no checkout step.
+
+- **+** Comment budget: ranks by severity, posts top 5 by default, lists suppressed findings
+- **+** Summary reports ignored, oversized and truncated files, and incremental-run scope
+- **+** Works with Ollama, vLLM, Azure OpenAI and OpenRouter via openai-compatible provider
+- **+** Diff fenced as untrusted data; config read from base branch, not the PR
+- **−** Panel mode (two providers, merged) is experimental and never run against two live providers
+- **−** OpenAI cannot be the second panel member due to an env override
+- **−** Fork PRs get no secrets under pull_request, so reviews do not run there
+- **−** Sends diffs to the configured provider unless you self-host the model
+
+<sub>no GPU · Docker · Needs GitHub Actions, LLM provider API key (Gemini, OpenAI or Anthropic) or OpenAI-compatible server · Models: Gemini, OpenAI, Anthropic, OpenAI-compatible (Ollama, vLLM, Azure OpenAI, OpenRouter, Together) · [Repo](https://github.com/cirolini/genai-code-review) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/genai-code-review/)</sub>
+
 <a name="eslint-plugin-react"></a>
-### #&#8288;62 [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (77) · Freshness: recent (70) · Maintenance: patchy (45) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Oct 2026</sub>
+### #&#8288;64 [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (78) · Freshness: recent (70) · Maintenance: patchy (45) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Oct 2026</sub>
 
 **React-specific lint rules for ESLint, covering JSX style and component correctness.**
 
@@ -1113,8 +1149,26 @@ An ESLint plugin that adds React and JSX rules, such as jsx-key, display-name, b
 
 <sub>no GPU · Needs eslint, npm · [Repo](https://github.com/jsx-eslint/eslint-plugin-react) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/eslint-plugin-react/)</sub>
 
+<a name="mira"></a>
+### #&#8288;65 [mira](https://github.com/miracodeai/mira) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 434 · Apache-2.0 · Nov 2026</sub>
+
+**Self-hosted AI pull request reviewer with a dashboard and codebase index.**
+
+Mira reviews pull requests and merge requests on GitHub, GitLab, Forgejo and Bitbucket Cloud, posting filtered inline comments using an LLM you choose through OpenRouter, any OpenAI-compatible endpoint, AWS Bedrock or the Codex CLI. It indexes the full repo for cross-file context, learns rules from merged PRs, and includes a dashboard with cost telemetry and OSV.dev CVE scanning. State is stored in SQLite or Postgres.
+
+- **+** Supports GitHub, GitLab, Forgejo/Codeberg and Bitbucket Cloud from one deployment
+- **+** Bring your own LLM key: OpenRouter, vLLM, Ollama, Bedrock or Codex CLI, no markup
+- **+** All features included, no paid tier or license key; Apache-2.0
+- **+** Dashboard shows per-repo cost, package inventory, CVE alerts and review-health metrics
+- **−** Setup needs a GitHub App or access tokens plus webhook configuration per host
+- **−** Benchmark figures are self-reported by the project, using one model and judge
+- **−** Bitbucket comment commands need admin rights or an explicit allowed_users list
+- **−** Codex CLI provider disables ensemble sampling and needs a mounted OAuth session
+
+<sub>no GPU · Docker · Needs OpenRouter or other LLM endpoint, SQLite or Postgres, GitHub App, GitLab, Forgejo or Bitbucket token, OSV.dev · Models: Anthropic via OpenRouter, OpenAI, Google, DeepSeek, Llama · port 8000 · [Repo](https://github.com/miracodeai/mira) · [📖 Docs ↗](https://docs.miracode.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mira/)</sub>
+
 <a name="gritql"></a>
-### #&#8288;63 [gritql](https://github.com/biomejs/gritql) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (61) · Freshness: active (94) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Nov 2026</sub>
+### #&#8288;66 [gritql](https://github.com/biomejs/gritql) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (62) · Freshness: active (94) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Nov 2026</sub>
 
 **Query language for searching and rewriting source code with tree-sitter.**
 
@@ -1131,8 +1185,26 @@ GritQL is a declarative query language and Rust CLI (`grit`) for searching and r
 
 <sub>no GPU · [Repo](https://github.com/biomejs/gritql) · [▶️ Demo ↗](https://app.grit.io/studio) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gritql/)</sub>
 
+<a name="spencermarx-open-code-review"></a>
+### #&#8288;67 [spencermarx/open-code-review](https://github.com/spencermarx/open-code-review) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 398 · Apache-2.0 · Nov 2026</sub>
+
+**Multi-agent code review that runs through your AI coding assistant, with a dashboard.**
+
+Open Code Review is a Node CLI that installs slash commands (/ocr:review, /ocr-map, /ocr-post) into AI coding tools such as Claude Code, Cursor and Windsurf. A Tech Lead agent runs several reviewer personas in parallel on your git diff, has them debate findings, then synthesizes one prioritized review. A local dashboard (`ocr dashboard`) handles triage, per-reviewer model assignment and posting to GitHub PRs.
+
+- **+** 28 reviewer personas, plus custom persistent and inline ephemeral reviewers
+- **+** Per-reviewer model assignment via .ocr/config.yaml, with Claude Code or OpenCode model discovery
+- **+** Reviewers debate findings (agree, challenge, connect, surface) before synthesis to cut false positives
+- **+** Accepts specs or tickets and outputs a requirements verification table
+- **−** Needs an installed AI coding assistant; it does not call models on its own
+- **−** Requires Node >= 22.5 because it uses built-in node:sqlite
+- **−** Dashboard chat needs Claude Code 2.1.295+ or OpenCode 1.3.4+
+- **−** Several agents per review multiply model usage; cost is not documented
+
+<sub>no GPU · Needs Node.js >= 22.5, Git, AI coding assistant (Claude Code, Cursor, Windsurf, OpenCode and others), GitHub CLI (gh) for PR posting · Models: Claude models via Claude Code, Models offered by OpenCode · [Repo](https://github.com/spencermarx/open-code-review) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/spencermarx-open-code-review/)</sub>
+
 <a name="apiauto"></a>
-### #&#8288;64 [apiauto](https://github.com/tommylemon/apiauto) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (46) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;68 [apiauto](https://github.com/tommylemon/apiauto) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (48) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Nov 2026</sub>
 
 **Browser-based HTTP API tester with generated docs, code and regression runs.**
 
@@ -1149,26 +1221,8 @@ APIAuto is a static single-page web tool for sending HTTP requests (GET, POST, P
 
 <sub>Needs APIJSON backend (for docs and test cases), Node.js and koa (headless mode) · [Repo](https://github.com/tommylemon/apiauto) · [▶️ Demo ↗](http://apijson.cn/api) · [📖 Docs ↗](https://deepwiki.com/TommyLemon/APIAuto) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/apiauto/)</sub>
 
-<a name="ai-design-check"></a>
-### #&#8288;65 [ai-design-check](https://github.com/enmerasoftware/ai-design-check) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 294 · MIT · Nov 2026</sub>
-
-**Design linter that flags AI-generated UI tells in web and mobile code.**
-
-A dependency-free CLI that checks web projects (React, Vue, Svelte, Blade, HTML) and SwiftUI, Compose, Flutter and React Native apps against 147 design rules, reporting file and line. It adds mechanical --fix, a `scan` command that measures a running page in Chrome, and agent skills and a `redesign` command that repair screens on a git branch. Exits non-zero for CI and offers a hook for agent edits.
-
-- **+** Checker needs no API key or agent; runs with a single npx command
-- **+** CI-friendly exit codes, --json and GitHub annotation output, plus baseline file for existing projects
-- **+** Benchmarked against 72 generated pages and 34 human-designed sites in BENCHMARK.md
-- **+** Covers web and native mobile code, and installs as Claude Code or Codex plugin
-- **−** 33 of the 147 rules are review-only and need a human or agent
-- **−** `scan` requires a local Chrome; `redesign` requires Claude Code or Codex
-- **−** Auto-fix only covers spacing, corners and heavy type; other findings need decisions
-- **−** Generated images in redesign need an OpenAI or Gemini key and cost money
-
-<sub>no GPU · Needs Node.js, Chrome (for scan), Claude Code or Codex (for redesign), git · Models: OpenAI (optional images), Gemini (optional images) · [Repo](https://github.com/enmerasoftware/ai-design-check) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-design-check/)</sub>
-
 <a name="pr-cockpit"></a>
-### #&#8288;66 [pr-cockpit](https://github.com/taovc/pr-cockpit) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 485 · MIT · Nov 2026</sub>
+### #&#8288;69 [pr-cockpit](https://github.com/taovc/pr-cockpit) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 485 · MIT · Nov 2026</sub>
 
 **Local app for AI review of a repo's GitHub PR queue.**
 
@@ -1185,8 +1239,26 @@ PR Cockpit pulls a repo's pull requests through the gh CLI and has Claude or Cod
 
 <sub>no GPU · Needs gh CLI, Claude or Codex login (or ANTHROPIC_API_KEY / OPENAI_API_KEY), Node >= 22 and pnpm 9 (source builds only) · Models: Claude, Codex / OpenAI · port 3001 · [Repo](https://github.com/taovc/pr-cockpit) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pr-cockpit/)</sub>
 
+<a name="ai-design-check"></a>
+### #&#8288;70 [ai-design-check](https://github.com/enmerasoftware/ai-design-check) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 294 · MIT · Nov 2026</sub>
+
+**Design linter that flags AI-generated UI tells in web and mobile code.**
+
+A dependency-free CLI that checks web projects (React, Vue, Svelte, Blade, HTML) and SwiftUI, Compose, Flutter and React Native apps against 147 design rules, reporting file and line. It adds mechanical --fix, a `scan` command that measures a running page in Chrome, and agent skills and a `redesign` command that repair screens on a git branch. Exits non-zero for CI and offers a hook for agent edits.
+
+- **+** Checker needs no API key or agent; runs with a single npx command
+- **+** CI-friendly exit codes, --json and GitHub annotation output, plus baseline file for existing projects
+- **+** Benchmarked against 72 generated pages and 34 human-designed sites in BENCHMARK.md
+- **+** Covers web and native mobile code, and installs as Claude Code or Codex plugin
+- **−** 33 of the 147 rules are review-only and need a human or agent
+- **−** `scan` requires a local Chrome; `redesign` requires Claude Code or Codex
+- **−** Auto-fix only covers spacing, corners and heavy type; other findings need decisions
+- **−** Generated images in redesign need an OpenAI or Gemini key and cost money
+
+<sub>no GPU · Needs Node.js, Chrome (for scan), Claude Code or Codex (for redesign), git · Models: OpenAI (optional images), Gemini (optional images) · [Repo](https://github.com/enmerasoftware/ai-design-check) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-design-check/)</sub>
+
 <a name="run-gemini-cli"></a>
-### #&#8288;67 [run-gemini-cli](https://github.com/google-github-actions/run-gemini-cli) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (45) · Freshness: active (96) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;71 [run-gemini-cli](https://github.com/google-github-actions/run-gemini-cli) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (47) · Freshness: active (96) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Nov 2026</sub>
 
 **GitHub Action that runs Gemini CLI for PR review, issue triage and @-mention tasks.**
 
@@ -1204,7 +1276,7 @@ A GitHub Action that installs and runs Gemini CLI inside workflows. Prebuilt wor
 <sub>no GPU · Needs GitHub Actions, Gemini CLI, Gemini API key or Google Cloud (Vertex AI / Code Assist) · Models: Gemini · [Repo](https://github.com/google-github-actions/run-gemini-cli) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/run-gemini-cli/)</sub>
 
 <a name="ai-codereview-gitlab"></a>
-### #&#8288;68 [ai-codereview-gitlab](https://github.com/sunmh207/ai-codereview-gitlab) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (41) · Freshness: active (100) · Maintenance: weak (24) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;72 [ai-codereview-gitlab](https://github.com/sunmh207/ai-codereview-gitlab) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (43) · Freshness: active (100) · Maintenance: weak (24) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · Apache-2.0 · Oct 2026</sub>
 
 **LLM reviewer for GitLab merge requests and pushes, with chat notifications.**
 
@@ -1222,7 +1294,7 @@ Receives GitLab webhooks for Push and Merge Request events, sends the diff to a 
 <sub>no GPU · Docker + Compose · Needs GitLab access token, LLM provider API key or Ollama, DingTalk, WeCom or Feishu webhook (optional) · Models: DeepSeek, ZhipuAI, OpenAI, Anthropic, Qwen · port 5001 · [Repo](https://github.com/sunmh207/ai-codereview-gitlab) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-codereview-gitlab/)</sub>
 
 <a name="skillgrade"></a>
-### #&#8288;69 [skillgrade](https://github.com/mgechev/skillgrade) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 739 · MIT · Oct 2026</sub>
+### #&#8288;73 [skillgrade](https://github.com/mgechev/skillgrade) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 739 · MIT · Oct 2026</sub>
 
 **Eval harness that scores AI coding agents on defined tasks.**
 
@@ -1239,26 +1311,8 @@ Skillgrade runs coding agents (Gemini CLI, Claude Code, Codex CLI, OpenCode, ACP
 
 <sub>no GPU · Needs Node.js 20+, Docker, Gemini, Anthropic or OpenAI API key · Models: Gemini, Claude, OpenAI Codex, OpenCode, ACP-compatible agents · port 3847 · [Repo](https://github.com/mgechev/skillgrade) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/skillgrade/)</sub>
 
-<a name="chatgpt-codereview"></a>
-### #&#8288;70 [chatgpt-codereview](https://github.com/anc95/chatgpt-codereview) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (60) · Freshness: active (94) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · ISC · Aug 2026</sub>
-
-**GitHub bot and Action that reviews pull request diffs with an LLM.**
-
-Probot-based GitHub app that reviews pull requests with OpenAI-compatible models and posts comments in the PR timeline and file changes. It re-reviews changed files after each push. It runs as a GitHub Action, a self-hosted Node app under pm2, or a Docker container, and supports OpenAI, Azure deployments and GitHub Models.
-
-- **+** Runs as a GitHub Action with a short workflow file, or as a self-hosted Probot app
-- **+** Supports OpenAI endpoints, Azure deployments and GitHub Models
-- **+** Filters files with IGNORE_PATTERNS and INCLUDE_PATTERNS; skips diffs over MAX_PATCH_LENGTH
-- **+** Review language, prompt, temperature and max_tokens set through environment variables
-- **−** Hosted bot is test-only and rate-limited on AWS Lambda; README advises self-deploying
-- **−** Sends diffs to an external LLM API, so an API key and usage cost are required
-- **−** GitHub only; no GitLab or other platform support mentioned
-- **−** Docker section lists no exposed port or full env list; relies on .env.example
-
-<sub>no GPU · Docker · Needs GitHub App or GitHub Actions, OpenAI-compatible API, Azure OpenAI or GitHub Models, Node.js, pm2 (self-hosting) · Models: OpenAI GPT models, Azure OpenAI deployments, GitHub Models · [Repo](https://github.com/anc95/chatgpt-codereview) · [▶️ Demo ↗](https://github.com/apps/cr-gpt) · [📖 Docs ↗](https://github.com/marketplace/actions/chatgpt-codereviewer) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chatgpt-codereview/)</sub>
-
 <a name="go-critic"></a>
-### #&#8288;71 [go-critic](https://github.com/go-critic/go-critic) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (44) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Sep 2026</sub>
+### #&#8288;74 [go-critic](https://github.com/go-critic/go-critic) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (46) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Sep 2026</sub>
 
 **Extensible Go linter with about 100 checks for bugs, performance and style.**
 
@@ -1276,7 +1330,7 @@ go-critic is a Go static analysis tool that runs diagnostics for bugs, performan
 <sub>no GPU · Needs Go toolchain · [Repo](https://github.com/go-critic/go-critic) · [📖 Docs ↗](https://go-critic.com/overview) · [🌐 Site ↗](https://go-critic.com/overview) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/go-critic/)</sub>
 
 <a name="vet"></a>
-### #&#8288;72 [vet](https://github.com/imbue-ai/vet) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 471 · AGPL-3.0 · Sep 2026</sub>
+### #&#8288;75 [vet](https://github.com/imbue-ai/vet) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 471 · AGPL-3.0 · Sep 2026</sub>
 
 **LLM-based reviewer for code diffs and coding agent conversations.**
 
@@ -1294,7 +1348,7 @@ Vet snapshots a git repo and its diff, optionally takes a goal and an agent conv
 <sub>no GPU · Needs Python, git, LLM provider API key (Anthropic by default) · Models: Anthropic, OpenAI, Gemini, OpenAI-compatible endpoints, Claude Code, Codex, OpenCode via --agentic · [Repo](https://github.com/imbue-ai/vet) · [🌐 Site ↗](https://imbue.com/product/vet/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vet/)</sub>
 
 <a name="shortest"></a>
-### #&#8288;73 [shortest](https://github.com/antiwork/shortest) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: popular (66) · Freshness: recent (70) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.7k · MIT · Nov 2026</sub>
+### #&#8288;76 [shortest](https://github.com/antiwork/shortest) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (67) · Freshness: recent (70) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.7k · MIT · Nov 2026</sub>
 
 **Write end-to-end browser tests in plain English, executed by Claude via Playwright.**
 
@@ -1311,26 +1365,26 @@ Shortest is a TypeScript test framework where each test is a natural-language se
 
 <sub>no GPU · Needs Anthropic API, Playwright, Mailosaur (optional), Clerk, Vercel Postgres, Stripe (web app only) · Models: Anthropic Claude · port 3000 · [Repo](https://github.com/antiwork/shortest) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shortest/)</sub>
 
-<a name="shippie"></a>
-### #&#8288;74 [shippie](https://github.com/mattzcarey/shippie) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: known (49) · Freshness: active (84) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Jul 2026</sub>
+<a name="chatgpt-codereview"></a>
+### #&#8288;77 [chatgpt-codereview](https://github.com/anc95/chatgpt-codereview) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (61) · Freshness: active (94) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · ISC · Aug 2026</sub>
 
-**Code-review agent that comments on pull requests and staged diffs.**
+**GitHub bot and Action that reviews pull request diffs with an LLM.**
 
-Shippie runs an agent loop on the flue framework and pi that reads a diff, explores the codebase with developer tools, and posts review comments on issues such as exposed secrets, slow code and unhandled edge cases. It runs as a GitHub Action, locally via `npx shippie review` on staged changes, in GitLab CI, or on Node and Cloudflare. It can also act as an MCP client.
+Probot-based GitHub app that reviews pull requests with OpenAI-compatible models and posts comments in the PR timeline and file changes. It re-reviews changed files after each push. It runs as a GitHub Action, a self-hosted Node app under pm2, or a Docker container, and supports OpenAI, Azure deployments and GitHub Models.
 
-- **+** Runs as a GitHub Action, GitLab CI job, local CLI, Node server or Cloudflare deployment
-- **+** Supports Anthropic, OpenAI, OpenRouter and Cloudflare Workers AI providers
-- **+** Acts as an MCP client to reach browser, observability and docs tools
-- **+** Reads AGENTS.md, CLAUDE.md and Agent Skills; `/shippie review` comment triggers it on demand
-- **−** Requires a hosted provider API key; no local model support is documented
-- **−** GitHub Action needs a full checkout (fetch-depth: 0) and PR write permissions
-- **−** Local mode reviews only staged changes (git diff --cached)
-- **−** Depends on the flue and pi frameworks; development needs Node >= 22.19
+- **+** Runs as a GitHub Action with a short workflow file, or as a self-hosted Probot app
+- **+** Supports OpenAI endpoints, Azure deployments and GitHub Models
+- **+** Filters files with IGNORE_PATTERNS and INCLUDE_PATTERNS; skips diffs over MAX_PATCH_LENGTH
+- **+** Review language, prompt, temperature and max_tokens set through environment variables
+- **−** Hosted bot is test-only and rate-limited on AWS Lambda; README advises self-deploying
+- **−** Sends diffs to an external LLM API, so an API key and usage cost are required
+- **−** GitHub only; no GitLab or other platform support mentioned
+- **−** Docker section lists no exposed port or full env list; relies on .env.example
 
-<sub>no GPU · Docker · Needs Anthropic, OpenAI, OpenRouter or Cloudflare Workers AI API key, Node >= 22.19, GitHub Actions or GitLab CI (optional) · Models: Anthropic, OpenAI, OpenRouter, Cloudflare Workers AI · [Repo](https://github.com/mattzcarey/shippie) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shippie/)</sub>
+<sub>no GPU · Docker · Needs GitHub App or GitHub Actions, OpenAI-compatible API, Azure OpenAI or GitHub Models, Node.js, pm2 (self-hosting) · Models: OpenAI GPT models, Azure OpenAI deployments, GitHub Models · [Repo](https://github.com/anc95/chatgpt-codereview) · [▶️ Demo ↗](https://github.com/apps/cr-gpt) · [📖 Docs ↗](https://github.com/marketplace/actions/chatgpt-codereviewer) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chatgpt-codereview/)</sub>
 
 <a name="jev-review"></a>
-### #&#8288;75 [devagrawal09/jev-review](https://github.com/devagrawal09/jev-review) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: weak (29) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 709 · MIT · Sep 2026</sub>
+### #&#8288;78 [devagrawal09/jev-review](https://github.com/devagrawal09/jev-review) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: weak (29) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 709 · MIT · Sep 2026</sub>
 
 **Reviews Git diffs or whole codebases through staged TypeSafe Jev model calls.**
 
@@ -1347,8 +1401,26 @@ Jev Review is a TypeScript experiment that reviews the current Git diff or every
 
 <sub>no GPU · Needs Node.js 24+, Git, TypeSafe API key · Models: TypeSafe Jev · port 4317 · [Repo](https://github.com/devagrawal09/jev-review) · [🌐 Site ↗](https://typesafe.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jev-review/)</sub>
 
+<a name="shippie"></a>
+### #&#8288;79 [shippie](https://github.com/mattzcarey/shippie) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (51) · Freshness: active (84) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Jul 2026</sub>
+
+**Code-review agent that comments on pull requests and staged diffs.**
+
+Shippie runs an agent loop on the flue framework and pi that reads a diff, explores the codebase with developer tools, and posts review comments on issues such as exposed secrets, slow code and unhandled edge cases. It runs as a GitHub Action, locally via `npx shippie review` on staged changes, in GitLab CI, or on Node and Cloudflare. It can also act as an MCP client.
+
+- **+** Runs as a GitHub Action, GitLab CI job, local CLI, Node server or Cloudflare deployment
+- **+** Supports Anthropic, OpenAI, OpenRouter and Cloudflare Workers AI providers
+- **+** Acts as an MCP client to reach browser, observability and docs tools
+- **+** Reads AGENTS.md, CLAUDE.md and Agent Skills; `/shippie review` comment triggers it on demand
+- **−** Requires a hosted provider API key; no local model support is documented
+- **−** GitHub Action needs a full checkout (fetch-depth: 0) and PR write permissions
+- **−** Local mode reviews only staged changes (git diff --cached)
+- **−** Depends on the flue and pi frameworks; development needs Node >= 22.19
+
+<sub>no GPU · Docker · Needs Anthropic, OpenAI, OpenRouter or Cloudflare Workers AI API key, Node >= 22.19, GitHub Actions or GitLab CI (optional) · Models: Anthropic, OpenAI, OpenRouter, Cloudflare Workers AI · [Repo](https://github.com/mattzcarey/shippie) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shippie/)</sub>
+
 <a name="gentleman-guardian-angel"></a>
-### #&#8288;76 [gentleman-guardian-angel](https://github.com/gentleman-programming/gentleman-guardian-angel) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (32) · Freshness: active (85) · Maintenance: weak (2) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Jul 2026</sub>
+### #&#8288;80 [gentleman-guardian-angel](https://github.com/gentleman-programming/gentleman-guardian-angel) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (35) · Freshness: active (85) · Maintenance: weak (1) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Jul 2026</sub>
 
 **Git pre-commit hook that reviews staged files against AGENTS.md using any LLM.**
 
@@ -1366,7 +1438,7 @@ GGA is a pure Bash CLI that installs a git pre-commit (or commit-msg) hook and s
 <sub>no GPU · Needs Bash 5.0+, git, an AI provider CLI or API (Claude, Gemini, Codex, Ollama, etc.) · Models: Claude, Gemini, Codex, OpenCode, Cursor Agent · [Repo](https://github.com/gentleman-programming/gentleman-guardian-angel) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gentleman-guardian-angel/)</sub>
 
 <a name="unclecheng-li-deepsec"></a>
-### #&#8288;77 [unclecheng-li/deepsec](https://github.com/unclecheng-li/deepsec) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: niche (10) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 525 · MIT · Aug 2026</sub>
+### #&#8288;81 [unclecheng-li/deepsec](https://github.com/unclecheng-li/deepsec) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: niche (14) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 525 · MIT · Aug 2026</sub>
 
 **Code security scanner and scoped pentest engine with CLI, Rust TUI and IDE plugins.**
 
@@ -1384,7 +1456,7 @@ DeepSec combines Shield, a three-layer scanner for AI-generated code (regex and 
 <sub>Docker + Compose · Needs Python 3.10+, LLM API key (for L3), nmap, nuclei, sqlmap and other pentest tools (for Spear), Rust toolchain (optional, TUI build) · Models: DeepSeek, Anthropic Claude, OpenAI, Ollama, Zhipu GLM · [Repo](https://github.com/unclecheng-li/deepsec) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/unclecheng-li-deepsec/)</sub>
 
 <a name="claude-code-security-review"></a>
-### #&#8288;78 [claude-code-security-review](https://github.com/anthropics/claude-code-security-review) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (71) · Freshness: quiet (25) · Maintenance: weak (4) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Feb 2026</sub>
+### #&#8288;82 [claude-code-security-review](https://github.com/anthropics/claude-code-security-review) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: popular (72) · Freshness: quiet (25) · Maintenance: weak (4) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.3k · MIT · Feb 2026</sub>
 
 **GitHub Action that has Claude review pull request diffs for security issues.**
 
