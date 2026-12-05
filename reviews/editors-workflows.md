@@ -92,8 +92,26 @@ Fresh is a Rust terminal text editor that uses standard keybindings, menus and a
 
 <sub>Rust, claude, codex, opencode, aider · [Repo](https://github.com/sinelaw/fresh) · [📖 Docs ↗](https://getfresh.dev/docs) · [🌐 Site ↗](https://sinelaw.github.io/fresh/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fresh/)</sub>
 
+<a name="yn"></a>
+### #&#8288;6 [yn](https://github.com/purocean/yn) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · AGPL-3.0 · Oct 2026</sub>
+
+**Electron Markdown editor with AI completion and a plugin API.**
+
+Yank Note is a desktop Markdown editor built on the Monaco kernel, with local Markdown files as storage. It adds an AI Copilot for text completion, generation and image generation through OpenAI, Ollama, Gemini, Kimi, Tongyi Qianwen or Flux.1, plus OpenCode agent support. Documents can embed runnable code, PlantUML, Drawio, ECharts, Mermaid and applets.
+
+- **+** Notes stay as plain local Markdown files, with optional per-file encryption
+- **+** AI backends include OpenAI, Ollama, Gemini, Kimi and Tongyi Qianwen
+- **+** Runs JavaScript, PHP, Node.js, Python and bash code blocks inside documents
+- **+** JavaScript plugins load from the home directory's plugins folder
+- **−** README warns it allows command execution and arbitrary file access; untrusted files are risky
+- **−** Encrypted files are decrypted in the front end; a lost password cannot be recovered
+- **−** AGPL-3.0 license limits use in closed-source products
+- **−** Mac App Store build is marked not recommended by the author
+
+<sub>TypeScript, OpenAI, Ollama, Gemini, Kimi · Needs pandoc (export) · [Repo](https://github.com/purocean/yn) · [▶️ Demo ↗](https://demo.yank-note.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yn/)</sub>
+
 <a name="shaders"></a>
-### #&#8288;6 [shaders](https://github.com/shader-effects-inc/shaders) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Dec 2026</sub>
+### #&#8288;7 [shaders](https://github.com/shader-effects-inc/shaders) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Dec 2026</sub>
 
 **WebGPU shader effects as components for React, Vue, Svelte, Solid and JS.**
 
@@ -111,7 +129,7 @@ An npm package of 200+ WebGPU effects (gradients, noise, glass, distortions, blu
 <sub>TypeScript · Needs WebGPU-capable browser, shaders.com account for design editor and CLI sync · [Repo](https://github.com/shader-effects-inc/shaders) · [📖 Docs ↗](https://shaders.com/docs/components) · [🌐 Site ↗](https://shaders.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shaders/)</sub>
 
 <a name="builder"></a>
-### #&#8288;7 [builderio/builder](https://github.com/builderio/builder) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.9k · MIT · Dec 2026</sub>
+### #&#8288;8 [builderio/builder](https://github.com/builderio/builder) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.9k · MIT · Dec 2026</sub>
 
 **Visual editor and SDKs for drag-and-drop editing with your own components.**
 
@@ -128,7 +146,7 @@ Builder.io is a visual development platform that connects to an existing site or
 <sub>TypeScript · Needs Builder.io account · [Repo](https://github.com/builderio/builder) · [📖 Docs ↗](https://www.builder.io/c/docs/developers) · [🌐 Site ↗](https://builder.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/builder/)</sub>
 
 <a name="erd-editor"></a>
-### #&#8288;8 [erd-editor](https://github.com/dineug/erd-editor) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
+### #&#8288;9 [erd-editor](https://github.com/dineug/erd-editor) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
 
 **Visual database schema designer for browser, IDEs and coding agents.**
 
@@ -145,26 +163,8 @@ ERD Editor draws database schemas on a canvas and stores them in a single `.erd.
 
 <sub>TypeScript · Needs Node.js 22.12+ (MCP server) · [Repo](https://github.com/dineug/erd-editor) · [▶️ Demo ↗](https://erd-editor.io) · [📖 Docs ↗](https://docs.erd-editor.io) · [🌐 Site ↗](https://erd-editor.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/erd-editor/)</sub>
 
-<a name="yn"></a>
-### #&#8288;9 [yn](https://github.com/purocean/yn) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (73) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · AGPL-3.0 · Oct 2026</sub>
-
-**Electron Markdown editor with AI completion and a plugin API.**
-
-Yank Note is a desktop Markdown editor built on the Monaco kernel, with local Markdown files as storage. It adds an AI Copilot for text completion, generation and image generation through OpenAI, Ollama, Gemini, Kimi, Tongyi Qianwen or Flux.1, plus OpenCode agent support. Documents can embed runnable code, PlantUML, Drawio, ECharts, Mermaid and applets.
-
-- **+** Notes stay as plain local Markdown files, with optional per-file encryption
-- **+** AI backends include OpenAI, Ollama, Gemini, Kimi and Tongyi Qianwen
-- **+** Runs JavaScript, PHP, Node.js, Python and bash code blocks inside documents
-- **+** JavaScript plugins load from the home directory's plugins folder
-- **−** README warns it allows command execution and arbitrary file access; untrusted files are risky
-- **−** Encrypted files are decrypted in the front end; a lost password cannot be recovered
-- **−** AGPL-3.0 license limits use in closed-source products
-- **−** Mac App Store build is marked not recommended by the author
-
-<sub>TypeScript, OpenAI, Ollama, Gemini, Kimi · Needs pandoc (export) · [Repo](https://github.com/purocean/yn) · [▶️ Demo ↗](https://demo.yank-note.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yn/)</sub>
-
 <a name="mroffice"></a>
-### #&#8288;10 [mroffice](https://github.com/xinatian/mroffice) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;10 [mroffice](https://github.com/xinatian/mroffice) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · AGPL-3.0 · Dec 2026</sub>
 
 **Browser editors for documents, sheets, slides, PDF and code, with an AI copilot.**
 
@@ -182,7 +182,7 @@ Source for the five editors behind MR Office, published as React packages on npm
 <sub>TypeScript · Needs Node.js and npm, MR Office hosted embed (for docx/xlsx/pptx), MR Office account (for AI and MCP) · [Repo](https://github.com/xinatian/mroffice) · [▶️ Demo ↗](https://mroffice.ai/en/developers/embed/demo) · [📖 Docs ↗](https://mroffice.ai/en/developers) · [🌐 Site ↗](https://mroffice.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mroffice/)</sub>
 
 <a name="ui-components"></a>
-### #&#8288;11 [ui-components](https://github.com/starc007/ui-components) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Dec 2026</sub>
+### #&#8288;11 [ui-components](https://github.com/starc007/ui-components) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Dec 2026</sub>
 
 **Animated React and Next.js components installed via the shadcn registry.**
 
