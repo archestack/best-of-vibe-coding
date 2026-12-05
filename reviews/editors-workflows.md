@@ -41,7 +41,7 @@ Penpot is a browser-based design and prototyping platform that stores designs in
 <sub>Clojure · Docker · env example file · [Repo](https://github.com/penpot/penpot) · [▶️ Demo ↗](https://design.penpot.app) · [📖 Docs ↗](https://help.penpot.app/technical-guide/) · [🌐 Site ↗](https://penpot.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/penpot/)</sub>
 
 <a name="next-ai-draw-io"></a>
-### 🥉 [next-ai-draw-io](https://github.com/dayuanjiang/next-ai-draw-io) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 37k · Apache-2.0 · Nov 2026</sub>
+### 🥉 [next-ai-draw-io](https://github.com/dayuanjiang/next-ai-draw-io) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 37k · Apache-2.0 · Dec 2026</sub>
 
 **Chat with an AI to create and edit draw.io diagrams.**
 
@@ -92,26 +92,8 @@ Fresh is a Rust terminal text editor that uses standard keybindings, menus and a
 
 <sub>Rust, claude, codex, opencode, aider · [Repo](https://github.com/sinelaw/fresh) · [📖 Docs ↗](https://getfresh.dev/docs) · [🌐 Site ↗](https://sinelaw.github.io/fresh/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fresh/)</sub>
 
-<a name="yn"></a>
-### #&#8288;6 [yn](https://github.com/purocean/yn) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · AGPL-3.0 · Oct 2026</sub>
-
-**Electron Markdown editor with AI completion and a plugin API.**
-
-Yank Note is a desktop Markdown editor built on the Monaco kernel, with local Markdown files as storage. It adds an AI Copilot for text completion, generation and image generation through OpenAI, Ollama, Gemini, Kimi, Tongyi Qianwen or Flux.1, plus OpenCode agent support. Documents can embed runnable code, PlantUML, Drawio, ECharts, Mermaid and applets.
-
-- **+** Notes stay as plain local Markdown files, with optional per-file encryption
-- **+** AI backends include OpenAI, Ollama, Gemini, Kimi and Tongyi Qianwen
-- **+** Runs JavaScript, PHP, Node.js, Python and bash code blocks inside documents
-- **+** JavaScript plugins load from the home directory's plugins folder
-- **−** README warns it allows command execution and arbitrary file access; untrusted files are risky
-- **−** Encrypted files are decrypted in the front end; a lost password cannot be recovered
-- **−** AGPL-3.0 license limits use in closed-source products
-- **−** Mac App Store build is marked not recommended by the author
-
-<sub>TypeScript, OpenAI, Ollama, Gemini, Kimi · Needs pandoc (export) · [Repo](https://github.com/purocean/yn) · [▶️ Demo ↗](https://demo.yank-note.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yn/)</sub>
-
 <a name="shaders"></a>
-### #&#8288;7 [shaders](https://github.com/shader-effects-inc/shaders) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Nov 2026</sub>
+### #&#8288;6 [shaders](https://github.com/shader-effects-inc/shaders) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Dec 2026</sub>
 
 **WebGPU shader effects as components for React, Vue, Svelte, Solid and JS.**
 
@@ -129,7 +111,7 @@ An npm package of 200+ WebGPU effects (gradients, noise, glass, distortions, blu
 <sub>TypeScript · Needs WebGPU-capable browser, shaders.com account for design editor and CLI sync · [Repo](https://github.com/shader-effects-inc/shaders) · [📖 Docs ↗](https://shaders.com/docs/components) · [🌐 Site ↗](https://shaders.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shaders/)</sub>
 
 <a name="builder"></a>
-### #&#8288;8 [builderio/builder](https://github.com/builderio/builder) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.9k · MIT · Dec 2026</sub>
+### #&#8288;7 [builderio/builder](https://github.com/builderio/builder) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.9k · MIT · Dec 2026</sub>
 
 **Visual editor and SDKs for drag-and-drop editing with your own components.**
 
@@ -146,7 +128,7 @@ Builder.io is a visual development platform that connects to an existing site or
 <sub>TypeScript · Needs Builder.io account · [Repo](https://github.com/builderio/builder) · [📖 Docs ↗](https://www.builder.io/c/docs/developers) · [🌐 Site ↗](https://builder.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/builder/)</sub>
 
 <a name="erd-editor"></a>
-### #&#8288;9 [erd-editor](https://github.com/dineug/erd-editor) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
+### #&#8288;8 [erd-editor](https://github.com/dineug/erd-editor) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
 
 **Visual database schema designer for browser, IDEs and coding agents.**
 
@@ -162,6 +144,24 @@ ERD Editor draws database schemas on a canvas and stores them in a single `.erd.
 - **−** No direct connection to a live database mentioned; schemas come from imports
 
 <sub>TypeScript · Needs Node.js 22.12+ (MCP server) · [Repo](https://github.com/dineug/erd-editor) · [▶️ Demo ↗](https://erd-editor.io) · [📖 Docs ↗](https://docs.erd-editor.io) · [🌐 Site ↗](https://erd-editor.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/erd-editor/)</sub>
+
+<a name="yn"></a>
+### #&#8288;9 [yn](https://github.com/purocean/yn) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (73) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · AGPL-3.0 · Oct 2026</sub>
+
+**Electron Markdown editor with AI completion and a plugin API.**
+
+Yank Note is a desktop Markdown editor built on the Monaco kernel, with local Markdown files as storage. It adds an AI Copilot for text completion, generation and image generation through OpenAI, Ollama, Gemini, Kimi, Tongyi Qianwen or Flux.1, plus OpenCode agent support. Documents can embed runnable code, PlantUML, Drawio, ECharts, Mermaid and applets.
+
+- **+** Notes stay as plain local Markdown files, with optional per-file encryption
+- **+** AI backends include OpenAI, Ollama, Gemini, Kimi and Tongyi Qianwen
+- **+** Runs JavaScript, PHP, Node.js, Python and bash code blocks inside documents
+- **+** JavaScript plugins load from the home directory's plugins folder
+- **−** README warns it allows command execution and arbitrary file access; untrusted files are risky
+- **−** Encrypted files are decrypted in the front end; a lost password cannot be recovered
+- **−** AGPL-3.0 license limits use in closed-source products
+- **−** Mac App Store build is marked not recommended by the author
+
+<sub>TypeScript, OpenAI, Ollama, Gemini, Kimi · Needs pandoc (export) · [Repo](https://github.com/purocean/yn) · [▶️ Demo ↗](https://demo.yank-note.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yn/)</sub>
 
 <a name="mroffice"></a>
 ### #&#8288;10 [mroffice](https://github.com/xinatian/mroffice) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · AGPL-3.0 · Dec 2026</sub>
@@ -252,7 +252,7 @@ Next.js app where you assemble a form from field types and get generated React H
 <sub>TypeScript · Needs Node.js, pnpm, Next.js, Zod, Tailwind CSS, shadcn/ui · [Repo](https://github.com/shadcn-labs/form-builder) · [▶️ Demo ↗](https://www.shadcn-form.com/) · [📖 Docs ↗](https://www.shadcn-form.com/components) · [🌐 Site ↗](https://www.shadcn-form.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/form-builder/)</sub>
 
 <a name="giselle"></a>
-### #&#8288;15 [giselle](https://github.com/giselles-ai/giselle) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (18) · Freshness: active (97) · Maintenance: patchy (33) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 561 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;15 [giselle](https://github.com/giselles-ai/giselle) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (18) · Freshness: active (96) · Maintenance: patchy (33) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 561 · Apache-2.0 · Nov 2026</sub>
 
 **Drag-and-drop canvas for chaining OpenAI, Anthropic and Google models into workflows.**
 
@@ -270,7 +270,7 @@ Giselle is a TypeScript app with a visual node editor for building AI agents tha
 <sub>TypeScript, OpenAI, Anthropic, Google AI · Needs Node.js, pnpm, OpenAI, Anthropic or Google AI API key · [Repo](https://github.com/giselles-ai/giselle) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/giselle/)</sub>
 
 <a name="plate-playground-template"></a>
-### #&#8288;16 [plate-playground-template](https://github.com/udecode/plate-playground-template) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 243 · MIT · Dec 2026</sub>
+### #&#8288;16 [plate-playground-template](https://github.com/udecode/plate-playground-template) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 243 · MIT · Dec 2026</sub>
 
 **Next.js rich-text editor template on Plate with AI commands.**
 
@@ -341,7 +341,7 @@ Slickflow is a .NET 8 workflow engine with an HTML5 BPMN designer, human approva
 <sub>C#, OpenAI API, QianWen · Needs PostgreSQL, MySQL, SQL Server or Oracle, OpenAI API or QianWen (for AI nodes) · [Repo](https://github.com/besley/slickflow) · [▶️ Demo ↗](http://www.slickflow.com/demo/index) · [📖 Docs ↗](http://doc.slickflow.net) · [🌐 Site ↗](http://www.slickflow.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/slickflow/)</sub>
 
 <a name="tersa"></a>
-### #&#8288;20 [tersa](https://github.com/vercel-labs/tersa) <sub>score [22](../README.md#-how-we-rank "Score 22/100. Adoption: known (31) · Freshness: slowing (41) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Feb 2026</sub>
+### #&#8288;20 [tersa](https://github.com/vercel-labs/tersa) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: known (31) · Freshness: slowing (41) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Feb 2026</sub>
 
 **Node canvas for chaining text, image and video models via AI Gateway.**
 
@@ -358,7 +358,7 @@ Next.js 15 app with a ReactFlow canvas where you connect text, image and video n
 <sub>TypeScript, Vercel AI SDK Gateway · Needs Vercel AI Gateway credentials, Vercel Blob · [Repo](https://github.com/vercel-labs/tersa) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tersa/)</sub>
 
 <a name="monacopilot"></a>
-### #&#8288;21 [monacopilot](https://github.com/arshad-yaseen/monacopilot) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (7) · Freshness: quiet (27) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 298 · MIT · Jan 2026</sub>
+### #&#8288;21 [monacopilot](https://github.com/arshad-yaseen/monacopilot) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (7) · Freshness: quiet (26) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 298 · MIT · Jan 2026</sub>
 
 **AI inline code completions for the Monaco editor.**
 
