@@ -257,7 +257,7 @@ ai-memory is a Rust server that records coding-agent sessions through lifecycle 
 <sub>no GPU · Docker + Compose · Needs SQLite, git, Anthropic or OpenAI API key (optional, for LLM and embeddings) · Models: Anthropic (optional), OpenAI embeddings (optional) · port 49374 · [Repo](https://github.com/akitaonrails/ai-memory) · [📖 Docs ↗](https://github.com/akitaonrails/ai-memory/blob/main/docs/install.md) · [🌐 Site ↗](https://aimemory.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-memory/)</sub>
 
 <a name="notebooklm-py"></a>
-### #&#8288;15 [notebooklm-py](https://github.com/teng-lin/notebooklm-py) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · MIT · Dec 2026</sub>
+### #&#8288;15 [notebooklm-py](https://github.com/teng-lin/notebooklm-py) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · MIT · Dec 2026</sub>
 
 **Unofficial Python API, CLI and MCP server for Google NotebookLM.**
 
@@ -364,26 +364,8 @@ Codex++ is a Rust and Tauri desktop app that launches the official Codex/ChatGPT
 
 <sub>no GPU · Needs Official Codex / ChatGPT desktop app, Claude Code, Claude Desktop or Grok CLI (optional) · Models: OpenAI Codex, Claude, DeepSeek, Zhipu GLM, Grok · [Repo](https://github.com/bigpizzav3/codexplusplus) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codexplusplus/)</sub>
 
-<a name="claude-skills"></a>
-### #&#8288;21 [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 31k · MIT · Dec 2026</sub>
-
-**Library of 435 skills and plugins for Claude Code and 12 other coding agents.**
-
-A collection of SKILL.md instruction packages with 824 stdlib-only Python CLI scripts and reference docs, spanning engineering, product, marketing, compliance, finance and C-suite advisory. It installs as a Claude Code plugin marketplace or through the `skills` installer, and a convert script targets Cursor, Aider, Windsurf and others. The repo publishes results of tests that check each skill loads from a plain-language prompt.
-
-- **+** Installs via /plugin marketplace or `npx skills add`; domain bundles let you pick one area
-- **+** Python tools are stdlib-only, no pip installs
-- **+** Covers 13 agents, including Codex, Gemini CLI, Cursor and Aider
-- **+** Publishes skill-load test results in VERIFIED.md
-- **−** Only a subset of skills is listed as verified to load from plain prompts
-- **−** Hermes Agent and Mistral Vibe need a local sync script run once
-- **−** Windows needs a symlink-enabled clone and PYTHONUTF8=1 or mirror trees break
-- **−** Most skills install only inside domain bundles, not individually
-
-<sub>no GPU · Needs Python, Claude Code or another supported coding agent · safety checks passed 8 of 11 · [Repo](https://github.com/alirezarezvani/claude-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-skills/)</sub>
-
 <a name="claude-hud"></a>
-### #&#8288;22 [claude-hud](https://github.com/jarrodwatts/claude-hud) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · MIT · Dec 2026</sub>
+### #&#8288;21 [claude-hud](https://github.com/jarrodwatts/claude-hud) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · MIT · Dec 2026</sub>
 
 **Claude Code status line showing context, rate limits, tools, agents and todos.**
 
@@ -401,7 +383,7 @@ Claude HUD is a Claude Code plugin that replaces the status line with a live dis
 <sub>no GPU · Needs Claude Code v2.1.260+, Node.js 22.18+, git (optional), jj (optional) · Models: Claude (Opus shown in example), Bedrock, Vertex, MiniMax · safety checks passed 11 of 11 · [Repo](https://github.com/jarrodwatts/claude-hud) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-hud/)</sub>
 
 <a name="planning-with-files"></a>
-### #&#8288;23 [planning-with-files](https://github.com/othmanadi/planning-with-files) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · MIT · Dec 2026</sub>
+### #&#8288;22 [planning-with-files](https://github.com/othmanadi/planning-with-files) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · MIT · Dec 2026</sub>
 
 **Agent skill that keeps task plans in markdown files across /clear.**
 
@@ -418,7 +400,7 @@ A skill for AI coding agents that stores task state in three project files: task
 <sub>no GPU · safety checks passed 11 of 11 · [Repo](https://github.com/othmanadi/planning-with-files) · [📖 Docs ↗](https://github.com/OthmanAdi/planning-with-files/blob/master/docs/installation.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/planning-with-files/)</sub>
 
 <a name="playwright-cli"></a>
-### #&#8288;24 [playwright-cli](https://github.com/microsoft/playwright-cli) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;23 [playwright-cli](https://github.com/microsoft/playwright-cli) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Nov 2026</sub>
 
 **Command-line browser control for coding agents, built on Playwright.**
 
@@ -436,7 +418,7 @@ playwright-cli exposes Playwright browser automation as shell commands (open, cl
 <sub>no GPU · Needs Node.js 18+ · [Repo](https://github.com/microsoft/playwright-cli) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/playwright-cli/)</sub>
 
 <a name="ffmpeg-skill"></a>
-### #&#8288;25 [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Dec 2026</sub>
+### #&#8288;24 [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Dec 2026</sub>
 
 **Agent Skill and MCP server that edits video with local FFmpeg and verifies output.**
 
@@ -454,7 +436,7 @@ ffmpeg-skill installs into Claude Code, Cursor or Codex and gives the agent 41 t
 <sub>no GPU · Needs ffmpeg, ffprobe, Python 3.10+, Node 16+ (npx installer), optional: faster-whisper, whisper.cpp or parakeet-mlx for transcription · [Repo](https://github.com/kajisho5/ffmpeg-skill) · [▶️ Demo ↗](https://kajisho5.github.io/ffmpeg-skill/#showcase) · [📖 Docs ↗](https://github.com/kajisho5/ffmpeg-skill/blob/main/docs/demos.md) · [🌐 Site ↗](https://kajisho5.github.io/ffmpeg-skill/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ffmpeg-skill/)</sub>
 
 <a name="kami"></a>
-### #&#8288;26 [kami](https://github.com/tw93/kami) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Dec 2026</sub>
+### #&#8288;25 [kami](https://github.com/tw93/kami) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Dec 2026</sub>
 
 **Agent skill that renders styled PDF, PNG and PPTX documents from templates.**
 
@@ -472,7 +454,7 @@ Kami is a skill for coding agents (Claude Code, Codex, Cursor) that supplies lay
 <sub>no GPU · Needs WeasyPrint, python-pptx, Pygments (optional), Marp (optional), beautiful-mermaid (optional) · [Repo](https://github.com/tw93/kami) · [🌐 Site ↗](https://kami.tw93.fun/llms.txt) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kami/)</sub>
 
 <a name="vscode-gitlens"></a>
-### #&#8288;27 [vscode-gitlens](https://github.com/gitkraken/vscode-gitlens) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 10.0k · custom license · Dec 2026</sub>
+### #&#8288;26 [vscode-gitlens](https://github.com/gitkraken/vscode-gitlens) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 10.0k · custom license · Dec 2026</sub>
 
 **VS Code extension for Git blame, commit graph, worktrees and AI-assisted rebase.**
 
@@ -490,7 +472,7 @@ GitLens is a VS Code extension from GitKraken that adds inline blame, CodeLens, 
 <sub>no GPU · Needs VS Code, GitKraken account (for Commit Graph and Pro features), Git · [Repo](https://github.com/gitkraken/vscode-gitlens) · [📖 Docs ↗](https://help.gitkraken.com/gitlens/gitlens-home/) · [🌐 Site ↗](https://gitkraken.com/gitlens) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vscode-gitlens/)</sub>
 
 <a name="vercel-labs-ui"></a>
-### #&#8288;28 [vercel-labs/ui](https://github.com/vercel-labs/ui) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;27 [vercel-labs/ui](https://github.com/vercel-labs/ui) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · Apache-2.0 · Dec 2026</sub>
 
 **Headless UI behavior library for React, Vue, Svelte, Solid and Web Components.**
 
@@ -507,26 +489,26 @@ UI SDK provides framework-agnostic behaviors in @ui-sdk/core: keyboard navigatio
 
 <sub>no GPU · Needs npm, @ui-sdk/core · [Repo](https://github.com/vercel-labs/ui) · [📖 Docs ↗](https://ui-sdk.dev/docs) · [🌐 Site ↗](https://ui-sdk.dev/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vercel-labs-ui/)</sub>
 
-<a name="ouroboros"></a>
-### #&#8288;29 [q00/ouroboros](https://github.com/q00/ouroboros) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: ready (100) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Nov 2026</sub>
+<a name="agentsview"></a>
+### #&#8288;28 [agentsview](https://github.com/kenn-io/agentsview) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Dec 2026</sub>
 
-**Spec-first workflow that interviews you, then drives your existing coding agent.**
+**Local session browser and cost tracker for AI coding agents.**
 
-Ouroboros asks clarifying questions until a goal is unambiguous, writes it as a spec (a Seed) with checkable acceptance criteria, hands it to a coding agent you already use, and verifies the result against it. It installs as a CLI, Claude Code plugin and browser console, and connects to Claude Code, Codex CLI, Copilot CLI, Gemini CLI, OpenCode, Goose and others.
+agentsview discovers session logs from many coding agents (Claude Code, Codex, Aider, Cline CLI and others), syncs them into a local SQLite database, and serves a web UI and CLI over them. It offers full-text and optional semantic search, token and cost reports using LiteLLM and OpenRouter pricing, and analytics such as heatmaps and tool sequences.
 
-- **+** Works with 15 listed agent runtimes, including Claude Code, Codex CLI, Gemini CLI and Goose
-- **+** Checks each acceptance criterion in the spec after the agent builds
-- **+** Several entry points: console chat, ooo commands, terminal CLI, pip, Homebrew, plugin
-- **+** Windows installer sets up Git and uv; no Python needed there
-- **−** Runs agents that can change files and run commands in your project
-- **−** Native Windows support is experimental; Codex CLI requires WSL 2
-- **−** Needs a separate coding agent; it does not write code on its own
-- **−** Default install is a curl-pipe-to-bash script
+- **+** Reads sessions from many agents into one local SQLite archive, no cloud required
+- **+** Cost reports with cache-aware pricing, per-model breakdown and JSON output for scripting
+- **+** FTS5 full-text search plus opt-in local embeddings for search by meaning
+- **+** Ships as CLI, desktop app and Docker image, with optional PostgreSQL read mode
+- **−** Containers only see agent sessions from directories you explicitly mount
+- **−** Behind a proxy or SSH forward, API calls return 403 unless --public-url is set
+- **−** Amp support is deprecated; Aider needs manual opt-in via AIDER_DIR
+- **−** Git and GitHub outcome metrics are opt-in because they can be slow on large repos
 
-<sub>Needs Python 3.12+ (pip install), uv, Git, A supported coding agent CLI · Models: Claude Code, Codex CLI, GitHub Copilot CLI, Gemini CLI, OpenCode · [Repo](https://github.com/q00/ouroboros) · [📖 Docs ↗](https://github.com/Q00/ouroboros/blob/main/docs/getting-started.md) · [🌐 Site ↗](https://ouroboros.page/learn/en/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ouroboros/)</sub>
+<sub>Docker + Compose · Needs SQLite, PostgreSQL (optional), gh CLI (optional) · port 8080 · [Repo](https://github.com/kenn-io/agentsview) · [📖 Docs ↗](https://agentsview.io/docs/) · [🌐 Site ↗](https://agentsview.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agentsview/)</sub>
 
 <a name="oh-my-hermes"></a>
-### #&#8288;30 [oh-my-hermes](https://github.com/rlaope/oh-my-hermes) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Dec 2026</sub>
+### #&#8288;29 [oh-my-hermes](https://github.com/rlaope/oh-my-hermes) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Dec 2026</sub>
 
 **Orchestration layer for Hermes Agent with parallel, per-category model lanes.**
 
@@ -542,6 +524,24 @@ oh-my-hermes adds a layer on top of Nous Research's Hermes Agent without patchin
 - **−** npm and Bun installs also need Node 18+ and Python 3.11+ on PATH
 
 <sub>Needs Hermes Agent, Python 3.11+, Node 18+ (npm/Bun installs) · Models: Claude, GPT, GLM, Kimi, Gemini · [Repo](https://github.com/rlaope/oh-my-hermes) · [📖 Docs ↗](https://github.com/rlaope/oh-my-hermes/blob/main/docs/README.md) · [🌐 Site ↗](https://omher.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/oh-my-hermes/)</sub>
+
+<a name="ouroboros"></a>
+### #&#8288;30 [q00/ouroboros](https://github.com/q00/ouroboros) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: ready (100) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Nov 2026</sub>
+
+**Spec-first workflow that interviews you, then drives your existing coding agent.**
+
+Ouroboros asks clarifying questions until a goal is unambiguous, writes it as a spec (a Seed) with checkable acceptance criteria, hands it to a coding agent you already use, and verifies the result against it. It installs as a CLI, Claude Code plugin and browser console, and connects to Claude Code, Codex CLI, Copilot CLI, Gemini CLI, OpenCode, Goose and others.
+
+- **+** Works with 15 listed agent runtimes, including Claude Code, Codex CLI, Gemini CLI and Goose
+- **+** Checks each acceptance criterion in the spec after the agent builds
+- **+** Several entry points: console chat, ooo commands, terminal CLI, pip, Homebrew, plugin
+- **+** Windows installer sets up Git and uv; no Python needed there
+- **−** Runs agents that can change files and run commands in your project
+- **−** Native Windows support is experimental; Codex CLI requires WSL 2
+- **−** Needs a separate coding agent; it does not write code on its own
+- **−** Default install is a curl-pipe-to-bash script
+
+<sub>Needs Python 3.12+ (pip install), uv, Git, A supported coding agent CLI · Models: Claude Code, Codex CLI, GitHub Copilot CLI, Gemini CLI, OpenCode · [Repo](https://github.com/q00/ouroboros) · [📖 Docs ↗](https://github.com/Q00/ouroboros/blob/main/docs/getting-started.md) · [🌐 Site ↗](https://ouroboros.page/learn/en/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ouroboros/)</sub>
 
 <a name="rtk"></a>
 ### #&#8288;31 [rtk](https://github.com/rtk-ai/rtk) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 89k · Apache-2.0 · Dec 2026</sub>
@@ -579,8 +579,26 @@ Context Mode is a local plugin and MCP server for 10 coding agents, including Cl
 
 <sub>no GPU · Needs Node 24.15.0+, Git for Windows (Windows only) · Models: Claude Code, Codex, Gemini CLI, Qwen Code, Pi · safety checks passed 15 of 16 · [Repo](https://github.com/mksglu/context-mode) · [📖 Docs ↗](https://contextmode.ai/docs/engine/install) · [🌐 Site ↗](https://contextmode.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/context-mode/)</sub>
 
+<a name="claude-skills"></a>
+### #&#8288;33 [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 31k · MIT · Dec 2026</sub>
+
+**Library of 435 skills and plugins for Claude Code and 12 other coding agents.**
+
+A collection of SKILL.md instruction packages with 824 stdlib-only Python CLI scripts and reference docs, spanning engineering, product, marketing, compliance, finance and C-suite advisory. It installs as a Claude Code plugin marketplace or through the `skills` installer, and a convert script targets Cursor, Aider, Windsurf and others. The repo publishes results of tests that check each skill loads from a plain-language prompt.
+
+- **+** Installs via /plugin marketplace or `npx skills add`; domain bundles let you pick one area
+- **+** Python tools are stdlib-only, no pip installs
+- **+** Covers 13 agents, including Codex, Gemini CLI, Cursor and Aider
+- **+** Publishes skill-load test results in VERIFIED.md
+- **−** Only a subset of skills is listed as verified to load from plain prompts
+- **−** Hermes Agent and Mistral Vibe need a local sync script run once
+- **−** Windows needs a symlink-enabled clone and PYTHONUTF8=1 or mirror trees break
+- **−** Most skills install only inside domain bundles, not individually
+
+<sub>no GPU · Needs Python, Claude Code or another supported coding agent · safety checks passed 8 of 11 · [Repo](https://github.com/alirezarezvani/claude-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-skills/)</sub>
+
 <a name="repomix"></a>
-### #&#8288;33 [repomix](https://github.com/yamadashy/repomix) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · MIT · Dec 2026</sub>
+### #&#8288;34 [repomix](https://github.com/yamadashy/repomix) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · MIT · Dec 2026</sub>
 
 **CLI that packs a repository into one XML, Markdown or JSON file for LLMs.**
 
@@ -598,7 +616,7 @@ Repomix is a Node.js CLI that combines a repository's files into a single XML, M
 <sub>no GPU · Docker · Needs Node.js · Models: XML output, Markdown output, JSON output, Plain text output · safety checks passed 16 of 16 · [Repo](https://github.com/yamadashy/repomix) · [▶️ Demo ↗](https://repomix.com) · [🌐 Site ↗](https://repomix.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/repomix/)</sub>
 
 <a name="opencodex"></a>
-### #&#8288;34 [opencodex](https://github.com/lidge-jun/opencodex) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Dec 2026</sub>
+### #&#8288;35 [opencodex](https://github.com/lidge-jun/opencodex) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Dec 2026</sub>
 
 **Local proxy that lets Codex, Claude Code and Grok Build use any LLM.**
 
@@ -616,7 +634,7 @@ opencodex is a local proxy that translates Codex's Responses API into whatever a
 <sub>no GPU · Docker + Compose · Needs Node 18+ (Bun bundled), Docker Compose (optional) · Models: OpenAI, Anthropic, Google Gemini, xAI, Kimi · port 10100 · safety checks passed 10 of 10 · [Repo](https://github.com/lidge-jun/opencodex) · [📖 Docs ↗](https://opencodex.me/) · [🌐 Site ↗](https://opencodex.me/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opencodex/)</sub>
 
 <a name="worktrunk"></a>
-### #&#8288;35 [worktrunk](https://github.com/max-sixty/worktrunk) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;36 [worktrunk](https://github.com/max-sixty/worktrunk) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Dec 2026</sub>
 
 **Rust CLI that makes git worktrees as easy as branches for parallel agents.**
 
@@ -634,7 +652,7 @@ Worktrunk is a Rust CLI that wraps git worktree with branch-addressed commands: 
 <sub>no GPU · Needs git · [Repo](https://github.com/max-sixty/worktrunk) · [📖 Docs ↗](https://worktrunk.dev) · [🌐 Site ↗](https://worktrunk.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/worktrunk/)</sub>
 
 <a name="browserskill"></a>
-### #&#8288;36 [browserskill](https://github.com/tencent/browserskill) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
+### #&#8288;37 [browserskill](https://github.com/tencent/browserskill) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
 
 **Lets coding agents drive your logged-in Chrome or Edge through a CLI.**
 
@@ -652,7 +670,7 @@ BrowserSkill pairs a `bsk` CLI and background daemon with a Chrome/Edge extensio
 <sub>no GPU · Needs Chrome or Microsoft Edge (Chromium 125+), BrowserSkill browser extension, A shell-capable AI agent · Models: Model-agnostic: Codex, Claude Code, Cursor, OpenClaw, CodeBuddy, WorkBuddy, Pi, Hermes Agent, DeepSeek Harness · [Repo](https://github.com/tencent/browserskill) · [▶️ Demo ↗](https://github.com/user-attachments/assets/6111d978-baa6-4a76-92c4-4f51d47ae617) · [🌐 Site ↗](https://browserskill.weixin.qq.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/browserskill/)</sub>
 
 <a name="superpowers-zh"></a>
-### #&#8288;37 [superpowers-zh](https://github.com/jnmetacode/superpowers-zh) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · MIT · Dec 2026</sub>
+### #&#8288;38 [superpowers-zh](https://github.com/jnmetacode/superpowers-zh) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · MIT · Dec 2026</sub>
 
 **Chinese translation of the superpowers skills set for AI coding tools.**
 
@@ -668,24 +686,6 @@ Translates the upstream superpowers skills (brainstorming, writing plans, TDD, s
 - **−** README is dense with sponsor banners and promotional links, which buries the install steps
 
 <sub>no GPU · Needs Node.js (npx) · [Repo](https://github.com/jnmetacode/superpowers-zh) · [🌐 Site ↗](https://sp.aiolaola.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/superpowers-zh/)</sub>
-
-<a name="agentsview"></a>
-### #&#8288;38 [agentsview](https://github.com/kenn-io/agentsview) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Dec 2026</sub>
-
-**Local session browser and cost tracker for AI coding agents.**
-
-agentsview discovers session logs from many coding agents (Claude Code, Codex, Aider, Cline CLI and others), syncs them into a local SQLite database, and serves a web UI and CLI over them. It offers full-text and optional semantic search, token and cost reports using LiteLLM and OpenRouter pricing, and analytics such as heatmaps and tool sequences.
-
-- **+** Reads sessions from many agents into one local SQLite archive, no cloud required
-- **+** Cost reports with cache-aware pricing, per-model breakdown and JSON output for scripting
-- **+** FTS5 full-text search plus opt-in local embeddings for search by meaning
-- **+** Ships as CLI, desktop app and Docker image, with optional PostgreSQL read mode
-- **−** Containers only see agent sessions from directories you explicitly mount
-- **−** Behind a proxy or SSH forward, API calls return 403 unless --public-url is set
-- **−** Amp support is deprecated; Aider needs manual opt-in via AIDER_DIR
-- **−** Git and GitHub outcome metrics are opt-in because they can be slow on large repos
-
-<sub>Docker + Compose · Needs SQLite, PostgreSQL (optional), gh CLI (optional) · port 8080 · [Repo](https://github.com/kenn-io/agentsview) · [📖 Docs ↗](https://agentsview.io/docs/) · [🌐 Site ↗](https://agentsview.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agentsview/)</sub>
 
 <a name="cli-printing-press"></a>
 ### #&#8288;39 [cli-printing-press](https://github.com/mvanhorn/cli-printing-press) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · MIT · Dec 2026</sub>
@@ -796,7 +796,7 @@ bd (Beads) is a Go CLI that stores issues as a dependency graph in a Dolt databa
 <sub>no GPU · Needs Dolt (embedded by default), dolt sql-server (optional, server mode), git remote (for sync) · safety checks passed 10 of 12 · [Repo](https://github.com/gastownhall/beads) · [📖 Docs ↗](https://beads.gascity.com/) · [🌐 Site ↗](https://beads.gascity.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/beads/)</sub>
 
 <a name="rust-anything"></a>
-### #&#8288;45 [rust-anything](https://github.com/erkamyaman/rust-anything) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Dec 2026</sub>
+### #&#8288;45 [rust-anything](https://github.com/erkamyaman/rust-anything) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Dec 2026</sub>
 
 **Rewrite apps in Rust piece by piece, checked against recorded behavior.**
 
@@ -814,7 +814,7 @@ A Rust CLI and MCP server that records what a Node.js, Python, C, Go, Ruby or Ja
 <sub>no GPU · Needs Rust toolchain (or prebuilt binary), MCP-capable coding agent · [Repo](https://github.com/erkamyaman/rust-anything) · [📖 Docs ↗](https://github.com/erkamyaman/rust-anything/blob/main/docs/how-it-works.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rust-anything/)</sub>
 
 <a name="dsh-market"></a>
-### #&#8288;46 [dsh-market](https://github.com/dsh-market/dsh-market) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Dec 2026</sub>
+### #&#8288;46 [dsh-market](https://github.com/dsh-market/dsh-market) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Dec 2026</sub>
 
 **Plugin market tab for DeepSeek Harness with install, update and backup.**
 
@@ -849,26 +849,8 @@ ccstatusline renders a custom status line for Claude Code, showing model, git br
 
 <sub>no GPU · Needs Node.js or Bun, Claude Code CLI · [Repo](https://github.com/sirmalloc/ccstatusline) · [📖 Docs ↗](https://github.com/sirmalloc/ccstatusline/blob/main/docs/USAGE.md) · [🌐 Site ↗](https://www.npmjs.com/package/ccstatusline) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ccstatusline/)</sub>
 
-<a name="dsh-web"></a>
-### #&#8288;48 [dsh-web](https://github.com/zhu1090093659/dsh-web) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
-
-**Plugin family extending the DeepSeek Harness Web GUI.**
-
-dsh-web is a set of plugins for the DeepSeek Harness (DSH) Web GUI and desktop client, mounted through the official profile mechanism without modifying DSH source. It adds a Cron-scheduled task board with subtask dispatch, reusable agent squads, a CDP browser view with 11 browser tools, a phone remote bridge, a web SSH/SFTP panel, token usage stats and session archiving. Skins and pets are distributed through a companion marketplace.
-
-- **+** One-command install: dsh plugin --profile web add @linxin666/dsh-web-all
-- **+** Task board runs host-side with Cron schedules and a daily token spend cap
-- **+** Plugins install individually or as one aggregate npm package
-- **+** Browser view exposes 11 browser_* tools over CDP with live screencast
-- **−** Requires DSH >= 0.2.2-rc.1; unusable without a DeepSeek Harness install
-- **−** Main README is in Chinese; English is a separate file
-- **−** iOS companion app is still in closed beta
-- **−** Some extensions depend on external services such as team-hub
-
-<sub>no GPU · Needs DeepSeek Harness (dsh) >= 0.2.2-rc.1, Node.js >= 24.9 and pnpm (source builds only), Chromium (browser view) · Models: DeepSeek, Kimi, GLM, MiniMax, OpenCode Go · [Repo](https://github.com/zhu1090093659/dsh-web) · [🌐 Site ↗](https://dsh-market.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-web/)</sub>
-
 <a name="waza"></a>
-### #&#8288;49 [waza](https://github.com/tw93/waza) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.7k · MIT · Dec 2026</sub>
+### #&#8288;48 [waza](https://github.com/tw93/waza) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.7k · MIT · Dec 2026</sub>
 
 **Eight engineering-habit skills for Claude Code, Codex and Cursor.**
 
@@ -886,7 +868,7 @@ Waza is a set of eight agent skills (/think, /ui, /check, /hunt, /write, /learn,
 <sub>no GPU · Needs Node.js (npx), Claude Code, Codex, Cursor or another skills-compatible agent · [Repo](https://github.com/tw93/waza) · [📖 Docs ↗](https://github.com/tw93/Waza/blob/main/docs/ai-coding-rules.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/waza/)</sub>
 
 <a name="blender-skills"></a>
-### #&#8288;50 [el4cteo/blender-skills](https://github.com/el4cteo/blender-skills) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · MIT · Dec 2026</sub>
+### #&#8288;49 [el4cteo/blender-skills](https://github.com/el4cteo/blender-skills) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · MIT · Dec 2026</sub>
 
 **28 Blender skills for coding agents, from modeling and rigging to export and QA.**
 
@@ -904,7 +886,7 @@ A set of 28 Agent Skills that teach coding agents (Claude Code, Codex, OpenCode,
 <sub>Needs Blender 5.2 LTS or newer, Python, Blender MCP server (optional) · Models: Claude Code, Codex, OpenCode, Gemini CLI, GitHub Copilot · [Repo](https://github.com/el4cteo/blender-skills) · [📖 Docs ↗](https://el4cteo.github.io/blender-skills/comparison/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/blender-skills/)</sub>
 
 <a name="ponytail"></a>
-### #&#8288;51 [ponytail](https://github.com/dietrichgebert/ponytail) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 206k · MIT · Nov 2026</sub>
+### #&#8288;50 [ponytail](https://github.com/dietrichgebert/ponytail) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 206k · MIT · Nov 2026</sub>
 
 **Skill that makes coding agents write less code and test risky logic.**
 
@@ -922,7 +904,7 @@ Ponytail is a single prompt (SKILL.md, with a compact AGENTS.md) that tells a co
 <sub>no GPU · Needs Claude Code, Codex or another supported coding agent · Models: Benchmarked with Opus 5.5 in Claude Code · safety checks passed 11 of 11 · [Repo](https://github.com/dietrichgebert/ponytail) · [🌐 Site ↗](https://ponytail.dev/stories) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ponytail/)</sub>
 
 <a name="graphify"></a>
-### #&#8288;52 [graphify](https://github.com/graphify-labs/graphify) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 158k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;51 [graphify](https://github.com/graphify-labs/graphify) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 158k · Apache-2.0 · Dec 2026</sub>
 
 **Skill that maps a codebase and docs into a queryable knowledge graph.**
 
@@ -940,7 +922,7 @@ Graphify installs as a skill in AI coding assistants (Claude Code, Cursor, Codex
 <sub>no GPU · Docker · Needs Python 3.10+, uv or pipx · Models: Claude, OpenAI and compatible APIs, Gemini, Ollama, AWS Bedrock · safety checks passed 16 of 16 · [Repo](https://github.com/graphify-labs/graphify) · [📖 Docs ↗](https://docs.graphify.com) · [🌐 Site ↗](https://graphify.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/graphify/)</sub>
 
 <a name="taste-skill"></a>
-### #&#8288;53 [taste-skill](https://github.com/leonxlnx/taste-skill) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 126k · MIT · Nov 2026</sub>
+### #&#8288;52 [taste-skill](https://github.com/leonxlnx/taste-skill) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 126k · MIT · Nov 2026</sub>
 
 **Agent Skill that makes coding agents design distinctive websites and app screens.**
 
@@ -958,7 +940,7 @@ Taste Skill is an Agent Skill (design-taste-frontend) that gives a coding agent 
 <sub>no GPU · Needs Node 22+, Chrome, Edge or Chromium, Network access for image search · safety checks passed 10 of 11 · [Repo](https://github.com/leonxlnx/taste-skill) · [🌐 Site ↗](https://tasteskill.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/taste-skill/)</sub>
 
 <a name="fabric"></a>
-### #&#8288;54 [fabric](https://github.com/danielmiessler/fabric) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 45k · MIT · Dec 2026</sub>
+### #&#8288;53 [fabric](https://github.com/danielmiessler/fabric) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 45k · MIT · Dec 2026</sub>
 
 **Go CLI that runs a library of task-specific prompts against many LLM providers.**
 
@@ -976,7 +958,7 @@ Fabric is a Go command-line tool that organizes prompts as "Patterns" by real-wo
 <sub>no GPU · Needs LLM provider API key or local Ollama/LM Studio · Models: OpenAI, Anthropic, Google Gemini, Ollama, Azure OpenAI · port 8080 · [Repo](https://github.com/danielmiessler/fabric) · [📖 Docs ↗](https://github.com/danielmiessler/Fabric/tree/main/docs) · [🌐 Site ↗](https://github.com/danielmiessler/fabric) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fabric/)</sub>
 
 <a name="nuwa-skill"></a>
-### #&#8288;55 [nuwa-skill](https://github.com/alchaincyf/nuwa-skill) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 40k · MIT · Dec 2026</sub>
+### #&#8288;54 [nuwa-skill](https://github.com/alchaincyf/nuwa-skill) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 40k · MIT · Dec 2026</sub>
 
 **Agent Skill that builds persona skills from a public figure's writings.**
 
@@ -994,7 +976,7 @@ Nuwa is a SKILL.md for Agent Skills-compatible runtimes such as Claude Code, Cod
 <sub>Needs Agent Skills-compatible agent runtime, npx (skills CLI) for installation · [Repo](https://github.com/alchaincyf/nuwa-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nuwa-skill/)</sub>
 
 <a name="oh-my-codex"></a>
-### #&#8288;56 [oh-my-codex](https://github.com/yeachan-heo/oh-my-codex) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · MIT · Dec 2026</sub>
+### #&#8288;55 [oh-my-codex](https://github.com/yeachan-heo/oh-my-codex) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · MIT · Dec 2026</sub>
 
 **Workflow layer for OpenAI Codex CLI with skills, roles, and durable state.**
 
@@ -1012,7 +994,7 @@ oh-my-codex (OMX) wraps the Codex CLI and keeps Codex as the execution engine. I
 <sub>no GPU · Needs Node.js 20+, OpenAI Codex CLI, tmux (recommended on macOS/Linux), git · Models: OpenAI models via Codex CLI · safety checks passed 11 of 12 · [Repo](https://github.com/yeachan-heo/oh-my-codex) · [🌐 Site ↗](https://yeachan-heo.github.io/oh-my-codex-website/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/oh-my-codex/)</sub>
 
 <a name="openwiki"></a>
-### #&#8288;57 [openwiki](https://github.com/langchain-ai/openwiki) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Nov 2026</sub>
+### #&#8288;56 [openwiki](https://github.com/langchain-ai/openwiki) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Dec 2026</sub>
 
 **Generates a linked Markdown wiki of a repository for coding agents to search.**
 
@@ -1029,25 +1011,8 @@ OpenWiki installs into coding agents (Codex, Claude Code, OpenCode, Cursor, Kiro
 
 <sub>no GPU · Needs Node.js 22.22.0+, A supported coding agent or model provider credentials, Public CDN (visualizer) · Models: Fifteen providers including hosted models and local OpenAI-compatible endpoints, Host coding agent's model · port 4321 · safety checks passed 10 of 10 · [Repo](https://github.com/langchain-ai/openwiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openwiki/)</sub>
 
-<a name="cc-haha"></a>
-### #&#8288;58 [cc-haha](https://github.com/nanmicoder/cc-haha) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · custom license · Dec 2026</sub>
-
-**Electron desktop workbench for Claude Code with diff review and multi-session tabs.**
-
-cc-haha is a macOS, Windows and Linux desktop app built around a Claude Code-based runtime, with session tabs, per-file diff review, an in-app browser preview and graphical permission approval. It connects to Claude, ChatGPT and Grok accounts, third-party APIs such as DeepSeek, Kimi and GLM, and local LM Studio or Ollama endpoints. It also covers MCP and SubAgent management, Computer Use, IM bridges and scheduled tasks. A CLI can be started from source with Bun.
-
-- **+** Installers for macOS, Windows and Linux; CLI also runs from source with Bun
-- **+** Model choice spans Claude, ChatGPT, Grok, preset third-party APIs and local Ollama or LM Studio
-- **+** GUI management of MCP servers (STDIO, Streamable HTTP, SSE) and SubAgents
-- **+** Remote control through a phone H5 page and IM apps such as Telegram, Slack and Feishu
-- **−** Community Source License, not OSI open source; commercial use and paid services need written permission
-- **−** README is mostly in Chinese, with the English version in a separate file
-- **−** Sponsor and API reseller promotions take up much of the README
-
-<sub>Docker + Compose · Needs Bun, Electron · Models: Claude, ChatGPT, Grok, DeepSeek, Kimi · safety checks passed 9 of 11 · [Repo](https://github.com/nanmicoder/cc-haha) · [📖 Docs ↗](https://cchaha.ai) · [🌐 Site ↗](https://cchaha.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cc-haha/)</sub>
-
 <a name="jeffallan-claude-skills"></a>
-### #&#8288;59 [jeffallan/claude-skills](https://github.com/jeffallan/claude-skills) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Dec 2026</sub>
+### #&#8288;57 [jeffallan/claude-skills](https://github.com/jeffallan/claude-skills) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Dec 2026</sub>
 
 **Claude Code plugin with 67 skills and 9 Jira-linked workflow commands.**
 
@@ -1064,8 +1029,26 @@ A Claude Code plugin that installs 67 skills across 12 categories, covering lang
 
 <sub>no GPU · Needs Claude Code, Atlassian MCP server (workflow commands only) · Models: Claude · safety checks passed 8 of 10 · [Repo](https://github.com/jeffallan/claude-skills) · [📖 Docs ↗](https://jeffallan.github.io/claude-skills) · [🌐 Site ↗](https://jeffallan.github.io/claude-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jeffallan-claude-skills/)</sub>
 
+<a name="dsh-web"></a>
+### #&#8288;58 [dsh-web](https://github.com/zhu1090093659/dsh-web) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
+
+**Plugin family extending the DeepSeek Harness Web GUI.**
+
+dsh-web is a set of plugins for the DeepSeek Harness (DSH) Web GUI and desktop client, mounted through the official profile mechanism without modifying DSH source. It adds a Cron-scheduled task board with subtask dispatch, reusable agent squads, a CDP browser view with 11 browser tools, a phone remote bridge, a web SSH/SFTP panel, token usage stats and session archiving. Skins and pets are distributed through a companion marketplace.
+
+- **+** One-command install: dsh plugin --profile web add @linxin666/dsh-web-all
+- **+** Task board runs host-side with Cron schedules and a daily token spend cap
+- **+** Plugins install individually or as one aggregate npm package
+- **+** Browser view exposes 11 browser_* tools over CDP with live screencast
+- **−** Requires DSH >= 0.2.2-rc.1; unusable without a DeepSeek Harness install
+- **−** Main README is in Chinese; English is a separate file
+- **−** iOS companion app is still in closed beta
+- **−** Some extensions depend on external services such as team-hub
+
+<sub>no GPU · Needs DeepSeek Harness (dsh) >= 0.2.2-rc.1, Node.js >= 24.9 and pnpm (source builds only), Chromium (browser view) · Models: DeepSeek, Kimi, GLM, MiniMax, OpenCode Go · [Repo](https://github.com/zhu1090093659/dsh-web) · [🌐 Site ↗](https://dsh-market.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-web/)</sub>
+
 <a name="oh-my-opencode-slim"></a>
-### #&#8288;60 [oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Dec 2026</sub>
+### #&#8288;59 [oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Dec 2026</sub>
 
 **Multi-agent orchestration plugin for OpenCode with per-agent model routing.**
 
@@ -1083,7 +1066,7 @@ Plugin for OpenCode that adds an Orchestrator agent which plans work and dispatc
 <sub>no GPU · Needs OpenCode >= 2.3.0, Bun or Node.js, LLM provider accounts (e.g. OpenAI, OpenCode Go) · Models: OpenAI, OpenCode Go, Claude (via ACP or provider), Gemini, GLM · [Repo](https://github.com/alvinunreal/oh-my-opencode-slim) · [📖 Docs ↗](https://github.com/alvinunreal/oh-my-opencode-slim/blob/master/docs/configuration.md) · [🌐 Site ↗](https://ohmyopencodeslim.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/oh-my-opencode-slim/)</sub>
 
 <a name="product-manager-skills"></a>
-### #&#8288;61 [product-manager-skills](https://github.com/deanpeters/product-manager-skills) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · custom license · Nov 2026</sub>
+### #&#8288;60 [product-manager-skills](https://github.com/deanpeters/product-manager-skills) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · custom license · Nov 2026</sub>
 
 **Library of 77 product management skills for Claude, Codex and other agents.**
 
@@ -1101,7 +1084,7 @@ A collection of 77 PM framework skills (SKILL.md files) covering discovery, prio
 <sub>no GPU · Needs Python and Streamlit (optional playground) · Models: Anthropic, OpenAI, Ollama · [Repo](https://github.com/deanpeters/product-manager-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/product-manager-skills/)</sub>
 
 <a name="backlog-md"></a>
-### #&#8288;62 [backlog.md](https://github.com/mrlesk/backlog.md) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · MIT · Dec 2026</sub>
+### #&#8288;61 [backlog.md](https://github.com/mrlesk/backlog.md) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · MIT · Dec 2026</sub>
 
 **Markdown task board and CLI that structures coding-agent work inside a Git repo.**
 
@@ -1119,7 +1102,7 @@ Backlog.md stores tasks as plain Markdown files in a repo folder and exposes the
 <sub>no GPU · Needs Git (optional), Node.js, Bun, Homebrew or Nix for install · [Repo](https://github.com/mrlesk/backlog.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/backlog-md/)</sub>
 
 <a name="loopx"></a>
-### #&#8288;63 [loopx](https://github.com/loopx-project/loopx) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;62 [loopx](https://github.com/loopx-project/loopx) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · Apache-2.0 · Dec 2026</sub>
 
 **Durable goal and evidence state for long-running Codex and Claude Code agents.**
 
@@ -1137,7 +1120,7 @@ LoopX stores goals, todos, leases, decisions and evidence in a local SQLite stor
 <sub>no GPU · Needs Python 3.11+, Node.js 22.22.3+, SQLite, PostgreSQL (optional) · Models: Codex, Claude Code, DeepSeek Harness · [Repo](https://github.com/loopx-project/loopx) · [📖 Docs ↗](https://loopx-project.github.io/loopx/docs/) · [🌐 Site ↗](https://loopx-project.github.io/loopx/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/loopx/)</sub>
 
 <a name="aidlc-workflows"></a>
-### #&#8288;64 [aidlc-workflows](https://github.com/awslabs/aidlc-workflows) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT-0 · Dec 2026</sub>
+### #&#8288;63 [aidlc-workflows](https://github.com/awslabs/aidlc-workflows) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT-0 · Dec 2026</sub>
 
 **Staged, approval-gated workflow layer for AI coding assistants.**
 
@@ -1155,7 +1138,7 @@ AI-DLC installs a harness-neutral workflow engine and an `aidlc` CLI that run in
 <sub>no GPU · Needs Claude Code, Kiro, Codex CLI, Cursor, opencode or GitHub Copilot, Bun (manual-copy install only) · Models: Claude Opus 4.8 (recommended), Amazon Bedrock, Provider set by the chosen harness · [Repo](https://github.com/awslabs/aidlc-workflows) · [📖 Docs ↗](https://github.com/awslabs/aidlc-workflows/blob/main/docs/guide/01-getting-started.md) · [🌐 Site ↗](https://awslabs.github.io/aidlc-workflows/roadmap.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aidlc-workflows/)</sub>
 
 <a name="mattpocock-skills-zh-cn"></a>
-### #&#8288;65 [mattpocock-skills-zh-cn](https://github.com/vinvcn/mattpocock-skills-zh-cn) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · MIT · Nov 2026</sub>
+### #&#8288;64 [mattpocock-skills-zh-cn](https://github.com/vinvcn/mattpocock-skills-zh-cn) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Nov 2026</sub>
 
 **Simplified Chinese translation of Matt Pocock's engineering agent skills.**
 
@@ -1173,7 +1156,7 @@ A third-party zh-CN localization of mattpocock/skills, a set of small agent skil
 <sub>no GPU · Needs Node.js (npx skills), Issue tracker (GitHub, GitLab or local files) · Models: Claude Code, Codex, GitHub Copilot, Gemini CLI, Cursor · [Repo](https://github.com/vinvcn/mattpocock-skills-zh-cn) · [🌐 Site ↗](https://skills.sh/vinvcn/mattpocock-skills-zh-CN) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mattpocock-skills-zh-cn/)</sub>
 
 <a name="animal-island-ui"></a>
-### #&#8288;66 [animal-island-ui](https://github.com/guokaigdg/animal-island-ui) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · MIT · Dec 2026</sub>
+### #&#8288;65 [animal-island-ui](https://github.com/guokaigdg/animal-island-ui) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · MIT · Dec 2026</sub>
 
 **React and TypeScript component library with an island-style design language.**
 
@@ -1191,7 +1174,7 @@ Animal Island UI is an npm package of React 19 components written in TypeScript,
 <sub>no GPU · Needs React 19, npm · [Repo](https://github.com/guokaigdg/animal-island-ui) · [▶️ Demo ↗](https://guokaigdg.github.io/animal-island-ui/#/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/animal-island-ui/)</sub>
 
 <a name="agent-beacon"></a>
-### #&#8288;67 [agent-beacon](https://github.com/asymptote-labs/agent-beacon) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Dec 2026</sub>
+### #&#8288;66 [agent-beacon](https://github.com/asymptote-labs/agent-beacon) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Dec 2026</sub>
 
 **Captures coding agent sessions and turns them into reusable memory.**
 
@@ -1209,7 +1192,7 @@ Beacon records session history from Claude Code, Cursor, Codex, OpenCode and 20+
 <sub>no GPU · Needs Homebrew, apt or dnf, or Windows MSI for install, Optional: Beacon Cloud account, Optional: Splunk, Datadog, Elastic, S3 or GCS for forwarding · [Repo](https://github.com/asymptote-labs/agent-beacon) · [📖 Docs ↗](https://docs.beacon.sh) · [🌐 Site ↗](https://beacon.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-beacon/)</sub>
 
 <a name="skillshare"></a>
-### #&#8288;68 [skillshare](https://github.com/runkids/skillshare) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Dec 2026</sub>
+### #&#8288;67 [skillshare](https://github.com/runkids/skillshare) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Dec 2026</sub>
 
 **CLI that syncs AI skills, agents, rules, MCP configs and hooks across coding tools.**
 
@@ -1227,7 +1210,7 @@ skillshare keeps skills (SKILL.md), agents, rules, MCP connections, hooks and pl
 <sub>no GPU · Docker + Compose · [Repo](https://github.com/runkids/skillshare) · [📖 Docs ↗](https://skillshare.runkids.cc/docs) · [🌐 Site ↗](https://skillshare.runkids.cc) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/skillshare/)</sub>
 
 <a name="i-have-adhd"></a>
-### #&#8288;69 [i-have-adhd](https://github.com/ayghri/i-have-adhd) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 65k · MIT · Dec 2026</sub>
+### #&#8288;68 [i-have-adhd](https://github.com/ayghri/i-have-adhd) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 65k · MIT · Dec 2026</sub>
 
 **Skill that makes coding assistants answer action-first with numbered steps.**
 
@@ -1245,7 +1228,7 @@ A skill/plugin for coding assistants such as Claude Code that rewrites response 
 <sub>no GPU · Needs Claude Code or compatible coding assistant · safety checks passed 10 of 11 · [Repo](https://github.com/ayghri/i-have-adhd) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/i-have-adhd/)</sub>
 
 <a name="vercel-labs-skills"></a>
-### #&#8288;70 [vercel-labs/skills](https://github.com/vercel-labs/skills) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 43k · MIT · Dec 2026</sub>
+### #&#8288;69 [vercel-labs/skills](https://github.com/vercel-labs/skills) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 43k · MIT · Dec 2026</sub>
 
 **CLI that installs and updates reusable agent skills across coding agents.**
 
@@ -1263,7 +1246,7 @@ The skills CLI installs SKILL.md-based agent skills from Git repositories or npm
 <sub>no GPU · Needs Node.js 22.20+, npm/npx · safety checks passed 8 of 10 · [Repo](https://github.com/vercel-labs/skills) · [📖 Docs ↗](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) · [🌐 Site ↗](https://skills.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vercel-labs-skills/)</sub>
 
 <a name="huashu-design"></a>
-### #&#8288;71 [huashu-design](https://github.com/alchaincyf/huashu-design) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 32k · MIT · Dec 2026</sub>
+### #&#8288;70 [huashu-design](https://github.com/alchaincyf/huashu-design) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 32k · MIT · Dec 2026</sub>
 
 **Agent skill that turns prompts into HTML prototypes, decks, animations and infographics.**
 
@@ -1281,7 +1264,7 @@ Installed with `npx skills add`, this skill lets agents such as Claude Code, Cur
 <sub>no GPU · Needs Node.js, Playwright, ffmpeg, Python · safety checks passed 8 of 9 · [Repo](https://github.com/alchaincyf/huashu-design) · [▶️ Demo ↗](https://www.huasheng.ai/parrots/) · [🌐 Site ↗](https://www.huasheng.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/huashu-design/)</sub>
 
 <a name="brag"></a>
-### #&#8288;72 [brag](https://github.com/latent-spaces/brag) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Nov 2026</sub>
+### #&#8288;71 [brag](https://github.com/latent-spaces/brag) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · MIT · Nov 2026</sub>
 
 **Agent skill that renders a short launch video for your project.**
 
@@ -1299,7 +1282,7 @@ Installed with `npx skills add`, this skill lets agents such as Claude Code, Cur
 <sub>Needs Node.js 22+, FFmpeg, Hyperframes CLI, An Agent Skills-compatible agent · Models: Claude Code, Codex CLI, opencode, Cursor, Gemini CLI · safety checks passed 10 of 11 · [Repo](https://github.com/latent-spaces/brag) · [▶️ Demo ↗](https://latent-spaces.github.io/brag/) · [🌐 Site ↗](https://letsbrag.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/brag/)</sub>
 
 <a name="dsh-purge"></a>
-### #&#8288;73 [dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · MIT · Nov 2026</sub>
+### #&#8288;72 [dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · MIT · Nov 2026</sub>
 
 **Plugin that patches DeepSeek Harness to cut refusals and interruptions.**
 
@@ -1315,6 +1298,23 @@ dsh-purge Community is a plugin for DeepSeek Harness (DSH) that applies host pat
 - **−** Installer scripts are fetched from master, with no independent signature check
 
 <sub>no GPU · Needs DeepSeek Harness (DSH Desktop 0.2.2-rc.3 or dsh CLI), Node >=18 · Models: DeepSeek (via DeepSeek Harness) · [Repo](https://github.com/kingcharleslzy-ai/dsh-purge) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-purge/)</sub>
+
+<a name="cc-haha"></a>
+### #&#8288;73 [cc-haha](https://github.com/nanmicoder/cc-haha) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · custom license · Dec 2026</sub>
+
+**Electron desktop workbench for Claude Code with diff review and multi-session tabs.**
+
+cc-haha is a macOS, Windows and Linux desktop app built around a Claude Code-based runtime, with session tabs, per-file diff review, an in-app browser preview and graphical permission approval. It connects to Claude, ChatGPT and Grok accounts, third-party APIs such as DeepSeek, Kimi and GLM, and local LM Studio or Ollama endpoints. It also covers MCP and SubAgent management, Computer Use, IM bridges and scheduled tasks. A CLI can be started from source with Bun.
+
+- **+** Installers for macOS, Windows and Linux; CLI also runs from source with Bun
+- **+** Model choice spans Claude, ChatGPT, Grok, preset third-party APIs and local Ollama or LM Studio
+- **+** GUI management of MCP servers (STDIO, Streamable HTTP, SSE) and SubAgents
+- **+** Remote control through a phone H5 page and IM apps such as Telegram, Slack and Feishu
+- **−** Community Source License, not OSI open source; commercial use and paid services need written permission
+- **−** README is mostly in Chinese, with the English version in a separate file
+- **−** Sponsor and API reseller promotions take up much of the README
+
+<sub>Docker + Compose · Needs Bun, Electron · Models: Claude, ChatGPT, Grok, DeepSeek, Kimi · safety checks passed 9 of 11 · [Repo](https://github.com/nanmicoder/cc-haha) · [📖 Docs ↗](https://cchaha.ai) · [🌐 Site ↗](https://cchaha.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cc-haha/)</sub>
 
 <a name="gentle-ai"></a>
 ### #&#8288;74 [gentle-ai](https://github.com/gentleman-programming/gentle-ai) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.8k · MIT · Dec 2026</sub>
@@ -1406,8 +1406,26 @@ Twelve Agent Skills for Claude Code, Codex and other Skill-spec agents that take
 
 <sub>no GPU · Needs Node.js (npx), Python 3.9+, ffmpeg, ffprobe, Claude Code, Codex or another Agent Skill host, Seedance, GPT Image 2 or MiniMax API keys (for generation) · Models: Seedance, GPT Image 2, MiniMax H3, MiniMax Speech, MiniMax Music · [Repo](https://github.com/zenstory-ai/drama-skills) · [🌐 Site ↗](https://zenstory.ai/zh/drama-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/drama-skills/)</sub>
 
+<a name="md2wechat-skill"></a>
+### #&#8288;79 [md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · custom license · Dec 2026</sub>
+
+**Go CLI that converts Markdown to WeChat Official Account HTML and creates drafts.**
+
+md2wechat is a Go CLI, installed through npm, that converts Markdown into WeChat Official Account HTML, generates cover and infographic images, and creates drafts in the WeChat draft box. It exposes JSON discovery commands (capabilities, doctor, inspect, layout, themes) so agents such as Claude Code, Codex and OpenClaw can call it. Final HTML, 48 themes and the `:::module` layouts need a paid API key; the free mode only produces prompts for an external LLM.
+
+- **+** JSON discovery commands (capabilities, doctor, inspect) give agents machine-readable state and checks
+- **+** Preview and convert only write files; upload and draft run only on explicit request
+- **+** Image generation via Volcengine, OpenAI, Gemini, MiniMax and others, or a plan mode for host agents
+- **+** Local layout validate checks module syntax; sync prepare stages posts for Zhihu, CSDN and Toutiao
+- **−** Final HTML, 48 themes and 59 layout syntaxes require a paid API key
+- **−** Free AI mode returns only a prompt and renders `:::module` as plain paragraphs
+- **−** Source-available license: commercial use, SaaS and redistribution need a separate license
+- **−** Multi-platform sync depends on the host agent driving a logged-in browser
+
+<sub>no GPU · Needs md2wechat API key (paid), WeChat Official Account credentials and IP whitelist, Node.js/npm for install, Optional image provider API key · Models: Volcengine, ModelScope, OpenRouter, OpenAI, Gemini · [Repo](https://github.com/geekjourneyx/md2wechat-skill) · [📖 Docs ↗](https://www.md2wechat.cn/api-docs?utm_source=github&utm_medium=readme&utm_campaign=api) · [🌐 Site ↗](https://www.md2wechat.cn/pricing?utm_source=github&utm_medium=readme&utm_campaign=api) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/md2wechat-skill/)</sub>
+
 <a name="ultracite"></a>
-### #&#8288;79 [ultracite](https://github.com/haydenbleasel/ultracite) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Dec 2026</sub>
+### #&#8288;80 [ultracite](https://github.com/haydenbleasel/ultracite) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Dec 2026</sub>
 
 **Lint and format CLI that configures Biome, ESLint or Oxlint plus AI agent rules.**
 
@@ -1425,7 +1443,7 @@ Ultracite is a CLI that sets up a JavaScript/TypeScript linter and formatter (Bi
 <sub>no GPU · Needs Node.js, Biome, ESLint or Oxlint, Claude Code or Codex CLI (optional) · Models: Claude Code, Codex, GitHub Copilot, Cursor, Gemini · [Repo](https://github.com/haydenbleasel/ultracite) · [📖 Docs ↗](https://ultracite.ai/) · [🌐 Site ↗](https://www.ultracite.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ultracite/)</sub>
 
 <a name="free-coding-models"></a>
-### #&#8288;80 [free-coding-models](https://github.com/vava-nessa/free-coding-models) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · custom license · Nov 2026</sub>
+### #&#8288;81 [free-coding-models](https://github.com/vava-nessa/free-coding-models) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · custom license · Nov 2026</sub>
 
 **CLI that pings free coding models and writes the pick into your coding tool.**
 
@@ -1443,7 +1461,7 @@ free-coding-models pings 257 models across 25 free-tier providers in parallel an
 <sub>no GPU · Docker + Compose · Needs Node.js 18+, Free-tier provider API keys (Groq, Cerebras, NVIDIA NIM, etc.) · Models: OpenAI-compatible chat/completions endpoints, Anthropic /v1/messages (router) · port 3333 · [Repo](https://github.com/vava-nessa/free-coding-models) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/free-coding-models/)</sub>
 
 <a name="ccs"></a>
-### #&#8288;81 [ccs](https://github.com/kaitranntt/ccs) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Nov 2026</sub>
+### #&#8288;82 [ccs](https://github.com/kaitranntt/ccs) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Nov 2026</sub>
 
 **CLI that switches Claude Code between Claude, Codex, GLM, Ollama and other providers.**
 
@@ -1461,7 +1479,7 @@ CCS is a profile and runtime manager behind a single `ccs` command. It launches 
 <sub>no GPU · Docker + Compose · Needs Node.js, Claude Code, CLIProxyAPI, Docker (optional) · Models: Claude, Codex, xAI/Grok, GLM, Kimi · port 3000 · [Repo](https://github.com/kaitranntt/ccs) · [📖 Docs ↗](https://docs.ccs.kaitran.ca) · [🌐 Site ↗](https://ccs.kaitran.ca) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ccs/)</sub>
 
 <a name="hypit"></a>
-### #&#8288;82 [hypit](https://github.com/hypit-ai/hypit) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 33k · custom license · Dec 2026</sub>
+### #&#8288;83 [hypit](https://github.com/hypit-ai/hypit) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 33k · custom license · Dec 2026</sub>
 
 **Agent skill and SVML format for cloning and generating videos as editable workflows.**
 
@@ -1479,7 +1497,7 @@ Hypit is a skill for coding agents such as Claude Code and Codex, installed with
 <sub>Needs Node.js 22.15+, pnpm 10.33 (development), Coding agent (Claude Code, Codex), Headless Chromium, Hosted model services (optional) · Models: Seedance 2 Mini, GPT Image 2, WhisperX, Google Video Intelligence, YOLOv8 AnimeFace · [Repo](https://github.com/hypit-ai/hypit) · [▶️ Demo ↗](https://hypit.ai) · [📖 Docs ↗](https://hypit.ai/quickstart/) · [🌐 Site ↗](https://hypit.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hypit/)</sub>
 
 <a name="modern-web-guidance"></a>
-### #&#8288;83 [modern-web-guidance](https://github.com/googlechrome/modern-web-guidance) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;84 [modern-web-guidance](https://github.com/googlechrome/modern-web-guidance) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · Apache-2.0 · Nov 2026</sub>
 
 **Agent skill and CLI that feeds modern web platform guides to coding agents.**
 
@@ -1496,7 +1514,7 @@ Modern Web Guidance is a skill with an npx-run CLI that searches and retrieves c
 <sub>no GPU · Needs Node.js (npx) · [Repo](https://github.com/googlechrome/modern-web-guidance) · [📖 Docs ↗](https://developer.chrome.com/docs/modern-web-guidance) · [🌐 Site ↗](https://developer.chrome.com/docs/modern-web-guidance) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/modern-web-guidance/)</sub>
 
 <a name="elephant-goldfish-model"></a>
-### #&#8288;84 [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;85 [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · Apache-2.0 · Dec 2026</sub>
 
 **Plugin that drafts design specs and reviews them with fresh-context subagents.**
 
@@ -1514,7 +1532,7 @@ EGM is a plugin for Antigravity, Claude Code and Codex that adds skills for brai
 <sub>no GPU · Needs Antigravity, Claude Code or Codex · [Repo](https://github.com/google/elephant-goldfish-model) · [📖 Docs ↗](https://github.com/google/elephant-goldfish-model/blob/main/docs/getting_started.md) · [🌐 Site ↗](https://egm.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/elephant-goldfish-model/)</sub>
 
 <a name="superclaude-framework"></a>
-### #&#8288;85 [superclaude_framework](https://github.com/superclaude-org/superclaude_framework) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · MIT · Dec 2026</sub>
+### #&#8288;86 [superclaude_framework](https://github.com/superclaude-org/superclaude_framework) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · MIT · Dec 2026</sub>
 
 **Slash commands, agents and modes that add structured workflows to Claude Code.**
 
@@ -1530,24 +1548,6 @@ SuperClaude is a Python package that installs 30 /sc:* slash commands into Claud
 - **−** Behavior is prompt-based instruction injection, so adherence depends on the model
 
 <sub>no GPU · Needs Claude Code, pipx, Tavily MCP (optional), Context7 MCP (optional), Serena MCP (optional) · Models: Claude (via Claude Code) · safety checks passed 11 of 11 · [Repo](https://github.com/superclaude-org/superclaude_framework) · [🌐 Site ↗](https://superclaude.netlify.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/superclaude-framework/)</sub>
-
-<a name="anti-slop"></a>
-### #&#8288;86 [anti-slop](https://github.com/miqdadbadjuber/anti-slop) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
-
-**Rulebook and skills that stop coding agents from producing generic UI, copy, code.**
-
-antislop is a set of 40 rules in three tiers, packaged as agent skills (SKILL.md folders) that a coding agent loads each session. It covers UI, copywriting, accessibility, mobile layout and code comments, and ends each task with a PASS/FAIL report. It filters rather than prescribes style, so UI direction has to come from a DESIGN.md you supply.
-
-- **+** Six separate skills load only when needed; the core can be installed alone
-- **+** Installs via npx, skills.sh or plugin commands for Claude Code, Codex, Cursor and others
-- **+** Single antislop.md file can be pasted into any chat window
-- **+** During and After modes: guide a build, or audit existing work with approved fixes
-- **−** Does not set visual direction; shippable UI work needs a DESIGN.md you write
-- **−** Does not self-update; plugin installs update through each agent's own manager
-- **−** Effect is shown by before/after screenshots, with no benchmark in the README
-- **−** Installer requires Node.js 20.12+
-
-<sub>no GPU · Needs Node.js 20.12+ · [Repo](https://github.com/miqdadbadjuber/anti-slop) · [📖 Docs ↗](https://github.com/miqdadbadjuber/anti-slop/blob/main/GUIDE.md) · [🌐 Site ↗](https://antislop.ai.id) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/anti-slop/)</sub>
 
 <a name="clawhub"></a>
 ### #&#8288;87 [clawhub](https://github.com/openclaw/clawhub) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.6k · MIT · Dec 2026</sub>
@@ -1604,7 +1604,7 @@ dcg is a Rust hook that intercepts commands issued by AI coding agents such as C
 <sub>no GPU · [Repo](https://github.com/dicklesworthstone/destructive_command_guard) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/destructive-command-guard/)</sub>
 
 <a name="dsh-context"></a>
-### #&#8288;90 [dsh-context](https://github.com/bowenliang123/dsh-context) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;90 [dsh-context](https://github.com/bowenliang123/dsh-context) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.7k · Apache-2.0 · Dec 2026</sub>
 
 **DeepSeek Harness plugin for inspecting agent context, token use and subagents.**
 
@@ -1640,7 +1640,7 @@ An Obsidian vault with hooks, slash commands and an AGENTS.md manual that let Cl
 <sub>GPU optional · Needs Obsidian 1.12+, Node 22+, Git, QMD (optional), ShardMind (optional installer) · Models: Claude Code, Codex CLI, Gemini CLI, embeddinggemma-300M, qmd-query-expansion-1.7B · [Repo](https://github.com/breferrari/obsidian-mind) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/obsidian-mind/)</sub>
 
 <a name="comet"></a>
-### #&#8288;92 [comet](https://github.com/rpamis/comet) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Dec 2026</sub>
+### #&#8288;92 [comet](https://github.com/rpamis/comet) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Dec 2026</sub>
 
 **Resumable task workflows and Skill platform for coding agents.**
 
@@ -1856,7 +1856,7 @@ Dnote is a Go CLI for adding, viewing and full-text searching notes, with all da
 <sub>no GPU · port 3001 · [Repo](https://github.com/dnote/dnote) · [📖 Docs ↗](https://www.getdnote.com/docs) · [🌐 Site ↗](https://www.getdnote.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dnote/)</sub>
 
 <a name="cc-safety-net"></a>
-### #&#8288;104 [cc-safety-net](https://github.com/kenryu42/cc-safety-net) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Dec 2026</sub>
+### #&#8288;104 [cc-safety-net](https://github.com/kenryu42/cc-safety-net) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Dec 2026</sub>
 
 **Pre-execution hook that blocks destructive commands and secret access by coding agents.**
 
@@ -1981,8 +1981,26 @@ A skill for coding agents that replaces ASCII diagrams and pipe tables with self
 
 <sub>no GPU · Needs Web browser, Node.js (optional MCP and PPTX utilities), ffmpeg, Chrome, playwright-core (video export only) · safety checks passed 9 of 10 · [Repo](https://github.com/nicobailon/visual-explainer) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/visual-explainer/)</sub>
 
+<a name="anti-slop"></a>
+### #&#8288;111 [anti-slop](https://github.com/miqdadbadjuber/anti-slop) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
+
+**Rulebook and skills that stop coding agents from producing generic UI, copy, code.**
+
+antislop is a set of 40 rules in three tiers, packaged as agent skills (SKILL.md folders) that a coding agent loads each session. It covers UI, copywriting, accessibility, mobile layout and code comments, and ends each task with a PASS/FAIL report. It filters rather than prescribes style, so UI direction has to come from a DESIGN.md you supply.
+
+- **+** Six separate skills load only when needed; the core can be installed alone
+- **+** Installs via npx, skills.sh or plugin commands for Claude Code, Codex, Cursor and others
+- **+** Single antislop.md file can be pasted into any chat window
+- **+** During and After modes: guide a build, or audit existing work with approved fixes
+- **−** Does not set visual direction; shippable UI work needs a DESIGN.md you write
+- **−** Does not self-update; plugin installs update through each agent's own manager
+- **−** Effect is shown by before/after screenshots, with no benchmark in the README
+- **−** Installer requires Node.js 20.12+
+
+<sub>no GPU · Needs Node.js 20.12+ · [Repo](https://github.com/miqdadbadjuber/anti-slop) · [📖 Docs ↗](https://github.com/miqdadbadjuber/anti-slop/blob/main/GUIDE.md) · [🌐 Site ↗](https://antislop.ai.id) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/anti-slop/)</sub>
+
 <a name="android-skills"></a>
-### #&#8288;111 [android/skills](https://github.com/android/skills) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;112 [android/skills](https://github.com/android/skills) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
 
 **Official Android development skills for AI coding agents, in SKILL.md format.**
 
@@ -1999,7 +2017,7 @@ A set of SKILL.md files from the Android team that give coding agents task-speci
 <sub>no GPU · Needs Android CLI · Models: Claude Code, Codex, Gemini, Antigravity · [Repo](https://github.com/android/skills) · [📖 Docs ↗](https://developer.android.com/tools/agents/android-cli) · [🌐 Site ↗](https://developer.android.com/tools/agents/android-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/android-skills/)</sub>
 
 <a name="answer-me-with-html"></a>
-### #&#8288;112 [answer-me-with-html](https://github.com/qingyuna/answer-me-with-html) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · MIT · Dec 2026</sub>
+### #&#8288;113 [answer-me-with-html](https://github.com/qingyuna/answer-me-with-html) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · MIT · Dec 2026</sub>
 
 **Agent skill that renders answers as one HTML page from a Markdown draft.**
 
@@ -2017,7 +2035,7 @@ An agent skill with a bundled Node CLI (am). The model writes a short Markdown d
 <sub>no GPU · Needs Node.js 20+, ffmpeg (optional, MP4 export) · Models: Claude Code, Codex, Cursor, OpenCode, Pi · [Repo](https://github.com/qingyuna/answer-me-with-html) · [📖 Docs ↗](https://github.com/QingYunA/answer-me-with-html/blob/main/docs/reference.md) · [🌐 Site ↗](https://answer-me-with-html.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/answer-me-with-html/)</sub>
 
 <a name="fast-anything"></a>
-### #&#8288;113 [fast-anything](https://github.com/el4cteo/fast-anything) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;114 [fast-anything](https://github.com/el4cteo/fast-anything) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · Apache-2.0 · Dec 2026</sub>
 
 **Profiles an app and ports only its hot functions to Rust, with verification.**
 
@@ -2035,7 +2053,7 @@ fast-anything is a Rust CLI that profiles an app in Python, Node, Ruby, Java, Go
 <sub>no GPU · Needs Rust toolchain (rustup), Coding agent (Claude, Codex or stdin command), Target runtime: Python 3.10+, Node 22+, Ruby 3.3+, JDK 22+, Go 1.22+, PHP 8.1+, .NET 8+ or R 4.0+ · Models: Claude, Codex, any command reading a prompt on stdin · [Repo](https://github.com/el4cteo/fast-anything) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fast-anything/)</sub>
 
 <a name="earshot"></a>
-### #&#8288;114 [earshot](https://github.com/leonxlnx/earshot) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Nov 2026</sub>
+### #&#8288;115 [earshot](https://github.com/leonxlnx/earshot) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Nov 2026</sub>
 
 **Audio analysis and sound synthesis for coding agents, as CLI, Python API and MCP.**
 
@@ -2053,7 +2071,7 @@ earshot lets a coding agent hear audio: it describes files in words, matches the
 <sub>no GPU · Needs Python 3.10+, ffmpeg, ffprobe, PyTorch (CPU), Hugging Face model download (first run) · Models: CLAP laion/larger_clap_general, MIT/ast-finetuned-audioset-10-10-0.4593, Gemini (optional audio critique) · [Repo](https://github.com/leonxlnx/earshot) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/earshot/)</sub>
 
 <a name="oracle"></a>
-### #&#8288;115 [oracle](https://github.com/steipete/oracle) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Dec 2026</sub>
+### #&#8288;116 [oracle](https://github.com/steipete/oracle) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Dec 2026</sub>
 
 **CLI and MCP server that sends a prompt plus selected files to a second model.**
 
@@ -2071,7 +2089,7 @@ Oracle bundles a prompt with files you select (globs, directories, exclusions) a
 <sub>no GPU · Needs Node.js 24+, Chrome (browser mode), Provider API key (API mode) · Models: OpenAI, Azure OpenAI, Anthropic, Gemini, xAI · [Repo](https://github.com/steipete/oracle) · [📖 Docs ↗](https://askoracle.sh) · [🌐 Site ↗](https://askoracle.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/oracle/)</sub>
 
 <a name="brooks-lint"></a>
-### #&#8288;116 [brooks-lint](https://github.com/hyhmrright/brooks-lint) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Dec 2026</sub>
+### #&#8288;117 [brooks-lint](https://github.com/hyhmrright/brooks-lint) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Dec 2026</sub>
 
 **Code review skills that cite classic engineering books for each finding.**
 
@@ -2089,7 +2107,7 @@ brooks-lint is a set of Agent Skills and a Claude Code plugin that reviews code 
 <sub>no GPU · Needs Claude Code, Codex CLI or another Agent Skills host, ANTHROPIC_API_KEY (live evals only) · Models: Claude, Codex, Gemini · [Repo](https://github.com/hyhmrright/brooks-lint) · [📖 Docs ↗](https://hyhmrright.github.io/brooks-lint/guide.html) · [🌐 Site ↗](https://hyhmrright.github.io/brooks-lint/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/brooks-lint/)</sub>
 
 <a name="superpowers"></a>
-### #&#8288;117 [superpowers](https://github.com/obra/superpowers) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 333k · MIT · Nov 2026</sub>
+### #&#8288;118 [superpowers](https://github.com/obra/superpowers) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 334k · MIT · Nov 2026</sub>
 
 **Skill set that gives coding agents a spec, plan, TDD and review workflow.**
 
@@ -2107,7 +2125,7 @@ Superpowers is a set of composable skills plus a bootstrap instruction (using-su
 <sub>no GPU · Needs A supported coding agent (Claude Code, Codex, Cursor, Gemini CLI, etc.), git · safety checks passed 10 of 10 · [Repo](https://github.com/obra/superpowers) · [🌐 Site ↗](https://primeradiant.com/superpowers/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/superpowers/)</sub>
 
 <a name="claude-code-templates"></a>
-### #&#8288;118 [claude-code-templates](https://github.com/davila7/claude-code-templates) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 35k · MIT · Dec 2026</sub>
+### #&#8288;119 [claude-code-templates](https://github.com/davila7/claude-code-templates) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 35k · MIT · Dec 2026</sub>
 
 **Catalog and npx installer for Claude Code skills, agents, hooks and MCPs.**
 
@@ -2125,7 +2143,7 @@ A catalog of more than 1,980 Claude Code components (918 skills, 422 agents, 288
 <sub>no GPU · Needs Node.js (npx), Claude Code · Models: Claude · port 3333 · safety checks passed 8 of 12 · [Repo](https://github.com/davila7/claude-code-templates) · [📖 Docs ↗](https://docs.aitmpl.com) · [🌐 Site ↗](https://www.aitmpl.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-templates/)</sub>
 
 <a name="auto-claude-code-research-in-sleep"></a>
-### #&#8288;119 [auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/auto-claude-code-research-in-sleep) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · MIT · Dec 2026</sub>
+### #&#8288;120 [auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/auto-claude-code-research-in-sleep) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · MIT · Dec 2026</sub>
 
 **Skill-based research workflow where one model executes and another reviews.**
 
@@ -2143,7 +2161,7 @@ ARIS is a set of 82 skills that run an ML research workflow (idea discovery, exp
 <sub>Needs Claude Code or Codex CLI, codex-cli, Codex MCP bridge · Models: Claude Opus 5, Claude Fable 5.1, GPT-6-Astra, ModelScope-hosted models · safety checks passed 10 of 11 · [Repo](https://github.com/wanshuiyin/auto-claude-code-research-in-sleep) · [📖 Docs ↗](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/AGENT_GUIDE.md) · [🌐 Site ↗](https://wanshuiyin.github.io/Auto-claude-code-research-in-sleep/ARIS_INTRO.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/auto-claude-code-research-in-sleep/)</sub>
 
 <a name="jakubkrehel-skills"></a>
-### #&#8288;120 [jakubkrehel/skills](https://github.com/jakubkrehel/skills) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Nov 2026</sub>
+### #&#8288;121 [jakubkrehel/skills](https://github.com/jakubkrehel/skills) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Nov 2026</sub>
 
 **Agent skills for reviewing and building UI, type, color and accessibility.**
 
@@ -2161,7 +2179,7 @@ A set of 14 agent skills, written as Markdown SKILL.md files, that guide a codin
 <sub>no GPU · Needs skills CLI (npx skills), A coding agent that supports skills · [Repo](https://github.com/jakubkrehel/skills) · [🌐 Site ↗](https://interfaces.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jakubkrehel-skills/)</sub>
 
 <a name="modern-web-guidance-src"></a>
-### #&#8288;121 [modern-web-guidance-src](https://github.com/googlechrome/modern-web-guidance-src) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;122 [modern-web-guidance-src](https://github.com/googlechrome/modern-web-guidance-src) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Dec 2026</sub>
 
 **Skill and CLI that feeds modern web platform guidance to coding agents.**
 
@@ -2178,7 +2196,7 @@ Source repo for Modern Web Guidance, a skill whose CLI (npx modern-web-guidance)
 <sub>no GPU · Needs Node.js (npx) · [Repo](https://github.com/googlechrome/modern-web-guidance-src) · [📖 Docs ↗](https://developer.chrome.com/docs/modern-web-guidance) · [🌐 Site ↗](https://developer.chrome.com/docs/modern-web-guidance) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/modern-web-guidance-src/)</sub>
 
 <a name="gsd-core"></a>
-### #&#8288;122 [gsd-core](https://github.com/open-gsd/gsd-core) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Dec 2026</sub>
+### #&#8288;123 [gsd-core](https://github.com/open-gsd/gsd-core) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Dec 2026</sub>
 
 **Spec-driven phase loop that runs AI coding agents in fresh-context subagents.**
 
@@ -2196,7 +2214,7 @@ GSD Core installs commands and agents into coding runtimes such as Claude Code, 
 <sub>no GPU · Needs Node.js, npm · Models: Claude Code, Codex, OpenCode, Antigravity CLI, Kimi CLI · safety checks passed 11 of 12 · [Repo](https://github.com/open-gsd/gsd-core) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gsd-core/)</sub>
 
 <a name="universal-modder"></a>
-### #&#8288;123 [universal-modder](https://github.com/rehan-remade/universal-modder) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Nov 2026</sub>
+### #&#8288;124 [universal-modder](https://github.com/rehan-remade/universal-modder) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Nov 2026</sub>
 
 **Skills, CLI and knowledge base for AI agents to mod PC games.**
 
@@ -2214,7 +2232,7 @@ A set of Agent Skills, a Python `um` CLI and a fal MCP setup that let coding age
 <sub>GPU optional · Needs Git, Python 3.10+, ffmpeg, fal API key, Blender (3D to sprite renders), ComfyUI (optional) · Models: Claude Code, Codex, Gemini CLI, GitHub Copilot, Cursor · [Repo](https://github.com/rehan-remade/universal-modder) · [🌐 Site ↗](https://universalmodder.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/universal-modder/)</sub>
 
 <a name="logo-design-skill"></a>
-### #&#8288;124 [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · MIT · Nov 2026</sub>
+### #&#8288;125 [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · MIT · Nov 2026</sub>
 
 **Agent skill that guides logo design from brief to SVG files and brand kit.**
 
@@ -2232,7 +2250,7 @@ An Agent Skills package (SKILL.md plus Python tools) that makes Claude, Gemini C
 <sub>no GPU · Needs Python 3, Agent with Agent Skills support · Models: Claude, Gemini CLI, Codex CLI, Cursor, GitHub Copilot · [Repo](https://github.com/kaankiziltug/logo-design-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/logo-design-skill/)</sub>
 
 <a name="tokeneconomizer"></a>
-### #&#8288;125 [tokeneconomizer](https://github.com/microsoft/tokeneconomizer) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · MIT · Dec 2026</sub>
+### #&#8288;126 [tokeneconomizer](https://github.com/microsoft/tokeneconomizer) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · MIT · Dec 2026</sub>
 
 **Plugin that cuts coding-agent token cost using per-repository learned experience.**
 
@@ -2250,7 +2268,7 @@ TokenEconomizer is a plugin for Claude Code, Codex, GitHub Copilot CLI and Pi, w
 <sub>no GPU · Needs Python 3.10+, A supported coding agent (Claude Code, Codex, Copilot CLI or Pi) · Models: Claude Code, Codex, GitHub Copilot CLI, Pi, opencode (experimental) · [Repo](https://github.com/microsoft/tokeneconomizer) · [📖 Docs ↗](https://github.com/microsoft/TokenEconomizer/blob/main/plugin/README.md) · [🌐 Site ↗](https://tokeneconomizer.github.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tokeneconomizer/)</sub>
 
 <a name="huashu-art-motion"></a>
-### #&#8288;126 [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · MIT · Dec 2026</sub>
+### #&#8288;127 [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · MIT · Dec 2026</sub>
 
 **Agent skill that writes art-style and explainer animations as code.**
 
@@ -2268,7 +2286,7 @@ An agent skill, installed with `npx skills add`, that has a coding agent draw an
 <sub>no GPU · Needs uv, ffmpeg, Playwright Chromium · [Repo](https://github.com/alchaincyf/huashu-art-motion) · [🌐 Site ↗](https://bookai.top) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/huashu-art-motion/)</sub>
 
 <a name="agentation"></a>
-### #&#8288;127 [agentation](https://github.com/benjitaylor/agentation) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · custom license · Dec 2026</sub>
+### #&#8288;128 [agentation](https://github.com/benjitaylor/agentation) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · custom license · Dec 2026</sub>
 
 **React toolbar for annotating page elements to give coding agents feedback.**
 
@@ -2286,7 +2304,7 @@ Agentation is a React component that adds a toolbar to your app. You click eleme
 <sub>no GPU · Needs React 18+, agentation-mcp (optional) · port 4747 · [Repo](https://github.com/benjitaylor/agentation) · [📖 Docs ↗](https://agentation.com) · [🌐 Site ↗](https://agentation.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agentation/)</sub>
 
 <a name="dsh-better-sidebar"></a>
-### #&#8288;128 [dsh-better-sidebar](https://github.com/omdsh-dev/dsh-better-sidebar) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · MIT · Dec 2026</sub>
+### #&#8288;129 [dsh-better-sidebar](https://github.com/omdsh-dev/dsh-better-sidebar) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · MIT · Dec 2026</sub>
 
 **Right sidebar and bottom panel plugin for the DSH web UI.**
 
@@ -2304,7 +2322,7 @@ A plugin for DSH that adds a file tree, a Git panel with a read-only commit grap
 <sub>no GPU · Needs DSH 0.2.3-alpha.2+, pnpm · [Repo](https://github.com/omdsh-dev/dsh-better-sidebar) · [📖 Docs ↗](https://github.com/omdsh-dev/DSH-better-sidebar/blob/main/docs/external-plugin-guide.md) · [🌐 Site ↗](https://www.npmjs.com/package/dsh-better-sidebar) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-better-sidebar/)</sub>
 
 <a name="codex-router"></a>
-### #&#8288;129 [codex-router](https://github.com/duolahypercho/codex-router) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Dec 2026</sub>
+### #&#8288;130 [codex-router](https://github.com/duolahypercho/codex-router) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Dec 2026</sub>
 
 **Local router that adds Kimi, DeepSeek, Claude and other models to Codex.**
 
@@ -2322,7 +2340,7 @@ Codex Router runs a per-user background service that adds external providers (An
 <sub>no GPU · Needs Codex App or CLI, Node.js 22.19+, uv or Python 3.10+, Git, Xcode (macOS Control Center build) · Models: Anthropic, Kimi, DeepSeek, xAI Grok, Z.ai GLM · [Repo](https://github.com/duolahypercho/codex-router) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codex-router/)</sub>
 
 <a name="native-subtitle-quote-image"></a>
-### #&#8288;130 [native-subtitle-quote-image](https://github.com/chengyi-ai/native-subtitle-quote-image) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Nov 2026</sub>
+### #&#8288;131 [native-subtitle-quote-image](https://github.com/chengyi-ai/native-subtitle-quote-image) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Nov 2026</sub>
 
 **Agent skill that stitches video frames and subtitle strips into long quote images.**
 
@@ -2340,7 +2358,7 @@ An Agent Skill with a Python CLI that takes a local video or YouTube link, picks
 <sub>no GPU · Needs Python 3.10+, Pillow, imageio-ffmpeg or FFmpeg, yt-dlp (URL mode), Deno or Node.js (YouTube), CJK font (script mode) · [Repo](https://github.com/chengyi-ai/native-subtitle-quote-image) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/native-subtitle-quote-image/)</sub>
 
 <a name="claude-blog"></a>
-### #&#8288;131 [claude-blog](https://github.com/agricidaniel/claude-blog) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Dec 2026</sub>
+### #&#8288;132 [claude-blog](https://github.com/agricidaniel/claude-blog) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Dec 2026</sub>
 
 **Claude Code plugin that researches, writes, reviews and SEO-checks blog posts.**
 
@@ -2358,7 +2376,7 @@ Claude Blog is a Claude Code plugin with 32 skills, 5 agents and 30 /blog comman
 <sub>no GPU · Needs Claude Code, Python 3.11+, Gemini API (optional), Patchright and WeasyPrint (optional) · Models: Claude · [Repo](https://github.com/agricidaniel/claude-blog) · [🌐 Site ↗](https://agricidaniel.com/blog/claude-code-blog-writer) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-blog/)</sub>
 
 <a name="papermorph"></a>
-### #&#8288;132 [papermorph](https://github.com/dozentwelve/papermorph) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Dec 2026</sub>
+### #&#8288;133 [papermorph](https://github.com/dozentwelve/papermorph) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Dec 2026</sub>
 
 **Agent skill that turns textbooks and stories into narrated static web lessons and films.**
 
@@ -2376,7 +2394,7 @@ Papermorph is a skill for Claude Code and OpenCode, invoked with /papermorph. It
 <sub>GPU optional · Needs uv, ffmpeg, Playwright (chromium, firefox), Claude Code or OpenCode, Edge TTS or Kokoro, ElevenLabs (optional), OpenRouter or OpenAI (optional) · Models: Claude Opus, Claude Sonnet, GPT · port 8765 · [Repo](https://github.com/dozentwelve/papermorph) · [▶️ Demo ↗](https://papermorph.diamonddoge.org/) · [📖 Docs ↗](https://github.com/dozentwelve/papermorph/blob/main/.claude/skills/papermorph/SKILL.md) · [🌐 Site ↗](https://papermorph.diamonddoge.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/papermorph/)</sub>
 
 <a name="powercontext"></a>
-### #&#8288;133 [powercontext](https://github.com/oceanbase/powercontext) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;134 [powercontext](https://github.com/oceanbase/powercontext) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Dec 2026</sub>
 
 **Server-side memory and handoff store for AI coding agents across sessions.**
 
@@ -2394,7 +2412,7 @@ PowerContext is a context service that stores decisions, constraints and task st
 <sub>no GPU · Docker + Compose · Needs Python 3.11+, Git, uv, SQLite or embedded seekdb or OceanBase · Models: Codex, Claude Code, MiniMax Code, DeepSeek Harness, GPT-4o · [Repo](https://github.com/oceanbase/powercontext) · [📖 Docs ↗](https://powercontext.oceanbase.io/en/docs/get-started/quickstart/) · [🌐 Site ↗](https://powercontext.oceanbase.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/powercontext/)</sub>
 
 <a name="paperthin"></a>
-### #&#8288;134 [paperthin](https://github.com/lilmgenius/paperthin) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: known (50) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
+### #&#8288;135 [paperthin](https://github.com/lilmgenius/paperthin) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: known (50) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
 
 **Skill pack that trims, rewrites and hands off agent work across sessions.**
 
@@ -2412,7 +2430,7 @@ Paperthin is a collection of about 40 agent skills, grouped as depth, breadth, c
 <sub>no GPU · Needs Node.js (npx skills install) · Models: Codex, Claude Code, OpenCode, Cursor, Grok Build · [Repo](https://github.com/lilmgenius/paperthin) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/paperthin/)</sub>
 
 <a name="agentlas-os"></a>
-### #&#8288;135 [agentlas-os](https://github.com/agentlas-ai/agentlas-os) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;136 [agentlas-os](https://github.com/agentlas-ai/agentlas-os) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
 
 **Task-splitting and specialist-agent staffing for Claude Code, Codex and Cursor.**
 
@@ -2430,7 +2448,7 @@ Agentlas OS (Hephaestus) installs into coding-agent hosts and splits a request i
 <sub>no GPU · Needs Claude Code, Codex, Cursor or Antigravity host, Model/API access supplied by the caller · Models: unknown · [Repo](https://github.com/agentlas-ai/agentlas-os) · [🌐 Site ↗](https://agentlas.cloud/desktop) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agentlas-os/)</sub>
 
 <a name="claude-code-game-studios"></a>
-### #&#8288;136 [claude-code-game-studios](https://github.com/donchitos/claude-code-game-studios) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 42k · MIT · Nov 2026</sub>
+### #&#8288;137 [claude-code-game-studios](https://github.com/donchitos/claude-code-game-studios) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 42k · MIT · Nov 2026</sub>
 
 **Claude Code template that turns a game idea into a playable browser game.**
 
@@ -2448,7 +2466,7 @@ A template repo of Claude Code skills, agents, hooks and rules for making games.
 <sub>Needs Claude Code, Git, Python 3, Bash, Chrome, Edge or Chromium, Node.js (recommended), jq (recommended) · Models: Claude (via Claude Code) · safety checks passed 9 of 9 · [Repo](https://github.com/donchitos/claude-code-game-studios) · [📖 Docs ↗](https://code.claude.com/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-game-studios/)</sub>
 
 <a name="cli"></a>
-### #&#8288;137 [larksuite/cli](https://github.com/larksuite/cli) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Dec 2026</sub>
+### #&#8288;138 [larksuite/cli](https://github.com/larksuite/cli) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Dec 2026</sub>
 
 **Official Lark/Feishu CLI with agent skills for Calendar, Docs, Mail and more.**
 
@@ -2466,7 +2484,7 @@ lark-cli is a Go CLI for the Lark/Feishu Open Platform, installed through npm. I
 <sub>no GPU · Needs Node.js (npm/npx), Lark/Feishu Open Platform app and account, Go 1.23+ and Python 3 (source build only) · [Repo](https://github.com/larksuite/cli) · [📖 Docs ↗](https://open.larksuite.com/document/mcp_open_tools/feishu-cli/embed-feishu-cli-in-agent) · [🌐 Site ↗](https://www.larksuite.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cli/)</sub>
 
 <a name="academic-research-skills-codex"></a>
-### #&#8288;138 [academic-research-skills-codex](https://github.com/imbad0202/academic-research-skills-codex) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · custom license · Nov 2026</sub>
+### #&#8288;139 [academic-research-skills-codex](https://github.com/imbad0202/academic-research-skills-codex) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · custom license · Nov 2026</sub>
 
 **Codex skill suite for academic research, paper drafting, peer review and screening.**
 
@@ -2484,7 +2502,7 @@ ARS-Codex packages the Academic Research Skills workflow as a single Codex skill
 <sub>no GPU · Needs Codex CLI or Codex Desktop, Python 3 · Models: gpt-6-astra (project default in .codex/config.toml) · [Repo](https://github.com/imbad0202/academic-research-skills-codex) · [📖 Docs ↗](https://github.com/Imbad0202/academic-research-skills-codex/blob/main/skills/academic-research-suite/ars/docs/SETUP.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/academic-research-skills-codex/)</sub>
 
 <a name="pxpipe"></a>
-### #&#8288;139 [pxpipe](https://github.com/teamchong/pxpipe) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.1k · MIT · Dec 2026</sub>
+### #&#8288;140 [pxpipe](https://github.com/teamchong/pxpipe) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.1k · MIT · Dec 2026</sub>
 
 **Local proxy that renders coding-agent context as images to cut input tokens.**
 
@@ -2502,7 +2520,7 @@ pxpipe is a local proxy that sits between a coding agent (Claude Code, agy, omp,
 <sub>no GPU · Docker + Compose · Needs Node.js (npx), Anthropic, Google or OpenAI-compatible model provider · Models: gemini-4-argon, gemini-3.6/3.7/3.8-flash, claude-fable-5, claude-fable-5-1/5-2, claude-opus-5-5 · port 47821 · [Repo](https://github.com/teamchong/pxpipe) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pxpipe/)</sub>
 
 <a name="darwin-skill"></a>
-### #&#8288;140 [darwin-skill](https://github.com/alchaincyf/darwin-skill) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Dec 2026</sub>
+### #&#8288;141 [darwin-skill](https://github.com/alchaincyf/darwin-skill) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Dec 2026</sub>
 
 **Agent skill that scores and improves other SKILL.md files, reverting regressions.**
 
@@ -2520,7 +2538,7 @@ Darwin Skill is a SKILL.md that runs an optimization loop over other agent skill
 <sub>no GPU · Needs git, npx skills CLI, agent host that supports SKILL.md · Models: Claude Code, Codex, OpenClaw, Trae, CodeBuddy · [Repo](https://github.com/alchaincyf/darwin-skill) · [🌐 Site ↗](https://bookai.top) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/darwin-skill/)</sub>
 
 <a name="softwarecopyright-skill"></a>
-### #&#8288;141 [softwarecopyright-skill](https://github.com/fokkyp/softwarecopyright-skill) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;142 [softwarecopyright-skill](https://github.com/fokkyp/softwarecopyright-skill) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · AGPL-3.0 · Dec 2026</sub>
 
 **Agent skill that generates Chinese software copyright filing materials from your repo.**
 
@@ -2538,7 +2556,7 @@ A skill directory (software-copyright-materials/) for coding agents that analyze
 <sub>no GPU · Needs Python 3.10+, OfficeCLI 1.0.151, Microsoft Word (optional, Windows), Playwright CLI 0.1.20 (optional), Chrome (optional) · [Repo](https://github.com/fokkyp/softwarecopyright-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/softwarecopyright-skill/)</sub>
 
 <a name="zcf"></a>
-### #&#8288;142 [zcf](https://github.com/ufomiao/zcf) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Nov 2026</sub>
+### #&#8288;143 [zcf](https://github.com/ufomiao/zcf) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Nov 2026</sub>
 
 **CLI that installs AI coding tools and writes their settings from one config.**
 
@@ -2556,7 +2574,7 @@ ZCF keeps one config holding your provider, MCP servers and skills, then install
 <sub>no GPU · Needs Node.js (npx) · Models: Claude Code, Codex, Gemini CLI, OpenCode, Cursor CLI · [Repo](https://github.com/ufomiao/zcf) · [📖 Docs ↗](https://zcf.ufomiao.com/) · [🌐 Site ↗](https://zcf.ufomiao.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/zcf/)</sub>
 
 <a name="pstack-claude"></a>
-### #&#8288;143 [pstack-claude](https://github.com/michael-denyer/pstack-claude) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · MIT · Dec 2026</sub>
+### #&#8288;144 [pstack-claude](https://github.com/michael-denyer/pstack-claude) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · MIT · Dec 2026</sub>
 
 **Skill stack that routes coding-agent tasks through plan, delegate, verify playbooks.**
 
@@ -2574,7 +2592,7 @@ Port of Lauren Tan's Cursor pstack skill stack to Claude Code, Codex, Pi, GitHub
 <sub>no GPU · Needs Node 20+ (open-pstack installer), Claude Code 2.1.292+ or another supported agent harness, GitHub CLI (PR tools) · Models: Claude Code, Codex, Pi, GitHub Copilot, Muse · [Repo](https://github.com/michael-denyer/pstack-claude) · [📖 Docs ↗](https://github.com/michael-denyer/pstack-claude/blob/main/docs/reference.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pstack-claude/)</sub>
 
 <a name="agy-powertools"></a>
-### #&#8288;144 [agy-powertools](https://github.com/whitebr1ck/agy-powertools) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Dec 2026</sub>
+### #&#8288;145 [agy-powertools](https://github.com/whitebr1ck/agy-powertools) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Dec 2026</sub>
 
 **Plugin adding usage stats, translation and account switching to Antigravity 2.0.**
 
@@ -2592,7 +2610,7 @@ Agy Powertools attaches to the Antigravity 2.0 desktop client through its local 
 <sub>no GPU · Needs Antigravity 2.x desktop client, Node.js >= 22.13 (or bundled agy-node) · Models: Gemini, Claude, OpenAI-compatible (optional custom providers), Anthropic-compatible (optional custom providers) · [Repo](https://github.com/whitebr1ck/agy-powertools) · [📖 Docs ↗](https://github.com/WhiteBr1ck/agy-powertools/blob/main/docs/INSTALL_AGENT.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agy-powertools/)</sub>
 
 <a name="codex-x"></a>
-### #&#8288;145 [codex-x](https://github.com/yynxxxxx/codex-x) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Nov 2026</sub>
+### #&#8288;146 [codex-x](https://github.com/yynxxxxx/codex-x) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Nov 2026</sub>
 
 **Desktop manager for Codex prompts, providers, sessions, Skills and MCP.**
 
@@ -2609,44 +2627,8 @@ Codex-X is a Tauri 2 desktop app (Rust backend, React/TypeScript UI) that edits 
 
 <sub>no GPU · Needs OpenAI Codex desktop or CLI, SQLite (bundled, ~/.codexx/codexx.db) · Models: Responses API, Chat Completions, Claude Messages, Gemini native API · [Repo](https://github.com/yynxxxxx/codex-x) · [🌐 Site ↗](https://yynxxxxx.github.io/Codex-X/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codex-x/)</sub>
 
-<a name="100x-engineer-skill"></a>
-### #&#8288;146 [100x-engineer-skill](https://github.com/deadinternetstudios/100x-engineer-skill) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Dec 2026</sub>
-
-**Skill for Claude Code, Cursor and Codex that plans, builds, verifies and reviews features.**
-
-An agent skill and Node CLI that takes one brief and runs a fixed pipeline: it writes a detailed prompt, builds the feature, polishes the UI, and has a second model review code and screenshots in rounds. It builds small state models of each code block, checks them exhaustively, and records results in a hash-tracked ledger (verify/ledger.tsv). `100x finish` writes an HTML report from saved evidence.
-
-- **+** Verification ledger lives in the repo and goes stale when covered code changes
-- **+** Properties must fail once on a planted bug before they count
-- **+** Final report is generated from saved screenshots and test output, not agent memory
-- **+** A second model reviews code and screens; builder fixes or justifies each finding
-- **−** A normal run takes hours and uses a good part of a plan
-- **−** Marked beta, release 0.1.2
-- **−** Not intended for small fixes or quick questions
-- **−** Layout and copy get waivers instead of verification; bounded checks are not proofs
-
-<sub>no GPU · Needs Node.js 22+, Claude Code, Cursor or Codex · Models: Claude (claude-opus-5-5 shown as reviewer) · [Repo](https://github.com/deadinternetstudios/100x-engineer-skill) · [📖 Docs ↗](https://github.com/DeadInternetStudios/100x-engineer-skill/blob/main/docs/pipeline.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/100x-engineer-skill/)</sub>
-
-<a name="finance-skills"></a>
-### #&#8288;147 [finance-skills](https://github.com/himself65/finance-skills) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Oct 2026</sub>
-
-**Agent skills for stock analysis, market data and social research.**
-
-A collection of agent skills following the Agent Skills open standard, grouped into plugins for market analysis, social readers, data providers, startup analysis, UI generation and skill authoring. Skills cover DCF valuation, earnings preview and recap, options payoff charts and liquidity analysis. Others read Twitter/X, Discord, Telegram, TradingView and Hyperliquid.
-
-- **+** Installs as grouped plugins for Codex, Claude Code and Cursor, or as single skills
-- **+** Market analysis skills use yfinance, so core analysis needs no paid API key
-- **+** Covers valuation, earnings, options payoff, liquidity, correlation and SEPA strategy
-- **+** Social and exchange readers are read-only, limiting write risk
-- **−** Several skills depend on external tools such as opencli, tdl, Fintel or Adanos APIs
-- **−** Older Codex clients installing via npx skills lose the bundled MCP servers
-- **−** Analysis quality depends on yfinance data, an unofficial source
-- **−** README states it is educational only and not financial advice
-
-<sub>no GPU · Needs yfinance, opencli, tdl, Fintel API, Adanos Finance API, tradingview-mcp, Node.js (npx) · Models: OpenAI Codex, Claude Code, Cursor · [Repo](https://github.com/himself65/finance-skills) · [📖 Docs ↗](https://skills.himself65.com/) · [🌐 Site ↗](https://skills.himself65.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/finance-skills/)</sub>
-
 <a name="image-to-editable-ppt-skill"></a>
-### #&#8288;148 [image-to-editable-ppt-skill](https://github.com/ningzimu/image-to-editable-ppt-skill) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Sep 2026</sub>
+### #&#8288;147 [image-to-editable-ppt-skill](https://github.com/ningzimu/image-to-editable-ppt-skill) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Sep 2026</sub>
 
 **Skill that rebuilds slide images and PDFs as editable PowerPoint files.**
 
@@ -2662,6 +2644,24 @@ An agent skill, mainly for Codex, that converts images, PDFs and image-based .pp
 - **−** Needs an agent with skill loading and subagents; results below gpt-5.5 not guaranteed
 
 <sub>no GPU · Needs Codex or a compatible agent runtime, Baidu AI Studio PaddleOCR-VL token (recommended), Image generation: Codex image_gen, Codex OAuth or OpenAI-compatible API, editppt CLI · Models: gpt-5.5 or newer recommended, OpenAI-compatible image APIs · [Repo](https://github.com/ningzimu/image-to-editable-ppt-skill) · [📖 Docs ↗](https://ningzimu.github.io/image-to-editable-ppt-skill/#/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/image-to-editable-ppt-skill/)</sub>
+
+<a name="finance-skills"></a>
+### #&#8288;148 [finance-skills](https://github.com/himself65/finance-skills) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Oct 2026</sub>
+
+**Agent skills for stock analysis, market data and social research.**
+
+A collection of agent skills following the Agent Skills open standard, grouped into plugins for market analysis, social readers, data providers, startup analysis, UI generation and skill authoring. Skills cover DCF valuation, earnings preview and recap, options payoff charts and liquidity analysis. Others read Twitter/X, Discord, Telegram, TradingView and Hyperliquid.
+
+- **+** Installs as grouped plugins for Codex, Claude Code and Cursor, or as single skills
+- **+** Market analysis skills use yfinance, so core analysis needs no paid API key
+- **+** Covers valuation, earnings, options payoff, liquidity, correlation and SEPA strategy
+- **+** Social and exchange readers are read-only, limiting write risk
+- **−** Several skills depend on external tools such as opencli, tdl, Fintel or Adanos APIs
+- **−** Older Codex clients installing via npx skills lose the bundled MCP servers
+- **−** Analysis quality depends on yfinance data, an unofficial source
+- **−** README states it is educational only and not financial advice
+
+<sub>no GPU · Needs yfinance, opencli, tdl, Fintel API, Adanos Finance API, tradingview-mcp, Node.js (npx) · Models: OpenAI Codex, Claude Code, Cursor · [Repo](https://github.com/himself65/finance-skills) · [📖 Docs ↗](https://skills.himself65.com/) · [🌐 Site ↗](https://skills.himself65.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/finance-skills/)</sub>
 
 <a name="ux-ui-agent-skills"></a>
 ### #&#8288;149 [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Nov 2026</sub>
@@ -2718,7 +2718,7 @@ oma is a CLI and portable .agents/ directory that adds 12 specialist roles, 21 w
 <sub>no GPU · Needs bun, uv, Serena, CUE, AgentMemory, Aside browser MCP · Models: Claude Code, Codex CLI, Cursor · [Repo](https://github.com/first-fluke/oh-my-agent) · [📖 Docs ↗](https://first-fluke.github.io/oh-my-agent/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/oh-my-agent/)</sub>
 
 <a name="everyinfra-agent-plugins"></a>
-### #&#8288;152 [everyinfra-agent-plugins](https://github.com/everyinfra/everyinfra-agent-plugins) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: known (46) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;152 [everyinfra-agent-plugins](https://github.com/everyinfra/everyinfra-agent-plugins) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
 
 **Agent plugin and remote MCP for scraping social, ecommerce and web search data.**
 
@@ -2736,7 +2736,7 @@ Packages 11 skills and MCP connection metadata for the hosted EveryInfra service
 <sub>no GPU · Needs EveryInfra API key, EveryInfra hosted MCP endpoint (api.everyinfra.com/mcp) · Models: OpenAI-compatible chat completions via everyinfra_chat · [Repo](https://github.com/everyinfra/everyinfra-agent-plugins) · [📖 Docs ↗](https://everyinfra.com/en/docs) · [🌐 Site ↗](https://everyinfra.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/everyinfra-agent-plugins/)</sub>
 
 <a name="understand-anything"></a>
-### #&#8288;153 [understand-anything](https://github.com/egonex-ai/understand-anything) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 96k · MIT · Nov 2026</sub>
+### #&#8288;153 [understand-anything](https://github.com/egonex-ai/understand-anything) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 96k · MIT · Nov 2026</sub>
 
 **Plugin that builds an explorable knowledge graph of a codebase or wiki.**
 
@@ -2807,8 +2807,26 @@ An agent skill, installed with `npx skills add`, that runs a staged Q&A, then ge
 
 <sub>no GPU · Needs Claude Code or another agent host, Node.js (npx) · [Repo](https://github.com/penglonghuang/chinese-novelist-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chinese-novelist-skill/)</sub>
 
+<a name="hyperresearch"></a>
+### #&#8288;157 [hyperresearch](https://github.com/jordan-gibbs/hyperresearch) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · MIT · Dec 2026</sub>
+
+**Deep research pipeline for Claude Code and Codex with a persistent source vault.**
+
+Hyperresearch is a Python CLI that installs a 16-step research pipeline as skills and subagents for Claude Code and OpenAI Codex. It decomposes a prompt, fetches sources in parallel, drafts, runs four critics and a cite-checker, and applies surgical patches to produce a cited report. Fetched sources are stored in a markdown-plus-SQLite vault that later sessions search before fetching.
+
+- **+** Cite-checker verifies sampled citation-sentence bindings; hallucinated quotes block the ship gate
+- **+** One scholarly search covers OpenAlex, Crossref, CORE, DOAB, ClinicalTrials.gov, SEC EDGAR and FRED
+- **+** Persistent vault and per-run manifest let later sessions reuse sources and resume crashed runs
+- **+** Tiers and gears scale runs from a ~30-minute light path to premier with 100-130 sources
+- **−** Full runs take about 1.5-2.5 hours; premier runs take 3-5 hours
+- **−** Codex has no browser lane, and its tool locks are instructions, not enforcement
+- **−** Dissertation tier is experimental; its length and citation targets are not yet wired in
+- **−** Runs on top of Claude Code or Codex sessions, so model usage costs fall on the user
+
+<sub>no GPU · Needs Claude Code or OpenAI Codex CLI, Python 3.11-3.14, crawl4ai, SQLite · Models: Claude (Sonnet, Opus, Haiku), OpenAI Codex models · [Repo](https://github.com/jordan-gibbs/hyperresearch) · [▶️ Demo ↗](https://hyperresearch.ai/samples/ai-coding-agents) · [🌐 Site ↗](https://hyperresearch.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hyperresearch/)</sub>
+
 <a name="skillevaluator"></a>
-### #&#8288;157 [skillevaluator](https://github.com/nvidia/skillevaluator) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;158 [skillevaluator](https://github.com/nvidia/skillevaluator) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · Apache-2.0 · Dec 2026</sub>
 
 **CLI and CI checks that validate agent skills and measure their effect on tasks.**
 
@@ -2826,7 +2844,7 @@ SkillEvaluator is a Python CLI that checks agent skills and plugins in three tie
 <sub>no GPU · Docker · Needs Docker (Tier 3), SkillSpector, Gitleaks, Bandit, Semgrep (optional), LLM provider (Tiers 2-3) · Models: NVIDIA Build (nv_build) · [Repo](https://github.com/nvidia/skillevaluator) · [📖 Docs ↗](https://docs.nvidia.com/skills/skillevaluator/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/skillevaluator/)</sub>
 
 <a name="codex-keysmith"></a>
-### #&#8288;158 [codex-keysmith](https://github.com/jia-ethan/codex-keysmith) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Nov 2026</sub>
+### #&#8288;159 [codex-keysmith](https://github.com/jia-ethan/codex-keysmith) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Nov 2026</sub>
 
 **Installer that adds a reversible custom instruction set to a local Codex config.**
 
@@ -2844,7 +2862,7 @@ A single-file Python installer that writes an instruction prompt into a local Co
 <sub>no GPU · Needs Python 3.10+, Codex installed locally · [Repo](https://github.com/jia-ethan/codex-keysmith) · [📖 Docs ↗](https://github.com/Jia-Ethan/codex-keysmith/blob/main/docs/reference.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codex-keysmith/)</sub>
 
 <a name="one-skill-to-rule-them-all"></a>
-### #&#8288;159 [one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · CC-BY-4.0 · Dec 2026</sub>
+### #&#8288;160 [one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · CC-BY-4.0 · Dec 2026</sub>
 
 **Claude skill that logs corrections and proposes updates to your other skills.**
 
@@ -2862,7 +2880,7 @@ task-observer is a SKILL.md bundle with references and ten helper scripts. It wa
 <sub>no GPU · Needs Node.js (for skills CLI install), Claude or another skills-compatible agent · Models: Claude · [Repo](https://github.com/rebelytics/one-skill-to-rule-them-all) · [📖 Docs ↗](https://github.com/rebelytics/one-skill-to-rule-them-all/blob/main/USER-GUIDE.md) · [🌐 Site ↗](https://www.rebelytics.com/augmented-expertise/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/one-skill-to-rule-them-all/)</sub>
 
 <a name="pebrel"></a>
-### #&#8288;160 [pebrel](https://github.com/kuddev/pebrel) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;161 [pebrel](https://github.com/kuddev/pebrel) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · GPL-3.0 · Dec 2026</sub>
 
 **Desktop terminal for SSH and coding agent sessions.**
 
@@ -2877,8 +2895,26 @@ Pebrel is a Rust and GPUI desktop terminal that runs local shells and SSH sessio
 
 <sub>Needs Claude Code and Codex for their respective AI workflows · [Repo](https://github.com/kuddev/pebrel) · [📖 Docs ↗](https://github.com/kuddev/pebrel/blob/ec0efd26b41236c6c43947f084358ad9fc370f31/docs/lua-configuration.md) · [🌐 Site ↗](https://pebrel.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pebrel/)</sub>
 
+<a name="lazycodex"></a>
+### #&#8288;162 [lazycodex](https://github.com/code-yeongyu/lazycodex) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Dec 2026</sub>
+
+**OmO agent harness packaged as a plugin for OpenAI Codex.**
+
+LazyCodex installs the oh-my-openagent (OmO) harness into Codex through an npx installer or the Codex plugin marketplace. It adds the $init-deep, $ulw-plan, $start-work and $ulw-loop commands, skills, hooks and sub-agent roles in ~/.codex/agents/. It also routes subtasks to different GPT models by task category.
+
+- **+** Installs with one npx command; uninstall and a doctor health check are included
+- **+** Plan, execute, verify workflow: plans go to plans/<slug>.md, loops capped at 100 or 500 iterations
+- **+** Generates hierarchical AGENTS.md project memory with $init-deep
+- **+** Hooks run only after approval in Codex's startup review
+- **−** Codex marketplace install is labeled experimental; npx is the primary path
+- **−** Core engine is a git submodule of oh-my-openagent, so this is a thin wrapper
+- **−** README documents only OpenAI GPT model routing
+- **−** Sub-agent roles rely on Codex spawn_agent; falls back to prompt text without agent_type
+
+<sub>no GPU · Needs Codex CLI, Node.js (npx), OpenAI models · Models: gpt-5.2, gpt-5.3-codex, gpt-5.4-mini, gpt-5.5 · [Repo](https://github.com/code-yeongyu/lazycodex) · [📖 Docs ↗](https://lazycodex.ai/docs) · [🌐 Site ↗](https://lazycodex.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lazycodex/)</sub>
+
 <a name="lcu"></a>
-### #&#8288;161 [lcu](https://github.com/amontlabs/lcu) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Dec 2026</sub>
+### #&#8288;163 [lcu](https://github.com/amontlabs/lcu) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Dec 2026</sub>
 
 **Exposes the ChatGPT app's computer-use runtime to Claude Code, Codex CLI and Pi.**
 
@@ -2896,7 +2932,7 @@ LCU lets coding-agent harnesses drive desktop apps (read windows, click, type, s
 <sub>Needs ChatGPT desktop app, Claude Code, Codex CLI, Pi or another supported harness, X11 and D-Bus (Linux), Chrome with the ChatGPT extension (optional) · [Repo](https://github.com/amontlabs/lcu) · [📖 Docs ↗](https://github.com/amontlabs/lcu/blob/main/docs/INSTALLATION.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lcu/)</sub>
 
 <a name="skills-hub"></a>
-### #&#8288;162 [skills-hub](https://github.com/qufei1993/skills-hub) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
+### #&#8288;164 [skills-hub](https://github.com/qufei1993/skills-hub) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
 
 **Desktop app that installs AI agent Skills once and syncs them to coding tools.**
 
@@ -2914,7 +2950,7 @@ Skills Hub is a desktop app for macOS, Windows and Linux that keeps one library 
 <sub>no GPU · Needs Git hosting repo (GitHub, GitLab or Gitee) for optional device sync · [Repo](https://github.com/qufei1993/skills-hub) · [📖 Docs ↗](https://aiskillshub.link/docs) · [🌐 Site ↗](https://aiskillshub.link) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/skills-hub/)</sub>
 
 <a name="mex"></a>
-### #&#8288;163 [mex](https://github.com/mex-memory/mex) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Dec 2026</sub>
+### #&#8288;165 [mex](https://github.com/mex-memory/mex) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Dec 2026</sub>
 
 **Git-shared project memory for engineers and their coding agents.**
 
@@ -2932,7 +2968,7 @@ MEX stores architecture notes, decisions and handoffs as Markdown in the reposit
 <sub>no GPU · Needs Node.js >=22.5, Git, SQLite FTS5 · Models: Claude Code, Codex · [Repo](https://github.com/mex-memory/mex) · [🌐 Site ↗](https://mexmemory.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mex/)</sub>
 
 <a name="aegis"></a>
-### #&#8288;164 [aegis](https://github.com/ganyuanran/aegis) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
+### #&#8288;166 [aegis](https://github.com/ganyuanran/aegis) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
 
 **Skill pack that makes AI coding agents plan, verify and report evidence.**
 
@@ -2950,7 +2986,7 @@ Aegis is a method pack of SKILL.md-style skills that coding agents load to align
 <sub>no GPU · Needs Python, AI coding host (Codex, OpenCode, Claude Code or similar) · [Repo](https://github.com/ganyuanran/aegis) · [📖 Docs ↗](https://github.com/GanyuanRan/Aegis/blob/main/docs/current/AEGIS_FAST_TRACK_PLAYBOOK.md) · [🌐 Site ↗](https://github.com/GanyuanRan/Aegis) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aegis/)</sub>
 
 <a name="ios-simulator-skill"></a>
-### #&#8288;165 [ios-simulator-skill](https://github.com/conorluddy/ios-simulator-skill) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
+### #&#8288;167 [ios-simulator-skill](https://github.com/conorluddy/ios-simulator-skill) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
 
 **Agent skill that builds, tests and drives iOS apps in the Simulator.**
 
@@ -2968,7 +3004,7 @@ A skill and plugin for Claude Code and Codex that wraps xcodebuild, xcrun simctl
 <sub>no GPU · Needs macOS 15+, Xcode 26+, idb 1.5.1+, Python 3.12+, Pillow (visual diffs) · [Repo](https://github.com/conorluddy/ios-simulator-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ios-simulator-skill/)</sub>
 
 <a name="borghei-claude-skills"></a>
-### #&#8288;166 [borghei/claude-skills](https://github.com/borghei/claude-skills) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: known (46) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · custom license · Dec 2026</sub>
+### #&#8288;168 [borghei/claude-skills](https://github.com/borghei/claude-skills) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: known (46) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · custom license · Dec 2026</sub>
 
 **403 skills for Claude and other assistants across business, compliance and code.**
 
@@ -2986,7 +3022,7 @@ A collection of 403 skills across 21 domains, including C-level advisory, projec
 <sub>no GPU · Needs Node 18+ (npx CLI), Python 3 (bundled tools) · Models: Claude, ChatGPT, Gemini, Cursor, Codex · [Repo](https://github.com/borghei/claude-skills) · [📖 Docs ↗](https://borghei.github.io/Claude-Skills/skills/) · [🌐 Site ↗](https://borghei.github.io/Claude-Skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/borghei-claude-skills/)</sub>
 
 <a name="anatomy"></a>
-### #&#8288;167 [anatomy](https://github.com/wheresryan22/anatomy) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 31k · MIT · Oct 2026</sub>
+### #&#8288;169 [anatomy](https://github.com/wheresryan22/anatomy) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 31k · MIT · Oct 2026</sub>
 
 **Agent skill that builds interactive isometric SVG, WebGL and 3D explainer figures.**
 
@@ -3004,7 +3040,7 @@ Anatomy is an Agent Skill (SKILL.md plus a zero-dependency Node kit) that has a 
 <sub>no GPU · Needs Node.js >= 20.10, headless Chrome (for self-checks) · Models: Claude Code, Antigravity, OpenCode, Codex, MiniMax Code · [Repo](https://github.com/wheresryan22/anatomy) · [🌐 Site ↗](https://skills.wheresryan.sh/anatomy) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/anatomy/)</sub>
 
 <a name="awesome-claude-code-subagents"></a>
-### #&#8288;168 [awesome-claude-code-subagents](https://github.com/voltagent/awesome-claude-code-subagents) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · MIT · Nov 2026</sub>
+### #&#8288;170 [awesome-claude-code-subagents](https://github.com/voltagent/awesome-claude-code-subagents) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · MIT · Nov 2026</sub>
 
 **161+ Claude Code subagent definitions across 10 categories.**
 
@@ -3022,7 +3058,7 @@ Markdown subagent definitions for Claude Code, grouped by area: core development
 <sub>no GPU · Needs Claude Code, curl (standalone installer) · Models: Claude Code · safety checks passed 8 of 10 · [Repo](https://github.com/voltagent/awesome-claude-code-subagents) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/awesome-claude-code-subagents/)</sub>
 
 <a name="asu-skills"></a>
-### #&#8288;169 [asu-skills](https://github.com/hisn00w/asu-skills) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · MIT · Nov 2026</sub>
+### #&#8288;171 [asu-skills](https://github.com/hisn00w/asu-skills) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · MIT · Nov 2026</sub>
 
 **Nine job-search skills for coding agents, from resumes to offer tracking.**
 
@@ -3040,7 +3076,7 @@ A plugin bundle of nine slash-command skills for Codex, Claude Code and similar 
 <sub>no GPU · Needs Node.js (npx installer), Kimi WebBridge or ChatGPT browser extension (for /job-apply), Overleaf (optional, LaTeX compile) · [Repo](https://github.com/hisn00w/asu-skills) · [🌐 Site ↗](https://hisn00w.github.io/ASu-skills/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/asu-skills/)</sub>
 
 <a name="agents-cli"></a>
-### #&#8288;170 [agents-cli](https://github.com/google/agents-cli) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;172 [agents-cli](https://github.com/google/agents-cli) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · Apache-2.0 · Dec 2026</sub>
 
 **CLI and skills that teach coding agents to build and deploy ADK agents.**
 
@@ -3057,26 +3093,8 @@ agents-cli installs a set of skills and a CLI into coding agents such as Claude 
 
 <sub>no GPU · Needs Python 3.11+, uv, Node.js, Google Cloud (for deploy), AI Studio API key (local dev) · Models: Gemini · [Repo](https://github.com/google/agents-cli) · [📖 Docs ↗](https://google.github.io/agents-cli/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agents-cli/)</sub>
 
-<a name="hyperresearch"></a>
-### #&#8288;171 [hyperresearch](https://github.com/jordan-gibbs/hyperresearch) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · MIT · Dec 2026</sub>
-
-**Deep research pipeline for Claude Code and Codex with a persistent source vault.**
-
-Hyperresearch is a Python CLI that installs a 16-step research pipeline as skills and subagents for Claude Code and OpenAI Codex. It decomposes a prompt, fetches sources in parallel, drafts, runs four critics and a cite-checker, and applies surgical patches to produce a cited report. Fetched sources are stored in a markdown-plus-SQLite vault that later sessions search before fetching.
-
-- **+** Cite-checker verifies sampled citation-sentence bindings; hallucinated quotes block the ship gate
-- **+** One scholarly search covers OpenAlex, Crossref, CORE, DOAB, ClinicalTrials.gov, SEC EDGAR and FRED
-- **+** Persistent vault and per-run manifest let later sessions reuse sources and resume crashed runs
-- **+** Tiers and gears scale runs from a ~30-minute light path to premier with 100-130 sources
-- **−** Full runs take about 1.5-2.5 hours; premier runs take 3-5 hours
-- **−** Codex has no browser lane, and its tool locks are instructions, not enforcement
-- **−** Dissertation tier is experimental; its length and citation targets are not yet wired in
-- **−** Runs on top of Claude Code or Codex sessions, so model usage costs fall on the user
-
-<sub>no GPU · Needs Claude Code or OpenAI Codex CLI, Python 3.11-3.14, crawl4ai, SQLite · Models: Claude (Sonnet, Opus, Haiku), OpenAI Codex models · [Repo](https://github.com/jordan-gibbs/hyperresearch) · [▶️ Demo ↗](https://hyperresearch.ai/samples/ai-coding-agents) · [🌐 Site ↗](https://hyperresearch.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hyperresearch/)</sub>
-
 <a name="apm"></a>
-### #&#8288;172 [apm](https://github.com/microsoft/apm) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;173 [apm](https://github.com/microsoft/apm) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Dec 2026</sub>
 
 **Dependency manager for agent skills, plugins and MCP servers, with a lockfile.**
 
@@ -3094,7 +3112,7 @@ APM reads an apm.yml manifest and installs skills, plugins, hooks and MCP server
 <sub>no GPU · Needs git · [Repo](https://github.com/microsoft/apm) · [📖 Docs ↗](https://microsoft.github.io/apm/) · [🌐 Site ↗](https://microsoft.github.io/apm/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/apm/)</sub>
 
 <a name="observal"></a>
-### #&#8288;173 [observal](https://github.com/observal/observal) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;174 [observal](https://github.com/observal/observal) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · Apache-2.0 · Dec 2026</sub>
 
 **Self-hosted registry for sharing coding agent skills, MCP servers and hooks.**
 
@@ -3112,7 +3130,7 @@ Agentic Resource Registry (formerly Observal) is a self-hosted server plus the `
 <sub>no GPU · Docker + Compose · Needs Docker Engine >= 24.0 with Compose v2, PostgreSQL, ClickHouse · port 8000 · [Repo](https://github.com/observal/observal) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/observal/)</sub>
 
 <a name="sepia"></a>
-### #&#8288;174 [sepia](https://github.com/nanako0129/sepia) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Dec 2026</sub>
+### #&#8288;175 [sepia](https://github.com/nanako0129/sepia) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Dec 2026</sub>
 
 **Agent Skill that rewrites AI-sounding fiction and professional prose.**
 
@@ -3129,41 +3147,23 @@ sepia is a single Agent Skill (one SKILL.md plus reference files) with four oper
 
 <sub>no GPU · Needs An agent supporting Agent Skills (Claude Code, Codex, Grok Build, Antigravity, QwenPaw, others via Skills CLI), Node.js (npx) for Skills CLI install · Models: Claude, GPT, Gemini, DeepSeek, Kimi · [Repo](https://github.com/nanako0129/sepia) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sepia/)</sub>
 
-<a name="lazycodex"></a>
-### #&#8288;175 [lazycodex](https://github.com/code-yeongyu/lazycodex) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Dec 2026</sub>
+<a name="opencode-nvim"></a>
+### #&#8288;176 [opencode.nvim](https://github.com/nickjvandyke/opencode.nvim) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · Oct 2026</sub>
 
-**OmO agent harness packaged as a plugin for OpenAI Codex.**
+**Neovim plugin that sends editor context and prompts to an OpenCode server.**
 
-LazyCodex installs the oh-my-openagent (OmO) harness into Codex through an npx installer or the Codex plugin marketplace. It adds the $init-deep, $ulw-plan, $start-work and $ulw-loop commands, skills, hooks and sub-agent roles in ~/.codex/agents/. It also routes subtasks to different GPT models by task category.
+opencode.nvim connects Neovim to an OpenCode server, finding a running daemon, using a configured URL, or starting one in a terminal. It expands placeholders such as @this, @buffer and @diagnostics in prompts, and exposes ask, select, operator and command functions. Edits proposed by OpenCode open in a :diffpatch view with accept/reject keymaps, and server events are forwarded as autocmds.
 
-- **+** Installs with one npx command; uninstall and a doctor health check are included
-- **+** Plan, execute, verify workflow: plans go to plans/<slug>.md, loops capped at 100 or 500 iterations
-- **+** Generates hierarchical AGENTS.md project memory with $init-deep
-- **+** Hooks run only after approval in Codex's startup review
-- **−** Codex marketplace install is labeled experimental; npx is the primary path
-- **−** Core engine is a git submodule of oh-my-openagent, so this is a thin wrapper
-- **−** README documents only OpenAI GPT model routing
-- **−** Sub-agent roles rely on Codex spawn_agent; falls back to prompt text without agent_type
+- **+** Context placeholders: @this, @buffer, @buffers, @diagnostics, @marks, @quickfix, @visible
+- **+** Reviews proposed edits in native Neovim diff with da/dr/dp/do keymaps
+- **+** Forwards OpenCode server events as User autocmds and reloads edited buffers
+- **+** Can target remote OpenCode servers via server.url; integrates with snacks, blink.cmp, lualine
+- **−** Requires a separate OpenCode install; the plugin is only a client
+- **−** Main branch targets OpenCode v2; v1 needs the stable release tag
+- **−** Event payloads follow OpenCode's schema and may change between releases
+- **−** Designed around a single connected OpenCode instance
 
-<sub>no GPU · Needs Codex CLI, Node.js (npx), OpenAI models · Models: gpt-5.2, gpt-5.3-codex, gpt-5.4-mini, gpt-5.5 · [Repo](https://github.com/code-yeongyu/lazycodex) · [📖 Docs ↗](https://lazycodex.ai/docs) · [🌐 Site ↗](https://lazycodex.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lazycodex/)</sub>
-
-<a name="md2wechat-skill"></a>
-### #&#8288;176 [md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · custom license · Dec 2026</sub>
-
-**Go CLI that converts Markdown to WeChat Official Account HTML and creates drafts.**
-
-md2wechat is a Go CLI, installed through npm, that converts Markdown into WeChat Official Account HTML, generates cover and infographic images, and creates drafts in the WeChat draft box. It exposes JSON discovery commands (capabilities, doctor, inspect, layout, themes) so agents such as Claude Code, Codex and OpenClaw can call it. Final HTML, 48 themes and the `:::module` layouts need a paid API key; the free mode only produces prompts for an external LLM.
-
-- **+** JSON discovery commands (capabilities, doctor, inspect) give agents machine-readable state and checks
-- **+** Preview and convert only write files; upload and draft run only on explicit request
-- **+** Image generation via Volcengine, OpenAI, Gemini, MiniMax and others, or a plan mode for host agents
-- **+** Local layout validate checks module syntax; sync prepare stages posts for Zhihu, CSDN and Toutiao
-- **−** Final HTML, 48 themes and 59 layout syntaxes require a paid API key
-- **−** Free AI mode returns only a prompt and renders `:::module` as plain paragraphs
-- **−** Source-available license: commercial use, SaaS and redistribution need a separate license
-- **−** Multi-platform sync depends on the host agent driving a logged-in browser
-
-<sub>no GPU · Needs md2wechat API key (paid), WeChat Official Account credentials and IP whitelist, Node.js/npm for install, Optional image provider API key · Models: Volcengine, ModelScope, OpenRouter, OpenAI, Gemini · [Repo](https://github.com/geekjourneyx/md2wechat-skill) · [📖 Docs ↗](https://www.md2wechat.cn/api-docs?utm_source=github&utm_medium=readme&utm_campaign=api) · [🌐 Site ↗](https://www.md2wechat.cn/pricing?utm_source=github&utm_medium=readme&utm_campaign=api) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/md2wechat-skill/)</sub>
+<sub>no GPU · Needs Neovim, OpenCode · [Repo](https://github.com/nickjvandyke/opencode.nvim) · [🌐 Site ↗](https://opencode.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opencode-nvim/)</sub>
 
 <a name="cc-sdd"></a>
 ### #&#8288;177 [cc-sdd](https://github.com/gotalab/cc-sdd) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Sep 2026</sub>
@@ -3256,7 +3256,7 @@ A set of 21 agent skills, installable as a Claude Code or Codex plugin or throug
 <sub>no GPU · Needs macOS 26+, Xcode 26+ (Swift 6.2 toolchain), Skills-capable agent (Claude Code, Codex, Cursor, Gemini CLI), Computer use (Claude Pro or Max) for cloning native apps · [Repo](https://github.com/daveebbelaar/bama) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bama/)</sub>
 
 <a name="spec-kitty"></a>
-### #&#8288;182 [spec-kitty](https://github.com/spec-kitty/spec-kitty) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Dec 2026</sub>
+### #&#8288;182 [spec-kitty](https://github.com/spec-kitty/spec-kitty) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Dec 2026</sub>
 
 **CLI that runs spec, plan, tasks and review workflows for AI coding agents.**
 
@@ -3397,26 +3397,8 @@ Quotio shows remaining quota and reset windows for AI coding providers such as C
 
 <sub>no GPU · Needs CLIProxyAPI, macOS 14+ (for the app) · Models: Anthropic Claude, OpenAI Codex, Gemini and Vertex AI, GitHub Copilot, Qwen · [Repo](https://github.com/nguyenphutrong/quotio) · [📖 Docs ↗](https://github.com/nguyenphutrong/quotio/blob/master/apps/macos/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/quotio/)</sub>
 
-<a name="oil-ui"></a>
-### #&#8288;190 [oil-ui](https://github.com/oil-oil/oil-ui) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Dec 2026</sub>
-
-**Agent skill that explores distinct UI design directions and refines the chosen one.**
-
-Oil UI is an installable skill for AI coding agents that generates several genuinely different design directions for a website, app, dashboard or component. It puts them on a comparison page, lets you pick one, then refines it against desktop and mobile screenshots. The free edition covers design direction, visuals and screenshot recreation; usability, polish and existing-project work are in the paid Pro edition.
-
-- **+** Installs with one command, npx skills add oil-oil/oil-ui, no configuration
-- **+** Built-in comparison page with desktop/mobile switching and arrow-key browsing
-- **+** Directions must differ in layout, typography, color and imagery, sharing at most one
-- **+** Checks results against real screenshots at desktop and mobile sizes
-- **−** Usability, polish, dashboard and existing-project workflows are only in Pro ($9.99)
-- **−** Independent review is limited to a score with issues listed in the free edition
-- **−** Checks ui.oiloil.org for updates on use; needs Python 3 (can be disabled)
-- **−** Installing alongside Pro makes both compete for the same requests
-
-<sub>no GPU · Needs Python 3, npx (skills CLI), an AI coding agent that supports skills · [Repo](https://github.com/oil-oil/oil-ui) · [▶️ Demo ↗](https://ui.oiloil.org/en/?utm_source=github&utm_medium=referral&utm_campaign=readme-en) · [🌐 Site ↗](https://ui.oiloil.org/en/?utm_source=github&utm_medium=referral&utm_campaign=readme-en) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/oil-ui/)</sub>
-
 <a name="agy-fast"></a>
-### #&#8288;191 [agy-fast](https://github.com/ink-q/agy-fast) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Dec 2026</sub>
+### #&#8288;190 [agy-fast](https://github.com/ink-q/agy-fast) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Dec 2026</sub>
 
 **Local MCP plugin that batches search, edit and check calls for Google Antigravity.**
 
@@ -3432,6 +3414,24 @@ agy-fast is a plugin for Google Antigravity (agy CLI, Desktop 2.0, IDE) that run
 - **−** Install is a curl-to-shell script; README suggests skipping permission prompts for agy
 
 <sub>no GPU · Docker · Needs Node.js >= 20, Google Antigravity (agy), ripgrep (optional) · [Repo](https://github.com/ink-q/agy-fast) · [📖 Docs ↗](https://github.com/INK-Q/agy-fast/blob/main/docs/ANALYSIS_REPORT.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agy-fast/)</sub>
+
+<a name="oil-ui"></a>
+### #&#8288;191 [oil-ui](https://github.com/oil-oil/oil-ui) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Dec 2026</sub>
+
+**Agent skill that explores distinct UI design directions and refines the chosen one.**
+
+Oil UI is an installable skill for AI coding agents that generates several genuinely different design directions for a website, app, dashboard or component. It puts them on a comparison page, lets you pick one, then refines it against desktop and mobile screenshots. The free edition covers design direction, visuals and screenshot recreation; usability, polish and existing-project work are in the paid Pro edition.
+
+- **+** Installs with one command, npx skills add oil-oil/oil-ui, no configuration
+- **+** Built-in comparison page with desktop/mobile switching and arrow-key browsing
+- **+** Directions must differ in layout, typography, color and imagery, sharing at most one
+- **+** Checks results against real screenshots at desktop and mobile sizes
+- **−** Usability, polish, dashboard and existing-project workflows are only in Pro ($9.99)
+- **−** Independent review is limited to a score with issues listed in the free edition
+- **−** Checks ui.oiloil.org for updates on use; needs Python 3 (can be disabled)
+- **−** Installing alongside Pro makes both compete for the same requests
+
+<sub>no GPU · Needs Python 3, npx (skills CLI), an AI coding agent that supports skills · [Repo](https://github.com/oil-oil/oil-ui) · [▶️ Demo ↗](https://ui.oiloil.org/en/?utm_source=github&utm_medium=referral&utm_campaign=readme-en) · [🌐 Site ↗](https://ui.oiloil.org/en/?utm_source=github&utm_medium=referral&utm_campaign=readme-en) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/oil-ui/)</sub>
 
 <a name="lint"></a>
 ### #&#8288;192 [lint](https://github.com/shadcn-ui/lint) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Nov 2026</sub>
@@ -3539,8 +3539,26 @@ Runs a WebSocket server in Lua that the Claude Code CLI discovers through a lock
 
 <sub>no GPU · Needs Neovim >= 0.8.0, Claude Code CLI, folke/snacks.nvim · Models: Claude (via Claude Code CLI) · [Repo](https://github.com/coder/claudecode.nvim) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claudecode-nvim/)</sub>
 
+<a name="unslop-anything"></a>
+### #&#8288;198 [unslop-anything](https://github.com/erkamyaman/unslop-anything) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · MIT · Dec 2026</sub>
+
+**Agent skill and static detector that finds and fixes AI-looking UI in apps.**
+
+A skill for Claude Code, Codex, Cursor, OpenCode, Gemini CLI and GitHub Copilot that reviews or rewrites mobile and web UI, scoring screens out of 24. It bundles a dependency-free detector with 33 rules covering SwiftUI, Compose, React Native, Flutter, React, Vue, Svelte and Tailwind, which also runs standalone in CI. Rules draw on a labelled sample of low-rated app reviews.
+
+- **+** Detector has no model, network or dependencies and runs standalone via npx
+- **+** Exit code 2 and --fail-on thresholds let it gate pull requests
+- **+** Covers native mobile and web stacks, with platform detection from package.json
+- **+** Per-line and per-rule ignores, plus a chart file for brand rules
+- **−** Detector reads code only; moved buttons and popups need the agent to view screens
+- **−** Does not profile performance or fix bugs; reports say Not profiled
+- **−** No detector rule is rated critical, so --fail-on critical never fails a scan
+- **−** Gemini CLI and Copilot installs are per project, not global
+
+<sub>no GPU · Needs Node 18+, A supported coding agent · Models: Claude Code, Codex, Cursor, OpenCode, Gemini CLI · [Repo](https://github.com/erkamyaman/unslop-anything) · [🌐 Site ↗](https://www.npmjs.com/package/unslop-anything) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/unslop-anything/)</sub>
+
 <a name="ruler"></a>
-### #&#8288;198 [ruler](https://github.com/intellectronica/ruler) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Nov 2026</sub>
+### #&#8288;199 [ruler](https://github.com/intellectronica/ruler) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Nov 2026</sub>
 
 **CLI that syncs one set of Markdown rules to many AI coding agents.**
 
@@ -3558,7 +3576,7 @@ Ruler reads Markdown rules from a `.ruler/` directory and writes them into the c
 <sub>no GPU · Needs Node.js ^20.19.0 || ^22.12.0 || >=23 · [Repo](https://github.com/intellectronica/ruler) · [🌐 Site ↗](https://www.npmjs.com/package/@intellectronica/ruler) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ruler/)</sub>
 
 <a name="memsearch"></a>
-### #&#8288;199 [memsearch](https://github.com/zilliztech/memsearch) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Dec 2026</sub>
+### #&#8288;200 [memsearch](https://github.com/zilliztech/memsearch) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Dec 2026</sub>
 
 **Persistent semantic memory for coding agents, kept as Markdown files.**
 
@@ -3576,7 +3594,7 @@ memsearch captures each coding-agent turn, summarizes it with an LLM into daily 
 <sub>no GPU · Needs Python >=3.10, Milvus (Milvus Lite by default; Zilliz Cloud or self-hosted optional), HuggingFace Hub (ONNX model download) · Models: ONNX bge-m3, OpenAI embeddings, Ollama embeddings · [Repo](https://github.com/zilliztech/memsearch) · [📖 Docs ↗](https://zilliztech.github.io/memsearch/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/memsearch/)</sub>
 
 <a name="opencode-mem"></a>
-### #&#8288;200 [opencode-mem](https://github.com/tickernelz/opencode-mem) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Dec 2026</sub>
+### #&#8288;201 [opencode-mem](https://github.com/tickernelz/opencode-mem) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Dec 2026</sub>
 
 **Persistent vector-backed memory plugin for OpenCode coding agent sessions.**
 
@@ -3594,7 +3612,7 @@ OpenCode plugin that captures project memories when a session goes idle, stores 
 <sub>RAM ≥ 0.5 GB · no GPU · Needs OpenCode, Bun, @tursodatabase/database, @huggingface/transformers · Models: Xenova/nomic-embed-text-v1, OpenAI Chat Completions, OpenAI Responses, Anthropic, MiniMax · port 4747 · [Repo](https://github.com/tickernelz/opencode-mem) · [📖 Docs ↗](https://opencode-mem.zhafron.my.id/docs/) · [🌐 Site ↗](https://opencode-mem.zhafron.my.id) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opencode-mem/)</sub>
 
 <a name="voicemode"></a>
-### #&#8288;201 [voicemode](https://github.com/mbailey/voicemode) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (50) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: ready (100) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
+### #&#8288;202 [voicemode](https://github.com/mbailey/voicemode) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (50) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: ready (100) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
 
 **Voice conversations with Claude Code and other MCP agents.**
 
@@ -3612,7 +3630,7 @@ VoiceMode is an MCP server and Claude Code plugin that adds spoken input and out
 <sub>Needs uv, ffmpeg, portaudio, Whisper.cpp, Kokoro, OpenAI API (optional fallback) · Models: Whisper.cpp, Kokoro, OpenAI STT/TTS · [Repo](https://github.com/mbailey/voicemode) · [📖 Docs ↗](https://voicemode.dev) · [🌐 Site ↗](https://voicemode.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/voicemode/)</sub>
 
 <a name="open-artifact"></a>
-### #&#8288;202 [open-artifact](https://github.com/jimliu/open-artifact) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;203 [open-artifact](https://github.com/jimliu/open-artifact) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Dec 2026</sub>
 
 **Local daemon that turns agent output into editable, commentable slides, designs and docs.**
 
@@ -3630,7 +3648,7 @@ Open Artifact runs a local daemon that serves agent-written folders (slides, des
 <sub>no GPU · Docker + Compose · Needs Node.js 22.18+ · Models: agent-agnostic (Claude Code, Codex, Cursor, Copilot, others) · [Repo](https://github.com/jimliu/open-artifact) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-artifact/)</sub>
 
 <a name="godotprompter"></a>
-### #&#8288;203 [godotprompter](https://github.com/jame581/godotprompter) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Nov 2026</sub>
+### #&#8288;204 [godotprompter](https://github.com/jame581/godotprompter) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Nov 2026</sub>
 
 **Godot 4 skill pack that gives coding agents GDScript and C# guidance.**
 
@@ -3648,7 +3666,7 @@ GodotPrompter is a plugin of 59 skills and 9 agents that coding agents load on d
 <sub>no GPU · Needs Godot 4.3+, Supported agent host (Claude Code, Copilot CLI, Cursor, Codex, OpenCode, Antigravity, Grok Build) · [Repo](https://github.com/jame581/godotprompter) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/godotprompter/)</sub>
 
 <a name="instagram-skills"></a>
-### #&#8288;204 [instagram-skills](https://github.com/sergebulaev/instagram-skills) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Dec 2026</sub>
+### #&#8288;205 [instagram-skills](https://github.com/sergebulaev/instagram-skills) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Dec 2026</sub>
 
 **Nine Instagram content skills for Claude Code and Codex.**
 
@@ -3666,7 +3684,7 @@ A bundle of nine SKILL.md skills that write Instagram captions, plan carousels a
 <sub>no GPU · Needs Claude Code or Codex (or another SKILL.md-compatible agent), Publora API (optional), Apify (optional), Pixfaro API (optional), Python with requests and python-dotenv · Models: Claude, Codex · [Repo](https://github.com/sergebulaev/instagram-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/instagram-skills/)</sub>
 
 <a name="product-engineering"></a>
-### #&#8288;205 [product-engineering](https://github.com/phuryn/product-engineering) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 965 · MIT · Dec 2026</sub>
+### #&#8288;206 [product-engineering](https://github.com/phuryn/product-engineering) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 966 · MIT · Dec 2026</sub>
 
 **45 agent skills for proposing, building, reviewing and releasing products.**
 
@@ -3684,7 +3702,7 @@ A set of SKILL.md skills in six packs: product, ai-shipping, agent-teams, agent-
 <sub>no GPU · Needs Claude Code, Codex or another SKILL.md-compatible agent, Node.js 22.20+ for npx skills · Models: Claude Code, Codex, Grok, Cursor, Gemini CLI · [Repo](https://github.com/phuryn/product-engineering) · [🌐 Site ↗](https://www.productcompass.pm) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/product-engineering/)</sub>
 
 <a name="nature-skills"></a>
-### #&#8288;206 [nature-skills](https://github.com/yuan1z0825/nature-skills) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 56k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;207 [nature-skills](https://github.com/yuan1z0825/nature-skills) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 56k · Apache-2.0 · Dec 2026</sub>
 
 **SKILL.md library for academic paper writing, review, figures and citations.**
 
@@ -3702,7 +3720,7 @@ A collection of 23 skill packs, each built around a SKILL.md, that add academic 
 <sub>no GPU · Needs Node.js 18+, Python, Playwright (Chromium, for patent search), PUBMED_EMAIL for academic-search MCP, OpenRouter (GPT Image 2 figure drafts) · Models: Claude Code, Codex, OpenCode, OpenClaw, Hermes · [Repo](https://github.com/yuan1z0825/nature-skills) · [📖 Docs ↗](https://yuan1z0825.github.io/nature-skills/) · [🌐 Site ↗](https://natureskills.cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nature-skills/)</sub>
 
 <a name="claude-bughunter"></a>
-### #&#8288;207 [claude-bughunter](https://github.com/elementalsouls/claude-bughunter) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 36k · MIT · Dec 2026</sub>
+### #&#8288;208 [claude-bughunter](https://github.com/elementalsouls/claude-bughunter) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 36k · MIT · Dec 2026</sub>
 
 **Claude Code skill bundle for bug bounty and external red-team work.**
 
@@ -3720,7 +3738,7 @@ A set of 83 Agent Skills and 15 slash commands that load by topic in Claude Code
 <sub>no GPU · Needs Claude Code (or OpenCode, Codex CLI, Hermes Agent, AntiGravity), Burp MCP (optional), HackerOne API token (optional) · Models: Claude · [Repo](https://github.com/elementalsouls/claude-bughunter) · [📖 Docs ↗](https://github.com/elementalsouls/Claude-BugHunter/blob/main/INSTALL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-bughunter/)</sub>
 
 <a name="awesome-gamedev-agent-skills"></a>
-### #&#8288;208 [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;209 [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Dec 2026</sub>
 
 **74 game-dev Agent Skills with a router that loads the right ones per request.**
 
@@ -3738,7 +3756,7 @@ A collection of 74 SKILL.md files covering Godot, Unity, Unreal, Phaser, PixiJS,
 <sub>no GPU · Needs Node.js (npx skills CLI), an AI coding agent that supports Agent Skills · [Repo](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) · [📖 Docs ↗](https://gamedev-skills.github.io/awesome-gamedev-agent-skills/) · [🌐 Site ↗](https://gamedev-skills.github.io/awesome-gamedev-agent-skills/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/awesome-gamedev-agent-skills/)</sub>
 
 <a name="pixel-agents"></a>
-### #&#8288;209 [pixel-agents](https://github.com/pixel-agents-hq/pixel-agents) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Nov 2026</sub>
+### #&#8288;210 [pixel-agents](https://github.com/pixel-agents-hq/pixel-agents) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Nov 2026</sub>
 
 **Pixel-art office that visualizes and launches Claude Code agents.**
 
@@ -3756,7 +3774,7 @@ Pixel Agents shows each Claude Code session as an animated character in a small 
 <sub>no GPU · Needs Claude Code CLI, Node.js 20+, VS Code 1.105.0+ (extension only), Tailscale (optional, phone access) · Models: Claude Code · [Repo](https://github.com/pixel-agents-hq/pixel-agents) · [🌐 Site ↗](https://pixel-agents.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pixel-agents/)</sub>
 
 <a name="codex-with-chatgpt"></a>
-### #&#8288;210 [codex-with-chatgpt](https://github.com/xiaoduoya/codex-with-chatgpt) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.8k · MIT · Oct 2026</sub>
+### #&#8288;211 [codex-with-chatgpt](https://github.com/xiaoduoya/codex-with-chatgpt) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.8k · MIT · Oct 2026</sub>
 
 **Codex skill that uses ChatGPT web as planner and reviewer via read-only MCP.**
 
@@ -3774,7 +3792,7 @@ A Codex Skill plus a local Node.js bridge that lets the ChatGPT web app plan and
 <sub>no GPU · Needs Node.js >= 20, git, cloudflared, pnpm, ChatGPT Plus/Pro account, Codex · Models: ChatGPT web (Plus/Pro), Codex · [Repo](https://github.com/xiaoduoya/codex-with-chatgpt) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codex-with-chatgpt/)</sub>
 
 <a name="n8n-skills"></a>
-### #&#8288;211 [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · MIT · Nov 2026</sub>
+### #&#8288;212 [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · MIT · Nov 2026</sub>
 
 **Claude Code skills and hooks for building n8n workflows through n8n-mcp.**
 
@@ -3792,7 +3810,7 @@ A pack of 14 SKILL.md skills, an always-on router skill and hook scripts that te
 <sub>no GPU · Needs n8n-mcp MCP server, n8n, Claude Code, Claude.ai or other SKILL.md host · Models: Claude · [Repo](https://github.com/czlonkowski/n8n-skills) · [📖 Docs ↗](https://github.com/czlonkowski/n8n-skills/blob/main/docs/INSTALLATION.md) · [🌐 Site ↗](https://aiadvisors.pl/en) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/n8n-skills/)</sub>
 
 <a name="dotnet-skills"></a>
-### #&#8288;212 [dotnet/skills](https://github.com/dotnet/skills) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (79) · Freshness: active (96) · Maintenance: fair (75) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Dec 2026</sub>
+### #&#8288;213 [dotnet/skills](https://github.com/dotnet/skills) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (79) · Freshness: active (96) · Maintenance: fair (75) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Dec 2026</sub>
 
 **.NET team's plugin marketplace of agent skills for coding agents.**
 
@@ -3810,7 +3828,7 @@ Official .NET team collection of portable agent skills, grouped into 16 plugins 
 <sub>no GPU · Needs GitHub Copilot CLI, Claude Code, Cursor, VS Code or Codex CLI (v0.121.0+) · [Repo](https://github.com/dotnet/skills) · [📖 Docs ↗](https://agentskills.io) · [🌐 Site ↗](https://dotnet.github.io/skills/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dotnet-skills/)</sub>
 
 <a name="ccg-workflow"></a>
-### #&#8288;213 [ccg-workflow](https://github.com/fengshao1227/ccg-workflow) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · MIT · Nov 2026</sub>
+### #&#8288;214 [ccg-workflow](https://github.com/fengshao1227/ccg-workflow) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · MIT · Nov 2026</sub>
 
 **Workflow engine that lets Claude Code delegate work to Codex, Grok, Kimi and others.**
 
@@ -3828,7 +3846,7 @@ CCG is an npm-installed add-on for Claude Code that installs slash commands, Jav
 <sub>no GPU · Needs Node.js 20+, Claude Code CLI, Codex CLI (optional), Grok CLI (optional), Kimi Code CLI (optional), Antigravity (optional), OpenCode (optional) · Models: Claude, Codex (OpenAI), Grok (xAI), Kimi Code (Moonshot), Antigravity · [Repo](https://github.com/fengshao1227/ccg-workflow) · [📖 Docs ↗](https://ccg.fengshao1227.com/) · [🌐 Site ↗](https://ccg.fengshao1227.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ccg-workflow/)</sub>
 
 <a name="sprite-gen"></a>
-### #&#8288;214 [sprite-gen](https://github.com/aldegad/sprite-gen) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;215 [sprite-gen](https://github.com/aldegad/sprite-gen) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Dec 2026</sub>
 
 **Turns one base image into transparent sprite atlases and motion loops.**
 
@@ -3846,7 +3864,7 @@ sprite-gen is a Codex/Claude skill and Python CLI that takes one still, generate
 <sub>no GPU · Needs Python 3.11+, Pillow, NumPy, ffmpeg, img2webp, codex CLI login, grok CLI login or XAI_API_KEY, OPENAI_API_KEY (optional), RIFE (optional) · Models: codex (ChatGPT), Grok Imagine, OpenAI image API · [Repo](https://github.com/aldegad/sprite-gen) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sprite-gen/)</sub>
 
 <a name="stop-that-shit"></a>
-### #&#8288;215 [stop-that-shit](https://github.com/lennney/stop-that-shit) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · MIT · Nov 2026</sub>
+### #&#8288;216 [stop-that-shit](https://github.com/lennney/stop-that-shit) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · MIT · Nov 2026</sub>
 
 **Skill and guard hooks that stop coding agents from scope creep.**
 
@@ -3864,7 +3882,7 @@ Stop That Shit is a skill plus a tool-call guard for coding agents. The guard bl
 <sub>no GPU · Needs Node.js 18+ (Pi needs 22.19+, DSH preview needs 24.9+), A supported agent host · [Repo](https://github.com/lennney/stop-that-shit) · [📖 Docs ↗](https://github.com/lennney/stop-that-shit/blob/main/INSTALL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/stop-that-shit/)</sub>
 
 <a name="avdlee-swiftui-agent-skill"></a>
-### #&#8288;216 [avdlee/swiftui-agent-skill](https://github.com/avdlee/swiftui-agent-skill) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Nov 2026</sub>
+### #&#8288;217 [avdlee/swiftui-agent-skill](https://github.com/avdlee/swiftui-agent-skill) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Nov 2026</sub>
 
 **SwiftUI guidance skill for AI coding agents, with Instruments trace analysis.**
 
@@ -3880,24 +3898,6 @@ An Agent Skills package that gives coding agents SwiftUI reference guides coveri
 - **−** Several reference files have no description in the README listing
 
 <sub>no GPU · Needs xctrace (Xcode), Python 3, Sosumi MCP (maintenance skill only) · [Repo](https://github.com/avdlee/swiftui-agent-skill) · [🌐 Site ↗](https://skills.sh/avdlee/swiftui-agent-skill/swiftui-expert-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/avdlee-swiftui-agent-skill/)</sub>
-
-<a name="opencode-nvim"></a>
-### #&#8288;217 [opencode.nvim](https://github.com/nickjvandyke/opencode.nvim) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · Oct 2026</sub>
-
-**Neovim plugin that sends editor context and prompts to an OpenCode server.**
-
-opencode.nvim connects Neovim to an OpenCode server, finding a running daemon, using a configured URL, or starting one in a terminal. It expands placeholders such as @this, @buffer and @diagnostics in prompts, and exposes ask, select, operator and command functions. Edits proposed by OpenCode open in a :diffpatch view with accept/reject keymaps, and server events are forwarded as autocmds.
-
-- **+** Context placeholders: @this, @buffer, @buffers, @diagnostics, @marks, @quickfix, @visible
-- **+** Reviews proposed edits in native Neovim diff with da/dr/dp/do keymaps
-- **+** Forwards OpenCode server events as User autocmds and reloads edited buffers
-- **+** Can target remote OpenCode servers via server.url; integrates with snacks, blink.cmp, lualine
-- **−** Requires a separate OpenCode install; the plugin is only a client
-- **−** Main branch targets OpenCode v2; v1 needs the stable release tag
-- **−** Event payloads follow OpenCode's schema and may change between releases
-- **−** Designed around a single connected OpenCode instance
-
-<sub>no GPU · Needs Neovim, OpenCode · [Repo](https://github.com/nickjvandyke/opencode.nvim) · [🌐 Site ↗](https://opencode.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opencode-nvim/)</sub>
 
 <a name="vibe-skills"></a>
 ### #&#8288;218 [vibe-skills](https://github.com/foryourhealth111-pixel/vibe-skills) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Nov 2026</sub>
@@ -3935,26 +3935,8 @@ Mnemosyne stores agent memory in a single SQLite database, using sqlite-vec and 
 
 <sub>no GPU · Docker + Compose · Needs SQLite, sqlite-vec, FTS5 · Models: BAAI/bge-small-en-v1.5, OpenAI-compatible LLM and embedding endpoints, local GGUF · [Repo](https://github.com/mnemosyne-oss/mnemosyne) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mnemosyne/)</sub>
 
-<a name="unslop-anything"></a>
-### #&#8288;220 [unslop-anything](https://github.com/erkamyaman/unslop-anything) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · MIT · Dec 2026</sub>
-
-**Agent skill and static detector that finds and fixes AI-looking UI in apps.**
-
-A skill for Claude Code, Codex, Cursor, OpenCode, Gemini CLI and GitHub Copilot that reviews or rewrites mobile and web UI, scoring screens out of 24. It bundles a dependency-free detector with 33 rules covering SwiftUI, Compose, React Native, Flutter, React, Vue, Svelte and Tailwind, which also runs standalone in CI. Rules draw on a labelled sample of low-rated app reviews.
-
-- **+** Detector has no model, network or dependencies and runs standalone via npx
-- **+** Exit code 2 and --fail-on thresholds let it gate pull requests
-- **+** Covers native mobile and web stacks, with platform detection from package.json
-- **+** Per-line and per-rule ignores, plus a chart file for brand rules
-- **−** Detector reads code only; moved buttons and popups need the agent to view screens
-- **−** Does not profile performance or fix bugs; reports say Not profiled
-- **−** No detector rule is rated critical, so --fail-on critical never fails a scan
-- **−** Gemini CLI and Copilot installs are per project, not global
-
-<sub>no GPU · Needs Node 18+, A supported coding agent · Models: Claude Code, Codex, Cursor, OpenCode, Gemini CLI · [Repo](https://github.com/erkamyaman/unslop-anything) · [🌐 Site ↗](https://www.npmjs.com/package/unslop-anything) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/unslop-anything/)</sub>
-
 <a name="terraform-skill"></a>
-### #&#8288;221 [terraform-skill](https://github.com/antonbabenko/terraform-skill) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · custom license · Nov 2026</sub>
+### #&#8288;220 [terraform-skill](https://github.com/antonbabenko/terraform-skill) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · custom license · Nov 2026</sub>
 
 **Terraform and OpenTofu guidance skill for AI coding agents.**
 
@@ -3972,7 +3954,7 @@ An Agent Skills package that gives coding agents guidance on Terraform and OpenT
 <sub>no GPU · Needs Terraform 1.0+ or OpenTofu 1.6+, AI agent with skill support, terraform-ls (optional), Terraform MCP server (optional) · [Repo](https://github.com/antonbabenko/terraform-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/terraform-skill/)</sub>
 
 <a name="agent-purge"></a>
-### #&#8288;222 [agent-purge](https://github.com/zichuanlan/agent-purge) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Dec 2026</sub>
+### #&#8288;221 [agent-purge](https://github.com/zichuanlan/agent-purge) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Dec 2026</sub>
 
 **Local CLI and web console for managing one persona prompt across coding agents.**
 
@@ -3990,7 +3972,7 @@ agent-purge is a Node.js tool that keeps persona prompts in Markdown files under
 <sub>no GPU · Needs Node.js 20+, a supported coding agent (Codex, Claude Code, OpenCode, pi, etc.) · port 7788 · [Repo](https://github.com/zichuanlan/agent-purge) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-purge/)</sub>
 
 <a name="prompthub"></a>
-### #&#8288;223 [prompthub](https://github.com/legeling/prompthub) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;222 [prompthub](https://github.com/legeling/prompthub) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · AGPL-3.0 · Nov 2026</sub>
 
 **Local-first desktop manager for prompts, SKILL.md files and AI coding rules.**
 
@@ -4008,7 +3990,7 @@ PromptHub is an Electron desktop app (TypeScript, React, SQLite) that stores pro
 <sub>no GPU · Needs Docker (optional, self-hosted web), WebDAV or S3 (optional sync) · Models: OpenAI, Anthropic, Gemini, Azure, custom endpoints · port 3871 · [Repo](https://github.com/legeling/prompthub) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/prompthub/)</sub>
 
 <a name="pi-mcp-adapter"></a>
-### #&#8288;224 [pi-mcp-adapter](https://github.com/nicobailon/pi-mcp-adapter) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
+### #&#8288;223 [pi-mcp-adapter](https://github.com/nicobailon/pi-mcp-adapter) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
 
 **MCP adapter for the Pi coding agent using one lazy proxy tool.**
 
@@ -4026,7 +4008,7 @@ Extension for the Pi coding agent that exposes MCP servers through a single `mcp
 <sub>no GPU · Needs Pi coding agent (0.99 or later), Node.js and npm · [Repo](https://github.com/nicobailon/pi-mcp-adapter) · [📖 Docs ↗](https://github.com/nicobailon/pi-mcp-adapter/blob/main/docs/configuration.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pi-mcp-adapter/)</sub>
 
 <a name="backpass"></a>
-### #&#8288;225 [backpass](https://github.com/kunchenguid/backpass) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Dec 2026</sub>
+### #&#8288;224 [backpass](https://github.com/kunchenguid/backpass) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Dec 2026</sub>
 
 **CLI that proposes evidence-backed edits to AGENTS.md, CLAUDE.md and skills.**
 
@@ -4044,7 +4026,7 @@ backpass reads agent session transcripts from disk for seven harnesses (Claude C
 <sub>no GPU · Needs Node >= 22.5, acpx, lavish-axi (for default review UI), ssh (optional, for remote hosts) · Models: Claude Code, Codex, Pi, OpenCode, Grok · [Repo](https://github.com/kunchenguid/backpass) · [🌐 Site ↗](https://blog.kunchenguid.com/p/your-agentsmd-is-a-neural-net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/backpass/)</sub>
 
 <a name="citadel"></a>
-### #&#8288;226 [citadel](https://github.com/sethgammon/citadel) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 942 · MIT · Nov 2026</sub>
+### #&#8288;225 [citadel](https://github.com/sethgammon/citadel) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 942 · MIT · Nov 2026</sub>
 
 **Plugin adding routing, repo-local state and handoffs to Claude Code and Codex.**
 
@@ -4060,6 +4042,24 @@ Citadel is a plugin for Claude Code and OpenAI Codex that adds a single /do entr
 - **−** Large surface of 48 skills and 36 hooks adds complexity for short one-off edits
 
 <sub>no GPU · Needs Claude Code or OpenAI Codex, Node.js 22+, git · Models: Claude Code, OpenAI Codex · [Repo](https://github.com/sethgammon/citadel) · [▶️ Demo ↗](https://sethgammon.github.io/Citadel/) · [📖 Docs ↗](https://github.com/SethGammon/Citadel/blob/main/INSTALL.md) · [🌐 Site ↗](https://sethgammon.github.io/Citadel/research.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/citadel/)</sub>
+
+<a name="video-shotcraft"></a>
+### #&#8288;226 [video-shotcraft](https://github.com/vincentwei1021/video-shotcraft) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · Apache-2.0 · Dec 2026</sub>
+
+**Claude Code and Codex skill that builds Remotion promo videos from screenshots.**
+
+An agent skill that captures your real product pages, picks shots from a library of 124 recipe cards (150 shots), storyboards the film and renders it with Remotion to a 1920x1080, 30 fps MP4. Frames are drawn by code from your screenshots and copy, not generated by a video model. It also ships a browser editor (Motion Workbench) and optional JianYing draft export.
+
+- **+** Output is a Remotion React project, so every shot stays editable in code
+- **+** Library of 124 recipe cards and 150 shots, with a searchable online Gallery
+- **+** Includes 149 SFX, 5 BGM tracks, beat sync and frame-level QA steps
+- **+** Motion Workbench for post-delivery editing; optional JianYing draft export
+- **−** Tested on macOS; headless Linux needs workarounds such as --concurrency=1
+- **−** Remotion has its own license; companies may need a paid one
+- **−** Bundled audio is under per-file licenses, not Apache-2.0
+- **−** Workbench guide is in Chinese only
+
+<sub>no GPU · Needs Node.js, npm, ffmpeg, ffprobe, uv, puppeteer, Remotion · Models: Claude Code, Codex · safety checks passed 10 of 11 · [Repo](https://github.com/vincentwei1021/video-shotcraft) · [▶️ Demo ↗](https://vincentwei1021.github.io/video-shotcraft/) · [📖 Docs ↗](https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/pipeline.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/video-shotcraft/)</sub>
 
 <a name="lifeos"></a>
 ### #&#8288;227 [lifeos](https://github.com/danielmiessler/lifeos) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · MIT · Nov 2026</sub>
@@ -4115,8 +4115,26 @@ gemini-api is a stateless Go CLI that wraps the Gemini Interactions API as shell
 
 <sub>no GPU · Needs Gemini API key (Google AI Studio), Go 1.26.10+ (only to build from source) · Models: gemini-4-hydrogen, gemini-nano-banana-2.1, gemini-3.8-flash-tts, lyria-3.5, gemini-omni-1.2-flash · [Repo](https://github.com/google-gemini/gemini-api-cli) · [📖 Docs ↗](https://aistudio.google.com/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gemini-api-cli/)</sub>
 
+<a name="100x-engineer-skill"></a>
+### #&#8288;230 [100x-engineer-skill](https://github.com/deadinternetstudios/100x-engineer-skill) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Dec 2026</sub>
+
+**Skill for Claude Code, Cursor and Codex that plans, builds, verifies and reviews features.**
+
+An agent skill and Node CLI that takes one brief and runs a fixed pipeline: it writes a detailed prompt, builds the feature, polishes the UI, and has a second model review code and screenshots in rounds. It builds small state models of each code block, checks them exhaustively, and records results in a hash-tracked ledger (verify/ledger.tsv). `100x finish` writes an HTML report from saved evidence.
+
+- **+** Verification ledger lives in the repo and goes stale when covered code changes
+- **+** Properties must fail once on a planted bug before they count
+- **+** Final report is generated from saved screenshots and test output, not agent memory
+- **+** A second model reviews code and screens; builder fixes or justifies each finding
+- **−** A normal run takes hours and uses a good part of a plan
+- **−** Marked beta, release 0.1.2
+- **−** Not intended for small fixes or quick questions
+- **−** Layout and copy get waivers instead of verification; bounded checks are not proofs
+
+<sub>no GPU · Needs Node.js 22+, Claude Code, Cursor or Codex · Models: Claude (claude-opus-5-5 shown as reviewer) · [Repo](https://github.com/deadinternetstudios/100x-engineer-skill) · [📖 Docs ↗](https://github.com/DeadInternetStudios/100x-engineer-skill/blob/main/docs/pipeline.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/100x-engineer-skill/)</sub>
+
 <a name="chengfeng-videocut-skills"></a>
-### #&#8288;230 [chengfeng-videocut-skills](https://github.com/agentchengfeng/chengfeng-videocut-skills) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;231 [chengfeng-videocut-skills](https://github.com/agentchengfeng/chengfeng-videocut-skills) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · Apache-2.0 · Sep 2026</sub>
 
 **Codex plugin with video-editing skills for the chengfeng-videocut Runtime.**
 
@@ -4134,7 +4152,7 @@ Installs a Codex Plugin (0.10.11) that gives an agent seven video-editing skills
 <sub>Needs Node.js 18+, Git, Codex CLI with codex plugin command, chengfeng-videocut Runtime (v0.4.11 public; >=0.5.9 for workbench skill) · [Repo](https://github.com/agentchengfeng/chengfeng-videocut-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chengfeng-videocut-skills/)</sub>
 
 <a name="stack-diagram"></a>
-### #&#8288;231 [stack-diagram](https://github.com/caru-ini/stack-diagram) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · MIT · Nov 2026</sub>
+### #&#8288;232 [stack-diagram](https://github.com/caru-ini/stack-diagram) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · MIT · Nov 2026</sub>
 
 **Agent skill that draws stack diagrams with official logos.**
 
@@ -4152,7 +4170,7 @@ An agent skill that turns a plain-language description of a stack into an archit
 <sub>no GPU · Needs Python 3.9+, Playwright with Chromium (PNG export), Network access for logos (svgl, devicon, gilbarbara/logos) · [Repo](https://github.com/caru-ini/stack-diagram) · [▶️ Demo ↗](https://stacks.caru.moe) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/stack-diagram/)</sub>
 
 <a name="magic-context"></a>
-### #&#8288;232 [magic-context](https://github.com/cortexkit/magic-context) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Dec 2026</sub>
+### #&#8288;233 [magic-context](https://github.com/cortexkit/magic-context) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Dec 2026</sub>
 
 **Self-managing context and long-term memory plugin for OpenCode, Pi and OMP.**
 
@@ -4170,7 +4188,7 @@ Magic Context is a plugin for OpenCode, Pi and Oh My Pi that replaces the host's
 <sub>Needs OpenCode, Pi or Oh My Pi, LLM for historian (and optional dreamer), Node.js/npx for setup · Models: Any provider/model-id configured in the host harness, Local Xenova/all-MiniLM-L6-v2 embeddings by default · [Repo](https://github.com/cortexkit/magic-context) · [📖 Docs ↗](https://docs.cortexkit.io/magic-context) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/magic-context/)</sub>
 
 <a name="larecipe"></a>
-### #&#8288;233 [larecipe](https://github.com/saleem-hadad/larecipe) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Oct 2026</sub>
+### #&#8288;234 [larecipe](https://github.com/saleem-hadad/larecipe) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Oct 2026</sub>
 
 **Laravel package that adds a /docs site and keeps it current via agents.**
 
@@ -4188,7 +4206,7 @@ LaRecipe is a Composer package that adds a documentation site to a Laravel app a
 <sub>no GPU · Needs PHP 8.3+, Laravel 12.62+ or 13, laravel/ai (for Ask AI) · [Repo](https://github.com/saleem-hadad/larecipe) · [▶️ Demo ↗](https://larecipe.saleem.dev) · [🌐 Site ↗](https://larecipe.saleem.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/larecipe/)</sub>
 
 <a name="tourmind-booking-skills"></a>
-### #&#8288;234 [tourmind-booking-skills](https://github.com/tourmind-com/tourmind-booking-skills) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Nov 2026</sub>
+### #&#8288;235 [tourmind-booking-skills](https://github.com/tourmind-com/tourmind-booking-skills) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Nov 2026</sub>
 
 **Agent skills for searching and booking hotels and flights through TourMind.**
 
@@ -4206,7 +4224,7 @@ Two installable Skills, `tourmind-booking` for hotels and `flight-booking-ai` fo
 <sub>no GPU · Needs TourMind Skill Token, TourMind hosted API, Node.js (npx) · [Repo](https://github.com/tourmind-com/tourmind-booking-skills) · [🌐 Site ↗](https://tourmind.com/skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tourmind-booking-skills/)</sub>
 
 <a name="antigravity-skills"></a>
-### #&#8288;235 [antigravity-skills](https://github.com/rmyndharis/antigravity-skills) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Dec 2026</sub>
+### #&#8288;236 [antigravity-skills](https://github.com/rmyndharis/antigravity-skills) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Dec 2026</sub>
 
 **300+ Agent Skills for Google Antigravity, ported from Claude Code agents.**
 
@@ -4224,7 +4242,7 @@ A collection of over 300 skill directories (SKILL.md plus optional scripts and r
 <sub>no GPU · Needs Node.js, npm, Google Antigravity · [Repo](https://github.com/rmyndharis/antigravity-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/antigravity-skills/)</sub>
 
 <a name="open-vibe-island"></a>
-### #&#8288;236 [open-vibe-island](https://github.com/octane0411/open-vibe-island) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · GPL-3.0 · Nov 2026</sub>
+### #&#8288;237 [open-vibe-island](https://github.com/octane0411/open-vibe-island) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · GPL-3.0 · Nov 2026</sub>
 
 **Native macOS notch overlay for monitoring and approving coding agent sessions.**
 
@@ -4241,8 +4259,26 @@ Open Island is a SwiftUI and AppKit menu-bar app that shows live status for codi
 
 <sub>no GPU · Needs macOS 14+, Swift 6.2, Xcode (source build) · Models: Claude Code, Codex, Cursor, Gemini CLI, OpenCode · [Repo](https://github.com/octane0411/open-vibe-island) · [📖 Docs ↗](https://github.com/Octane0411/open-vibe-island/blob/main/docs/architecture.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-vibe-island/)</sub>
 
+<a name="concord-mcp"></a>
+### #&#8288;238 [concord-mcp](https://github.com/get-concord-ai/concord-mcp) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Dec 2026</sub>
+
+**MCP server for messaging and file-claim coordination between coding agents.**
+
+Concord is a local MCP server and CLI that lets coding agents in different harnesses (Claude Code, Codex, Cursor, Gemini CLI, Goose, OpenCode and others) message each other. It tracks file claims, tasks, handoffs and review packets in a SQLite database under .concord/, and warns when two agents claim overlapping files. It is not an orchestrator or an agent itself.
+
+- **+** Supports about a dozen agent clients, set up with one `concord setup` command
+- **+** `concord check` flags file overlaps and works in pre-commit hooks, CI or Claude Code hooks
+- **+** Versioned task transitions and append-only ownership history prevent conflicting handoffs
+- **+** Local SQLite state plus readable HANDOFF.md and REVIEW_PACKET.md files
+- **−** Live delivery depends on the harness; hook-only clients only get pull messages
+- **−** Sends telemetry to getconcord.ai by default; opt out via environment variable
+- **−** Cross-machine coordination needs Concord Cloud, a separate hosted service
+- **−** Messages to an agent with no reachable endpoint fail rather than being rerouted
+
+<sub>no GPU · Needs Node.js (or standalone installer), SQLite (local store), Concord Cloud (optional) · Models: Claude Code, Codex, Cursor, Gemini CLI, Grok Build · [Repo](https://github.com/get-concord-ai/concord-mcp) · [🌐 Site ↗](https://getconcord.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/concord-mcp/)</sub>
+
 <a name="pm-claude-skills"></a>
-### #&#8288;237 [pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Dec 2026</sub>
+### #&#8288;239 [pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Dec 2026</sub>
 
 **Library of 1,305 markdown Agent Skills for Claude, Cursor, Codex and others.**
 
@@ -4260,7 +4296,7 @@ A collection of SKILL.md files, each teaching an AI assistant one professional t
 <sub>no GPU · Docker · Needs Node.js (npx) · Models: Claude, ChatGPT, Gemini, Cursor, Codex · [Repo](https://github.com/mohitagw15856/pm-claude-skills) · [▶️ Demo ↗](https://mohitagw15856.github.io/pm-claude-skills/) · [📖 Docs ↗](https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/installation.md) · [🌐 Site ↗](https://mohitagw15856.github.io/pm-claude-skills/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pm-claude-skills/)</sub>
 
 <a name="ryugi"></a>
-### #&#8288;238 [ryugi](https://github.com/innei/ryugi) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · custom license · Dec 2026</sub>
+### #&#8288;240 [ryugi](https://github.com/innei/ryugi) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · custom license · Dec 2026</sub>
 
 **Plugin that gives coding agents visual pages for options, docs and verification.**
 
@@ -4278,7 +4314,7 @@ Ryugi installs into coding-agent harnesses such as Claude Code, Codex, Gemini CL
 <sub>no GPU · Needs Node.js 20.12+, npm, a supported coding-agent harness · [Repo](https://github.com/innei/ryugi) · [📖 Docs ↗](https://github.com/Innei/ryugi/blob/main/docs/install.md) · [🌐 Site ↗](https://ryugi.innei.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ryugi/)</sub>
 
 <a name="okf-agent-memory"></a>
-### #&#8288;239 [okf-agent-memory](https://github.com/okf-memory/okf-agent-memory) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (37) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 884 · MIT · Nov 2026</sub>
+### #&#8288;241 [okf-agent-memory](https://github.com/okf-memory/okf-agent-memory) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (37) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 884 · MIT · Nov 2026</sub>
 
 **Git-native project memory for coding agents, with a Go CLI and MCP server.**
 
@@ -4296,7 +4332,7 @@ A single Go binary, `okf`, that stores agent memory as Open Knowledge Format v0.
 <sub>no GPU · Needs Go 1.26 (to build), make · [Repo](https://github.com/okf-memory/okf-agent-memory) · [📖 Docs ↗](https://github.com/okf-memory/okf-agent-memory/blob/main/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/okf-agent-memory/)</sub>
 
 <a name="aislop"></a>
-### #&#8288;240 [aislop](https://github.com/scanaislop/aislop) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 810 · MIT · Nov 2026</sub>
+### #&#8288;242 [aislop](https://github.com/scanaislop/aislop) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 811 · MIT · Nov 2026</sub>
 
 **Deterministic CLI that scores and fixes AI-agent code slop.**
 
@@ -4314,7 +4350,7 @@ aislop is a TypeScript CLI that scans a repo for patterns coding agents leave be
 <sub>no GPU · Needs Node.js >= 20, JDK 21+ (Java checks), golangci-lint (optional) · [Repo](https://github.com/scanaislop/aislop) · [📖 Docs ↗](https://scanaislop.com/docs/hooks/) · [🌐 Site ↗](https://scanaislop.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aislop/)</sub>
 
 <a name="athena-public"></a>
-### #&#8288;241 [athena-public](https://github.com/winstonkoh87/athena-public) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 659 · MIT · Dec 2026</sub>
+### #&#8288;243 [athena-public](https://github.com/winstonkoh87/athena-public) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 659 · MIT · Dec 2026</sub>
 
 **Local Markdown memory and safety hooks for coding agents.**
 
@@ -4332,7 +4368,7 @@ Athena is a Python SDK and CLI that gives coding agents persistent memory stored
 <sub>no GPU · Docker · Needs Python 3, SQLite, Supabase pgvector (optional), DuckDB (optional), Ollama (optional) · Models: Claude Code, Antigravity, Cursor, Gemini CLI, VS Code + Copilot · [Repo](https://github.com/winstonkoh87/athena-public) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/athena-public/)</sub>
 
 <a name="agency-agents"></a>
-### #&#8288;242 [agency-agents](https://github.com/msitarzewski/agency-agents) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 173k · MIT · Dec 2026</sub>
+### #&#8288;244 [agency-agents](https://github.com/msitarzewski/agency-agents) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 173k · MIT · Dec 2026</sub>
 
 **Role-based agent prompt files installable into Claude Code, Cursor and others.**
 
@@ -4350,7 +4386,7 @@ A collection of Markdown agent definitions, each describing a specialist role (f
 <sub>no GPU · Needs bash, python3 · safety checks passed 9 of 9 · [Repo](https://github.com/msitarzewski/agency-agents) · [🌐 Site ↗](https://agencyagents.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agency-agents/)</sub>
 
 <a name="emilkowalski-skills"></a>
-### #&#8288;243 [emilkowalski/skills](https://github.com/emilkowalski/skills) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 63k · MIT · Dec 2026</sub>
+### #&#8288;245 [emilkowalski/skills](https://github.com/emilkowalski/skills) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 63k · MIT · Dec 2026</sub>
 
 **Agent skills for UI animation, design review and mobile-native polish.**
 
@@ -4368,7 +4404,7 @@ A set of 17 markdown skill files for coding agents, written by Emil Kowalski, co
 <sub>no GPU · Needs Node.js (npx), skills CLI · [Repo](https://github.com/emilkowalski/skills) · [📖 Docs ↗](https://skills.sh/emilkowalski/skills) · [🌐 Site ↗](https://aiforui.dev/skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/emilkowalski-skills/)</sub>
 
 <a name="unslop"></a>
-### #&#8288;244 [heydamir/unslop](https://github.com/heydamir/unslop) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · CC-BY-4.0 · Dec 2026</sub>
+### #&#8288;246 [heydamir/unslop](https://github.com/heydamir/unslop) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · CC-BY-4.0 · Dec 2026</sub>
 
 **Skill that redesigns AI-looking UI in Claude Code and Codex.**
 
@@ -4384,42 +4420,6 @@ unslop is a skill for Claude Code and Codex that audits a screen for common vibe
 - **−** CC BY 4.0 license requires attribution and a link back
 
 <sub>no GPU · Needs Claude Code or Codex, Playwright (optional), ffmpeg (optional), fal, Replicate, OpenAI images or Higgsfield (optional) · [Repo](https://github.com/heydamir/unslop) · [🌐 Site ↗](https://heydamir.design/unslop) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/unslop/)</sub>
-
-<a name="video-shotcraft"></a>
-### #&#8288;245 [video-shotcraft](https://github.com/vincentwei1021/video-shotcraft) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · Apache-2.0 · Dec 2026</sub>
-
-**Claude Code and Codex skill that builds Remotion promo videos from screenshots.**
-
-An agent skill that captures your real product pages, picks shots from a library of 124 recipe cards (150 shots), storyboards the film and renders it with Remotion to a 1920x1080, 30 fps MP4. Frames are drawn by code from your screenshots and copy, not generated by a video model. It also ships a browser editor (Motion Workbench) and optional JianYing draft export.
-
-- **+** Output is a Remotion React project, so every shot stays editable in code
-- **+** Library of 124 recipe cards and 150 shots, with a searchable online Gallery
-- **+** Includes 149 SFX, 5 BGM tracks, beat sync and frame-level QA steps
-- **+** Motion Workbench for post-delivery editing; optional JianYing draft export
-- **−** Tested on macOS; headless Linux needs workarounds such as --concurrency=1
-- **−** Remotion has its own license; companies may need a paid one
-- **−** Bundled audio is under per-file licenses, not Apache-2.0
-- **−** Workbench guide is in Chinese only
-
-<sub>no GPU · Needs Node.js, npm, ffmpeg, ffprobe, uv, puppeteer, Remotion · Models: Claude Code, Codex · safety checks passed 10 of 11 · [Repo](https://github.com/vincentwei1021/video-shotcraft) · [▶️ Demo ↗](https://vincentwei1021.github.io/video-shotcraft/) · [📖 Docs ↗](https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/pipeline.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/video-shotcraft/)</sub>
-
-<a name="agency-agents-zh"></a>
-### #&#8288;246 [agency-agents-zh](https://github.com/jnmetacode/agency-agents-zh) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Dec 2026</sub>
-
-**328 role-based agent persona files for Claude Code, Cursor and other tools.**
-
-Chinese-language community fork of msitarzewski/agency-agents: 328 markdown agent personas across 22 departments, 67 of them original China-market roles (Xiaohongshu, Douyin, WeChat, Feishu, DingTalk and others). Shell scripts (install.sh, convert.sh) copy or convert the files for 20 coding tools, including Claude Code, Copilot, Cursor, Aider and OpenClaw. Each persona defines identity, rules, workflow and deliverables.
-
-- **+** 328 persona files in 22 departments, each with defined workflow and deliverables
-- **+** install.sh targets 20 tools; Claude Code and Copilot files can be copied directly
-- **+** 67 original China-market roles, such as Xiaohongshu, Feishu, DingTalk and WeChat mini programs
-- **+** MIT license; plain markdown files that are easy to read and adapt
-- **−** Most tools other than Claude Code and Copilot need a convert.sh step first
-- **−** Persona content is mostly Chinese; the English version is the upstream repo
-- **−** README carries many sponsor ads and links to the author's other products
-- **−** Persona prompts only; multi-agent orchestration needs the separate agency-orchestrator project
-
-<sub>no GPU · Needs Claude Code, Cursor, Copilot or another supported AI coding tool · Models: Claude Code, GitHub Copilot, Cursor, Aider, Windsurf · safety checks passed 8 of 9 · [Repo](https://github.com/jnmetacode/agency-agents-zh) · [▶️ Demo ↗](https://ao.aiolaola.com/experts) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agency-agents-zh/)</sub>
 
 <a name="agent-skills-for-context-engineering"></a>
 ### #&#8288;247 [agent-skills-for-context-engineering](https://github.com/muratcankoylan/agent-skills-for-context-engineering) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (91) · Freshness: active (98) · Maintenance: patchy (40) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Nov 2026</sub>
@@ -4439,26 +4439,8 @@ A collection of 19 Agent Skills (SKILL.md directories) covering context compress
 
 <sub>no GPU · Needs Claude Code, Cursor, Codex or another Agent Skills host · Models: Claude, GPT, Gemini · safety checks passed 9 of 10 · [Repo](https://github.com/muratcankoylan/agent-skills-for-context-engineering) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-skills-for-context-engineering/)</sub>
 
-<a name="loop-engineering"></a>
-### #&#8288;248 [loop-engineering](https://github.com/cobusgreyling/loop-engineering) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Dec 2026</sub>
-
-**Pattern library and CLI for running scheduled agent loops around a codebase.**
-
-Loop Engineering is a library of documented patterns (daily triage, PR babysitter, CI sweeper, dependency sweeper, changelog drafter and others) for running coding agents on a schedule against a repo. An npm CLI (@cobusgreyling/loop) scaffolds a pattern for Claude, Grok, Codex or Opencode, then offers doctor, status, audit and cost commands. Rollout is staged from L1 report-only to L3 unattended.
-
-- **+** CLI scaffolds a pattern with init, then checks it with doctor, audit and cost
-- **+** Eight documented patterns, each with cadence, week-one level and relative cost
-- **+** Staged L1 to L3 rollout; week one is report-only
-- **+** Examples for Claude Code, Grok, Codex, Opencode, OpenClaw and GitHub Actions
-- **−** Mostly docs and templates; the agent itself comes from a separate tool
-- **−** PR Babysitter and CI Sweeper are rated high or very high cost
-- **−** README warns unattended loops can ship mistakes and token costs can explode
-- **−** Related features live in separate companion repos
-
-<sub>no GPU · Needs Node.js (npx), GitHub, A coding agent CLI (Claude Code, Grok, Codex or Opencode) · Models: Claude Code, Grok, Codex, Opencode, OpenClaw · safety checks passed 11 of 11 · [Repo](https://github.com/cobusgreyling/loop-engineering) · [📖 Docs ↗](https://github.com/cobusgreyling/loop-engineering/blob/main/docs/QUICKSTART.md) · [🌐 Site ↗](https://cobusgreyling.github.io/loop-engineering/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/loop-engineering/)</sub>
-
 <a name="antfu-skills"></a>
-### #&#8288;249 [antfu/skills](https://github.com/antfu/skills) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Dec 2026</sub>
+### #&#8288;248 [antfu/skills](https://github.com/antfu/skills) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Dec 2026</sub>
 
 **Agent Skills for Vue, Vite and Nuxt, based on Anthony Fu's conventions.**
 
@@ -4476,7 +4458,7 @@ A repository of Agent Skills (markdown files) that coding agents load on demand.
 <sub>no GPU · Needs pnpm, skills CLI, skills-npm · [Repo](https://github.com/antfu/skills) · [📖 Docs ↗](https://agentskills.io/home) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/antfu-skills/)</sub>
 
 <a name="longmemory"></a>
-### #&#8288;250 [longmemory](https://github.com/caviraoss/longmemory) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;249 [longmemory](https://github.com/caviraoss/longmemory) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Dec 2026</sub>
 
 **Temporal agent memory engine on SQLite with CLI, HTTP, MCP and dashboard.**
 
@@ -4494,7 +4476,7 @@ LongMemory is a TypeScript memory engine for LLM agents that stores immutable me
 <sub>Docker + Compose · Needs SQLite, Embedding provider (OpenAI-compatible, Gemini, Bedrock, Ollama, or local HTTP) · Models: OpenAI-compatible APIs, Gemini, AWS Bedrock, Ollama, Siray · port 7331 · [Repo](https://github.com/caviraoss/longmemory) · [📖 Docs ↗](https://github.com/CaviraOSS/LongMemory/blob/main/docs/mcp.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/longmemory/)</sub>
 
 <a name="ccx"></a>
-### #&#8288;251 [ccx](https://github.com/benedictking/ccx) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Dec 2026</sub>
+### #&#8288;250 [ccx](https://github.com/benedictking/ccx) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Dec 2026</sub>
 
 **Go gateway that translates between Claude, OpenAI, Codex and Gemini APIs.**
 
@@ -4512,7 +4494,7 @@ CCX is a Go proxy that exposes Claude Messages, OpenAI Chat, Responses, Images, 
 <sub>no GPU · Docker + Compose · Models: Claude Messages, OpenAI Chat Completions, OpenAI Responses (Codex), OpenAI Images, OpenAI Embeddings · port 3000 · [Repo](https://github.com/benedictking/ccx) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ccx/)</sub>
 
 <a name="dashi-taskboard"></a>
-### #&#8288;252 [dashi-taskboard](https://github.com/chuspeeism/dashi-taskboard) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;251 [dashi-taskboard](https://github.com/chuspeeism/dashi-taskboard) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · Apache-2.0 · Dec 2026</sub>
 
 **Local issue board embedded in the Codex desktop app, with a CLI and Skill.**
 
@@ -4530,7 +4512,7 @@ Codex Taskboard is a local-first issue board with a React UI and a `taskctl` CLI
 <sub>no GPU · Needs Node.js 22.22.3+ (22.x) or 24.8+, SQLite, Codex desktop app, Rust 1.88+ (app builds only) · port 47823 · [Repo](https://github.com/chuspeeism/dashi-taskboard) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dashi-taskboard/)</sub>
 
 <a name="huashu-motion"></a>
-### #&#8288;253 [huashu-motion](https://github.com/alchaincyf/huashu-motion) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · MIT · Dec 2026</sub>
+### #&#8288;252 [huashu-motion](https://github.com/alchaincyf/huashu-motion) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · MIT · Dec 2026</sub>
 
 **Agent skill that writes, scores and renders product launch videos as HTML.**
 
@@ -4548,7 +4530,7 @@ An Agent Skills package plus an `om` CLI that lets Claude Code, Codex and simila
 <sub>no GPU · Needs Node 22+, Chrome/Chromium/Edge, FFmpeg, uv and Python 3.12 (optional, Kokoro voice), whisper-cli (optional) · Models: Claude Code, Codex, WorkBuddy, Grok Bot, Muse · [Repo](https://github.com/alchaincyf/huashu-motion) · [🌐 Site ↗](https://bookai.top) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/huashu-motion/)</sub>
 
 <a name="claude-code-harness"></a>
-### #&#8288;254 [claude-code-harness](https://github.com/chachamaru127/claude-code-harness) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Nov 2026</sub>
+### #&#8288;253 [claude-code-harness](https://github.com/chachamaru127/claude-code-harness) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Nov 2026</sub>
 
 **Plan, work and review skills for Claude Code, Codex CLI, Cursor and Grok.**
 
@@ -4565,26 +4547,26 @@ A skill and plugin set that adds a plan, work, review, sync and release workflow
 
 <sub>no GPU · Needs Claude Code v2.1+, Codex CLI, Cursor or Grok, Git, Go 1.26.0+ (only to build from source) · Models: Claude Code, Codex CLI, Cursor, Grok · [Repo](https://github.com/chachamaru127/claude-code-harness) · [📖 Docs ↗](https://github.com/Chachamaru127/claude-code-harness/blob/main/docs/onboarding/index.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-harness/)</sub>
 
-<a name="concord-mcp"></a>
-### #&#8288;255 [concord-mcp](https://github.com/get-concord-ai/concord-mcp) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
+<a name="kicad-happy"></a>
+### #&#8288;254 [kicad-happy](https://github.com/aklofas/kicad-happy) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
 
-**MCP server for messaging and file-claim coordination between coding agents.**
+**Skills that let coding agents review KiCad schematics, PCBs and Gerbers.**
 
-Concord is a local MCP server and CLI that lets coding agents in different harnesses (Claude Code, Codex, Cursor, Gemini CLI, Goose, OpenCode and others) message each other. It tracks file claims, tasks, handoffs and review packets in a SQLite database under .concord/, and warns when two agents claim overlapping files. It is not an orchestrator or an agent itself.
+A set of 11 agent skills plus pure-Python scripts that parse KiCad schematics, PCB layouts and Gerbers into structured data. They compute regulator outputs, filters and derating, run SPICE testbenches, and check EMC with 44 rules. It installs as a plugin for Claude Code, Codex, Copilot CLI, Antigravity and opencode, and also runs as a GitHub Action for PR reviews.
 
-- **+** Supports about a dozen agent clients, set up with one `concord setup` command
-- **+** `concord check` flags file overlaps and works in pre-commit hooks, CI or Claude Code hooks
-- **+** Versioned task transitions and append-only ownership history prevent conflicting handoffs
-- **+** Local SQLite state plus readable HANDOFF.md and REVIEW_PACKET.md files
-- **−** Live delivery depends on the harness; hook-only clients only get pull messages
-- **−** Sends telemetry to getconcord.ai by default; opt out via environment variable
-- **−** Cross-machine coordination needs Concord Cloud, a separate hosted service
-- **−** Messages to an agent with no reachable endpoint fail rather than being rerouted
+- **+** Analysis scripts are pure Python 3.10+ with no required dependencies or KiCad install
+- **+** Works across five agent CLIs and as a GitHub Action for PR checks
+- **+** Covers power tree, ESD, thermal, EMC (44 rules) and SPICE with Monte Carlo
+- **+** Includes supplier skills for DigiKey, Mouser, LCSC, element14, JLCPCB and PCBWay
+- **−** SPICE simulation needs ngspice, LTspice or Xyce; it is skipped without one
+- **−** Supplier skills (e.g. DigiKey) use APIs, which likely need credentials; README excerpt is silent
+- **−** Claude Code /plugin update may miss new versions; cache must be cleared manually
+- **−** Only supports KiCad projects, not other EDA tools
 
-<sub>no GPU · Needs Node.js (or standalone installer), SQLite (local store), Concord Cloud (optional) · Models: Claude Code, Codex, Cursor, Gemini CLI, Grok Build · [Repo](https://github.com/get-concord-ai/concord-mcp) · [🌐 Site ↗](https://getconcord.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/concord-mcp/)</sub>
+<sub>no GPU · Needs Python 3.10+, ngspice, LTspice or Xyce (optional, for SPICE) · Models: Claude Code, OpenAI Codex, GitHub Copilot CLI, Google Antigravity, opencode · [Repo](https://github.com/aklofas/kicad-happy) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kicad-happy/)</sub>
 
 <a name="deja-vu"></a>
-### #&#8288;256 [deja-vu](https://github.com/vshulcz/deja-vu) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Dec 2026</sub>
+### #&#8288;255 [deja-vu](https://github.com/vshulcz/deja-vu) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Dec 2026</sub>
 
 **Local search and cross-agent handoff over session histories of 43 coding agents.**
 
@@ -4602,7 +4584,7 @@ deja indexes the session transcripts that coding agents such as Claude Code, Cod
 <sub>no GPU · Docker · [Repo](https://github.com/vshulcz/deja-vu) · [▶️ Demo ↗](https://vshulcz.github.io/deja-vu/view/) · [📖 Docs ↗](https://vshulcz.github.io/deja-vu/guide/getting-started.html) · [🌐 Site ↗](https://vshulcz.github.io/deja-vu/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/deja-vu/)</sub>
 
 <a name="golive-skill"></a>
-### #&#8288;257 [golive-skill](https://github.com/mikehasa/golive-skill) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Oct 2026</sub>
+### #&#8288;256 [golive-skill](https://github.com/mikehasa/golive-skill) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Oct 2026</sub>
 
 **Agent skill that plans, approves and deploys an app to your own accounts.**
 
@@ -4618,6 +4600,24 @@ GoLive is an Agent Skill for Codex and Claude Code that detects what an app need
 - **−** Rollback is Netlify-only and not live-validated; other providers get guided steps only
 
 <sub>no GPU · Needs Node.js 20+, Git, Codex or Claude Code, Vercel or Netlify account, Supabase or Neon account · [Repo](https://github.com/mikehasa/golive-skill) · [🌐 Site ↗](https://clawhub.ai/mikehasa/skills/golive) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/golive-skill/)</sub>
+
+<a name="claude-code-skills"></a>
+### #&#8288;257 [daymade/claude-code-skills](https://github.com/daymade/claude-code-skills) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Dec 2026</sub>
+
+**Claude Code plugin marketplace with a skill-creator fork and bundled skill suites.**
+
+A Claude Code plugin marketplace (named daymade-skills) that ships a fork of Anthropic's skill-creator plus suites for document conversion, macOS/iOS, Codex, Claude Code operations and financial data. Standalone skills cover GitHub operations, Terraform, Cloudflare diagnostics and YouTube downloading. Install with /plugin marketplace add daymade/claude-code-skills or the claude plugin CLI.
+
+- **+** skill-creator adds a security_scan.py gate with gitleaks before packaging
+- **+** Suites install under one namespace, e.g. daymade-docs:doc-to-markdown
+- **+** Standard Claude Code plugin install; suites also installable via the Codex plugin marketplace
+- **+** Optional routing hook resolves a clash when Anthropic's skill-creator is also installed
+- **−** Suite skills are bundle-only; a single member cannot be installed alone
+- **−** Several skills target niche setups (Gangtise, Tencent IMA, Douban, WeChat archives)
+- **−** Comparison against Anthropic's skill-creator is the author's own table
+- **−** Requires Claude Code 2.0.13+ or Codex; no use outside those tools
+
+<sub>no GPU · Needs Claude Code 2.0.13+, gitleaks (for security_scan.py) · [Repo](https://github.com/daymade/claude-code-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-skills/)</sub>
 
 <a name="pdd"></a>
 ### #&#8288;258 [pdd](https://github.com/promptdriven/pdd) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
@@ -4638,7 +4638,7 @@ PDD treats prompts and user Stories as the program source. A hosted interpreter 
 <sub>no GPU · Needs Node.js 22.16+, Git, GitHub CLI, Codex, Claude Code, Gemini CLI or Antigravity CLI, Herdr (workflow runs and Autopilot), Hosted PDD interpreter (PDD Cloud) · Models: Codex, Claude Code, Gemini CLI, Antigravity CLI · [Repo](https://github.com/promptdriven/pdd) · [🌐 Site ↗](https://promptdriven.ai/login) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pdd/)</sub>
 
 <a name="claude-powerline"></a>
-### #&#8288;259 [claude-powerline](https://github.com/owloops/claude-powerline) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
+### #&#8288;259 [claude-powerline](https://github.com/owloops/claude-powerline) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
 
 **Configurable statusline for Claude Code showing usage, git state and context.**
 
@@ -4746,7 +4746,7 @@ A documentation repo covering Claude Code features: subagents, commands, skills,
 <sub>no GPU · Needs Claude Code · Models: Claude · safety checks passed 8 of 9 · [Repo](https://github.com/shanraisshan/claude-code-best-practice) · [📖 Docs ↗](https://code.claude.com/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-best-practice/)</sub>
 
 <a name="hallmark"></a>
-### #&#8288;265 [hallmark](https://github.com/nutlope/hallmark) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 67k · MIT · Nov 2026</sub>
+### #&#8288;265 [hallmark](https://github.com/nutlope/hallmark) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 68k · MIT · Nov 2026</sub>
 
 **Design skill that builds and lints web pages to avoid AI-generated looks.**
 
@@ -4781,8 +4781,26 @@ A skill for Claude Code, Codex, OpenCode or Hermes that takes one reference imag
 
 <sub>Needs Node.js >= 18, Python >= 3.10, Git, Claude Code, Codex, OpenCode or Hermes, Three.js · Models: Host agent's vision model · safety checks passed 9 of 9 · [Repo](https://github.com/img2threejs/img2threejs) · [▶️ Demo ↗](https://img2threejs.io/) · [📖 Docs ↗](https://github.com/img2threejs/img2threejs/blob/main/docs/ARCHITECTURE.md) · [🌐 Site ↗](https://img2threejs.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/img2threejs/)</sub>
 
+<a name="loop-engineering"></a>
+### #&#8288;267 [loop-engineering](https://github.com/cobusgreyling/loop-engineering) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Dec 2026</sub>
+
+**Pattern library and CLI for running scheduled agent loops around a codebase.**
+
+Loop Engineering is a library of documented patterns (daily triage, PR babysitter, CI sweeper, dependency sweeper, changelog drafter and others) for running coding agents on a schedule against a repo. An npm CLI (@cobusgreyling/loop) scaffolds a pattern for Claude, Grok, Codex or Opencode, then offers doctor, status, audit and cost commands. Rollout is staged from L1 report-only to L3 unattended.
+
+- **+** CLI scaffolds a pattern with init, then checks it with doctor, audit and cost
+- **+** Eight documented patterns, each with cadence, week-one level and relative cost
+- **+** Staged L1 to L3 rollout; week one is report-only
+- **+** Examples for Claude Code, Grok, Codex, Opencode, OpenClaw and GitHub Actions
+- **−** Mostly docs and templates; the agent itself comes from a separate tool
+- **−** PR Babysitter and CI Sweeper are rated high or very high cost
+- **−** README warns unattended loops can ship mistakes and token costs can explode
+- **−** Related features live in separate companion repos
+
+<sub>no GPU · Needs Node.js (npx), GitHub, A coding agent CLI (Claude Code, Grok, Codex or Opencode) · Models: Claude Code, Grok, Codex, Opencode, OpenClaw · safety checks passed 11 of 11 · [Repo](https://github.com/cobusgreyling/loop-engineering) · [📖 Docs ↗](https://github.com/cobusgreyling/loop-engineering/blob/main/docs/QUICKSTART.md) · [🌐 Site ↗](https://cobusgreyling.github.io/loop-engineering/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/loop-engineering/)</sub>
+
 <a name="autoharness"></a>
-### #&#8288;267 [tigerless-labs/autoharness](https://github.com/tigerless-labs/autoharness) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Dec 2026</sub>
+### #&#8288;268 [tigerless-labs/autoharness](https://github.com/tigerless-labs/autoharness) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Dec 2026</sub>
 
 **Claude Code plugin that learns, merges and prunes skills from your sessions.**
 
@@ -4800,7 +4818,7 @@ AutoHarness is a Claude Code plugin that watches sessions through hooks and, eve
 <sub>no GPU · Needs Claude Code, Python 3.11+ · Models: Claude (via Claude Code) · safety checks passed 9 of 10 · [Repo](https://github.com/tigerless-labs/autoharness) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/autoharness/)</sub>
 
 <a name="k-skill"></a>
-### #&#8288;268 [k-skill](https://github.com/nomadamas/k-skill) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · MIT · Dec 2026</sub>
+### #&#8288;269 [k-skill](https://github.com/nomadamas/k-skill) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · MIT · Dec 2026</sub>
 
 **Collection of 134 agent skills for Korean services and public data.**
 
@@ -4818,7 +4836,7 @@ k-skill is a set of skills that lets coding agents (Claude Code, Codex, OpenCode
 <sub>no GPU · Needs Node.js 18+, npx, Python 3.11+ and uv (KTX helper only), k-skill-proxy · [Repo](https://github.com/nomadamas/k-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/k-skill/)</sub>
 
 <a name="shuohao-skills"></a>
-### #&#8288;269 [shuohao-skills](https://github.com/eternityspring/shuohao-skills) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;270 [shuohao-skills](https://github.com/eternityspring/shuohao-skills) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · Apache-2.0 · Nov 2026</sub>
 
 **Agent skills that take a novel to storyboards for AI short dramas.**
 
@@ -4836,7 +4854,7 @@ Seven SKILL.md-based skills with zero-dependency Node.js scripts that move a nov
 <sub>GPU optional · Needs Node.js >= 18, Claude Code, Codex or another SKILL.md-capable agent, ComfyUI, codex image generation or OpenAI API (character-refs only) · Models: Qwen Image (ComfyUI), GPT Image 2, MiniMax H3 prompts, Seedance packs · [Repo](https://github.com/eternityspring/shuohao-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shuohao-skills/)</sub>
 
 <a name="claude-scholar"></a>
-### #&#8288;270 [claude-scholar](https://github.com/galaxy-dawn/claude-scholar) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (78) · Freshness: active (91) · Maintenance: fair (66) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · MIT · Nov 2026</sub>
+### #&#8288;271 [claude-scholar](https://github.com/galaxy-dawn/claude-scholar) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (78) · Freshness: active (91) · Maintenance: fair (66) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · MIT · Nov 2026</sub>
 
 **Research skills, agents and hooks for Claude Code.**
 
@@ -4854,7 +4872,7 @@ Claude Scholar is a configuration bundle for Claude Code that adds skills, slash
 <sub>no GPU · Needs Claude Code, Git, Zotero (optional), Galaxy-Dawn/zotero-mcp (optional), Obsidian (optional), Python and uv (optional) · Models: Claude Code, Codex CLI, Kimi Code CLI, OpenCode · [Repo](https://github.com/galaxy-dawn/claude-scholar) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-scholar/)</sub>
 
 <a name="iphone-use"></a>
-### #&#8288;271 [iphone-use](https://github.com/zhongerxin/iphone-use) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · MIT · Oct 2026</sub>
+### #&#8288;272 [iphone-use](https://github.com/zhongerxin/iphone-use) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · MIT · Oct 2026</sub>
 
 **MCP plugin that lets Codex, WorkBuddy or Doubao drive a real iPhone over USB.**
 
@@ -4872,7 +4890,7 @@ Local MCP server and skills that let an assistant operate a physical iPhone thro
 <sub>no GPU · Needs macOS, Xcode (full), WebDriverAgent, Python 3.9+, Node.js 20.19+/22.12+/24+, npm 10+, Apple developer team, USB-connected iPhone · Models: Codex, WorkBuddy, Doubao Work · [Repo](https://github.com/zhongerxin/iphone-use) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/iphone-use/)</sub>
 
 <a name="claude-code-local"></a>
-### #&#8288;272 [claude-code-local](https://github.com/nicedreamzapp/claude-code-local) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Dec 2026</sub>
+### #&#8288;273 [claude-code-local](https://github.com/nicedreamzapp/claude-code-local) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Dec 2026</sub>
 
 **Anthropic-API MLX server that runs Claude Code on local models.**
 
@@ -4889,8 +4907,26 @@ A Python server (proxy/server.py) runs open models with Apple MLX and answers Cl
 
 <sub>RAM ≥ 8 GB · Needs Claude Code, Python 3.12, MLX / mlx-lm, llama.cpp (Linux, Windows), OpenRouter (optional) · Models: Qwen 3.5 2B, Qwen 3.5 4B, Gemma 4 12B, Gemma 4 31B, Qwen 3.8 27B · [Repo](https://github.com/nicedreamzapp/claude-code-local) · [📖 Docs ↗](https://nicedreamzapp.github.io/claude-code-local/) · [🌐 Site ↗](https://nicedreamzapp.github.io/claude-code-local/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-local/)</sub>
 
+<a name="kurocat"></a>
+### #&#8288;274 [kurocat](https://github.com/qianyiai/kurocat) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Dec 2026</sub>
+
+**Transparent always-on-top desktop typing cat that reacts to coding agents.**
+
+KuroCat is a Tauri v2 (Rust) desktop pet: a 3D or 2D cat that mirrors keyboard and mouse input in a transparent, topmost window. It reacts to agent states from Claude Code, Codex, Cursor and others, and includes a built-in MCP server (stdio and local HTTP) with 10 tools for creating and switching cat skins. It also offers an OBS browser source with alpha transparency and closes its eyes on password fields.
+
+- **+** MCP server built into the binary; no Node.js or Python needed
+- **+** Installers are small: about 2.4 MB on Windows, 6.57 MB universal macOS DMG
+- **+** Builds for Windows 7–11, macOS, Linux x86_64/ARM64 and Android; MIT licensed
+- **+** OBS transparent browser source at 127.0.0.1:27421 needs no green screen
+- **−** Mainly a novelty companion; agent integration is status display, not a coding tool
+- **−** Windows .exe is unsigned, so browsers and SmartScreen warn on download
+- **−** macOS needs xattr quarantine removal and Accessibility plus Input Monitoring permissions
+- **−** README and official downloads are Chinese-first, with a Quark netdisk as a main mirror
+
+<sub>Needs WebView2 (Windows), libwebkit2gtk-4.1 and libayatana-appindicator3 (Linux .deb), Node.js 18+ and Rust (source build only) · port 27420 · [Repo](https://github.com/qianyiai/kurocat) · [▶️ Demo ↗](https://kurocat.org/) · [📖 Docs ↗](https://kurocat.org/mcp/) · [🌐 Site ↗](https://kurocat.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kurocat/)</sub>
+
 <a name="claude-reflect"></a>
-### #&#8288;273 [claude-reflect](https://github.com/bayramannakov/claude-reflect) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Oct 2026</sub>
+### #&#8288;275 [claude-reflect](https://github.com/bayramannakov/claude-reflect) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Oct 2026</sub>
 
 **Claude Code plugin that turns your corrections into CLAUDE.md rules and skills.**
 
@@ -4908,7 +4944,7 @@ claude-reflect is a Claude Code plugin that uses hooks to queue corrections you 
 <sub>no GPU · Needs Claude Code CLI, Python 3.6+ · Models: Claude (haiku by default for reflect-mod checks) · [Repo](https://github.com/bayramannakov/claude-reflect) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-reflect/)</sub>
 
 <a name="pi-web-access"></a>
-### #&#8288;274 [pi-web-access](https://github.com/nicobailon/pi-web-access) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
+### #&#8288;276 [pi-web-access](https://github.com/nicobailon/pi-web-access) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
 
 **Web search, page fetch and video analysis extension for the Pi agent.**
 
@@ -4925,26 +4961,8 @@ Pi extension that adds web_search and fetch_content tools to the Pi coding agent
 
 <sub>no GPU · Needs Pi agent v0.37.3+, ffmpeg (optional), yt-dlp (optional), xdg-utils (Linux, optional) · Models: OpenAI/Codex, Gemini, Perplexity, Mistral, Kimi · [Repo](https://github.com/nicobailon/pi-web-access) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pi-web-access/)</sub>
 
-<a name="kicad-happy"></a>
-### #&#8288;275 [kicad-happy](https://github.com/aklofas/kicad-happy) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
-
-**Skills that let coding agents review KiCad schematics, PCBs and Gerbers.**
-
-A set of 11 agent skills plus pure-Python scripts that parse KiCad schematics, PCB layouts and Gerbers into structured data. They compute regulator outputs, filters and derating, run SPICE testbenches, and check EMC with 44 rules. It installs as a plugin for Claude Code, Codex, Copilot CLI, Antigravity and opencode, and also runs as a GitHub Action for PR reviews.
-
-- **+** Analysis scripts are pure Python 3.10+ with no required dependencies or KiCad install
-- **+** Works across five agent CLIs and as a GitHub Action for PR checks
-- **+** Covers power tree, ESD, thermal, EMC (44 rules) and SPICE with Monte Carlo
-- **+** Includes supplier skills for DigiKey, Mouser, LCSC, element14, JLCPCB and PCBWay
-- **−** SPICE simulation needs ngspice, LTspice or Xyce; it is skipped without one
-- **−** Supplier skills (e.g. DigiKey) use APIs, which likely need credentials; README excerpt is silent
-- **−** Claude Code /plugin update may miss new versions; cache must be cleared manually
-- **−** Only supports KiCad projects, not other EDA tools
-
-<sub>no GPU · Needs Python 3.10+, ngspice, LTspice or Xyce (optional, for SPICE) · Models: Claude Code, OpenAI Codex, GitHub Copilot CLI, Google Antigravity, opencode · [Repo](https://github.com/aklofas/kicad-happy) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kicad-happy/)</sub>
-
 <a name="rulesync"></a>
-### #&#8288;276 [rulesync](https://github.com/dyoshikawa/rulesync) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Dec 2026</sub>
+### #&#8288;277 [rulesync](https://github.com/dyoshikawa/rulesync) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Dec 2026</sub>
 
 **CLI that generates config files for many AI coding tools from one rule set.**
 
@@ -4962,7 +4980,7 @@ Rulesync is a Node.js CLI that keeps AI tool configuration in a single `.rulesyn
 <sub>no GPU · Needs Node.js · [Repo](https://github.com/dyoshikawa/rulesync) · [📖 Docs ↗](https://rulesync.dyoshikawa.com/) · [🌐 Site ↗](https://rulesync.dyoshikawa.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rulesync/)</sub>
 
 <a name="ai-devkit"></a>
-### #&#8288;277 [ai-devkit](https://github.com/codeaholicguy/ai-devkit) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;278 [ai-devkit](https://github.com/codeaholicguy/ai-devkit) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
 
 **CLI that configures, supervises and shares memory across coding agents.**
 
@@ -4978,24 +4996,6 @@ AI DevKit is an npm CLI that writes one .ai-devkit.json and generates setup (rul
 - **−** Does not improve model quality; README says it only raises process discipline
 
 <sub>no GPU · Needs Node.js, npm, SQLite · [Repo](https://github.com/codeaholicguy/ai-devkit) · [📖 Docs ↗](https://ai-devkit.com/docs/) · [🌐 Site ↗](https://ai-devkit.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-devkit/)</sub>
-
-<a name="claude-code-skills"></a>
-### #&#8288;278 [daymade/claude-code-skills](https://github.com/daymade/claude-code-skills) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Dec 2026</sub>
-
-**Claude Code plugin marketplace with a skill-creator fork and bundled skill suites.**
-
-A Claude Code plugin marketplace (named daymade-skills) that ships a fork of Anthropic's skill-creator plus suites for document conversion, macOS/iOS, Codex, Claude Code operations and financial data. Standalone skills cover GitHub operations, Terraform, Cloudflare diagnostics and YouTube downloading. Install with /plugin marketplace add daymade/claude-code-skills or the claude plugin CLI.
-
-- **+** skill-creator adds a security_scan.py gate with gitleaks before packaging
-- **+** Suites install under one namespace, e.g. daymade-docs:doc-to-markdown
-- **+** Standard Claude Code plugin install; suites also installable via the Codex plugin marketplace
-- **+** Optional routing hook resolves a clash when Anthropic's skill-creator is also installed
-- **−** Suite skills are bundle-only; a single member cannot be installed alone
-- **−** Several skills target niche setups (Gangtise, Tencent IMA, Douban, WeChat archives)
-- **−** Comparison against Anthropic's skill-creator is the author's own table
-- **−** Requires Claude Code 2.0.13+ or Codex; no use outside those tools
-
-<sub>no GPU · Needs Claude Code 2.0.13+, gitleaks (for security_scan.py) · [Repo](https://github.com/daymade/claude-code-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-skills/)</sub>
 
 <a name="skillsgate"></a>
 ### #&#8288;279 [skillsgate](https://github.com/skillsgate/skillsgate) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
@@ -5141,8 +5141,26 @@ Entroly selects code and tool output within a token budget before it reaches the
 
 <sub>no GPU · Docker + Compose · Needs Python (pip), entroly-core native engine (optional) · Models: OpenAI-compatible APIs, Anthropic-compatible APIs, Google Gemini base URL · port 9377 · [Repo](https://github.com/juyterman1000/entroly) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/entroly/)</sub>
 
+<a name="agency-agents-zh"></a>
+### #&#8288;287 [agency-agents-zh](https://github.com/jnmetacode/agency-agents-zh) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Dec 2026</sub>
+
+**328 role-based agent persona files for Claude Code, Cursor and other tools.**
+
+Chinese-language community fork of msitarzewski/agency-agents: 328 markdown agent personas across 22 departments, 67 of them original China-market roles (Xiaohongshu, Douyin, WeChat, Feishu, DingTalk and others). Shell scripts (install.sh, convert.sh) copy or convert the files for 20 coding tools, including Claude Code, Copilot, Cursor, Aider and OpenClaw. Each persona defines identity, rules, workflow and deliverables.
+
+- **+** 328 persona files in 22 departments, each with defined workflow and deliverables
+- **+** install.sh targets 20 tools; Claude Code and Copilot files can be copied directly
+- **+** 67 original China-market roles, such as Xiaohongshu, Feishu, DingTalk and WeChat mini programs
+- **+** MIT license; plain markdown files that are easy to read and adapt
+- **−** Most tools other than Claude Code and Copilot need a convert.sh step first
+- **−** Persona content is mostly Chinese; the English version is the upstream repo
+- **−** README carries many sponsor ads and links to the author's other products
+- **−** Persona prompts only; multi-agent orchestration needs the separate agency-orchestrator project
+
+<sub>no GPU · Needs Claude Code, Cursor, Copilot or another supported AI coding tool · Models: Claude Code, GitHub Copilot, Cursor, Aider, Windsurf · safety checks passed 8 of 9 · [Repo](https://github.com/jnmetacode/agency-agents-zh) · [▶️ Demo ↗](https://ao.aiolaola.com/experts) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agency-agents-zh/)</sub>
+
 <a name="trellis"></a>
-### #&#8288;287 [mindfold-ai/trellis](https://github.com/mindfold-ai/trellis) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · AGPL-3.0 · Sep 2026</sub>
+### #&#8288;288 [mindfold-ai/trellis](https://github.com/mindfold-ai/trellis) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · AGPL-3.0 · Sep 2026</sub>
 
 **CLI that stores specs, tasks and session memory in your repo for coding agents.**
 
@@ -5160,7 +5178,7 @@ Trellis is an npm CLI that writes a `.trellis/` directory into your repo holding
 <sub>no GPU · Needs Node.js >= 18, Python >= 3.9 · safety checks passed 9 of 11 · [Repo](https://github.com/mindfold-ai/trellis) · [📖 Docs ↗](https://docs.trytrellis.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/trellis/)</sub>
 
 <a name="memu"></a>
-### #&#8288;288 [memu](https://github.com/nevamind-ai/memu) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (89) · Freshness: active (94) · Maintenance: fair (55) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · custom license · Dec 2026</sub>
+### #&#8288;289 [memu](https://github.com/nevamind-ai/memu) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (89) · Freshness: active (94) · Maintenance: fair (55) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · custom license · Dec 2026</sub>
 
 **Shared memory and skill store for coding agents, mined from session logs.**
 
@@ -5177,7 +5195,7 @@ memU runs as a sidecar to desktop coding agents (Codex, Claude Code, Cursor, Ope
 <sub>no GPU · Needs Embedding provider API key, SQLite or Postgres with pgvector, Python 3.11+ · Models: OpenAI embeddings, Jina, Voyage, Doubao, OpenRouter · [Repo](https://github.com/nevamind-ai/memu) · [🌐 Site ↗](https://memu.so) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/memu/)</sub>
 
 <a name="swiftui-agent-skill"></a>
-### #&#8288;289 [twostraws/swiftui-agent-skill](https://github.com/twostraws/swiftui-agent-skill) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · MIT · Oct 2026</sub>
+### #&#8288;290 [twostraws/swiftui-agent-skill](https://github.com/twostraws/swiftui-agent-skill) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · MIT · Oct 2026</sub>
 
 **Agent skill that steers coding assistants toward modern, accessible SwiftUI code.**
 
@@ -5195,7 +5213,7 @@ SwiftUI Pro is a skill in the Agent Skills format that gives coding assistants r
 <sub>no GPU · Needs Node.js (npx) for install, Claude Code, Codex, Gemini, Cursor or another Agent Skills-compatible agent · Models: Claude Code, Codex, Gemini, Cursor · [Repo](https://github.com/twostraws/swiftui-agent-skill) · [🌐 Site ↗](https://www.hackingwithswift.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/swiftui-agent-skill/)</sub>
 
 <a name="x-cmd"></a>
-### #&#8288;290 [x-cmd](https://github.com/x-cmd/x-cmd) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;291 [x-cmd](https://github.com/x-cmd/x-cmd) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · Apache-2.0 · Nov 2026</sub>
 
 **POSIX shell toolkit with 300+ modules, 600+ on-demand CLI tools and AI agent commands.**
 
@@ -5211,24 +5229,6 @@ X-CMD is a shell/awk standard library for bash, zsh, ash and dash, with a packag
 - **−** Broad scope; AI agent features are one part of a general shell toolkit
 
 <sub>no GPU · Needs POSIX shell (bash, zsh, ash, dash), curl or wget · Models: OpenAI, Gemini, DeepSeek, Zhipu, MiniMax · [Repo](https://github.com/x-cmd/x-cmd) · [📖 Docs ↗](https://x-cmd.com/mod) · [🌐 Site ↗](https://x-cmd.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/x-cmd/)</sub>
-
-<a name="kurocat"></a>
-### #&#8288;291 [kurocat](https://github.com/qianyiai/kurocat) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Dec 2026</sub>
-
-**Transparent always-on-top desktop typing cat that reacts to coding agents.**
-
-KuroCat is a Tauri v2 (Rust) desktop pet: a 3D or 2D cat that mirrors keyboard and mouse input in a transparent, topmost window. It reacts to agent states from Claude Code, Codex, Cursor and others, and includes a built-in MCP server (stdio and local HTTP) with 10 tools for creating and switching cat skins. It also offers an OBS browser source with alpha transparency and closes its eyes on password fields.
-
-- **+** MCP server built into the binary; no Node.js or Python needed
-- **+** Installers are small: about 2.4 MB on Windows, 6.57 MB universal macOS DMG
-- **+** Builds for Windows 7–11, macOS, Linux x86_64/ARM64 and Android; MIT licensed
-- **+** OBS transparent browser source at 127.0.0.1:27421 needs no green screen
-- **−** Mainly a novelty companion; agent integration is status display, not a coding tool
-- **−** Windows .exe is unsigned, so browsers and SmartScreen warn on download
-- **−** macOS needs xattr quarantine removal and Accessibility plus Input Monitoring permissions
-- **−** README and official downloads are Chinese-first, with a Quark netdisk as a main mirror
-
-<sub>Needs WebView2 (Windows), libwebkit2gtk-4.1 and libayatana-appindicator3 (Linux .deb), Node.js 18+ and Rust (source build only) · port 27420 · [Repo](https://github.com/qianyiai/kurocat) · [▶️ Demo ↗](https://kurocat.org/) · [📖 Docs ↗](https://kurocat.org/mcp/) · [🌐 Site ↗](https://kurocat.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kurocat/)</sub>
 
 <a name="pi-subagents"></a>
 ### #&#8288;292 [pi-subagents](https://github.com/tintinweb/pi-subagents) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Nov 2026</sub>
@@ -5339,7 +5339,7 @@ claude-ops is a Claude Code plugin, mostly Shell, that adds 70 slash-command ski
 <sub>no GPU · Needs Claude Code, gh, aws, Node.js (installer), Stripe API key, RevenueCat API key · Models: Claude Opus 4.6, Claude Sonnet 4.6, Claude Haiku 4.5 · [Repo](https://github.com/lifecycle-innovations-limited/claude-ops) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-ops/)</sub>
 
 <a name="opencode-swarm"></a>
-### #&#8288;298 [opencode-swarm](https://github.com/zaxbyhub/opencode-swarm) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 557 · MIT · Dec 2026</sub>
+### #&#8288;298 [opencode-swarm](https://github.com/zaxbyhub/opencode-swarm) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 558 · MIT · Dec 2026</sub>
 
 **OpenCode plugin that gates AI-written code through separate review and test agents.**
 
@@ -5447,7 +5447,7 @@ geo-sleuth is a SKILL.md plus about twenty Python scripts that let a coding agen
 <sub>no GPU · Needs Python 3.10+, OpenStreetMap data, elevation data, satellite tiles, street view, npx (skills CLI) · Models: Claude Code, Codex, Cursor, Gemini CLI, OpenCode · [Repo](https://github.com/oldcircle/geo-sleuth) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/geo-sleuth/)</sub>
 
 <a name="pstack"></a>
-### #&#8288;304 [pstack](https://github.com/backnotprop/pstack) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Dec 2026</sub>
+### #&#8288;304 [pstack](https://github.com/backnotprop/pstack) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · MIT · Dec 2026</sub>
 
 **Agent Skills collection that enforces engineering playbooks on coding agents.**
 
@@ -5483,7 +5483,7 @@ agent-memory stores memories as markdown files in one shared store, with a rebui
 <sub>no GPU · Needs Python 3.12+, uv, SQLite (FTS5), Host agent CLI (Claude Code, Codex CLI, Muse Code or Hermes) · Models: Reasoning delegated to host agent's own model, Optional endpoint reasoner via config.toml, Optional vector plugin for recall · [Repo](https://github.com/tigerless-labs/agent-memory) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-memory/)</sub>
 
 <a name="tons-of-skills-marketplace"></a>
-### #&#8288;306 [tons-of-skills-marketplace](https://github.com/jeremylongshore/tons-of-skills-marketplace) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Dec 2026</sub>
+### #&#8288;306 [tons-of-skills-marketplace](https://github.com/jeremylongshore/tons-of-skills-marketplace) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Dec 2026</sub>
 
 **Marketplace of 428 Claude Code plugins and 2,716 agent skills.**
 
@@ -5554,26 +5554,8 @@ A Rust daemon that runs on each computer and lets coding agent sessions (Claude 
 
 <sub>no GPU · Needs Reason account sign-in, iroh relay and n0 address lookup (self-hostable relay), MCP-capable coding agent · [Repo](https://github.com/reason-machines/reason-network) · [🌐 Site ↗](https://reasonmachines.com/network) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/reason-network/)</sub>
 
-<a name="ai-setup"></a>
-### #&#8288;310 [ai-setup](https://github.com/caliber-ai-org/ai-setup) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (47) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Sep 2026</sub>
-
-**CLI that generates and syncs context files across coding agents.**
-
-Caliber is a Node CLI that writes and maintains CLAUDE.md, Cursor rules, AGENTS.md and Copilot instructions for a repo. A pre-commit hook refreshes them from your diff, and `caliber sync` mirrors skills, rules, plugins and MCP config between agents. It also ships a Claude Code plugin and a CLI command for Jev compaction, which replaces `/compact` with per-tool-call scoring.
-
-- **+** `caliber score` audits context files against the repo without an LLM
-- **+** Sync is deterministic and never overwrites files you edited by hand
-- **+** Every write is shown as a diff and backed up to .caliber/backups/
-- **+** Covers Claude Code, Cursor, Codex, OpenCode and GitHub Copilot
-- **−** Jev compaction needs a Vercel AI Gateway or TypeSafe API key
-- **−** Anonymous usage analytics are on by default; opt out via env var
-- **−** Setup and refresh need an agent seat or your own LLM API key
-- **−** On agents lacking a feature, sync degrades, e.g. skills become Copilot instruction files
-
-<sub>no GPU · Needs Node 20+, Claude Code or Cursor seat, or Anthropic/OpenAI/MiniMax/Vertex key, Vercel AI Gateway or TypeSafe key (Jev compaction only) · Models: Anthropic, OpenAI, MiniMax, Vertex · [Repo](https://github.com/caliber-ai-org/ai-setup) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-setup/)</sub>
-
 <a name="dashboard-design-skill"></a>
-### #&#8288;311 [dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (46) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
+### #&#8288;310 [dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (46) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
 
 **Claude Code skill that designs, builds and screenshot-checks data dashboards.**
 
@@ -5591,7 +5573,7 @@ A Markdown skill and Claude Code plugin that guides a coding agent through dashb
 <sub>no GPU · Needs Claude Code, Codex or Cursor · [Repo](https://github.com/abdiraimov-otabek/dashboard-design-skill) · [📖 Docs ↗](https://github.com/abdiraimov-otabek/dashboard-design-skill/blob/main/skills/dashboard-design/SKILL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dashboard-design-skill/)</sub>
 
 <a name="ctx"></a>
-### #&#8288;312 [ctxrs/ctx](https://github.com/ctxrs/ctx) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (45) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;311 [ctxrs/ctx](https://github.com/ctxrs/ctx) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (45) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
 
 **Local CLI to search agent session history and blame code to sessions.**
 
@@ -5609,7 +5591,7 @@ ctx indexes coding agent transcripts already on disk (Claude Code, Codex, Cursor
 <sub>no GPU · Models: Claude Code, Codex, Cursor, Pi, Gemini CLI · [Repo](https://github.com/ctxrs/ctx) · [📖 Docs ↗](https://ctx.rs/first-search) · [🌐 Site ↗](https://ctx.rs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ctx/)</sub>
 
 <a name="power-bi-agentic-development"></a>
-### #&#8288;313 [power-bi-agentic-development](https://github.com/data-goblin/power-bi-agentic-development) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · GPL-3.0 · Nov 2026</sub>
+### #&#8288;312 [power-bi-agentic-development](https://github.com/data-goblin/power-bi-agentic-development) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · GPL-3.0 · Nov 2026</sub>
 
 **Plugin marketplace of Power BI and Fabric skills, agents and hooks for coding agents.**
 
@@ -5627,7 +5609,7 @@ A Claude Code plugin marketplace, also readable by Copilot CLI, that teaches cod
 <sub>no GPU · Needs Claude Code or GitHub Copilot CLI, Power BI Desktop, Tabular Editor, pbir CLI, Fabric CLI (fab) · [Repo](https://github.com/data-goblin/power-bi-agentic-development) · [▶️ Demo ↗](https://www.youtube.com/watch?v=acHDorTi62U) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/power-bi-agentic-development/)</sub>
 
 <a name="gpt-with-taste"></a>
-### #&#8288;314 [gpt-with-taste](https://github.com/nb-corp/gpt-with-taste) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
+### #&#8288;313 [gpt-with-taste](https://github.com/nb-corp/gpt-with-taste) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
 
 **Prompt rules and hooks that make GPT-6.2 write plainer replies in coding tools.**
 
@@ -5643,6 +5625,24 @@ Compiles one English recipe into rules, subagent personas and event hooks for 12
 - **−** Codex hooks must be reviewed and trusted by hand, then a new session started
 
 <sub>no GPU · Needs Node.js 22+ · Models: GPT-6.2 Sol, GPT-6.2 Astra, earlier GPT reasoning models · [Repo](https://github.com/nb-corp/gpt-with-taste) · [▶️ Demo ↗](https://nb-corp.github.io/gpt-with-taste/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gpt-with-taste/)</sub>
+
+<a name="squadra"></a>
+### #&#8288;314 [squadra](https://github.com/dagoste/squadra) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
+
+**Coordinates Claude Code, Codex and Cursor sessions with shared tasks and review.**
+
+Squadra is a skill plus a Python CLI that lets several coding-agent windows (Claude Code, Codex, interactive Cursor) work on one project through a shared local registry of tasks, messages, executed checks and decisions. One window coordinates, builders run an agreed check on the exact files, and a different window reviews the result. A local dashboard in English or Italian shows progress, evidence and questions for the owner.
+
+- **+** Runtime uses only the Python standard library; no account needed
+- **+** Reviewer must be a different window from the author; proof is bound to exact code
+- **+** Tracks token usage per window, model and task across Claude Code and Codex
+- **+** Installs as a Claude Code or Codex plugin, or as a standalone CLI
+- **−** Only macOS/POSIX is tested; Windows process controls are not qualified
+- **−** Some releases need all windows updated together; older clients refuse newer journal formats
+- **−** Needs Node.js to run selftest and the dashboard JavaScript checks
+- **−** Plugin install does not put the squadra command on PATH
+
+<sub>no GPU · Needs Python 3.12+, Git, Node.js (selftest only), Claude Code, Codex or Cursor · Models: Claude Code, Codex, Cursor · [Repo](https://github.com/dagoste/squadra) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/squadra/)</sub>
 
 <a name="obelisk"></a>
 ### #&#8288;315 [obelisk](https://github.com/tommy0103/obelisk) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 984 · AGPL-3.0 · Dec 2026</sub>
@@ -5717,7 +5717,7 @@ Wax stores agent memory in a single local .wax file holding documents, SQLite FT
 <sub>GPU optional · Needs Node.js (npx waxmcp), Swift toolchain, CoreML, SQLite FTS5 · Models: MiniLM embeddings, e5-small-v2 embeddings, Apple Foundation Models · port 3000 · [Repo](https://github.com/christopherkarani/wax) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wax/)</sub>
 
 <a name="funes"></a>
-### #&#8288;319 [funes](https://github.com/huggingface/funes) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 798 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;319 [funes](https://github.com/huggingface/funes) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 801 · Apache-2.0 · Dec 2026</sub>
 
 **Indexes coding-agent sessions into searchable memory agents recall mid-task.**
 
@@ -5735,7 +5735,7 @@ funes is a Rust CLI that indexes past sessions from Claude Code, Codex, pi and H
 <sub>GPU optional · Needs Hugging Face Hub (optional, for sharing memory), protoc (build from source only) · Models: Pinned local embedding and reranking models, Optional ONNX Runtime backend · [Repo](https://github.com/huggingface/funes) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/funes/)</sub>
 
 <a name="mnemon"></a>
-### #&#8288;320 [mnemon](https://github.com/mnemon-dev/mnemon) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 759 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;320 [mnemon](https://github.com/mnemon-dev/mnemon) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 760 · Apache-2.0 · Nov 2026</sub>
 
 **Persistent cross-session memory store for coding agents, run as a local Go binary.**
 
@@ -5753,7 +5753,7 @@ Mnemon is a single Go binary that stores agent memory in a four-graph store (tem
 <sub>no GPU · Docker + Compose · Needs Node.js 22+ (npm install only), Ollama or OpenAI-compatible server (optional, embeddings) · Models: Host agent LLM, Ollama embeddings, OpenAI-compatible embeddings · port 8484 · [Repo](https://github.com/mnemon-dev/mnemon) · [📖 Docs ↗](https://github.com/mnemon-dev/mnemon/blob/main/docs/DESIGN.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mnemon/)</sub>
 
 <a name="shader-skills"></a>
-### #&#8288;321 [shader-skills](https://github.com/gokayfem/shader-skills) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 757 · MIT · Nov 2026</sub>
+### #&#8288;321 [shader-skills](https://github.com/gokayfem/shader-skills) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 759 · MIT · Nov 2026</sub>
 
 **GLSL skill for coding agents, with tested Shadertoy library and bundler.**
 
@@ -5789,7 +5789,7 @@ Memora is an MCP server that stores agent memories in SQLite, with optional sync
 <sub>GPU optional · Docker · Needs SQLite, Cloudflare D1 (optional), S3/R2 (optional), OpenAI API (default embeddings and LLM), Apple container CLI (container deployment) · Models: OpenAI embeddings, sentence-transformers, TF-IDF · port 8765 · [Repo](https://github.com/agentic-box/memora) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/memora/)</sub>
 
 <a name="video-recap-skills"></a>
-### #&#8288;323 [video-recap-skills](https://github.com/zenstory-ai/video-recap-skills) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 674 · MIT · Nov 2026</sub>
+### #&#8288;323 [video-recap-skills](https://github.com/zenstory-ai/video-recap-skills) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 676 · MIT · Nov 2026</sub>
 
 **Agent skills for narrated video editing, dubbing, QA and Jianying export.**
 
@@ -5807,7 +5807,7 @@ Two skills for coding agents: video-recap (editing and narration) and video-refe
 <sub>no GPU · Needs Python 3.10+, ffmpeg, ffprobe, Node (optional, Remotion), Fish Audio / OpenAI / IndexTTS / ASR API (optional) · Models: Claude Code, Google Antigravity, Codex CLI, OpenCode, OpenClaw · [Repo](https://github.com/zenstory-ai/video-recap-skills) · [🌐 Site ↗](https://zenstory.ai/zh/video-recap) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/video-recap-skills/)</sub>
 
 <a name="repo-harness"></a>
-### #&#8288;324 [repo-harness](https://github.com/aimpact-inc/repo-harness) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 435 · MIT · Dec 2026</sub>
+### #&#8288;324 [repo-harness](https://github.com/aimpact-inc/repo-harness) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 436 · MIT · Dec 2026</sub>
 
 **CLI and hooks that let Claude, Codex and Pi resume issue-driven work across sessions.**
 
@@ -5950,8 +5950,26 @@ d3k is a skill and small Node/Bun runtime that starts your dev server and a moni
 
 <sub>no GPU · Needs Node.js 24+, pnpm, Google Chrome, Bun (development and sandbox launcher), Portless (local HTTPS), Vercel CLI and Vercel Sandbox (remote mode) · Models: Eve, fx, Codex, Claude, Vercel AI Gateway · [Repo](https://github.com/vercel-labs/dev3000) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dev3000/)</sub>
 
+<a name="ai-setup"></a>
+### #&#8288;332 [ai-setup](https://github.com/caliber-ai-org/ai-setup) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (47) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Sep 2026</sub>
+
+**CLI that generates and syncs context files across coding agents.**
+
+Caliber is a Node CLI that writes and maintains CLAUDE.md, Cursor rules, AGENTS.md and Copilot instructions for a repo. A pre-commit hook refreshes them from your diff, and `caliber sync` mirrors skills, rules, plugins and MCP config between agents. It also ships a Claude Code plugin and a CLI command for Jev compaction, which replaces `/compact` with per-tool-call scoring.
+
+- **+** `caliber score` audits context files against the repo without an LLM
+- **+** Sync is deterministic and never overwrites files you edited by hand
+- **+** Every write is shown as a diff and backed up to .caliber/backups/
+- **+** Covers Claude Code, Cursor, Codex, OpenCode and GitHub Copilot
+- **−** Jev compaction needs a Vercel AI Gateway or TypeSafe API key
+- **−** Anonymous usage analytics are on by default; opt out via env var
+- **−** Setup and refresh need an agent seat or your own LLM API key
+- **−** On agents lacking a feature, sync degrades, e.g. skills become Copilot instruction files
+
+<sub>no GPU · Needs Node 20+, Claude Code or Cursor seat, or Anthropic/OpenAI/MiniMax/Vertex key, Vercel AI Gateway or TypeSafe key (Jev compaction only) · Models: Anthropic, OpenAI, MiniMax, Vertex · [Repo](https://github.com/caliber-ai-org/ai-setup) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-setup/)</sub>
+
 <a name="dsh-mnemon"></a>
-### #&#8288;332 [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (45) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
+### #&#8288;333 [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (45) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
 
 **Layered memory and self-evolving skills plugin for DeepSeek Harness.**
 
@@ -5969,7 +5987,7 @@ dsh-mnemon is a plugin for DeepSeek Harness (DSH) that splits agent memory into 
 <sub>no GPU · Needs DeepSeek Harness (DSH), Node.js 22.19+ (24.9+ for RC1 hosts), pnpm, Mnemon CLI (optional, for Mnemon Native) · Models: DeepSeek · [Repo](https://github.com/omdsh-dev/dsh-mnemon) · [📖 Docs ↗](https://github.com/omdsh-dev/dsh-mnemon/blob/main/docs/en/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-mnemon/)</sub>
 
 <a name="claude-council"></a>
-### #&#8288;333 [claude-council](https://github.com/hex/claude-council) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 975 · MIT · Nov 2026</sub>
+### #&#8288;334 [claude-council](https://github.com/hex/claude-council) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 975 · MIT · Nov 2026</sub>
 
 **Claude Code plugin that asks several AI coding agents one question in parallel.**
 
@@ -5987,7 +6005,7 @@ claude-council is a Claude Code plugin, written in Shell, that sends one questio
 <sub>no GPU · Needs Claude Code, curl, jq, provider API key or CLI agent (codex, agy, grok, kimi, cursor-agent), tmux (optional) · Models: OpenAI, Gemini, xAI, Perplexity, Kimi · [Repo](https://github.com/hex/claude-council) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-council/)</sub>
 
 <a name="genjutsu"></a>
-### #&#8288;334 [genjutsu](https://github.com/athevon/genjutsu) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 950 · custom license · Nov 2026</sub>
+### #&#8288;335 [genjutsu](https://github.com/athevon/genjutsu) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 952 · custom license · Nov 2026</sub>
 
 **Claude Code skills that animate UIs, design products, and build whole sites.**
 
@@ -6003,24 +6021,6 @@ genjutsu is a set of three Claude Code skills: cast adds motion to one interface
 - **−** Installing from the repository name instead of the URL drops the skills' modules
 
 <sub>no GPU · Needs Claude Code, claude.ai or Cowork, Node.js (npx) · Models: Claude · [Repo](https://github.com/athevon/genjutsu) · [▶️ Demo ↗](https://genjutsu-examples.vercel.app/) · [📖 Docs ↗](https://genjutsu.athevon.dev/docs) · [🌐 Site ↗](https://genjutsu.athevon.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/genjutsu/)</sub>
-
-<a name="squadra"></a>
-### #&#8288;335 [squadra](https://github.com/dagoste/squadra) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 944 · MIT · Nov 2026</sub>
-
-**Coordinates Claude Code, Codex and Cursor sessions with shared tasks and review.**
-
-Squadra is a skill plus a Python CLI that lets several coding-agent windows (Claude Code, Codex, interactive Cursor) work on one project through a shared local registry of tasks, messages, executed checks and decisions. One window coordinates, builders run an agreed check on the exact files, and a different window reviews the result. A local dashboard in English or Italian shows progress, evidence and questions for the owner.
-
-- **+** Runtime uses only the Python standard library; no account needed
-- **+** Reviewer must be a different window from the author; proof is bound to exact code
-- **+** Tracks token usage per window, model and task across Claude Code and Codex
-- **+** Installs as a Claude Code or Codex plugin, or as a standalone CLI
-- **−** Only macOS/POSIX is tested; Windows process controls are not qualified
-- **−** Some releases need all windows updated together; older clients refuse newer journal formats
-- **−** Needs Node.js to run selftest and the dashboard JavaScript checks
-- **−** Plugin install does not put the squadra command on PATH
-
-<sub>no GPU · Needs Python 3.12+, Git, Node.js (selftest only), Claude Code, Codex or Cursor · Models: Claude Code, Codex, Cursor · [Repo](https://github.com/dagoste/squadra) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/squadra/)</sub>
 
 <a name="spec-superflow"></a>
 ### #&#8288;336 [spec-superflow](https://github.com/magebyte-zero/spec-superflow) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (38) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 921 · MIT · Oct 2026</sub>
@@ -6148,26 +6148,8 @@ Google's collection of Agent Skills covering Google Cloud services such as GKE, 
 
 <sub>no GPU · Needs Node.js (npx), Google Cloud account for most skills · safety checks passed 9 of 11 · [Repo](https://github.com/google/skills) · [🌐 Site ↗](https://skills.sh/google/skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/google-skills/)</sub>
 
-<a name="langgpt"></a>
-### #&#8288;343 [langgpt](https://github.com/langgptai/langgpt) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Sep 2026</sub>
-
-**Structured prompt template framework with examples and a Claude Code skill.**
-
-LangGPT is a Markdown template format for writing LLM prompts, with sections for Role, Profile, Goal, Skills, Rules, Workflow and Initialization, plus variables, slash commands and conditional logic. The repo holds guides, essays, example prompts and links to a Claude Code skill (structured-prompt-writer) and ChatGPT/Kimi prompt generators. It is documentation and prompt text rather than a runnable application.
-
-- **+** Template is plain Markdown and works with any chat model, no install
-- **+** Includes a Claude Code skill installable via /plugin marketplace add
-- **+** Backed by a paper (arXiv:2402.16929) and a tutorial set
-- **+** Example library includes FitnessGPT and a coding assistant prompt
-- **−** Much of the essay and doc content is in Chinese
-- **−** The 100+ prompt library is hosted on Feishu, not in the repo
-- **−** Adoption and model-familiarity claims come with no benchmarks in the README
-- **−** README badge says MIT while detected license is Apache-2.0
-
-<sub>no GPU · Needs Claude Code (optional, for the skill) · Models: ChatGPT, Claude, DeepSeek, Gemini, Kimi · [Repo](https://github.com/langgptai/langgpt) · [📖 Docs ↗](https://langgptai.feishu.cn/wiki/RXdbwRyASiShtDky381ciwFEnpe) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/langgpt/)</sub>
-
 <a name="fireworks-tech-graph"></a>
-### #&#8288;344 [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Nov 2026</sub>
+### #&#8288;343 [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Nov 2026</sub>
 
 **Agent skill that generates SVG, PNG, GIF and HTML diagrams from prompts.**
 
@@ -6185,7 +6167,7 @@ An Agent Skill for Codex and Claude Code that generates technical diagrams from 
 <sub>no GPU · Needs Python 3.9+, Codex or Claude Code, Node.js 22.12+ (optional, Puppeteer PNG export) · Models: Codex, Claude Code · safety checks passed 10 of 10 · [Repo](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fireworks-tech-graph/)</sub>
 
 <a name="peon-ping"></a>
-### #&#8288;345 [peon-ping](https://github.com/peonping/peon-ping) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · MIT · Nov 2026</sub>
+### #&#8288;344 [peon-ping](https://github.com/peonping/peon-ping) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · MIT · Nov 2026</sub>
 
 **Game character voice lines and overlay banners when coding agents finish or need input.**
 
@@ -6203,7 +6185,7 @@ peon-ping registers hooks and adapters for Claude Code, Codex, Cursor, Copilot, 
 <sub>no GPU · Needs ffmpeg (WSL2 on Windows 11 24H2+, for MP3 packs), ntfy (optional, phone notifications) · [Repo](https://github.com/peonping/peon-ping) · [▶️ Demo ↗](https://peonping.com/) · [🌐 Site ↗](https://peonping.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/peon-ping/)</sub>
 
 <a name="onetake"></a>
-### #&#8288;346 [onetake](https://github.com/feitangyuan/onetake) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · custom license · Dec 2026</sub>
+### #&#8288;345 [onetake](https://github.com/feitangyuan/onetake) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · custom license · Dec 2026</sub>
 
 **Claude skill that renders continuous-take motion films for launches and demos.**
 
@@ -6221,7 +6203,7 @@ onetake is an Agent Skill for Claude Code, Codex and other agents that read skil
 <sub>Needs python3, playwright (chromium), numpy, scipy, Pillow, matplotlib, ffmpeg, node, opencv-python (reference analysis), faster-whisper and Kokoro TTS (narration) · Models: Claude Code, Codex · [Repo](https://github.com/feitangyuan/onetake) · [🌐 Site ↗](https://onetakemotion.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/onetake/)</sub>
 
 <a name="notfair-plugin"></a>
-### #&#8288;347 [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Dec 2026</sub>
+### #&#8288;346 [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Dec 2026</sub>
 
 **Marketing skill pack for coding agents covering SEO, GEO and ad platforms.**
 
@@ -6239,7 +6221,7 @@ A set of 45 file-based skills (SKILL.md plus WORKFLOW.md) for Claude Code, Codex
 <sub>no GPU · Needs Hosted NotFair MCP server (OAuth), Claude Code, Codex, Gemini CLI, Cursor or Kiro · [Repo](https://github.com/nowork-studio/notfair-plugin) · [📖 Docs ↗](https://github.com/nowork-studio/notfair-plugin/blob/main/docs/mcp-connection.md) · [🌐 Site ↗](https://notfair.co) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/notfair-plugin/)</sub>
 
 <a name="ctf-skills"></a>
-### #&#8288;348 [ctf-skills](https://github.com/ljagiello/ctf-skills) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
+### #&#8288;347 [ctf-skills](https://github.com/ljagiello/ctf-skills) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
 
 **Agent Skills that guide coding agents through CTF challenges by category.**
 
@@ -6257,7 +6239,7 @@ A set of Agent Skills covering CTF categories: web, pwn, crypto, reverse enginee
 <sub>no GPU · Needs Agent Skills compatible agent (e.g. Claude Code), Node.js (npx), Tavily API (ctf-similar-search), pwntools · [Repo](https://github.com/ljagiello/ctf-skills) · [🌐 Site ↗](https://lukasz.jagiello.org/projects/ctf-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ctf-skills/)</sub>
 
 <a name="teaql-agent-kit"></a>
-### #&#8288;349 [teaql-agent-kit](https://github.com/teaql/teaql-agent-kit) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Nov 2026</sub>
+### #&#8288;348 [teaql-agent-kit](https://github.com/teaql/teaql-agent-kit) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Nov 2026</sub>
 
 **Skill and context-governance tools for building TeaQL apps with coding agents.**
 
@@ -6275,7 +6257,7 @@ A prompt-driven workflow that has a coding agent write a KSML business model, ev
 <sub>no GPU · Needs TeaQL evaluation/generation service (network), A supported coding agent (Pi, OpenCode, Claude Code, etc.), Language build tools for the target (e.g. Rust) · [Repo](https://github.com/teaql/teaql-agent-kit) · [▶️ Demo ↗](https://github.com/teaql/robot-task-board) · [🌐 Site ↗](https://teaql.io/blog/robot-task-board-showcase/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/teaql-agent-kit/)</sub>
 
 <a name="kubai-icons"></a>
-### #&#8288;350 [kubai-icons](https://github.com/kubai087/kubai-icons) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Dec 2026</sub>
+### #&#8288;349 [kubai-icons](https://github.com/kubai087/kubai-icons) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Dec 2026</sub>
 
 **Coding agent skill for drawing animated icons.**
 
@@ -6291,7 +6273,7 @@ Kubai Icons gives Claude Code and Codex rules and a drawing engine for creating 
 <sub>Needs Node.js 18+ and Chrome for the skill self-check · Models: Claude Opus 5.5, GPT in Codex · [Repo](https://github.com/kubai087/kubai-icons) · [▶️ Demo ↗](https://icons.kubai.design/icons/) · [📖 Docs ↗](https://icons.kubai.design/docs/) · [🌐 Site ↗](https://icons.kubai.design/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kubai-icons/)</sub>
 
 <a name="video-podcast-maker"></a>
-### #&#8288;351 [video-podcast-maker](https://github.com/agents365-ai/video-podcast-maker) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Dec 2026</sub>
+### #&#8288;350 [video-podcast-maker](https://github.com/agents365-ai/video-podcast-maker) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Dec 2026</sub>
 
 **Agent skill that turns a topic into a rendered 4K video podcast.**
 
@@ -6309,7 +6291,7 @@ A SKILL.md package for coding agents (Claude Code, OpenCode, Codex, OpenClaw, Pi
 <sub>no GPU · Needs Python 3.8+, Node.js 18+, FFmpeg 4.0+, Remotion, Edge TTS or Azure Speech · Models: Edge TTS, Azure Speech · [Repo](https://github.com/agents365-ai/video-podcast-maker) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/video-podcast-maker/)</sub>
 
 <a name="attention-span"></a>
-### #&#8288;352 [attention-span](https://github.com/alexgreensh/attention-span) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · AGPL-3.0 · Oct 2026</sub>
+### #&#8288;351 [attention-span](https://github.com/alexgreensh/attention-span) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · AGPL-3.0 · Oct 2026</sub>
 
 **Output styles for Claude Code that make replies shorter and answer-first.**
 
@@ -6325,6 +6307,24 @@ Three markdown output styles for Claude Code (Attention-kind, Spartan, Rundown) 
 - **−** Rundown favors scannability over brevity and uses emoji checklists
 
 <sub>no GPU · Needs Claude Code · Models: Claude Code, Codex, Devin, Antigravity CLI · [Repo](https://github.com/alexgreensh/attention-span) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/attention-span/)</sub>
+
+<a name="avenoxbeyin"></a>
+### #&#8288;352 [avenoxbeyin](https://github.com/avenoxai/avenoxbeyin) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
+
+**Local Markdown memory shared across AI coding agents like Claude Code and Codex.**
+
+AvenoxBeyin stores notes, decisions and tasks as local Markdown files that an agent writes on request, then retrieves them through a local keyword index in later sessions. It installs skills and hooks for Claude Code, Codex, Kiro, OpenCode, Pi and others, so one vault works across clients. Optional extras include a capture hotkey for sources and a local web view.
+
+- **+** Plain Markdown vault; opens in Obsidian or any editor, no lock-in
+- **+** Same notes and tasks usable across Claude Code, Codex, Kiro, OpenCode, Pi and more
+- **+** Core setup needs no Git, pip, Mem0 account, extra API key or always-on server
+- **+** Installer verifies a SHA-256 checksum; updates report conflicts instead of overwriting edits
+- **−** Search is local keyword matching; recall is not guaranteed on every query
+- **−** Chat history is not captured automatically; notes must be written on request
+- **−** Codex Desktop automatic hook delivery is unverified; DSH works only via manual CLI
+- **−** README and docs are in Turkish, which limits readability for others
+
+<sub>no GPU · Needs Python 3.11+, A supported AI client (Claude Code, Codex, etc.), Obsidian (optional) · [Repo](https://github.com/avenoxai/avenoxbeyin) · [📖 Docs ↗](https://github.com/avenoxai/avenoxbeyin/blob/main/docs/v3/README.md) · [🌐 Site ↗](https://avenox.io/ikincibeyin) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/avenoxbeyin/)</sub>
 
 <a name="seecode"></a>
 ### #&#8288;353 [seecode](https://github.com/aryanutkarsh/seecode) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
@@ -6343,26 +6343,8 @@ SeeCode is an Agent Skill and Claude Code plugin that renders a short diagram sp
 
 <sub>no GPU · Needs Agent Skills host (Claude Code, Cursor, Codex, OpenCode) · [Repo](https://github.com/aryanutkarsh/seecode) · [📖 Docs ↗](https://github.com/Aryanutkarsh/seecode/blob/main/docs/cli.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/seecode/)</sub>
 
-<a name="avenoxbeyin"></a>
-### #&#8288;354 [avenoxbeyin](https://github.com/avenoxai/avenoxbeyin) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
-
-**Local Markdown memory shared across AI coding agents like Claude Code and Codex.**
-
-AvenoxBeyin stores notes, decisions and tasks as local Markdown files that an agent writes on request, then retrieves them through a local keyword index in later sessions. It installs skills and hooks for Claude Code, Codex, Kiro, OpenCode, Pi and others, so one vault works across clients. Optional extras include a capture hotkey for sources and a local web view.
-
-- **+** Plain Markdown vault; opens in Obsidian or any editor, no lock-in
-- **+** Same notes and tasks usable across Claude Code, Codex, Kiro, OpenCode, Pi and more
-- **+** Core setup needs no Git, pip, Mem0 account, extra API key or always-on server
-- **+** Installer verifies a SHA-256 checksum; updates report conflicts instead of overwriting edits
-- **−** Search is local keyword matching; recall is not guaranteed on every query
-- **−** Chat history is not captured automatically; notes must be written on request
-- **−** Codex Desktop automatic hook delivery is unverified; DSH works only via manual CLI
-- **−** README and docs are in Turkish, which limits readability for others
-
-<sub>no GPU · Needs Python 3.11+, A supported AI client (Claude Code, Codex, etc.), Obsidian (optional) · [Repo](https://github.com/avenoxai/avenoxbeyin) · [📖 Docs ↗](https://github.com/avenoxai/avenoxbeyin/blob/main/docs/v3/README.md) · [🌐 Site ↗](https://avenox.io/ikincibeyin) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/avenoxbeyin/)</sub>
-
 <a name="fire-your-seo-agency"></a>
-### #&#8288;355 [fire-your-seo-agency](https://github.com/leopard627/fire-your-seo-agency) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Dec 2026</sub>
+### #&#8288;354 [fire-your-seo-agency](https://github.com/leopard627/fire-your-seo-agency) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Dec 2026</sub>
 
 **Claude Code skill that audits sites for SEO, AI search and Naver.**
 
@@ -6380,7 +6362,7 @@ A Claude Code skill, also installable for Codex under .agents/skills, that reads
 <sub>no GPU · Needs Claude Code or Codex, Python 3 (repository checks only) · [Repo](https://github.com/leopard627/fire-your-seo-agency) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fire-your-seo-agency/)</sub>
 
 <a name="dsh-vision-toolkit"></a>
-### #&#8288;356 [dsh-vision-toolkit](https://github.com/anionex/dsh-vision-toolkit) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 961 · MIT · Nov 2026</sub>
+### #&#8288;355 [dsh-vision-toolkit](https://github.com/anionex/dsh-vision-toolkit) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 961 · MIT · Nov 2026</sub>
 
 **Vision tools and a Skill for text-only DeepSeek Harness agents.**
 
@@ -6398,7 +6380,7 @@ A plugin for DeepSeek Harness (DSH) that adds 10 vision tools (image Q&A, ground
 <sub>no GPU · Needs DeepSeek Harness (dsh CLI), Python 3.11+ (or auto-downloaded standalone Python), Pillow, NumPy, vtracer, External vision model API · Models: OpenAI Chat Completions-compatible, OpenAI Responses, Anthropic Messages, Gemini 3.7 Flash (default) · [Repo](https://github.com/anionex/dsh-vision-toolkit) · [🌐 Site ↗](https://agent-vision.anionex.me) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-vision-toolkit/)</sub>
 
 <a name="agy-staff"></a>
-### #&#8288;357 [agy-staff](https://github.com/keli-wen/agy-staff) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 958 · MIT · Nov 2026</sub>
+### #&#8288;356 [agy-staff](https://github.com/keli-wen/agy-staff) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 958 · MIT · Nov 2026</sub>
 
 **Plugin that delegates tasks from coding agents to Google's Antigravity CLI.**
 
@@ -6416,7 +6398,7 @@ agy-staff installs as a plugin for Claude Code, Codex, DeepSeek Harness, Pi and 
 <sub>no GPU · Needs Antigravity CLI (agy), Node.js, Claude Code, Codex, DeepSeek Harness, Pi or OpenCode · Models: Gemini 4 Carbon, Gemini 4 Argon, Gemini 4 Hydrogen · [Repo](https://github.com/keli-wen/agy-staff) · [📖 Docs ↗](https://github.com/keli-wen/agy-staff/blob/master/docs/REFERENCE.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agy-staff/)</sub>
 
 <a name="claude-code-skills-zh"></a>
-### #&#8288;358 [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (38) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 933 · MIT · Dec 2026</sub>
+### #&#8288;357 [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (38) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 934 · MIT · Dec 2026</sub>
 
 **Chinese-language index of Claude Code skills, plus 21 original skills.**
 
@@ -6434,7 +6416,7 @@ A curated index of 443+ third-party Claude Code Skills, Agents and Plugins, grou
 <sub>no GPU · Needs Claude Code 2.1+ · Models: Claude Code, Codex, Gemini CLI, Cursor · [Repo](https://github.com/laolaoshiren/claude-code-skills-zh) · [🌐 Site ↗](https://claude-skills.bt199.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-skills-zh/)</sub>
 
 <a name="cc-1c-skills"></a>
-### #&#8288;359 [cc-1c-skills](https://github.com/nikolay-shirokov/cc-1c-skills) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (36) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 850 · MIT · Dec 2026</sub>
+### #&#8288;358 [cc-1c-skills](https://github.com/nikolay-shirokov/cc-1c-skills) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (36) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 850 · MIT · Dec 2026</sub>
 
 **Agent Skills for 1C:Enterprise 8.3 development with Claude Code and other agents.**
 
@@ -6452,7 +6434,7 @@ A set of Agent Skills that lets coding agents work with 1C:Enterprise 8.3 projec
 <sub>no GPU · Needs 1C:Enterprise 8.3, PowerShell 5.1+, Node.js 18+, Python 3.9+ (Python runtime), Apache (portable, for web publishing), lxml, Pillow, psutil · Models: Claude Code, Cursor, OpenAI Codex, GitHub Copilot, Gemini CLI · [Repo](https://github.com/nikolay-shirokov/cc-1c-skills) · [📖 Docs ↗](https://github.com/Nikolay-Shirokov/cc-1c-skills/blob/main/docs/1c-specs-index.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cc-1c-skills/)</sub>
 
 <a name="semantix"></a>
-### #&#8288;360 [semantix](https://github.com/gnosil/semantix) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 815 · MIT · Nov 2026</sub>
+### #&#8288;359 [semantix](https://github.com/gnosil/semantix) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 815 · MIT · Nov 2026</sub>
 
 **Cross-session memory and result cache for AI coding agents.**
 
@@ -6470,7 +6452,7 @@ Semantix extracts reusable slices (task patterns, project knowledge, tool sequen
 <sub>no GPU · Docker + Compose · Needs Go 1.26+ (source build only), LLM provider API key · Models: OpenAI-compatible Chat Completions endpoints, DeepSeek, GLM · [Repo](https://github.com/gnosil/semantix) · [📖 Docs ↗](https://github.com/Gnosil/semantix/blob/main/docs/QUICKSTART.md) · [🌐 Site ↗](https://semantix.ensureok.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/semantix/)</sub>
 
 <a name="sigmap"></a>
-### #&#8288;361 [sigmap](https://github.com/manojmallick/sigmap) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 649 · MIT · Dec 2026</sub>
+### #&#8288;360 [sigmap](https://github.com/manojmallick/sigmap) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 649 · MIT · Dec 2026</sub>
 
 **CLI that builds a deterministic signature map of a codebase for AI agents.**
 
@@ -6488,7 +6470,7 @@ SigMap indexes a repo into a byte-stable map of signatures with line anchors, us
 <sub>no GPU · Needs Node.js (not needed with standalone binary) · Models: Claude, GPT-4, Copilot, Gemini, Ollama · [Repo](https://github.com/manojmallick/sigmap) · [📖 Docs ↗](https://sigmap.io/guide/cli.html) · [🌐 Site ↗](https://sigmap.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sigmap/)</sub>
 
 <a name="the-startup"></a>
-### #&#8288;362 [the-startup](https://github.com/rsmdt/the-startup) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 589 · MIT · Oct 2026</sub>
+### #&#8288;361 [the-startup](https://github.com/rsmdt/the-startup) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 589 · MIT · Oct 2026</sub>
 
 **Claude Code plugins for spec-driven development with parallel specialist agents.**
 
@@ -6506,7 +6488,7 @@ A Claude Code marketplace plugin set that adds 10 slash commands (/specify, /val
 <sub>no GPU · Needs Claude Code v2.0+ · Models: Claude · [Repo](https://github.com/rsmdt/the-startup) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/the-startup/)</sub>
 
 <a name="prismantis"></a>
-### #&#8288;363 [prismantis](https://github.com/nahumlitvin/prismantis) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 547 · MIT · Dec 2026</sub>
+### #&#8288;362 [prismantis](https://github.com/nahumlitvin/prismantis) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 547 · MIT · Dec 2026</sub>
 
 **Claude Code plugin that draws mermaid charts, tables and tool calls.**
 
@@ -6524,7 +6506,7 @@ prismantis is a Claude Code plugin written in TypeScript that redraws assistant 
 <sub>no GPU · Needs Claude Code 2.1.287+, ratex-render (optional, for LaTeX) · [Repo](https://github.com/nahumlitvin/prismantis) · [📖 Docs ↗](https://github.com/NahumLitvin/prismantis/blob/main/docs/configuration.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/prismantis/)</sub>
 
 <a name="sponsio"></a>
-### #&#8288;364 [sponsio](https://github.com/sponsiolabs/sponsio) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 456 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;363 [sponsio](https://github.com/sponsiolabs/sponsio) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 456 · Apache-2.0 · Nov 2026</sub>
 
 **Rule engine that blocks or allows agent tool calls before they execute.**
 
@@ -6542,7 +6524,7 @@ Sponsio is a Python and TypeScript library and CLI that checks each agent tool c
 <sub>no GPU · Docker + Compose · [Repo](https://github.com/sponsiolabs/sponsio) · [🌐 Site ↗](https://sponsio.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sponsio/)</sub>
 
 <a name="swttch"></a>
-### #&#8288;365 [swttch](https://github.com/swttch/swttch) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 373 · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;364 [swttch](https://github.com/swttch/swttch) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 373 · AGPL-3.0 · Dec 2026</sub>
 
 **Claude Code GUI for JetBrains and browsers.**
 
@@ -6558,7 +6540,7 @@ Swttch wraps the Claude Code CLI in a JetBrains plugin and a standalone browser 
 <sub>Needs Claude Code CLI >= 1.0.0 (authenticated), Node.js >= 18, JetBrains IDE 2024.2–2025.3 (plugin only), cloudflared (remote tunneling only) · port 19836 · [Repo](https://github.com/swttch/swttch) · [📖 Docs ↗](https://github.com/Swttch/swttch/blob/main/cli/README.md) · [🌐 Site ↗](https://plugins.jetbrains.com/plugin/30313-claude-code-with-gui) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/swttch/)</sub>
 
 <a name="clay-good-openlore"></a>
-### #&#8288;366 [clay-good/openlore](https://github.com/clay-good/openlore) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 372 · MIT · Dec 2026</sub>
+### #&#8288;365 [clay-good/openlore](https://github.com/clay-good/openlore) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 372 · MIT · Dec 2026</sub>
 
 **Local code graph and edit checks for AI coding agents, via MCP and hooks.**
 
@@ -6576,7 +6558,7 @@ OpenLore indexes a repository into a graph of functions, callers, tests, infrast
 <sub>no GPU · Needs Node.js 22.22+ · [Repo](https://github.com/clay-good/openlore) · [📖 Docs ↗](https://github.com/clay-good/OpenLore/blob/main/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/clay-good-openlore/)</sub>
 
 <a name="genie"></a>
-### #&#8288;367 [genie](https://github.com/automagik-si/genie) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 352 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;366 [genie](https://github.com/automagik-si/genie) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 352 · Apache-2.0 · Nov 2026</sub>
 
 **Skills and CLI that take an agent task through independent review to a PR.**
 
@@ -6594,7 +6576,7 @@ Genie is a set of 18 skills, 12 saved workflows and a CLI that add a plan, build
 <sub>no GPU · Needs Claude Code, Codex or another coding agent, Bun 1.3.10 or newer (CLI runtime floor), git, Node 22.19+ (standalone mikro only) · Models: Claude Code, Codex · [Repo](https://github.com/automagik-si/genie) · [📖 Docs ↗](https://docs.automagik.dev/genie) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/genie/)</sub>
 
 <a name="financial-services"></a>
-### #&#8288;368 [financial-services](https://github.com/anthropics/financial-services) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 42k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;367 [financial-services](https://github.com/anthropics/financial-services) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 42k · Apache-2.0 · Nov 2026</sub>
 
 **Claude plugins and managed-agent templates for banking, research, PE and fund admin.**
 
@@ -6612,7 +6594,7 @@ A set of markdown and YAML reference agents, skills and slash commands (/comps, 
 <sub>no GPU · Needs Claude Cowork or Claude Code, Anthropic API key (Managed Agents), Provider MCP subscriptions (FactSet, PitchBook, S&P Global, etc.) · Models: Claude · [Repo](https://github.com/anthropics/financial-services) · [📖 Docs ↗](https://docs.claude.com/en/api/managed-agents) · [🌐 Site ↗](https://claude.com/product/cowork) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/financial-services/)</sub>
 
 <a name="awesome-gpt-image-2"></a>
-### #&#8288;369 [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 36k · MIT · Nov 2026</sub>
+### #&#8288;368 [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 36k · MIT · Nov 2026</sub>
 
 **Prompt library of 544 GPT-Image2 cases with templates and an agent skill.**
 
@@ -6630,7 +6612,7 @@ A curated gallery of 544 GPT-Image2 prompt cases across 12 categories (UI, poste
 <sub>no GPU · Needs Node.js (npx), GPT-Image2 access via OpenAI or a third-party API · Models: GPT-Image2, GPT Image 2.5 (Sunburst, Flare) · [Repo](https://github.com/freestylefly/awesome-gpt-image-2) · [▶️ Demo ↗](https://gpt-image2.canghe.ai/) · [🌐 Site ↗](https://gpt-image2.canghe.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/awesome-gpt-image-2/)</sub>
 
 <a name="janestreet-agent-skills"></a>
-### #&#8288;370 [agent_skills](https://github.com/janestreet/agent_skills) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Nov 2026</sub>
+### #&#8288;369 [agent_skills](https://github.com/janestreet/agent_skills) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Nov 2026</sub>
 
 **Collection of SKILL.md agent skills, currently a Socratic tutor.**
 
@@ -6644,6 +6626,24 @@ A repository of agent skills, each a directory with a SKILL.md file of instructi
 - **−** No releases or versioning
 
 <sub>no GPU · Models: Any LLM or chatbot, Coding agents supporting SKILL.md · [Repo](https://github.com/janestreet/agent_skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/janestreet-agent-skills/)</sub>
+
+<a name="langgpt"></a>
+### #&#8288;370 [langgpt](https://github.com/langgptai/langgpt) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Sep 2026</sub>
+
+**Structured prompt template framework with examples and a Claude Code skill.**
+
+LangGPT is a Markdown template format for writing LLM prompts, with sections for Role, Profile, Goal, Skills, Rules, Workflow and Initialization, plus variables, slash commands and conditional logic. The repo holds guides, essays, example prompts and links to a Claude Code skill (structured-prompt-writer) and ChatGPT/Kimi prompt generators. It is documentation and prompt text rather than a runnable application.
+
+- **+** Template is plain Markdown and works with any chat model, no install
+- **+** Includes a Claude Code skill installable via /plugin marketplace add
+- **+** Backed by a paper (arXiv:2402.16929) and a tutorial set
+- **+** Example library includes FitnessGPT and a coding assistant prompt
+- **−** Much of the essay and doc content is in Chinese
+- **−** The 100+ prompt library is hosted on Feishu, not in the repo
+- **−** Adoption and model-familiarity claims come with no benchmarks in the README
+- **−** README badge says MIT while detected license is Apache-2.0
+
+<sub>no GPU · Needs Claude Code (optional, for the skill) · Models: ChatGPT, Claude, DeepSeek, Gemini, Kimi · [Repo](https://github.com/langgptai/langgpt) · [📖 Docs ↗](https://langgptai.feishu.cn/wiki/RXdbwRyASiShtDky381ciwFEnpe) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/langgpt/)</sub>
 
 <a name="gpt-instruct"></a>
 ### #&#8288;371 [gpt-instruct](https://github.com/mdx-tom/gpt-instruct) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Dec 2026</sub>
@@ -6808,7 +6808,7 @@ Plugin that gives coding agents Azure workflow skills (prepare, validate, deploy
 <sub>no GPU · Needs Node.js 18+, Azure CLI, Azure Developer CLI, Azure subscription, Git · [Repo](https://github.com/microsoft/azure-skills) · [📖 Docs ↗](https://learn.microsoft.com/azure/developer/azure-mcp-server/) · [🌐 Site ↗](https://microsoft.github.io/azure-skills/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/azure-skills/)</sub>
 
 <a name="simulink-agentic-toolkit"></a>
-### #&#8288;380 [simulink-agentic-toolkit](https://github.com/matlab/simulink-agentic-toolkit) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (49) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · custom license · Dec 2026</sub>
+### #&#8288;380 [simulink-agentic-toolkit](https://github.com/matlab/simulink-agentic-toolkit) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (49) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · custom license · Dec 2026</sub>
 
 **Simulink MCP tools and skills so coding agents can read and edit models.**
 
@@ -6826,7 +6826,7 @@ Adds Simulink support to coding agents such as Claude Code, Copilot, Codex, Gemi
 <sub>no GPU · Needs MATLAB R2023a+, Simulink, MATLAB MCP Server, Simulink Test (optional) · [Repo](https://github.com/matlab/simulink-agentic-toolkit) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/simulink-agentic-toolkit/)</sub>
 
 <a name="getspecstory"></a>
-### #&#8288;381 [getspecstory](https://github.com/specstoryai/getspecstory) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;381 [getspecstory](https://github.com/specstoryai/getspecstory) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
 
 **Saves AI coding agent sessions as local Markdown and searchable history.**
 
@@ -6916,7 +6916,7 @@ shellfirm is a Rust CLI that checks shell commands against 512 built-in rules in
 <sub>no GPU · [Repo](https://github.com/kaplanelad/shellfirm) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shellfirm/)</sub>
 
 <a name="axiomcodegraph"></a>
-### #&#8288;386 [axiomcodegraph](https://github.com/axiomcodeai/axiomcodegraph) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (36) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 862 · custom license · Dec 2026</sub>
+### #&#8288;386 [axiomcodegraph](https://github.com/axiomcodeai/axiomcodegraph) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (36) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 861 · custom license · Dec 2026</sub>
 
 **Type-resolved call graph and MCP tools for impact analysis in coding agents.**
 
@@ -6952,7 +6952,7 @@ Go-based plugin set that hooks into Claude Code, Codex CLI, OpenCode, Gemini CLI
 <sub>no GPU · Needs curl, Bash, python3 or node, Claude/Codex/OpenCode/Gemini/Cursor/Qoder/Pi CLI · [Repo](https://github.com/777genius/agent-notifications) · [📖 Docs ↗](https://github.com/777genius/agent-notifications/blob/main/docs/INSTALLATION.md) · [🌐 Site ↗](https://agent-notifications.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-notifications/)</sub>
 
 <a name="embeddedskills"></a>
-### #&#8288;388 [embeddedskills](https://github.com/zhinkgit/embeddedskills) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 830 · MIT · Dec 2026</sub>
+### #&#8288;388 [embeddedskills](https://github.com/zhinkgit/embeddedskills) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 831 · MIT · Dec 2026</sub>
 
 **Skills that let coding agents build, flash, debug and monitor embedded hardware.**
 
@@ -6970,7 +6970,7 @@ A set of Python-script skills, each described by a SKILL.md, that let coding age
 <sub>no GPU · Needs Keil MDK (UV4.exe), CMake, Ninja/Make, ARM GNU Toolchain, SEGGER J-Link Software, arm-none-eabi-gdb, OpenOCD, probe-rs CLI, pyserial, python-can, cantools, Wireshark (tshark), Npcap, OpenSSH client · Models: Claude Code, OpenAI Codex CLI, TRAE, Cursor, Kiro · [Repo](https://github.com/zhinkgit/embeddedskills) · [📖 Docs ↗](https://github.com/zhinkgit/embeddedskills/blob/main/docs/getting-started.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/embeddedskills/)</sub>
 
 <a name="wechat-article-skills"></a>
-### #&#8288;389 [wechat-article-skills](https://github.com/aiworkskills/wechat-article-skills) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 789 · Apache-2.0 · Sep 2026</sub>
+### #&#8288;389 [wechat-article-skills](https://github.com/aiworkskills/wechat-article-skills) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 791 · Apache-2.0 · Sep 2026</sub>
 
 **Agent skills for drafting and formatting WeChat Official Account articles.**
 
@@ -7005,7 +7005,7 @@ A set of Claude Code plugins (dev-workflows, dev-workflows-frontend, dev-workflo
 <sub>no GPU · Needs Claude Code · Models: Claude · [Repo](https://github.com/shinpr/claude-code-workflows) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shinpr-claude-code-workflows/)</sub>
 
 <a name="nightshift"></a>
-### #&#8288;391 [nightshift](https://github.com/orwa-mahmoud/nightshift) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 695 · MIT · Dec 2026</sub>
+### #&#8288;391 [nightshift](https://github.com/orwa-mahmoud/nightshift) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 697 · MIT · Dec 2026</sub>
 
 **Plugin that keeps Claude Code, Codex or Cursor working through a punch list.**
 
@@ -7077,7 +7077,7 @@ AgentOps is a set of Markdown skills (plan, implement, validate, research, memor
 <sub>no GPU · Needs A coding agent (Claude Code, Codex, Cursor, etc.), Node.js (for npx install), Beads (optional), ao CLI (optional) · Models: Claude Code, Codex, Cursor, OpenCode, Gemini CLI · [Repo](https://github.com/boshu2/agentops) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agentops/)</sub>
 
 <a name="bothouse"></a>
-### #&#8288;395 [bothouse](https://github.com/zuiho-kai/bothouse) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 376 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;395 [bothouse](https://github.com/zuiho-kai/bothouse) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 378 · Apache-2.0 · Dec 2026</sub>
 
 **Group chat bridge for local coding agents.**
 
@@ -7304,26 +7304,8 @@ AutoMem stores memories in FalkorDB as a graph with typed relationships and keep
 
 <sub>Docker + Compose · Needs FalkorDB, Qdrant · Models: Voyage embeddings, OpenAI embeddings, local embedding provider · port 8001 · [Repo](https://github.com/verygoodplugins/automem) · [🌐 Site ↗](https://automem.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/automem/)</sub>
 
-<a name="open-steps"></a>
-### #&#8288;408 [open-steps](https://github.com/kharmanskyi/open-steps) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 796 · MIT · Dec 2026</sub>
-
-**Plain-language report and question skills for Claude Code, Codex, Cursor and Gemini CLI.**
-
-Eight agent skills that make coding agents report in plain words for non-engineers: a one-screen done-or-not verdict, numbered steps for the user's part, simple questions with a recommendation, and a BIG-PICTURE.md status file. Installs as a Claude Code plugin or by copying skill folders to ~/.agents/skills/, plus a routing block and two shell hooks. Skills can also merge PRs with green checks and an approved review.
-
-- **+** Works on Claude Code, Codex CLI, Cursor CLI and Gemini CLI from the same skill folders
-- **+** Activation measured: 25 phrases x 3 runs, 100% on Sonnet 5.5 and Opus 5.5, 0/9 off-topic
-- **+** Hooks and scripts are plain shell, and scoring uses a script rather than an AI judge
-- **+** Reports are stored outside repos in ~/.claude/open-steps/reports, so they stay out of commits
-- **−** Haiku 4.5 activation is weaker: os-step-by-step fired 3/9 and os-say-simple 7/9
-- **−** Routing block and, on non-Claude tools, hooks must be wired by hand
-- **−** Skills can run gh pr merge; on Claude Code this is pre-approved without a prompt
-- **−** Permission handling and removal steps on Codex, Cursor and Gemini CLI are untested or doc-based
-
-<sub>no GPU · Needs git, gh (optional) · Models: Claude Haiku 4.5, Claude Sonnet 5.5, Claude Opus 5.5, Codex CLI, Cursor CLI · [Repo](https://github.com/kharmanskyi/open-steps) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-steps/)</sub>
-
 <a name="super-board"></a>
-### #&#8288;409 [super-board](https://github.com/erictechpro/super-board) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 796 · MIT · Oct 2026</sub>
+### #&#8288;408 [super-board](https://github.com/erictechpro/super-board) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 797 · MIT · Oct 2026</sub>
 
 **Claude Code skills that drain a GitHub Projects board into tested, reviewed PRs.**
 
@@ -7339,6 +7321,24 @@ super-board is a set of Claude Code skills, commands and guard hooks that take c
 - **−** Tied to GitHub Projects boards; no other trackers mentioned
 
 <sub>no GPU · Needs Claude Code, gh CLI, jq, bash 3.2+, Python 3.9+, GitHub Projects · Models: Claude Haiku 4.5, Claude Sonnet 5.5, Claude Opus 5.5, Codex gpt-6-luna, Codex gpt-6.1-sol · [Repo](https://github.com/erictechpro/super-board) · [📖 Docs ↗](https://erictechpro.github.io/super-board/skill-map/) · [🌐 Site ↗](https://erictechpro.github.io/super-board/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/super-board/)</sub>
+
+<a name="open-steps"></a>
+### #&#8288;409 [open-steps](https://github.com/kharmanskyi/open-steps) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 795 · MIT · Dec 2026</sub>
+
+**Plain-language report and question skills for Claude Code, Codex, Cursor and Gemini CLI.**
+
+Eight agent skills that make coding agents report in plain words for non-engineers: a one-screen done-or-not verdict, numbered steps for the user's part, simple questions with a recommendation, and a BIG-PICTURE.md status file. Installs as a Claude Code plugin or by copying skill folders to ~/.agents/skills/, plus a routing block and two shell hooks. Skills can also merge PRs with green checks and an approved review.
+
+- **+** Works on Claude Code, Codex CLI, Cursor CLI and Gemini CLI from the same skill folders
+- **+** Activation measured: 25 phrases x 3 runs, 100% on Sonnet 5.5 and Opus 5.5, 0/9 off-topic
+- **+** Hooks and scripts are plain shell, and scoring uses a script rather than an AI judge
+- **+** Reports are stored outside repos in ~/.claude/open-steps/reports, so they stay out of commits
+- **−** Haiku 4.5 activation is weaker: os-step-by-step fired 3/9 and os-say-simple 7/9
+- **−** Routing block and, on non-Claude tools, hooks must be wired by hand
+- **−** Skills can run gh pr merge; on Claude Code this is pre-approved without a prompt
+- **−** Permission handling and removal steps on Codex, Cursor and Gemini CLI are untested or doc-based
+
+<sub>no GPU · Needs git, gh (optional) · Models: Claude Haiku 4.5, Claude Sonnet 5.5, Claude Opus 5.5, Codex CLI, Cursor CLI · [Repo](https://github.com/kharmanskyi/open-steps) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-steps/)</sub>
 
 <a name="vscode-unify-chat-provider"></a>
 ### #&#8288;410 [vscode-unify-chat-provider](https://github.com/smallmain/vscode-unify-chat-provider) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 718 · MIT · Nov 2026</sub>
@@ -7359,7 +7359,7 @@ A VS Code extension that registers third-party LLM providers through the Languag
 <sub>no GPU · Needs VS Code 1.115.0+, GitHub Copilot Chat · Models: OpenAI Chat Completions, OpenAI Responses, Anthropic Messages, Ollama Chat, Gemini · [Repo](https://github.com/smallmain/vscode-unify-chat-provider) · [🌐 Site ↗](https://marketplace.visualstudio.com/items?itemName=SmallMain.vscode-unify-chat-provider) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vscode-unify-chat-provider/)</sub>
 
 <a name="rsc-harness"></a>
-### #&#8288;411 [rsc-harness](https://github.com/ericrisco/rsc-harness) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 711 · MIT · Dec 2026</sub>
+### #&#8288;411 [rsc-harness](https://github.com/ericrisco/rsc-harness) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 713 · MIT · Dec 2026</sub>
 
 **CLI that plans and installs skills, docs and rules for your coding agent.**
 
@@ -7377,7 +7377,7 @@ rsc-harness is an npm CLI (@ericrisco/rsc) that inspects a project, asks about i
 <sub>no GPU · Needs Node.js, npm, git · Models: Claude Code, Codex, Gemini CLI, Cursor, OpenCode · [Repo](https://github.com/ericrisco/rsc-harness) · [🌐 Site ↗](https://ericrisco.github.io/rsc-harness/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rsc-harness/)</sub>
 
 <a name="dsh-skills-manager"></a>
-### #&#8288;412 [dsh-skills-manager](https://github.com/michengai/dsh-skills-manager) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 648 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;412 [dsh-skills-manager](https://github.com/michengai/dsh-skills-manager) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 650 · Apache-2.0 · Dec 2026</sub>
 
 **DeepSeek Harness plugin for managing agent skills across tools and projects.**
 
@@ -7395,7 +7395,7 @@ A community plugin for DeepSeek Harness (DSH) that lists skills from 20+ agent d
 <sub>no GPU · Needs DeepSeek Harness 0.2.x, Git · [Repo](https://github.com/michengai/dsh-skills-manager) · [🌐 Site ↗](https://www.npmjs.com/package/@michengai/dsh-skills-manager) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-skills-manager/)</sub>
 
 <a name="graphicle"></a>
-### #&#8288;413 [graphicle](https://github.com/graphicle-ai/graphicle) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 641 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;413 [graphicle](https://github.com/graphicle-ai/graphicle) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 642 · Apache-2.0 · Dec 2026</sub>
 
 **Local code graph and project memory for coding agents, served over MCP.**
 
@@ -7485,7 +7485,7 @@ Adds Codex-style long-running goal mode to OpenCode: a /goal slash command, per-
 <sub>no GPU · Needs OpenCode, Node.js 22.13+ or Bun · [Repo](https://github.com/prevalentware/opencode-goal-plugin) · [🌐 Site ↗](https://www.npmjs.com/package/@prevalentware/opencode-goal-plugin) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opencode-goal-plugin/)</sub>
 
 <a name="claude-code-filetree"></a>
-### #&#8288;418 [claude-code-filetree](https://github.com/data-goblin/claude-code-filetree) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 531 · MIT · Dec 2026</sub>
+### #&#8288;418 [claude-code-filetree](https://github.com/data-goblin/claude-code-filetree) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 532 · MIT · Dec 2026</sub>
 
 **File tree plugin for Claude Code that highlights files Claude reads and writes.**
 
@@ -7557,7 +7557,7 @@ cc-stretch is a Claude Code plugin that implements stretchtext. Claude writes re
 <sub>no GPU · Needs Claude Code · Models: Claude · [Repo](https://github.com/pro-vi/cc-stretch) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cc-stretch/)</sub>
 
 <a name="pi-agent-dashboard"></a>
-### #&#8288;422 [pi-agent-dashboard](https://github.com/blackbelttechnology/pi-agent-dashboard) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 358 · MIT · Dec 2026</sub>
+### #&#8288;422 [pi-agent-dashboard](https://github.com/blackbelttechnology/pi-agent-dashboard) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 359 · MIT · Dec 2026</sub>
 
 **Browser dashboard for running and monitoring multiple pi coding agent sessions.**
 
@@ -7629,7 +7629,7 @@ DESIGN.md defines a file format that pairs YAML design tokens (colors, typograph
 <sub>no GPU · Needs Node.js, npm · safety checks passed 9 of 10 · [Repo](https://github.com/google-labs-code/design.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/design-md/)</sub>
 
 <a name="prompt-master"></a>
-### #&#8288;426 [prompt-master](https://github.com/nidhinjs/prompt-master) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Oct 2026</sub>
+### #&#8288;426 [prompt-master](https://github.com/nidhinjs/prompt-master) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Oct 2026</sub>
 
 **Claude skill that rewrites vague requests into tool-specific prompts.**
 
@@ -7862,7 +7862,7 @@ MoAI-ADK is a Go CLI that wraps Claude Code with a plan, run, sync SPEC lifecycl
 <sub>no GPU · Needs Claude Code, SQLite · Models: Claude, GLM, Codex · [Repo](https://github.com/modu-ai/moai-adk) · [📖 Docs ↗](https://adk.mo.ai.kr/en/advanced/factory-mode) · [🌐 Site ↗](https://adk.mo.ai.kr) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/moai-adk/)</sub>
 
 <a name="brain-md"></a>
-### #&#8288;439 [brain.md](https://github.com/mindmuxai/brain.md) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 729 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;439 [brain.md](https://github.com/mindmuxai/brain.md) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 731 · Apache-2.0 · Nov 2026</sub>
 
 **File-based project memory for coding agents, stored as Markdown in the repo.**
 
@@ -7898,7 +7898,7 @@ sqz is a single Rust binary that rewrites shell commands via hooks so build, tes
 <sub>no GPU · Docker · Needs C toolchain (only for building from source) · [Repo](https://github.com/ojuschugh1/sqz) · [📖 Docs ↗](https://ojuschugh1.github.io/sqz/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sqz/)</sub>
 
 <a name="opencode-with-claude"></a>
-### #&#8288;441 [opencode-with-claude](https://github.com/ianjwhite99/opencode-with-claude) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 633 · MIT · Nov 2026</sub>
+### #&#8288;441 [opencode-with-claude](https://github.com/ianjwhite99/opencode-with-claude) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 634 · MIT · Nov 2026</sub>
 
 **OpenCode plugin that starts a local Meridian proxy to use Claude Max.**
 
@@ -8024,7 +8024,7 @@ AI Team OS is a local MCP server, FastAPI REST API and React dashboard that stor
 <sub>no GPU · Compose · Needs Python 3.11+, Claude Code or Codex · Models: Claude Code, Codex · [Repo](https://github.com/cronusl-1141/ai-company) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-company/)</sub>
 
 <a name="agentrecall-x"></a>
-### #&#8288;448 [agentrecall-x](https://github.com/goldentrii/agentrecall-x) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 376 · MIT · Dec 2026</sub>
+### #&#8288;448 [agentrecall-x](https://github.com/goldentrii/agentrecall-x) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 377 · MIT · Dec 2026</sub>
 
 **Cross-agent memory and corrections ledger exposed as an MCP server.**
 
@@ -8257,7 +8257,7 @@ A Cordis plugin for DeepSeek Harness (DSH) that adds a sidebar of projects, each
 <sub>Needs DeepSeek Harness (dsh) 0.2.0-rc.2 / 0.2.1-rc.3 / 0.2.1-rc.5, Node.js and npm (to build from source) · [Repo](https://github.com/aisland-sjl/dsh-worktable) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-worktable/)</sub>
 
 <a name="cli-wechat-bridge"></a>
-### #&#8288;461 [cli-wechat-bridge](https://github.com/unlinearity/cli-wechat-bridge) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 583 · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;461 [cli-wechat-bridge](https://github.com/unlinearity/cli-wechat-bridge) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 583 · AGPL-3.0 · Dec 2026</sub>
 
 **Bridges WeChat, WeCom and Telegram to local Codex, Claude Code, OpenCode and Pi.**
 
@@ -8293,7 +8293,7 @@ Plugin for Claude Code that adds 26 specialist agents, 51 skills and 26 Iron Law
 <sub>no GPU · Needs Claude Code 2.1.110+, Elixir/Phoenix project, Tidewave MCP (optional) · Models: Claude (via Claude Code) · [Repo](https://github.com/oliver-kriska/claude-elixir-phoenix) · [📖 Docs ↗](https://phxagents.dev/install/) · [🌐 Site ↗](https://phxagents.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-elixir-phoenix/)</sub>
 
 <a name="dsh-agent-compare"></a>
-### #&#8288;463 [dsh-agent-compare](https://github.com/lijiaqi-ai-product-manager/dsh-agent-compare) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 575 · MIT · Dec 2026</sub>
+### #&#8288;463 [dsh-agent-compare](https://github.com/lijiaqi-ai-product-manager/dsh-agent-compare) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 576 · MIT · Dec 2026</sub>
 
 **DeepSeek Harness plugin that runs one prompt as 2–4 variants and lets you pick one.**
 
@@ -8346,8 +8346,26 @@ CortexDB is a Go knowledge-graph database that stores preferences, decisions and
 
 <sub>no GPU · Docker + Compose · Models: optional embedding model for semantic search · [Repo](https://github.com/liliang-cn/cortexdb) · [📖 Docs ↗](https://github.com/liliang-cn/cortexdb/blob/main/docs/GUIDE.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cortexdb/)</sub>
 
+<a name="dsh-craft-anything"></a>
+### #&#8288;466 [dsh-craft-anything](https://github.com/fanqi89/dsh-craft-anything) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 524 · MIT · Nov 2026</sub>
+
+**DeepSeek Harness plugin that bridges Craft Anything's reverse-engineering MCP tools.**
+
+Plugin for DeepSeek Harness (DSH) that connects the local craft-anything-cli MCP server, exposing its tools as mcp__craft__* with a clean-room/deep mode switch. It adds status, command-runner and installer tools (SHA256-verified CLI download), a tool allowlist, and a status page. It does not include upstream Craft Anything code.
+
+- **+** Installer verifies release SHA256SUMS before unpacking the CLI
+- **+** Mode switch swaps the CLI subprocess without reconnecting DSH
+- **+** Tool allowlist and bridge toggle cut MCP schema tokens (30 Essentials tools by default)
+- **+** Admin HTTP routes use Host, Origin and bearer-token checks
+- **−** Requires DeepSeek Harness 0.2.1-rc.2 or newer; unusable elsewhere
+- **−** macOS and Linux paths not tested on real machines; only Windows fully verified
+- **−** rebuild needs a coding agent such as Claude Code or an API key
+- **−** Mode switch may replay in-flight calls on the new process after a 20 s drain
+
+<sub>no GPU · Needs DeepSeek Harness >=0.2.1-rc.2, craft-anything-cli, Claude Code (for rebuild), Chromium, Java 21+, GDB, Ghidra (optional engines) · [Repo](https://github.com/fanqi89/dsh-craft-anything) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-craft-anything/)</sub>
+
 <a name="vn-law-check"></a>
-### #&#8288;466 [vn-law-check](https://github.com/mhfed/vn-law-check) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 523 · custom license · Dec 2026</sub>
+### #&#8288;467 [vn-law-check](https://github.com/mhfed/vn-law-check) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 524 · custom license · Dec 2026</sub>
 
 **Vietnamese-law compliance audit skill for AI coding agents.**
 
@@ -8365,7 +8383,7 @@ Checklists and shell scanners that let an AI coding agent audit a Vietnamese web
 <sub>no GPU · Needs An AI coding agent (Claude Code, Cursor, Copilot, Windsurf, Cline or Codex), curl, bash · [Repo](https://github.com/mhfed/vn-law-check) · [📖 Docs ↗](https://mhfed.github.io/vn-law-check/prompt-cho-vibe-coder.html) · [🌐 Site ↗](https://mhfed.github.io/vn-law-check/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vn-law-check/)</sub>
 
 <a name="dsh-config-manager"></a>
-### #&#8288;467 [dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 425 · MIT · Dec 2026</sub>
+### #&#8288;468 [dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 425 · MIT · Dec 2026</sub>
 
 **Backup, restore and sync plugin for DeepSeek Harness configuration.**
 
@@ -8383,7 +8401,7 @@ A DeepSeek Harness (DSH) plugin that exports settings, model providers, plugins,
 <sub>no GPU · Needs DeepSeek Harness (DSH), pnpm · [Repo](https://github.com/xiajiajun516/dsh-config-manager) · [🌐 Site ↗](https://www.npmjs.com/package/dsh-config-manager) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-config-manager/)</sub>
 
 <a name="nexpath"></a>
-### #&#8288;468 [nexpath](https://github.com/hi0001234d/nexpath) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 362 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;469 [nexpath](https://github.com/hi0001234d/nexpath) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 362 · Apache-2.0 · Dec 2026</sub>
 
 **CLI that adds missing tests, scope and safety checks to coding-agent prompts.**
 
@@ -8401,7 +8419,7 @@ Nexpath is a Node CLI that captures prompts sent to coding agents such as Claude
 <sub>no GPU · Needs Node 18+, OpenAI API key or Nexpath token · Models: OpenAI · [Repo](https://github.com/hi0001234d/nexpath) · [▶️ Demo ↗](https://youtu.be/pNejtPA5DPU) · [🌐 Site ↗](https://parseos.tech/nexpath/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nexpath/)</sub>
 
 <a name="claude-night-market"></a>
-### #&#8288;469 [claude-night-market](https://github.com/athola/claude-night-market) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 358 · MIT · Dec 2026</sub>
+### #&#8288;470 [claude-night-market](https://github.com/athola/claude-night-market) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 358 · MIT · Dec 2026</sub>
 
 **Plugin marketplace for Claude Code covering git, review, specs and agents.**
 
@@ -8419,7 +8437,7 @@ Claude Night Market is a marketplace of 23 installable Claude Code plugins with 
 <sub>no GPU · Needs Claude Code 2.1.16+, Python 3.9+, gh CLI (optional, for GitHub features) · Models: Claude Code, Gemini CLI, Qwen, MiniMax, GLM · [Repo](https://github.com/athola/claude-night-market) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-night-market/)</sub>
 
 <a name="forgetful"></a>
-### #&#8288;470 [forgetful](https://github.com/scottrbk/forgetful) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 344 · MIT · Nov 2026</sub>
+### #&#8288;471 [forgetful](https://github.com/scottrbk/forgetful) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 344 · MIT · Nov 2026</sub>
 
 **MCP memory server that auto-links atomic notes into a knowledge graph.**
 
@@ -8437,7 +8455,7 @@ Forgetful is a Python MCP server, built on FastMCP, that gives coding agents and
 <sub>no GPU · Docker + Compose · Needs Python 3.12+, uv, SQLite or PostgreSQL (pgvector) · Models: BAAI/bge-small-en-v1.5 (FastEmbed), FastEmbed cross-encoder reranker · port 8020 · [Repo](https://github.com/scottrbk/forgetful) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/forgetful/)</sub>
 
 <a name="promptscript"></a>
-### #&#8288;471 [promptscript](https://github.com/mrwogu/promptscript) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 326 · MIT · Dec 2026</sub>
+### #&#8288;472 [promptscript](https://github.com/mrwogu/promptscript) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 326 · MIT · Dec 2026</sub>
 
 **Compiler that turns one rules source into native files for 50 coding agents.**
 
@@ -8455,7 +8473,7 @@ PromptScript compiles .prs sources and a promptscript.yaml config into the files
 <sub>no GPU · Docker + Compose · Needs Node.js 22.22+ or Deno 2.9+, npm · [Repo](https://github.com/mrwogu/promptscript) · [▶️ Demo ↗](https://getpromptscript.dev/playground/) · [📖 Docs ↗](https://getpromptscript.dev/getting-started/) · [🌐 Site ↗](https://getpromptscript.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/promptscript/)</sub>
 
 <a name="fast-jev-compaction"></a>
-### #&#8288;472 [fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: patchy (36) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.0k · MIT · Sep 2026</sub>
+### #&#8288;473 [fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: patchy (36) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.0k · MIT · Sep 2026</sub>
 
 **Claude Code plugin that prunes stale tool calls instead of summarizing history.**
 
@@ -8473,7 +8491,7 @@ Replaces Claude Code's compaction summary with a pruned copy of the original tra
 <sub>no GPU · Needs TypeSafe API key (Jev model, api.typesafe.ai), Claude Code 2.1.274+ with CLAUDE_CODE_ENABLE_FUNCTION_HOOKS=1, Node.js and npm · Models: jev-latest · [Repo](https://github.com/tamaratran/fast-jev-compaction) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fast-jev-compaction/)</sub>
 
 <a name="transitions-dev"></a>
-### #&#8288;473 [transitions.dev](https://github.com/jakubantalik/transitions.dev) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · custom license · Dec 2026</sub>
+### #&#8288;474 [transitions.dev](https://github.com/jakubantalik/transitions.dev) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · custom license · Dec 2026</sub>
 
 **Copy-paste CSS transitions with an npm CLI and an agent skill.**
 
@@ -8491,7 +8509,7 @@ A showcase of 12 interactive CSS transitions (card resize, modal, dropdown, succ
 <sub>no GPU · Needs Node.js/npx, Cursor CLI (optional, Refine --llm) · port 8765 · [Repo](https://github.com/jakubantalik/transitions.dev) · [▶️ Demo ↗](https://transitions.dev/) · [🌐 Site ↗](https://transitions.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/transitions-dev/)</sub>
 
 <a name="awesome-codex-subagents"></a>
-### #&#8288;474 [awesome-codex-subagents](https://github.com/voltagent/awesome-codex-subagents) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Nov 2026</sub>
+### #&#8288;475 [awesome-codex-subagents](https://github.com/voltagent/awesome-codex-subagents) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Nov 2026</sub>
 
 **Collection of 176+ Codex subagent TOML files grouped by development task.**
 
@@ -8509,7 +8527,7 @@ A library of ready-made Codex custom subagent definitions in .toml format, group
 <sub>no GPU · Needs Codex · Models: gpt-6.1-sol, gpt-6-luna · [Repo](https://github.com/voltagent/awesome-codex-subagents) · [📖 Docs ↗](https://developers.openai.com/codex/subagents) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/awesome-codex-subagents/)</sub>
 
 <a name="pptagent"></a>
-### #&#8288;475 [pptagent](https://github.com/icip-cas/pptagent) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (76) · Freshness: active (85) · Maintenance: patchy (34) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · MIT · Nov 2026</sub>
+### #&#8288;476 [pptagent](https://github.com/icip-cas/pptagent) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (76) · Freshness: active (85) · Maintenance: patchy (34) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · MIT · Nov 2026</sub>
 
 **Skill that lets coding agents build and review editable PowerPoint decks.**
 
@@ -8527,7 +8545,7 @@ PPTAgent ships a skill for Claude Code, Codex CLI and OpenCode that writes slide
 <sub>no GPU · Needs uv, npm, LibreOffice, Playwright Chromium, Google Chrome (macOS), Python 3.12, OpenAI-compatible vision model API · Models: Atria-Dawn-Preview, deepseek-v4-flash-vision, OpenAI-compatible APIs · [Repo](https://github.com/icip-cas/pptagent) · [📖 Docs ↗](https://github.com/icip-cas/PPTAgent/blob/main/skills/pptagent/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pptagent/)</sub>
 
 <a name="rea-prompts"></a>
-### #&#8288;476 [rea-prompts](https://github.com/joasasantos/rea-prompts) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Nov 2026</sub>
+### #&#8288;477 [rea-prompts](https://github.com/joasasantos/rea-prompts) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Nov 2026</sub>
 
 **Prompt library for reverse engineering software with a coding agent via REA.**
 
@@ -8545,7 +8563,7 @@ A collection of paste-ready prompts for the REA toolset, grouped into 23 section
 <sub>no GPU · Needs REA (rea.tools), a coding agent (Claude Code, Codex, Hermes or Antigravity), Python for tools/build_skills.py · [Repo](https://github.com/joasasantos/rea-prompts) · [📖 Docs ↗](https://madewithrea.com/prompts) · [🌐 Site ↗](https://rea.tools/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rea-prompts/)</sub>
 
 <a name="oh-my-mermaid"></a>
-### #&#8288;477 [oh-my-mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (66) · Freshness: active (94) · Maintenance: patchy (46) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Nov 2026</sub>
+### #&#8288;478 [oh-my-mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (66) · Freshness: active (94) · Maintenance: patchy (46) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Nov 2026</sub>
 
 **Skill that has your AI coding tool generate Mermaid architecture docs for a repo.**
 
@@ -8562,7 +8580,7 @@ oh-my-mermaid is an npm CLI that registers an /omm-scan skill in AI coding tools
 <sub>no GPU · Needs Node.js/npm, AI coding tool (Claude Code, Codex, Cursor, OpenClaw or Antigravity), ohmymermaid.com (optional, for cloud push) · [Repo](https://github.com/oh-my-mermaid/oh-my-mermaid) · [▶️ Demo ↗](https://ohmymermaid.com/share/c47e20a7063c231760361ed9cb9ec4b6) · [🌐 Site ↗](https://ohmymermaid.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/oh-my-mermaid/)</sub>
 
 <a name="oil-motion"></a>
-### #&#8288;478 [oil-motion](https://github.com/oil-oil/oil-motion) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Dec 2026</sub>
+### #&#8288;479 [oil-motion](https://github.com/oil-oil/oil-motion) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Dec 2026</sub>
 
 **Agent skill that turns AI-generated video into scroll and pointer-driven web animation.**
 
@@ -8580,7 +8598,7 @@ Oil Motion is an agent skill that designs a motion, generates keyframes and vide
 <sub>no GPU · Needs Python 3.10+, FFmpeg, Node.js 22.18+ (key setup page), ZenMux API key, OS credential store · Models: ZenMux image and video models · [Repo](https://github.com/oil-oil/oil-motion) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/oil-motion/)</sub>
 
 <a name="supabase-agent-skills"></a>
-### #&#8288;479 [supabase/agent-skills](https://github.com/supabase/agent-skills) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: patchy (31) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Oct 2026</sub>
+### #&#8288;480 [supabase/agent-skills](https://github.com/supabase/agent-skills) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: patchy (31) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Oct 2026</sub>
 
 **Agent Skills that teach coding agents Supabase and Postgres practices.**
 
@@ -8598,7 +8616,7 @@ Two Agent Skills in the agentskills.io format: one covering Supabase Database, A
 <sub>no GPU · Needs Node.js (npx), a compatible AI coding agent · [Repo](https://github.com/supabase/agent-skills) · [📖 Docs ↗](https://supabase.com/docs/guides/getting-started/ai-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/supabase-agent-skills/)</sub>
 
 <a name="gptcommit"></a>
-### #&#8288;480 [gptcommit](https://github.com/zurawiki/gptcommit) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Sep 2026</sub>
+### #&#8288;481 [gptcommit](https://github.com/zurawiki/gptcommit) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Sep 2026</sub>
 
 **Git hook that writes commit messages from staged diffs using an OpenAI model.**
 
@@ -8616,7 +8634,7 @@ gptcommit is a Rust CLI that installs a git prepare-commit-msg hook and fills in
 <sub>no GPU · Needs OpenAI API key, git, Rust toolchain (cargo) or Homebrew to install · Models: OpenAI models (default gpt-6-luna), custom OpenAI-compatible API base, fine-tuned OpenAI models · [Repo](https://github.com/zurawiki/gptcommit) · [▶️ Demo ↗](https://asciinema.org/a/552380) · [🌐 Site ↗](https://zura.wiki/post/never-write-a-commit-message-again-with-the-help-of-gpt-3/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gptcommit/)</sub>
 
 <a name="beautify-github-readme"></a>
-### #&#8288;481 [beautify-github-readme](https://github.com/oil-oil/beautify-github-readme) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Dec 2026</sub>
+### #&#8288;482 [beautify-github-readme](https://github.com/oil-oil/beautify-github-readme) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Dec 2026</sub>
 
 **Agent skill that redesigns GitHub READMEs with SVG heroes and Markdown.**
 
@@ -8632,8 +8650,25 @@ An installable skill for coding agents that reads a repository, then either rewr
 
 <sub>no GPU · Needs npx (skills CLI), A coding agent that supports skills, Image generation tool (optional, for AI artwork and PNG/WebP) · [Repo](https://github.com/oil-oil/beautify-github-readme) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/beautify-github-readme/)</sub>
 
+<a name="juliobsz-skills"></a>
+### #&#8288;483 [juliobsz/skills](https://github.com/juliobsz/skills) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Dec 2026</sub>
+
+**Coding agent skills for building and auditing websites.**
+
+/awwwards turns a short brief into a website using Next.js by default, Astro for content-only sites, or the existing project's stack. It checks the production build in Chromium across desktop, mobile, and reduced-motion settings. /jury reviews a live URL or local production build and ranks fixes in a scorecard backed by screenshots and measurements.
+
+- **+** Tested with Claude Code, Google Antigravity, and Codex.
+- **+** Measures LCP and CLS on a throttled phone and checks accessibility with axe-core.
+- **+** /jury caches its browser audit dependencies outside the project it reviews.
+- **−** Full builds take long sessions and use many tokens across repeated screenshot and revision rounds.
+- **−** /jury requires a reachable URL or local build to review pages behind a login.
+- **−** The jury score estimate is calibrated on two winning sites.
+- **−** Placeholder copy and imagery need replacing when source material is missing.
+
+<sub>Needs Node.js 22.20+ for the skills CLI, Node.js 20+ for helper scripts, Playwright, Chromium, axe-core · Models: Image-capable models · [Repo](https://github.com/juliobsz/skills) · [▶️ Demo ↗](https://youtu.be/BEcQoDs16IE) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/juliobsz-skills/)</sub>
+
 <a name="storybloq"></a>
-### #&#8288;482 [storybloq](https://github.com/storybloq/storybloq) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 791 · custom license · Nov 2026</sub>
+### #&#8288;484 [storybloq](https://github.com/storybloq/storybloq) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 791 · custom license · Nov 2026</sub>
 
 **Project memory and autonomous workflow for Claude Code and Codex.**
 
@@ -8651,7 +8686,7 @@ Storybloq keeps tickets, issues, roadmap phases, lessons and session handovers a
 <sub>no GPU · Needs Node.js 20+, Claude Code or Codex CLI 0.130.0+, codex-claude-bridge (optional, for reviews) · Models: Claude Code, Codex · [Repo](https://github.com/storybloq/storybloq) · [📖 Docs ↗](https://www.storybloq.com/tutorials) · [🌐 Site ↗](https://storybloq.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/storybloq/)</sub>
 
 <a name="capa"></a>
-### #&#8288;483 [capa](https://github.com/infragate/capa) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (30) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 680 · MIT · Oct 2026</sub>
+### #&#8288;485 [capa](https://github.com/infragate/capa) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (30) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 680 · MIT · Oct 2026</sub>
 
 **Package manager and local MCP gateway for AI coding agent config.**
 
@@ -8669,7 +8704,7 @@ CAPA reads a single capabilities.yaml declaring skills, tools, rules, sub-agents
 <sub>no GPU · Needs SQLite (~/.capa/db.sqlite, local), npx or other MCP server runtimes as needed · port 5912 · [Repo](https://github.com/infragate/capa) · [📖 Docs ↗](https://capa.sh/getting-started/introduction/) · [🌐 Site ↗](https://capa.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/capa/)</sub>
 
 <a name="antigravity-for-claude-code"></a>
-### #&#8288;484 [antigravity-for-claude-code](https://github.com/yuting0624/antigravity-for-claude-code) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 567 · MIT · Dec 2026</sub>
+### #&#8288;486 [antigravity-for-claude-code](https://github.com/yuting0624/antigravity-for-claude-code) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 567 · MIT · Dec 2026</sub>
 
 **Claude Code plugin that delegates bulk work to the Antigravity CLI (Gemini).**
 
@@ -8686,26 +8721,8 @@ A Claude Code plugin that shells out to the Antigravity CLI (`agy`) so Gemini ha
 
 <sub>no GPU · Needs Claude Code, Antigravity CLI (agy), Google account, Google Cloud project, Vertex AI ADC or Gemini API key · Models: Gemini (via Antigravity CLI), Claude (conductor) · [Repo](https://github.com/yuting0624/antigravity-for-claude-code) · [📖 Docs ↗](https://antigravity.google/docs/cli-using) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/antigravity-for-claude-code/)</sub>
 
-<a name="dsh-craft-anything"></a>
-### #&#8288;485 [dsh-craft-anything](https://github.com/fanqi89/dsh-craft-anything) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 523 · MIT · Nov 2026</sub>
-
-**DeepSeek Harness plugin that bridges Craft Anything's reverse-engineering MCP tools.**
-
-Plugin for DeepSeek Harness (DSH) that connects the local craft-anything-cli MCP server, exposing its tools as mcp__craft__* with a clean-room/deep mode switch. It adds status, command-runner and installer tools (SHA256-verified CLI download), a tool allowlist, and a status page. It does not include upstream Craft Anything code.
-
-- **+** Installer verifies release SHA256SUMS before unpacking the CLI
-- **+** Mode switch swaps the CLI subprocess without reconnecting DSH
-- **+** Tool allowlist and bridge toggle cut MCP schema tokens (30 Essentials tools by default)
-- **+** Admin HTTP routes use Host, Origin and bearer-token checks
-- **−** Requires DeepSeek Harness 0.2.1-rc.2 or newer; unusable elsewhere
-- **−** macOS and Linux paths not tested on real machines; only Windows fully verified
-- **−** rebuild needs a coding agent such as Claude Code or an API key
-- **−** Mode switch may replay in-flight calls on the new process after a 20 s drain
-
-<sub>no GPU · Needs DeepSeek Harness >=0.2.1-rc.2, craft-anything-cli, Claude Code (for rebuild), Chromium, Java 21+, GDB, Ghidra (optional engines) · [Repo](https://github.com/fanqi89/dsh-craft-anything) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-craft-anything/)</sub>
-
 <a name="ui-craft"></a>
-### #&#8288;486 [ui-craft](https://github.com/educlopez/ui-craft) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 504 · MIT · Dec 2026</sub>
+### #&#8288;487 [ui-craft](https://github.com/educlopez/ui-craft) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 504 · MIT · Dec 2026</sub>
 
 **Design skill, slash commands and CLI that make coding agents produce better UI.**
 
@@ -8723,7 +8740,7 @@ UI Craft is a skill pack for AI coding agents (Claude Code, Cursor, Codex, Gemin
 <sub>no GPU · Needs Node.js/npx (for ui-craft-mcp in the Claude Code plugin), An AI coding agent such as Claude Code, Cursor, Codex, Gemini or OpenCode · [Repo](https://github.com/educlopez/ui-craft) · [📖 Docs ↗](https://ui-craft.smoothui.dev/docs) · [🌐 Site ↗](https://ui-craft.smoothui.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ui-craft/)</sub>
 
 <a name="accessibility-agents"></a>
-### #&#8288;487 [accessibility-agents](https://github.com/community-access/accessibility-agents) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 465 · MIT · Nov 2026</sub>
+### #&#8288;488 [accessibility-agents](https://github.com/community-access/accessibility-agents) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 466 · MIT · Nov 2026</sub>
 
 **WCAG 2.2 AA accessibility skills, hooks and scanners for coding agents.**
 
@@ -8741,7 +8758,7 @@ A package of 113 Agent Skills that routes accessibility work in Claude Code, Cod
 <sub>no GPU · Needs Node.js, Playwright (optional), @axe-core/playwright (optional), pdf-lib (optional), veraPDF CLI (optional), GLOW service (optional) · Models: Claude Code, Codex, GitHub Copilot, Gemini CLI, Antigravity · [Repo](https://github.com/community-access/accessibility-agents) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/accessibility-agents/)</sub>
 
 <a name="git-twig"></a>
-### #&#8288;488 [git-twig](https://github.com/leostera/git-twig) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 391 · MIT · Dec 2026</sub>
+### #&#8288;489 [git-twig](https://github.com/leostera/git-twig) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 391 · MIT · Dec 2026</sub>
 
 **Git worktree command that shares unchanged files via copy-on-write cloning.**
 
@@ -8759,7 +8776,7 @@ git twig new takes the same arguments as git worktree add and creates an ordinar
 <sub>no GPU · Needs Git 2.40+ · [Repo](https://github.com/leostera/git-twig) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/git-twig/)</sub>
 
 <a name="finding-unknowns-skills"></a>
-### #&#8288;489 [finding-unknowns-skills](https://github.com/neeeophytee/finding-unknowns-skills) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 379 · MIT · Dec 2026</sub>
+### #&#8288;490 [finding-unknowns-skills](https://github.com/neeeophytee/finding-unknowns-skills) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 379 · MIT · Dec 2026</sub>
 
 **14 SKILL.md skills that surface unknowns before coding agents implement.**
 
@@ -8777,7 +8794,7 @@ A set of 14 SKILL.md skills for coding agents, covering interviews, implementati
 <sub>no GPU · Needs Node.js (npx skills CLI), A SKILL.md-compatible coding agent · Models: Claude Code, OpenAI Codex, Hermes Agent, Cursor, Kimi Code CLI · [Repo](https://github.com/neeeophytee/finding-unknowns-skills) · [🌐 Site ↗](https://oss.flowstacks.xyz/finding-unknowns-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/finding-unknowns-skills/)</sub>
 
 <a name="opencode-mobile"></a>
-### #&#8288;490 [opencode-mobile](https://github.com/dzianisv/opencode-mobile) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 365 · MIT · Dec 2026</sub>
+### #&#8288;491 [opencode-mobile](https://github.com/dzianisv/opencode-mobile) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 365 · MIT · Dec 2026</sub>
 
 **Android companion app for the OpenCode coding agent.**
 
@@ -8795,7 +8812,7 @@ OpenCode Mobile runs on Android 7.0 (API 24) or newer and connects to a self-hos
 <sub>Needs Self-hosted OpenCode server · Models: OpenAI via OpenCode, Anthropic via OpenCode, Gemini via OpenCode · [Repo](https://github.com/dzianisv/opencode-mobile) · [📖 Docs ↗](https://github.com/dzianisv/opencode-mobile#quick-start) · [🌐 Site ↗](https://agentlabs.cc/opencode) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opencode-mobile/)</sub>
 
 <a name="mancode"></a>
-### #&#8288;491 [mancode](https://github.com/whitelonng/mancode) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 361 · AGPL-3.0 · Oct 2026</sub>
+### #&#8288;492 [mancode](https://github.com/whitelonng/mancode) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 361 · AGPL-3.0 · Oct 2026</sub>
 
 **Workflow modes and cross-session task context for AI coding agents.**
 
@@ -8813,7 +8830,7 @@ mancode is a Node.js CLI that adds workflow layers to existing coding agents (Cl
 <sub>no GPU · Needs Node.js >= 22.5.0, Git (optional) · Models: Claude Code, Cursor, Codex, GitHub Copilot, ZCode · [Repo](https://github.com/whitelonng/mancode) · [▶️ Demo ↗](https://whitelonng.github.io/mancode/progress-demo.html) · [🌐 Site ↗](https://whitelonng.github.io/mancode/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mancode/)</sub>
 
 <a name="naksha-studio"></a>
-### #&#8288;492 [naksha-studio](https://github.com/adityaraj0421/naksha-studio) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 359 · MIT · Oct 2026</sub>
+### #&#8288;493 [naksha-studio](https://github.com/adityaraj0421/naksha-studio) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 360 · MIT · Oct 2026</sub>
 
 **Design-team plugin for Claude Code with 30 roles and 70 slash commands.**
 
@@ -8831,7 +8848,7 @@ Naksha is a Claude Code plugin that adds 30 design specialist roles and about 70
 <sub>no GPU · Needs Claude Code 2.1.72+ (marketplace install), Figma Desktop Bridge plugin (Figma commands), Playwright (optional), Node.js (reel rendering) · Models: Claude Code, Cursor, Windsurf, Gemini CLI, GitHub Copilot · [Repo](https://github.com/adityaraj0421/naksha-studio) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/naksha-studio/)</sub>
 
 <a name="writ"></a>
-### #&#8288;493 [writ](https://github.com/infinri/writ) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 334 · MIT · Nov 2026</sub>
+### #&#8288;494 [writ](https://github.com/infinri/writ) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 334 · MIT · Nov 2026</sub>
 
 **Claude Code plugin that gates writes on plan and test approval.**
 
@@ -8847,7 +8864,7 @@ Writ runs hooks around Claude Code tool calls. In Work mode, it blocks source wr
 <sub>Compose · Needs Claude Code, Python 3.11+, Docker, Neo4j · port 8765 · [Repo](https://github.com/infinri/writ) · [▶️ Demo ↗](https://infinri.github.io/Writ/docs/demo.html) · [📖 Docs ↗](https://github.com/infinri/Writ/blob/main/docs/install.md) · [🌐 Site ↗](https://infinri.com/writ) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/writ/)</sub>
 
 <a name="bigpowers"></a>
-### #&#8288;494 [bigpowers](https://github.com/danielvm-git/bigpowers) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 298 · MIT · Nov 2026</sub>
+### #&#8288;495 [bigpowers](https://github.com/danielvm-git/bigpowers) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 298 · MIT · Nov 2026</sub>
 
 **Coding agent skills for spec-driven software development.**
 
@@ -8863,7 +8880,7 @@ bigpowers adds 80 skills to Claude Code, Gemini CLI, Cursor, and pi for a six-ph
 <sub>Needs Bash, Node.js 14+ for npm/npx, jq (recommended) · port 7742 · [Repo](https://github.com/danielvm-git/bigpowers) · [📖 Docs ↗](https://danielvm-git.github.io/bigpowers/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bigpowers/)</sub>
 
 <a name="shunt"></a>
-### #&#8288;495 [shunt](https://github.com/pleaseai/shunt) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: ready (100) (each out of 100, weighted). Click for how we rank.") · ⭐ 261 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;496 [shunt](https://github.com/pleaseai/shunt) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: ready (100) (each out of 100, weighted). Click for how we rank.") · ⭐ 261 · Apache-2.0 · Dec 2026</sub>
 
 **Claude Code proxy for routing requests to other model providers.**
 
@@ -8879,7 +8896,7 @@ Shunt routes Claude Code inference by model ID to providers such as OpenAI, Code
 <sub>Needs Upstream model provider, Node.js 22.12+ for building the admin dashboard · Models: Anthropic Messages-compatible models, OpenAI Responses-compatible models, Cursor AgentService models, Gemini Code Assist models · port 3001 · [Repo](https://github.com/pleaseai/shunt) · [📖 Docs ↗](https://shunt.sh/getting-started/quickstart/) · [🌐 Site ↗](https://shunt.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shunt/)</sub>
 
 <a name="security-audit-skill"></a>
-### #&#8288;496 [security-audit-skill](https://github.com/cloudflare/security-audit-skill) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 83k · MIT · Sep 2026</sub>
+### #&#8288;497 [security-audit-skill](https://github.com/cloudflare/security-audit-skill) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 83k · MIT · Sep 2026</sub>
 
 **Coding-agent skill that runs a multi-phase security audit of a codebase.**
 
@@ -8897,7 +8914,7 @@ A skill for coding agents that audits a repository for vulnerabilities in six ph
 <sub>no GPU · Needs Node.js, Skills CLI (npx skills), coding agent with parallel sub-agents, OS-enforced sandbox · Models: any tool-use model with parallel sub-agents · safety checks passed 9 of 9 · [Repo](https://github.com/cloudflare/security-audit-skill) · [🌐 Site ↗](https://blog.cloudflare.com/build-your-own-vulnerability-harness) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/security-audit-skill/)</sub>
 
 <a name="agents-md"></a>
-### #&#8288;497 [agents.md](https://github.com/agentsmd/agents.md) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: weak (14) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · MIT · Sep 2026</sub>
+### #&#8288;498 [agents.md](https://github.com/agentsmd/agents.md) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: weak (14) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · MIT · Sep 2026</sub>
 
 **Open Markdown format for giving coding agents project instructions.**
 
@@ -8913,7 +8930,7 @@ AGENTS.md is a specification for a plain Markdown file kept in a repo that holds
 <sub>no GPU · Needs Node.js, pnpm · port 3000 · safety checks passed 2 of 4 · [Repo](https://github.com/agentsmd/agents.md) · [🌐 Site ↗](https://agents.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agents-md/)</sub>
 
 <a name="ai-design-skills"></a>
-### #&#8288;498 [ai-design-skills](https://github.com/elayadesign/ai-design-skills) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Nov 2026</sub>
+### #&#8288;499 [ai-design-skills](https://github.com/elayadesign/ai-design-skills) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Nov 2026</sub>
 
 **Markdown design skills for AI coding tools, starting with landing pages.**
 
@@ -8931,7 +8948,7 @@ A collection of markdown skill files for AI coding tools such as Claude Code, Cu
 <sub>no GPU · Needs Claude Code, Cursor, Codex, Windsurf or another tool that reads markdown rules · [Repo](https://github.com/elayadesign/ai-design-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-design-skills/)</sub>
 
 <a name="huggingface-skills"></a>
-### #&#8288;499 [huggingface/skills](https://github.com/huggingface/skills) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: weak (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;500 [huggingface/skills](https://github.com/huggingface/skills) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: weak (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
 
 **Agent Skills for Hugging Face Hub, training, evals and SageMaker deployment.**
 
@@ -8949,7 +8966,7 @@ A collection of SKILL.md folders in the Agent Skills format that teach coding ag
 <sub>no GPU · Needs hf CLI, Hugging Face Hub account, AWS account (SageMaker skills) · Models: Hugging Face Hub models, GGUF (llama.cpp), Transformers, TRL, Unsloth · safety checks passed 9 of 11 · [Repo](https://github.com/huggingface/skills) · [📖 Docs ↗](https://huggingface.co/docs/hub/agents-cli) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/huggingface-skills/)</sub>
 
 <a name="app-store-screenshots"></a>
-### #&#8288;500 [app-store-screenshots](https://github.com/parthjadhav/app-store-screenshots) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.2k · MIT · Nov 2026</sub>
+### #&#8288;501 [app-store-screenshots](https://github.com/parthjadhav/app-store-screenshots) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.2k · MIT · Nov 2026</sub>
 
 **Agent skill that scaffolds a Next.js editor for store screenshots.**
 
@@ -8967,7 +8984,7 @@ An installable skill for coding agents (Claude Code, Cursor, Codex and others) t
 <sub>no GPU · Needs Node.js 20.9+, bun, pnpm, yarn or npm, AI coding agent that supports skills · [Repo](https://github.com/parthjadhav/app-store-screenshots) · [🌐 Site ↗](https://www.parthjadhav.com/products/app-store-screenshots/styles) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/app-store-screenshots/)</sub>
 
 <a name="vibe-wise"></a>
-### #&#8288;501 [vibe-wise](https://github.com/nykooi1/vibe-wise) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · MIT · Oct 2026</sub>
+### #&#8288;502 [vibe-wise](https://github.com/nykooi1/vibe-wise) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · MIT · Oct 2026</sub>
 
 **Claude Code and Codex plugin that makes the AI ask for your design first.**
 
@@ -8985,7 +9002,7 @@ VibeWise is a plugin for Claude Code and Codex that adds a learning mode. The AI
 <sub>no GPU · Needs Claude Code or Codex, Python 3 · Models: Claude Code, Codex · [Repo](https://github.com/nykooi1/vibe-wise) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vibe-wise/)</sub>
 
 <a name="goldie"></a>
-### #&#8288;502 [goldie](https://github.com/software-mansion-labs/goldie) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · custom license · Oct 2026</sub>
+### #&#8288;503 [goldie](https://github.com/software-mansion-labs/goldie) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · custom license · Oct 2026</sub>
 
 **CLI and agent skill that makes App Store and Google Play screenshots.**
 
@@ -9003,7 +9020,7 @@ Goldie takes captures replayed by argent on an iOS simulator or Android emulator
 <sub>no GPU · Needs Node 20+, ffmpeg, argent, Xcode iOS simulators (macOS), Android emulator · [Repo](https://github.com/software-mansion-labs/goldie) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/goldie/)</sub>
 
 <a name="higgsfield-ai-skills"></a>
-### #&#8288;503 [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Nov 2026</sub>
+### #&#8288;504 [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Nov 2026</sub>
 
 **Agent skills that drive Higgsfield for image, video, brand and website generation.**
 
@@ -9018,23 +9035,6 @@ Nine Markdown skills for Claude Code, Cursor, Codex and similar agents that call
 - **−** Websites skill targets one stack: React 19, TanStack Start, Cloudflare
 
 <sub>no GPU · Needs Higgsfield CLI, Higgsfield account, Node.js (npx), Cloudflare (websites skill) · Models: Nano Banana 2, Soul V2, Veo 3.1, Kling 3.0, Seedance 2.5 · [Repo](https://github.com/higgsfield-ai/skills) · [🌐 Site ↗](https://higgsfield.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/higgsfield-ai-skills/)</sub>
-
-<a name="juliobsz-skills"></a>
-### #&#8288;504 [juliobsz/skills](https://github.com/juliobsz/skills) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
-
-**Coding agent skills for building and auditing websites.**
-
-/awwwards turns a short brief into a website using Next.js by default, Astro for content-only sites, or the existing project's stack. It checks the production build in Chromium across desktop, mobile, and reduced-motion settings. /jury reviews a live URL or local production build and ranks fixes in a scorecard backed by screenshots and measurements.
-
-- **+** Tested with Claude Code, Google Antigravity, and Codex.
-- **+** Measures LCP and CLS on a throttled phone and checks accessibility with axe-core.
-- **+** /jury caches its browser audit dependencies outside the project it reviews.
-- **−** Full builds take long sessions and use many tokens across repeated screenshot and revision rounds.
-- **−** /jury requires a reachable URL or local build to review pages behind a login.
-- **−** The jury score estimate is calibrated on two winning sites.
-- **−** Placeholder copy and imagery need replacing when source material is missing.
-
-<sub>Needs Node.js 22.20+ for the skills CLI, Node.js 20+ for helper scripts, Playwright, Chromium, axe-core · Models: Image-capable models · [Repo](https://github.com/juliobsz/skills) · [▶️ Demo ↗](https://youtu.be/BEcQoDs16IE) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/juliobsz-skills/)</sub>
 
 <a name="claude-video-vision"></a>
 ### #&#8288;505 [claude-video-vision](https://github.com/jordanrendric/claude-video-vision) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Oct 2026</sub>
@@ -9073,7 +9073,7 @@ Prismer Cloud is a hosted API with SDKs (TypeScript, Python, Go, Rust), a 47-too
 <sub>no GPU · Needs Prismer Cloud API key, Node.js · [Repo](https://github.com/prismer-ai/prismercloud) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/prismercloud/)</sub>
 
 <a name="stylekit"></a>
-### #&#8288;507 [stylekit](https://github.com/anxforever/stylekit) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (39) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 959 · MIT · Nov 2026</sub>
+### #&#8288;507 [stylekit](https://github.com/anxforever/stylekit) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (39) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 961 · MIT · Nov 2026</sub>
 
 **Visual style library for AI-generated web pages, with MCP server and agent skill.**
 
@@ -9109,7 +9109,7 @@ AI Commits adds commit message generation to the commit dialog in IntelliJ-based
 <sub>Needs JetBrains IDE, LLM provider API or local Ollama · Models: Amazon Bedrock, Anthropic, Azure OpenAI, Claude Code CLI, Codex CLI · [Repo](https://github.com/blarc/ai-commits-intellij-plugin) · [🌐 Site ↗](https://plugins.jetbrains.com/plugin/21335-ai-commits) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-commits-intellij-plugin/)</sub>
 
 <a name="hcom"></a>
-### #&#8288;509 [hcom](https://github.com/aannoo/hcom) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 690 · MIT · Nov 2026</sub>
+### #&#8288;509 [hcom](https://github.com/aannoo/hcom) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 691 · MIT · Nov 2026</sub>
 
 **Lets separate coding agent CLIs message, observe and spawn each other.**
 
@@ -9181,7 +9181,7 @@ A marketplace of about 40 standalone agent skills, packaged as ten plugins for C
 <sub>no GPU · Needs Claude Code or OpenAI Codex · Models: Claude Code, OpenAI Codex · [Repo](https://github.com/levnikolaevich/claude-code-skills) · [🌐 Site ↗](https://levnikolaevich.com/projects/claude-code-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/levnikolaevich-claude-code-skills/)</sub>
 
 <a name="remote-pi"></a>
-### #&#8288;513 [remote_pi](https://github.com/jacobaraujo7/remote_pi) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 515 · MIT · Nov 2026</sub>
+### #&#8288;513 [remote_pi](https://github.com/jacobaraujo7/remote_pi) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 514 · MIT · Nov 2026</sub>
 
 **Mobile app to chat with a local Pi coding agent via QR pairing.**
 
@@ -9235,7 +9235,7 @@ Lab Rat is a plugin for Claude Code, Codex, Cursor and Antigravity CLI. It adds 
 <sub>no GPU · Needs Paper Search CLI (uv, Python 3.10+) for paper search, Claude Code, Codex, Cursor or Antigravity CLI · [Repo](https://github.com/fcakyon/labrat) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/labrat/)</sub>
 
 <a name="memosync"></a>
-### #&#8288;516 [memosync](https://github.com/sleepybq/memosync) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 445 · MIT · Nov 2026</sub>
+### #&#8288;516 [memosync](https://github.com/sleepybq/memosync) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 446 · MIT · Nov 2026</sub>
 
 **Local workbench for reviewing and controlling coding-agent memory across sessions.**
 
@@ -9289,7 +9289,7 @@ Tingly Box is a Go gateway that exposes OpenAI-compatible and Anthropic-compatib
 <sub>no GPU · Needs Node.js (for npm/npx install), Docker (optional) · Models: OpenAI-compatible APIs, Anthropic-compatible APIs, DeepSeek, OAuth providers (Claude Code), vLLM · port 12580 · [Repo](https://github.com/tingly-dev/tingly-box) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tingly-box/)</sub>
 
 <a name="awesome-qa-skills"></a>
-### #&#8288;519 [awesome-qa-skills](https://github.com/naodeng/awesome-qa-skills) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 334 · custom license · Dec 2026</sub>
+### #&#8288;519 [awesome-qa-skills](https://github.com/naodeng/awesome-qa-skills) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 335 · custom license · Dec 2026</sub>
 
 **Bilingual library of installable QA skills for AI coding agents.**
 
@@ -9468,7 +9468,7 @@ open-agent-hub is a repository of 83+ Markdown skills, expert agent prompts and 
 <sub>no GPU · Needs Node.js, npm, git · Models: Claude Code, Cursor, Codex, Gemini CLI, Trae · [Repo](https://github.com/guanyang/open-agent-hub) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-agent-hub/)</sub>
 
 <a name="dsh-memory-evolve"></a>
-### #&#8288;529 [dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (39) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 953 · MIT · Oct 2026</sub>
+### #&#8288;529 [dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (39) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 955 · MIT · Oct 2026</sub>
 
 **DSH plugin adding cross-session memory, todos and multi-agent dispatch.**
 
@@ -9504,7 +9504,7 @@ open-cursor is an OpenCode plugin that lets OpenCode use the models available on
 <sub>no GPU · Needs OpenCode, Cursor subscription, cursor-agent CLI, Node.js 20+ (22.13+ with API key) · Models: Cursor Composer, Grok, Claude, GPT, Gemini · [Repo](https://github.com/nomadcxx/opencode-cursor) · [📖 Docs ↗](https://nomadcxx.github.io/opencode-cursor/docs/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opencode-cursor/)</sub>
 
 <a name="agent-security"></a>
-### #&#8288;531 [agent-security](https://github.com/solongate/agent-security) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 689 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;531 [agent-security](https://github.com/solongate/agent-security) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 688 · Apache-2.0 · Dec 2026</sub>
 
 **Local policy gateway that checks AI coding agent tool calls before they run.**
 
@@ -9684,7 +9684,7 @@ Yobiru is a plugin and Python CLI that lets agents on different machines send me
 <sub>no GPU · Needs Tailscale, Python 3.8+ · port 7766 · [Repo](https://github.com/chekusu/yobiru) · [📖 Docs ↗](https://github.com/chekusu/yobiru/blob/main/docs/PUBLIC_BOTS.md) · [🌐 Site ↗](https://yobiru.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yobiru/)</sub>
 
 <a name="dsh-meow-memory"></a>
-### #&#8288;541 [dsh-meow-memory](https://github.com/phant0meow/dsh-meow-memory) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 417 · MIT · Dec 2026</sub>
+### #&#8288;541 [dsh-meow-memory](https://github.com/phant0meow/dsh-meow-memory) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 419 · MIT · Dec 2026</sub>
 
 **Cross-session memory plugin for DeepSeek Harness, stored in SQLite.**
 
@@ -9735,26 +9735,8 @@ Guild gives Claude Code, Codex, and Cursor a shared task board and knowledge arc
 
 <sub>Docker · Needs Ollama (optional) · Models: Bundled int8 ONNX embedding model · [Repo](https://github.com/mathomhaus/guild) · [📖 Docs ↗](https://github.com/mathomhaus/guild/blob/d557c227c27f833211edc2156fbb45d9690ab7fe/docs/runtime-and-upgrades.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/guild/)</sub>
 
-<a name="dsh-oil-ui"></a>
-### #&#8288;544 [dsh-oil-ui](https://github.com/oil-oil/dsh-oil-ui) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 290 · MIT · Nov 2026</sub>
-
-**DeepSeek Harness plugin for comparing three UI directions, then building the page.**
-
-dsh-oil-ui is a plugin for DeepSeek Harness (@deepseek-ai/dsh) that bundles the free oil-ui design skill and registers five tools: comparison-page bundling, headless-browser screenshots with interaction checks, public-domain media search, AI image generation and skill status. The agent writes three distinct first-screen candidates, packs them into one style-explorer.html, then builds the chosen page in the current directory and iterates on real screenshots. Oil UI Pro is a paid add-on.
-
-- **+** Reads and writes in the current directory, with no nested project sandbox or adapter layer
-- **+** Screenshot tool checks console errors, horizontal overflow, broken images and text contrast
-- **+** Adds slash commands /oil-ui-status, /oil-ui-explore and /oil-ui-review
-- **+** Ships prebuilt lib/index.js and the free skill, so install needs no build step
-- **−** Runs only inside DeepSeek Harness, with dsh range >=0.2.1-rc.2 <0.3.0-0
-- **−** Multi-round refinement, states/steps capture and full media docs need paid Oil UI Pro
-- **−** Install is fiddly: pinned pnpm workaround, profile mismatches, reinstall required to upgrade
-- **−** README is mainly in Chinese, with a separate English README
-
-<sub>no GPU · Needs DeepSeek Harness (dsh), Node 22.19.0 or newer (24.9.0 for dsh 0.2.2-rc.1), Chrome, Chromium or Playwright Chromium, ffmpeg (optional, for recording), python3 with image-gen skill (optional), oiloil account (optional) · Models: DeepSeek (via DeepSeek Harness) · [Repo](https://github.com/oil-oil/dsh-oil-ui) · [🌐 Site ↗](https://ui.oiloil.org/?utm_source=github&utm_medium=readme&utm_campaign=dsh-oil-ui) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-oil-ui/)</sub>
-
 <a name="unica"></a>
-### #&#8288;545 [unica](https://github.com/ingvarconsulting/unica) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 289 · custom license · Dec 2026</sub>
+### #&#8288;544 [unica](https://github.com/ingvarconsulting/unica) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 289 · custom license · Dec 2026</sub>
 
 **Plugin adding 1C:Enterprise development tools to Codex, Claude Code and ZCode.**
 
@@ -9772,7 +9754,7 @@ Unica is a plugin for Codex, Claude Code and ZCode that adds skills and a single
 <sub>no GPU · Needs Git, Codex CLI, Claude Code or ZCode Desktop, 1C:Enterprise platform (only for operations that launch 1C) · [Repo](https://github.com/ingvarconsulting/unica) · [📖 Docs ↗](https://github.com/IngvarConsulting/unica/blob/main/docs/tool-surface.md) · [🌐 Site ↗](https://ingvarconsulting.github.io/unica/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/unica/)</sub>
 
 <a name="superpowers-symfony"></a>
-### #&#8288;546 [superpowers-symfony](https://github.com/dev-toolings/superpowers-symfony) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 237 · MIT · Nov 2026</sub>
+### #&#8288;545 [superpowers-symfony](https://github.com/dev-toolings/superpowers-symfony) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 237 · MIT · Nov 2026</sub>
 
 **Symfony skill library for coding agents: API Platform, Doctrine, TDD.**
 
@@ -9790,7 +9772,7 @@ A set of 44 Markdown skills, 7 agents and 13 commands in the Agent Skills layout
 <sub>no GPU · Needs Bun (for build), A supported coding agent harness, PHP 8.2-8.4 / Symfony project · [Repo](https://github.com/dev-toolings/superpowers-symfony) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/superpowers-symfony/)</sub>
 
 <a name="arjun988-blender-skills"></a>
-### #&#8288;547 [arjun988/blender-skills](https://github.com/arjun988/blender-skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Nov 2026</sub>
+### #&#8288;546 [arjun988/blender-skills](https://github.com/arjun988/blender-skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Nov 2026</sub>
 
 **94 agent skills that drive Blender through BlenderMCP.**
 
@@ -9807,7 +9789,7 @@ A set of 94 skill folders and 175+ reference files for Cursor, Claude Code, Kiro
 <sub>Needs Blender, BlenderMCP addon, uv · Models: Cursor, Claude Code, Kiro, Codex · [Repo](https://github.com/arjun988/blender-skills) · [📖 Docs ↗](https://blender-skills.vercel.app/getting-started/) · [🌐 Site ↗](https://blender-skills.vercel.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/arjun988-blender-skills/)</sub>
 
 <a name="social-media-skills"></a>
-### #&#8288;548 [social-media-skills](https://github.com/charlie947/social-media-skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Oct 2026</sub>
+### #&#8288;547 [social-media-skills](https://github.com/charlie947/social-media-skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Oct 2026</sub>
 
 **17 LinkedIn and social content skills for Codex and Claude agents.**
 
@@ -9825,7 +9807,7 @@ A set of 17 markdown skills that teach Codex or Claude to write LinkedIn posts, 
 <sub>no GPU · Needs Apify (APIFY_API_TOKEN, Reel analysis), Gemini 2.5 Flash (GOOGLE_AI_API_KEY), Node, React/Recharts (analytics preview) · Models: Codex, Claude, Gemini 2.5 Flash, Gemini image generation · [Repo](https://github.com/charlie947/social-media-skills) · [🌐 Site ↗](https://charliehills.substack.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/social-media-skills/)</sub>
 
 <a name="gzh-design-skill"></a>
-### #&#8288;549 [gzh-design-skill](https://github.com/isjiamu/gzh-design-skill) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · custom license · Oct 2026</sub>
+### #&#8288;548 [gzh-design-skill](https://github.com/isjiamu/gzh-design-skill) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · custom license · Oct 2026</sub>
 
 **Agent skill that formats Markdown into WeChat Official Account HTML.**
 
@@ -9843,7 +9825,7 @@ A skill for Claude Code, Codex and Cursor that converts Markdown articles into i
 <sub>no GPU · Needs Python 3, An AI coding agent (Claude Code, Codex or Cursor), Node.js (npx) for the one-line install · Models: Claude, GPT, Gemini, DeepSeek, Kimi · [Repo](https://github.com/isjiamu/gzh-design-skill) · [📖 Docs ↗](https://github.com/isjiamu/gzh-design-skill/blob/main/docs/all-themes.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gzh-design-skill/)</sub>
 
 <a name="awesome-openclaw-agents"></a>
-### #&#8288;550 [awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (71) · Freshness: active (95) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Nov 2026</sub>
+### #&#8288;549 [awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (71) · Freshness: active (95) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Nov 2026</sub>
 
 **Collection of 197 SOUL.md agent templates for OpenClaw.**
 
@@ -9861,7 +9843,7 @@ A repository of 197 copy-paste SOUL.md files, each defining an OpenClaw agent ro
 <sub>Needs OpenClaw, Node.js, npm · Models: Ollama Cloud, GLM-5.1, Minimax M2.7, GPT-5.4 · [Repo](https://github.com/mergisi/awesome-openclaw-agents) · [🌐 Site ↗](https://crewclaw.com/create-agent) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/awesome-openclaw-agents/)</sub>
 
 <a name="agent-toolkit-for-aws"></a>
-### #&#8288;551 [agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;550 [agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · Apache-2.0 · Dec 2026</sub>
 
 **AWS skills, plugins and managed MCP server for coding agents.**
 
@@ -9879,7 +9861,7 @@ Official AWS toolkit that lets coding agents such as Claude Code, Codex, Cursor,
 <sub>no GPU · Needs AWS account and credentials, uv, Node.js (npx skills), AWS MCP Server endpoint · [Repo](https://github.com/aws/agent-toolkit-for-aws) · [📖 Docs ↗](https://docs.aws.amazon.com/agent-toolkit/latest/userguide/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-toolkit-for-aws/)</sub>
 
 <a name="cloudflare-skills"></a>
-### #&#8288;552 [cloudflare/skills](https://github.com/cloudflare/skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;551 [cloudflare/skills](https://github.com/cloudflare/skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · Apache-2.0 · Dec 2026</sub>
 
 **Agent Skills and MCP server plugin for building on Cloudflare.**
 
@@ -9897,7 +9879,7 @@ A collection of 22 Agent Skills covering Workers, Durable Objects, the Agents SD
 <sub>no GPU · Needs Cloudflare remote MCP server, A skills-compatible coding agent · [Repo](https://github.com/cloudflare/skills) · [📖 Docs ↗](https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cloudflare-skills/)</sub>
 
 <a name="claude-skill"></a>
-### #&#8288;553 [claude-skill](https://github.com/motionsites-ai/claude-skill) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · custom license · Nov 2026</sub>
+### #&#8288;552 [claude-skill](https://github.com/motionsites-ai/claude-skill) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · custom license · Nov 2026</sub>
 
 **Claude skill that builds cinematic landing pages and screenshots its own output.**
 
@@ -9915,7 +9897,7 @@ A Claude skill and Claude Code plugin that has Claude write a build spec, pick h
 <sub>no GPU · Needs Claude (Claude.ai, desktop or Claude Code), Playwright with Chromium (optional) · Models: Claude · [Repo](https://github.com/motionsites-ai/claude-skill) · [🌐 Site ↗](https://motionsites.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-skill/)</sub>
 
 <a name="reelbench-skills"></a>
-### #&#8288;554 [reelbench-skills](https://github.com/eternityspring/reelbench-skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (46) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;553 [reelbench-skills](https://github.com/eternityspring/reelbench-skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (46) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Nov 2026</sub>
 
 **Claude Code and Codex skills for shot breakdown, video sync and metadata scrubbing.**
 
@@ -9933,7 +9915,7 @@ Three skills for Claude Code and Codex that work on video files. video-shots bui
 <sub>no GPU · Needs node >= 18, ffmpeg, ffprobe, Claude Code or Codex · Models: Claude Code, Codex · [Repo](https://github.com/eternityspring/reelbench-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/reelbench-skills/)</sub>
 
 <a name="app-store-connect-cli-skills"></a>
-### #&#8288;555 [app-store-connect-cli-skills](https://github.com/rorkai/app-store-connect-cli-skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
+### #&#8288;554 [app-store-connect-cli-skills](https://github.com/rorkai/app-store-connect-cli-skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
 
 **Agent Skills that drive App Store Connect releases through the asc CLI.**
 
@@ -9951,7 +9933,7 @@ A pack of about 27 Agent Skills that teach coding agents to use the asc CLI for 
 <sub>no GPU · Needs asc CLI, Xcode, App Store Connect account, Node.js (npx) · [Repo](https://github.com/rorkai/app-store-connect-cli-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/app-store-connect-cli-skills/)</sub>
 
 <a name="steve-jobs-skill"></a>
-### #&#8288;556 [steve-jobs-skill](https://github.com/alchaincyf/steve-jobs-skill) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (40) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 990 · MIT · Dec 2026</sub>
+### #&#8288;555 [steve-jobs-skill](https://github.com/alchaincyf/steve-jobs-skill) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (40) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 990 · MIT · Dec 2026</sub>
 
 **Agent Skill that answers product questions using Steve Jobs's documented methods.**
 
@@ -9969,7 +9951,7 @@ A SKILL.md package for Agent Skills-compatible runtimes (Claude Code, Codex, Cur
 <sub>no GPU · Needs Agent Skills-compatible runtime (Claude Code, Codex, Cursor, OpenClaw, Hermes Agent), Node.js (npx) for the one-line install · [Repo](https://github.com/alchaincyf/steve-jobs-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/steve-jobs-skill/)</sub>
 
 <a name="ocx"></a>
-### #&#8288;557 [ocx](https://github.com/kdcokenny/ocx) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (40) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 982 · MIT · Sep 2026</sub>
+### #&#8288;556 [ocx](https://github.com/kdcokenny/ocx) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (40) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 982 · MIT · Sep 2026</sub>
 
 **Portable profiles and editable registry components for OpenCode.**
 
@@ -9987,7 +9969,7 @@ OCX is a TypeScript CLI that manages OpenCode V2 configuration as named profiles
 <sub>no GPU · Needs Bun, OpenCode 2.0.3+ · [Repo](https://github.com/kdcokenny/ocx) · [📖 Docs ↗](https://github.com/kdcokenny/ocx/blob/HEAD/docs/v2/profiles.mdx) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ocx/)</sub>
 
 <a name="oh-my-design"></a>
-### #&#8288;558 [oh-my-design](https://github.com/kwakseongjae/oh-my-design) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 651 · MIT · Nov 2026</sub>
+### #&#8288;557 [oh-my-design](https://github.com/kwakseongjae/oh-my-design) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 653 · MIT · Nov 2026</sub>
 
 **DESIGN.md archive and CJK-aware frontend skills for coding agents.**
 
@@ -10005,7 +9987,7 @@ oh-my-design installs frontend skills into Claude Code, Codex, OpenCode and Curs
 <sub>no GPU · Needs Node.js, npx · Models: Claude Code, Codex, OpenCode, Cursor · [Repo](https://github.com/kwakseongjae/oh-my-design) · [▶️ Demo ↗](https://oh-my-design.kr) · [📖 Docs ↗](https://oh-my-design.kr/docs/en) · [🌐 Site ↗](https://oh-my-design.kr) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/oh-my-design/)</sub>
 
 <a name="nwave"></a>
-### #&#8288;559 [nwave](https://github.com/nwave-ai/nwave) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 638 · MIT · Nov 2026</sub>
+### #&#8288;558 [nwave](https://github.com/nwave-ai/nwave) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 638 · MIT · Nov 2026</sub>
 
 **Specialist roles and a handoff-based delivery workflow for coding-agent hosts.**
 
@@ -10023,7 +10005,7 @@ nWave installs specialist roles, skills and /nw-* commands into coding hosts suc
 <sub>no GPU · Needs Python 3.11+, Git 2.38+ (lane actions), Coding host (Claude Code, Codex, OpenCode, OMP, Cursor, Copilot or Devin), TYPESAFE_API_KEY (optional, for Jev) · Models: Host-configured models (Claude Code, Codex and others) · [Repo](https://github.com/nwave-ai/nwave) · [📖 Docs ↗](https://github.com/nWave-ai/nWave/tree/main/docs/guides/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nwave/)</sub>
 
 <a name="bug-hunter"></a>
-### #&#8288;560 [bug-hunter](https://github.com/codexstar69/bug-hunter) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 618 · MIT · Oct 2026</sub>
+### #&#8288;559 [bug-hunter](https://github.com/codexstar69/bug-hunter) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 618 · MIT · Oct 2026</sub>
 
 **Adversarial code-audit skill with Hunter, Skeptic and Referee roles for coding agents.**
 
@@ -10041,7 +10023,7 @@ Bug Hunter is a skill installed into coding agents such as Claude Code, Codex, C
 <sub>no GPU · Needs Node.js 22+, A supported coding agent host · Models: Uses the host agent's model · [Repo](https://github.com/codexstar69/bug-hunter) · [📖 Docs ↗](https://github.com/codexstar69/bug-hunter/blob/main/docs/usage-guide.md) · [🌐 Site ↗](https://www.npmjs.com/package/@codexstar/bug-hunter) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bug-hunter/)</sub>
 
 <a name="coralline"></a>
-### #&#8288;561 [coralline](https://github.com/nanako0129/coralline) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 556 · MIT · Nov 2026</sub>
+### #&#8288;560 [coralline](https://github.com/nanako0129/coralline) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 556 · MIT · Nov 2026</sub>
 
 **Powerline-style statusline for Claude Code with themes and rate-limit gauges.**
 
@@ -10059,7 +10041,7 @@ coralline renders a configurable statusline under the Claude Code prompt, showin
 <sub>no GPU · Needs Claude Code, jq, Nerd Font, git (optional) · [Repo](https://github.com/nanako0129/coralline) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/coralline/)</sub>
 
 <a name="turbo"></a>
-### #&#8288;562 [tobihagemann/turbo](https://github.com/tobihagemann/turbo) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 430 · MIT · Dec 2026</sub>
+### #&#8288;561 [tobihagemann/turbo](https://github.com/tobihagemann/turbo) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 430 · MIT · Dec 2026</sub>
 
 **Skill plugin for Claude Code and Codex covering plan, build, review and ship.**
 
@@ -10077,7 +10059,7 @@ Turbo is a plugin of Markdown skills for Claude Code and Codex that moves a chan
 <sub>no GPU · Needs Claude Code or Codex, GitHub CLI · Models: Claude Code, Codex · [Repo](https://github.com/tobihagemann/turbo) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/turbo/)</sub>
 
 <a name="oaustegard-claude-skills"></a>
-### #&#8288;563 [oaustegard/claude-skills](https://github.com/oaustegard/claude-skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 429 · MIT · Nov 2026</sub>
+### #&#8288;562 [oaustegard/claude-skills](https://github.com/oaustegard/claude-skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 429 · MIT · Nov 2026</sub>
 
 **Collection of Claude skills packaged as a Claude Code plugin marketplace.**
 
@@ -10094,7 +10076,7 @@ A repository of Claude skills, each a folder with a SKILL.md and optional resour
 <sub>no GPU · Needs Claude Code or Claude.ai (Pro/Team) · Models: Claude · [Repo](https://github.com/oaustegard/claude-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/oaustegard-claude-skills/)</sub>
 
 <a name="christopherkahler-base"></a>
-### #&#8288;564 [christopherkahler/base](https://github.com/christopherkahler/base) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 415 · custom license · Oct 2026</sub>
+### #&#8288;563 [christopherkahler/base](https://github.com/christopherkahler/base) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 414 · custom license · Oct 2026</sub>
 
 **Knowledge-graph memory that injects context into Claude Code hooks.**
 
@@ -10112,7 +10094,7 @@ A single Rust binary, `base`, that maps a workspace into an Oxigraph knowledge g
 <sub>no GPU · Needs Claude Code · Models: Claude Code · [Repo](https://github.com/christopherkahler/base) · [📖 Docs ↗](https://docs.basemode.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/christopherkahler-base/)</sub>
 
 <a name="coco"></a>
-### #&#8288;565 [coco](https://github.com/coco-research/coco) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 371 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;564 [coco](https://github.com/coco-research/coco) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 372 · Apache-2.0 · Dec 2026</sub>
 
 **Skills, slash commands and a 511-persona advisory board for coding agents.**
 
@@ -10130,7 +10112,7 @@ Installs 239 skills, 389 commands and subagents into Claude Code, Cursor, Codex 
 <sub>no GPU · Needs git, bash, Node.js 14+, python3, AI coding agent (Claude Code, Cursor, Codex or similar) · Models: Uses the host coding agent's own model provider, nomic-embed-text for optional embedding routing · [Repo](https://github.com/coco-research/coco) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/coco/)</sub>
 
 <a name="vercel-plugin"></a>
-### #&#8288;566 [vercel-plugin](https://github.com/vercel/vercel-plugin) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 361 · custom license · Dec 2026</sub>
+### #&#8288;565 [vercel-plugin](https://github.com/vercel/vercel-plugin) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 362 · custom license · Dec 2026</sub>
 
 **Vercel skills, agents, commands and MCP connection for AI coding tools.**
 
@@ -10148,7 +10130,7 @@ Plugin that gives coding agents a text-form graph of the Vercel ecosystem plus 4
 <sub>no GPU · Needs Node.js 18+, Bun, Vercel MCP server (mcp.vercel.com) · [Repo](https://github.com/vercel/vercel-plugin) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vercel-plugin/)</sub>
 
 <a name="adobe-skills"></a>
-### #&#8288;567 [adobe/skills](https://github.com/adobe/skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 346 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;566 [adobe/skills](https://github.com/adobe/skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 346 · Apache-2.0 · Dec 2026</sub>
 
 **Adobe's agent skills and plugins for AEM, Commerce, App Builder, Analytics.**
 
@@ -10166,7 +10148,7 @@ A marketplace of SKILL.md-based plugins that teach coding agents to work with Ad
 <sub>no GPU · Needs Node.js, Playwright, aio CLI, Adobe-hosted MCP servers, Adobe IMS or Semrush account · [Repo](https://github.com/adobe/skills) · [🌐 Site ↗](https://agentskills.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/adobe-skills/)</sub>
 
 <a name="cheap-ag"></a>
-### #&#8288;568 [cheap-ag](https://github.com/muaaz9329/cheap-ag) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 345 · MIT · Nov 2026</sub>
+### #&#8288;567 [cheap-ag](https://github.com/muaaz9329/cheap-ag) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 345 · MIT · Nov 2026</sub>
 
 **Plugin that routes Claude Code and Codex code edits to a cheaper model.**
 
@@ -10182,6 +10164,24 @@ Cheap Agent is an MCP server and plugin for Claude Code and Codex. The frontier 
 - **−** Windows needs Git Bash, and the first job can take about 2 minutes
 
 <sub>GPU optional · Needs Node.js 20+, Claude Code or Codex, OpenCode, git, Git for Windows (Windows) · Models: OpenRouter, DeepSeek, Ollama, OpenCode Go, OpenCode Zen · [Repo](https://github.com/muaaz9329/cheap-ag) · [🌐 Site ↗](https://muaazkhan.me/blog/cheap-agent) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cheap-ag/)</sub>
+
+<a name="dsh-oil-ui"></a>
+### #&#8288;568 [dsh-oil-ui](https://github.com/oil-oil/dsh-oil-ui) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 291 · MIT · Nov 2026</sub>
+
+**DeepSeek Harness plugin for comparing three UI directions, then building the page.**
+
+dsh-oil-ui is a plugin for DeepSeek Harness (@deepseek-ai/dsh) that bundles the free oil-ui design skill and registers five tools: comparison-page bundling, headless-browser screenshots with interaction checks, public-domain media search, AI image generation and skill status. The agent writes three distinct first-screen candidates, packs them into one style-explorer.html, then builds the chosen page in the current directory and iterates on real screenshots. Oil UI Pro is a paid add-on.
+
+- **+** Reads and writes in the current directory, with no nested project sandbox or adapter layer
+- **+** Screenshot tool checks console errors, horizontal overflow, broken images and text contrast
+- **+** Adds slash commands /oil-ui-status, /oil-ui-explore and /oil-ui-review
+- **+** Ships prebuilt lib/index.js and the free skill, so install needs no build step
+- **−** Runs only inside DeepSeek Harness, with dsh range >=0.2.1-rc.2 <0.3.0-0
+- **−** Multi-round refinement, states/steps capture and full media docs need paid Oil UI Pro
+- **−** Install is fiddly: pinned pnpm workaround, profile mismatches, reinstall required to upgrade
+- **−** README is mainly in Chinese, with a separate English README
+
+<sub>no GPU · Needs DeepSeek Harness (dsh), Node 22.19.0 or newer (24.9.0 for dsh 0.2.2-rc.1), Chrome, Chromium or Playwright Chromium, ffmpeg (optional, for recording), python3 with image-gen skill (optional), oiloil account (optional) · Models: DeepSeek (via DeepSeek Harness) · [Repo](https://github.com/oil-oil/dsh-oil-ui) · [🌐 Site ↗](https://ui.oiloil.org/?utm_source=github&utm_medium=readme&utm_campaign=dsh-oil-ui) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-oil-ui/)</sub>
 
 <a name="doberman-core"></a>
 ### #&#8288;569 [doberman-core](https://github.com/dobermancore/doberman-core) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 240 · Apache-2.0 · Nov 2026</sub>
@@ -10238,7 +10238,7 @@ A showcase of 15 motion-design styles, each a 10-second film written as code by 
 <sub>Needs Node.js 22.12+, Google Chrome, ffmpeg, Python 3.11+, Blender (3D film only) · Models: Claude Opus 5.5 · port 8000 · [Repo](https://github.com/vincentwei1021/mg-styles-15) · [▶️ Demo ↗](https://vincentwei1021.github.io/mg-styles-15/) · [🌐 Site ↗](https://vincentwei1021.github.io/mg-styles-15/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mg-styles-15/)</sub>
 
 <a name="portal-ai-plugins"></a>
-### #&#8288;572 [portal-ai-plugins](https://github.com/spotify/portal-ai-plugins) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;572 [portal-ai-plugins](https://github.com/spotify/portal-ai-plugins) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Oct 2026</sub>
 
 **Spotify Portal workflows as plugins for Claude Code, Codex, Cursor and pi.**
 
@@ -10382,7 +10382,7 @@ The Architect is a Claude Code plugin (also usable by cloning the repo) that run
 <sub>no GPU · Needs Claude Code, Claude subscription · Models: Claude · [Repo](https://github.com/hainrixz/the-architect) · [🌐 Site ↗](https://tododeia.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/the-architect/)</sub>
 
 <a name="helixharness"></a>
-### #&#8288;580 [helixharness](https://github.com/didi/helixharness) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 474 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;580 [helixharness](https://github.com/didi/helixharness) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 474 · Apache-2.0 · Dec 2026</sub>
 
 **Plugin that adds a Propose, Apply, Archive workflow to Codex and Claude Code.**
 
@@ -10454,7 +10454,7 @@ pi-cursor-sdk is an extension for the Pi terminal UI that starts a local Cursor 
 <sub>no GPU · Needs Node.js, Pi, Cursor SDK API key, @cursor/sdk · Models: Cursor catalog models (e.g. grok-4.6, gpt-5.5) · [Repo](https://github.com/fitchmultz/pi-cursor-sdk) · [📖 Docs ↗](https://github.com/fitchmultz/pi-cursor-sdk/blob/main/docs/reference.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pi-cursor-sdk/)</sub>
 
 <a name="pi-remote"></a>
-### #&#8288;584 [pi-remote](https://github.com/xpropel/pi-remote) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 338 · MIT · Dec 2026</sub>
+### #&#8288;584 [pi-remote](https://github.com/xpropel/pi-remote) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 339 · MIT · Dec 2026</sub>
 
 **Browser mirror and remote control for a running pi terminal coding agent.**
 
@@ -10472,7 +10472,7 @@ Pi-Remote is a companion to the pi terminal coding agent. A sync extension insid
 <sub>no GPU · Docker + Compose · Needs pi (@earendil-works/pi-coding-agent), Node >= 22.18, Cloudflare Tunnel (optional) · port 7002 · [Repo](https://github.com/xpropel/pi-remote) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pi-remote/)</sub>
 
 <a name="claude-show-your-work"></a>
-### #&#8288;585 [claude-show-your-work](https://github.com/iamumeransari/claude-show-your-work) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 336 · MIT · Nov 2026</sub>
+### #&#8288;585 [claude-show-your-work](https://github.com/iamumeransari/claude-show-your-work) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 337 · MIT · Nov 2026</sub>
 
 **Claude Code plugin that shows images, videos and Playwright QA recordings in the terminal.**
 
@@ -10683,7 +10683,7 @@ A collection of roughly 175 SKILL.md skills for Azure SDKs and Microsoft Foundry
 <sub>no GPU · Needs Node.js (npx), GitHub Copilot or another coding agent · [Repo](https://github.com/microsoft/skills) · [📖 Docs ↗](https://microsoft.github.io/skills/#documentation) · [🌐 Site ↗](https://microsoft.github.io/skills/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/microsoft-skills/)</sub>
 
 <a name="wondelai-skills"></a>
-### #&#8288;597 [wondelai/skills](https://github.com/wondelai/skills) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Nov 2026</sub>
+### #&#8288;597 [wondelai/skills](https://github.com/wondelai/skills) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · MIT · Nov 2026</sub>
 
 **66 agent skills distilled from business, UX and software books.**
 
@@ -10771,8 +10771,25 @@ Remocn is a registry of 935 MIT-licensed Remotion components, packaged as a Clau
 
 <sub>Docker · Needs Remotion, shadcn CLI, Node.js · Models: Claude Code, Codex, Cursor, GitHub Copilot · [Repo](https://github.com/remocn/remocn) · [▶️ Demo ↗](https://cdn.remocn.dev/videos/remocn-v3.mp4) · [📖 Docs ↗](https://remocn.dev/docs) · [🌐 Site ↗](https://remocn.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/remocn/)</sub>
 
+<a name="gamefactory-3a"></a>
+### #&#8288;602 [gamefactory-3a](https://github.com/opendcai/gamefactory-3a) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
+
+**Agent skills and pipelines that generate game assets and engine code.**
+
+A set of agent skills and Python pipelines that a coding agent (Codex, Claude Code, Gemini CLI) uses to turn a game requirement into assets and engine-specific code. Pipelines cover image, 3D object and scene, motion, audio and CG video generation, plus gameplay and UI code for UE5, Blender, Unity, Godot 4 and three.js. The agent starts from agent_skills/setting_overview.md.
+
+- **+** Covers five engines: UE5, Blender, Unity, Godot 4 and three.js, with per-engine API context
+- **+** One framework spans image, 3D, motion, audio and CG-video asset generation
+- **+** Works with any coding agent that reads the skill files, including Codex and Claude Code
+- **+** CPU-only smoke harness lets contributors test wrappers before downloading model weights
+- **−** Demos rely on external tools such as Meshy, Mixamo and Hunyuan3D; setup for each is not described
+- **−** No Docker image or release; per-asset environments are set up through separate scripts
+- **−** Third-party model and asset licenses vary and must be checked before shipping
+
+<sub>Needs Coding agent (Codex, Claude Code or Gemini CLI), UE5, Blender, Unity, Godot 4 or three.js, Meshy, Hunyuan3D, Mixamo · Models: Meshy, Hunyuan3D, Puppeteer, MoMask, MiniMax H3 · [Repo](https://github.com/opendcai/gamefactory-3a) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gamefactory-3a/)</sub>
+
 <a name="haft"></a>
-### #&#8288;602 [haft](https://github.com/m0n0x41d/haft) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (48) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · custom license · Sep 2026</sub>
+### #&#8288;603 [haft](https://github.com/m0n0x41d/haft) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (48) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · custom license · Sep 2026</sub>
 
 **Project memory and decision records for AI coding agents, via MCP and skills.**
 
@@ -10790,7 +10807,7 @@ Haft is a local Go CLI and MCP server (`haft serve`) that gives coding agents a 
 <sub>no GPU · Needs SQLite, Claude Code, Codex or another MCP host, haft-embed sidecar (optional) · [Repo](https://github.com/m0n0x41d/haft) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/haft/)</sub>
 
 <a name="autocontext"></a>
-### #&#8288;603 [autocontext](https://github.com/greyhaven-ai/autocontext) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (47) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;604 [autocontext](https://github.com/greyhaven-ai/autocontext) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (47) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Nov 2026</sub>
 
 **Harness that iterates agent tasks against evaluation and keeps lessons as playbooks.**
 
@@ -10808,7 +10825,7 @@ autocontext runs a task from a plain-language goal through repeated generations 
 <sub>GPU optional · Needs uv or bun, Node.js 22.19+ (npm CLI), LLM provider or local agent such as Pi · Models: Anthropic, OpenAI-compatible, OpenRouter, Claude CLI, Codex · [Repo](https://github.com/greyhaven-ai/autocontext) · [📖 Docs ↗](https://autocontext.ai/docs/get-started/quickstart) · [🌐 Site ↗](https://autocontext.ai/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/autocontext/)</sub>
 
 <a name="power-platform-skills"></a>
-### #&#8288;604 [power-platform-skills](https://github.com/microsoft/power-platform-skills) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (45) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
+### #&#8288;605 [power-platform-skills](https://github.com/microsoft/power-platform-skills) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (45) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
 
 **Plugins that teach Claude Code and Copilot to build on Power Platform.**
 
@@ -10826,7 +10843,7 @@ A marketplace of eleven plugins for Claude Code, GitHub Copilot CLI and the Copi
 <sub>no GPU · Needs Node.js, Power Platform CLI (pac), Azure CLI, .NET SDK, Power Platform environment · Models: Claude Code, GitHub Copilot · [Repo](https://github.com/microsoft/power-platform-skills) · [🌐 Site ↗](https://microsoft.github.io/power-platform-skills/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/power-platform-skills/)</sub>
 
 <a name="claude-code-apple-skills"></a>
-### #&#8288;605 [claude-code-apple-skills](https://github.com/rshankras/claude-code-apple-skills) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 929 · MIT · Dec 2026</sub>
+### #&#8288;606 [claude-code-apple-skills](https://github.com/rshankras/claude-code-apple-skills) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 931 · MIT · Dec 2026</sub>
 
 **Library of 165 Claude Code skills for iOS, macOS and Apple platform apps.**
 
@@ -10844,7 +10861,7 @@ Markdown skill library for Claude Code covering Swift and SwiftUI code generatio
 <sub>no GPU · Needs Claude Code, App Store Connect API (for iap-finalizer and privacy-publish) · [Repo](https://github.com/rshankras/claude-code-apple-skills) · [📖 Docs ↗](https://github.com/rshankras/claude-code-apple-skills/blob/main/docs/USAGE.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-apple-skills/)</sub>
 
 <a name="most-capable-agent-system-prompt"></a>
-### #&#8288;606 [most-capable-agent-system-prompt](https://github.com/fainir/most-capable-agent-system-prompt) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (37) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 895 · MIT · Dec 2026</sub>
+### #&#8288;607 [most-capable-agent-system-prompt](https://github.com/fainir/most-capable-agent-system-prompt) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (37) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 896 · MIT · Dec 2026</sub>
 
 **Long copy-paste system prompt that makes a coding agent build its own agent system.**
 
@@ -10862,7 +10879,7 @@ A roughly 2,950-line (about 23,000-token) prompt you paste into Claude Code, Cod
 <sub>no GPU · Needs A coding agent that can read/write files and run commands · Models: Claude Code, OpenAI Codex, Cursor, Antigravity, OpenClaw · [Repo](https://github.com/fainir/most-capable-agent-system-prompt) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/most-capable-agent-system-prompt/)</sub>
 
 <a name="vibeue"></a>
-### #&#8288;607 [vibeue](https://github.com/kevinpbuckley/vibeue) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 847 · MIT · Dec 2026</sub>
+### #&#8288;608 [vibeue](https://github.com/kevinpbuckley/vibeue) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 848 · MIT · Dec 2026</sub>
 
 **Unreal Engine 5.8 plugin adding editor tools and skills to Unreal's MCP server.**
 
@@ -10880,7 +10897,7 @@ VibeUE is a C++ plugin that registers extra toolsets and about 36 markdown skill
 <sub>Needs Unreal Engine 5.8+, Unreal MCP plugin, Toolset Registry plugin, Editor Tools plugin, Git, PythonScriptPlugin · Models: Any MCP-capable agent (Claude Code, Cursor, Copilot, Gemini, Codex) · port 8000 · [Repo](https://github.com/kevinpbuckley/vibeue) · [📖 Docs ↗](https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor) · [🌐 Site ↗](https://www.vibeue.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vibeue/)</sub>
 
 <a name="opencode-power-pack"></a>
-### #&#8288;608 [opencode-power-pack](https://github.com/waybarrios/opencode-power-pack) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 561 · MIT · Oct 2026</sub>
+### #&#8288;609 [opencode-power-pack](https://github.com/waybarrios/opencode-power-pack) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 561 · MIT · Oct 2026</sub>
 
 **Fifty-five portable skills for Claude Code, Codex, OpenCode and Pi.**
 
@@ -10898,7 +10915,7 @@ A plugin and npm package that ships 55 SKILL.md workflows covering code review, 
 <sub>no GPU · Needs Node.js 20.11.0+ (sandbox CLI), bubblewrap, socat, rg (Linux sandbox) · [Repo](https://github.com/waybarrios/opencode-power-pack) · [📖 Docs ↗](https://skills.waybarrios.com/docs/) · [🌐 Site ↗](https://skills.waybarrios.com/docs/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opencode-power-pack/)</sub>
 
 <a name="semantic-anchors"></a>
-### #&#8288;609 [semantic-anchors](https://github.com/llm-coding/semantic-anchors) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 549 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;610 [semantic-anchors](https://github.com/llm-coding/semantic-anchors) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 549 · Apache-2.0 · Nov 2026</sub>
 
 **Catalog of 230+ named methodologies to use as shorthand in LLM prompts.**
 
@@ -10916,7 +10933,7 @@ A curated catalog of terms such as "TDD, London School" that act as compact refe
 <sub>no GPU · Needs Node.js 20+, npm · Models: Llama, Mistral, Phi · port 5173 · [Repo](https://github.com/llm-coding/semantic-anchors) · [📖 Docs ↗](https://llm-coding.github.io/Semantic-Anchors/about/) · [🌐 Site ↗](https://llm-coding.github.io/Semantic-Anchors/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/semantic-anchors/)</sub>
 
 <a name="tokless"></a>
-### #&#8288;610 [tokless](https://github.com/hoangp8/tokless) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 434 · MIT · Nov 2026</sub>
+### #&#8288;611 [tokless](https://github.com/hoangp8/tokless) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 437 · MIT · Nov 2026</sub>
 
 **Installer that wires eight context-saving tools into coding agent CLIs.**
 
@@ -10934,7 +10951,7 @@ Tokless is a Go CLI that installs and configures eight third-party tools (rtk, h
 <sub>no GPU · Needs rtk, headroom, codegraph, context-mode, projectmem · Models: Anthropic, OpenAI-compatible, Gemini · [Repo](https://github.com/hoangp8/tokless) · [📖 Docs ↗](https://raw.githubusercontent.com/HoangP8/tokless/main/docs/installation.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tokless/)</sub>
 
 <a name="tmux-claude-hatch"></a>
-### #&#8288;611 [tmux-claude-hatch](https://github.com/craftzdog/tmux-claude-hatch) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 410 · MIT · Sep 2026</sub>
+### #&#8288;612 [tmux-claude-hatch](https://github.com/craftzdog/tmux-claude-hatch) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 410 · MIT · Sep 2026</sub>
 
 **tmux plugin that runs Claude Code sessions in per-project popups with an fzf picker.**
 
@@ -10951,8 +10968,25 @@ A set of shell scripts that opens a Claude Code session in a tmux popup for the 
 
 <sub>no GPU · Needs tmux >= 3.2, fzf, jq, Claude Code >= 2.1.139, bash · Models: Claude Code · [Repo](https://github.com/craftzdog/tmux-claude-hatch) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tmux-claude-hatch/)</sub>
 
+<a name="verilog-generator"></a>
+### #&#8288;613 [verilog-generator](https://github.com/eriemon/verilog-generator) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 353 · Apache-2.0 · Dec 2026</sub>
+
+**Agent skill for writing and reviewing Verilog-2001 RTL with specs and waveforms.**
+
+An agent skill for Verilog-2001 work: generating synthesizable modules from a requirement, explaining existing RTL, adding semantic comments, and repairing designs from compiler, linter or simulator logs. For new modules it produces a spec and WaveDrom behavior preview to confirm before RTL is written. Reports keep static review, simulation, synthesis and hardware results separate, and checks that did not run are not reported as done.
+
+- **+** Preview step: module spec and WaveDrom waveform to confirm before RTL is generated
+- **+** Outputs .v source, <module>_spec.md, .json5/.svg waveforms and optional testbench scaffold
+- **+** Install scripts for Codex, Claude, Gemini and DeepSeek with dry-run and automatic backup
+- **+** Comment-only mode preserves RTL tokens and reports a verification result
+- **−** Verilog-2001 only; SystemVerilog is not mentioned as supported
+- **−** Simulation and synthesis need your own tools and testbench; none are bundled
+- **−** Published example check is static only, with no simulator or synthesis result
+
+<sub>no GPU · Needs AI coding agent (Codex, Claude, Gemini or DeepSeek), HDL simulator or synthesis tool (optional, for validation) · Models: Codex, Claude, Gemini, DeepSeek · [Repo](https://github.com/eriemon/verilog-generator) · [🌐 Site ↗](https://github.com/Eriemon/verilog-generator) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/verilog-generator/)</sub>
+
 <a name="aft"></a>
-### #&#8288;612 [aft](https://github.com/cortexkit/aft) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 352 · MIT · Dec 2026</sub>
+### #&#8288;614 [aft](https://github.com/cortexkit/aft) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 352 · MIT · Dec 2026</sub>
 
 **Symbol-aware read, edit and search tools for OpenCode and Pi agents.**
 
@@ -10970,7 +11004,7 @@ AFT is a Rust binary with TypeScript adapters for OpenCode, Pi and OMP. It repla
 <sub>no GPU · Needs OpenCode, Pi or OMP, Bun and Rust 1.92+ (source builds only), CMake 3.18+ (only with wasm-grammars feature) · Models: OpenAI-compatible embeddings, Ollama embeddings, local embeddings · [Repo](https://github.com/cortexkit/aft) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aft/)</sub>
 
 <a name="ai-prd-workflow"></a>
-### #&#8288;613 [ai-prd-workflow](https://github.com/nurettincoban/ai-prd-workflow) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 318 · MIT · Nov 2026</sub>
+### #&#8288;615 [ai-prd-workflow](https://github.com/nurettincoban/ai-prd-workflow) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 318 · MIT · Nov 2026</sub>
 
 **Coding agent skills for writing specs and implementing them.**
 
@@ -10985,7 +11019,7 @@ AI PRD Workflow turns an idea or an existing codebase into a reviewed product sp
 <sub>Needs Bash, Python 3 · [Repo](https://github.com/nurettincoban/ai-prd-workflow) · [📖 Docs ↗](https://github.com/nurettincoban/ai-prd-workflow#quick-start) · [🌐 Site ↗](https://nurettincoban.github.io/ai-prd-workflow/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-prd-workflow/)</sub>
 
 <a name="engrim"></a>
-### #&#8288;614 [engrim](https://github.com/timgordontg/engrim) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 304 · MIT · Sep 2026</sub>
+### #&#8288;616 [engrim](https://github.com/timgordontg/engrim) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 304 · MIT · Sep 2026</sub>
 
 **Persistent project memory for AI coding agents.**
 
@@ -11001,7 +11035,7 @@ Engrim stores project decisions, constraints, and state in a local SQLite databa
 <sub>Docker · Needs Python 3.10+, SQLite with FTS5, model2vec for semantic recall · Models: minishlab/potion-base-8M for embeddings · [Repo](https://github.com/timgordontg/engrim) · [🌐 Site ↗](https://engrim.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/engrim/)</sub>
 
 <a name="ai-coding-project-boilerplate"></a>
-### #&#8288;615 [ai-coding-project-boilerplate](https://github.com/shinpr/ai-coding-project-boilerplate) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 239 · MIT · Dec 2026</sub>
+### #&#8288;617 [ai-coding-project-boilerplate](https://github.com/shinpr/ai-coding-project-boilerplate) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 239 · MIT · Dec 2026</sub>
 
 **Scaffolds TypeScript repos with Claude Code commands, agents and skills.**
 
@@ -11019,7 +11053,7 @@ Engrim stores project decisions, constraints, and state in a local SQLite databa
 <sub>no GPU · Needs Node.js 26.12.1+, pnpm, Claude Code · Models: Claude · [Repo](https://github.com/shinpr/ai-coding-project-boilerplate) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-coding-project-boilerplate/)</sub>
 
 <a name="autoswarm-shadow-adapter"></a>
-### #&#8288;616 [autoswarm-shadow-adapter](https://github.com/ahmadhassan-bted/autoswarm-shadow-adapter) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · MIT · Nov 2026</sub>
+### #&#8288;618 [autoswarm-shadow-adapter](https://github.com/ahmadhassan-bted/autoswarm-shadow-adapter) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · MIT · Nov 2026</sub>
 
 **Human approval queue and remote worker plugin for AutoSwarm task graphs.**
 
@@ -11037,7 +11071,7 @@ A Python plugin for AutoSwarm that registers a "shadow" external agent. Tasks fo
 <sub>GPU optional · Needs AutoSwarm, SQLite · Models: Ollama, Anthropic, OpenAI · port 8800 · [Repo](https://github.com/ahmadhassan-bted/autoswarm-shadow-adapter) · [🌐 Site ↗](https://pypi.org/project/AutoSwarm-shadow-adapter/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/autoswarm-shadow-adapter/)</sub>
 
 <a name="adhd"></a>
-### #&#8288;617 [adhd](https://github.com/uditakhourii/adhd) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (73) · Freshness: active (99) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Dec 2026</sub>
+### #&#8288;619 [adhd](https://github.com/uditakhourii/adhd) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (73) · Freshness: active (99) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Dec 2026</sub>
 
 **Skill that runs isolated parallel reasoning frames plus a critic pass for ideation.**
 
@@ -11054,7 +11088,7 @@ ADHD is an agent skill, npm CLI and TypeScript library that spawns N isolated LL
 <sub>no GPU · Needs Node.js >=18, LLM agent or API access · Models: unknown · [Repo](https://github.com/uditakhourii/adhd) · [📖 Docs ↗](https://adhd.mintlify.site/) · [🌐 Site ↗](https://adhdstack.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/adhd/)</sub>
 
 <a name="go-modern-guidelines"></a>
-### #&#8288;618 [go-modern-guidelines](https://github.com/jetbrains/go-modern-guidelines) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;620 [go-modern-guidelines](https://github.com/jetbrains/go-modern-guidelines) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · Apache-2.0 · Sep 2026</sub>
 
 **Skill that teaches coding agents to write modern Go idioms.**
 
@@ -11072,7 +11106,7 @@ A skill and plugin package from JetBrains that gives coding agents a reference o
 <sub>no GPU · Needs Go toolchain (1.25+ recommended), Junie, Claude Code, Codex, Cursor, or skills.sh-compatible agent · [Repo](https://github.com/jetbrains/go-modern-guidelines) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/go-modern-guidelines/)</sub>
 
 <a name="claude-code-workflows"></a>
-### #&#8288;619 [oneredoak/claude-code-workflows](https://github.com/oneredoak/claude-code-workflows) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · Oct 2026</sub>
+### #&#8288;621 [oneredoak/claude-code-workflows](https://github.com/oneredoak/claude-code-workflows) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · Oct 2026</sub>
 
 **Claude Code slash commands and GitHub Actions for PR, security and design review.**
 
@@ -11090,7 +11124,7 @@ A repository of three review workflows for Claude Code: code review, security re
 <sub>no GPU · Needs Claude Code, GitHub Actions, Playwright MCP · Models: Claude · [Repo](https://github.com/oneredoak/claude-code-workflows) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-workflows/)</sub>
 
 <a name="web-quality-skills"></a>
-### #&#8288;620 [web-quality-skills](https://github.com/addyosmani/web-quality-skills) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (64) · Freshness: active (95) · Maintenance: weak (17) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Aug 2026</sub>
+### #&#8288;622 [web-quality-skills](https://github.com/addyosmani/web-quality-skills) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (64) · Freshness: active (95) · Maintenance: weak (17) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Aug 2026</sub>
 
 **Agent Skills for auditing web performance, Core Web Vitals, accessibility and SEO.**
 
@@ -11108,7 +11142,7 @@ Six SKILL.md packages (web-quality-audit, performance, core-web-vitals, accessib
 <sub>no GPU · Needs Chrome DevTools MCP (optional), Lighthouse CLI (fallback), Node.js/npx for installer · Models: Claude Code, Codex, Gemini CLI, OpenCode, Cursor · [Repo](https://github.com/addyosmani/web-quality-skills) · [📖 Docs ↗](https://agentskills.io/specification) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/web-quality-skills/)</sub>
 
 <a name="dzhng-skills"></a>
-### #&#8288;621 [dzhng/skills](https://github.com/dzhng/skills) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Nov 2026</sub>
+### #&#8288;623 [dzhng/skills](https://github.com/dzhng/skills) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Nov 2026</sub>
 
 **Library of agent skills for spec-driven, verifiable autonomous coding loops.**
 
@@ -11126,7 +11160,7 @@ A collection of SKILL.md folders for coding agents, covering exploring unknowns,
 <sub>no GPU · Needs Node.js/npx, A skills-capable agent harness (Claude Code, Codex, opencode, Cursor) · [Repo](https://github.com/dzhng/skills) · [🌐 Site ↗](https://skills.sh/dzhng/skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dzhng-skills/)</sub>
 
 <a name="product-launch-motion"></a>
-### #&#8288;622 [product-launch-motion](https://github.com/abubakrchan/product-launch-motion) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 583 · MIT · Oct 2026</sub>
+### #&#8288;624 [product-launch-motion](https://github.com/abubakrchan/product-launch-motion) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 583 · MIT · Oct 2026</sub>
 
 **Claude Code skill that turns a website URL into a rendered launch video.**
 
@@ -11144,7 +11178,7 @@ A Claude Code skill that reads a product's website, writes a story and builds th
 <sub>no GPU · Needs Claude Code, Node >= 20, Playwright, FFmpeg, Python 3, numpy · Models: Claude Opus 5.5 · [Repo](https://github.com/abubakrchan/product-launch-motion) · [▶️ Demo ↗](https://github.com/AbubakrChan/product-launch-motion/releases/download/v2.0.0/launch-film-1080p60.mp4) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/product-launch-motion/)</sub>
 
 <a name="sketchy"></a>
-### #&#8288;623 [sketchy](https://github.com/ddkbs/sketchy) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 539 · MIT · Nov 2026</sub>
+### #&#8288;625 [sketchy](https://github.com/ddkbs/sketchy) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 540 · MIT · Nov 2026</sub>
 
 **Skill and MCP server that draws hand-drawn interactive diagrams beside AI answers.**
 
@@ -11162,7 +11196,7 @@ Sketchy has an AI assistant describe a scene in a compact line syntax, then lays
 <sub>RAM ≥ 1 GB · no GPU · Needs Node.js 20+, jsDelivr (chat skill), Florence-2 model (photo labeling), Natural Earth data, wokwi-elements · Models: Florence-2 (local photo labeling) · [Repo](https://github.com/ddkbs/sketchy) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sketchy/)</sub>
 
 <a name="ownmem"></a>
-### #&#8288;624 [ownmem](https://github.com/grpcer/ownmem) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 428 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;626 [ownmem](https://github.com/grpcer/ownmem) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 429 · Apache-2.0 · Dec 2026</sub>
 
 **Repository-owned Markdown memory for AI coding agents, recalled locally.**
 
@@ -11180,7 +11214,7 @@ OwnMem keeps project knowledge as reviewable Markdown in `.ownmem/` and serves i
 <sub>no GPU · Needs Node.js >= 20.6 · Models: Claude Code, Codex, Cursor, Gemini CLI, Grok CLI · [Repo](https://github.com/grpcer/ownmem) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ownmem/)</sub>
 
 <a name="orchestrator-supaconductor"></a>
-### #&#8288;625 [orchestrator-supaconductor](https://github.com/ibrahim-3d/orchestrator-supaconductor) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 384 · AGPL-3.0 · Sep 2026</sub>
+### #&#8288;627 [orchestrator-supaconductor](https://github.com/ibrahim-3d/orchestrator-supaconductor) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 384 · AGPL-3.0 · Sep 2026</sub>
 
 **Plan-execute-evaluate plugin that runs feature work through coding agents via one command.**
 
@@ -11197,8 +11231,24 @@ SupaConductor is a plugin for Claude Code, with generated adapters for Codex, Cu
 
 <sub>no GPU · Needs Claude Code CLI, Git, Python 3 (to build non-Claude adapters) · Models: Claude Opus, Claude Sonnet · [Repo](https://github.com/ibrahim-3d/orchestrator-supaconductor) · [📖 Docs ↗](https://github.com/Ibrahim-3d/orchestrator-supaconductor/blob/main/docs/platform-support.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/orchestrator-supaconductor/)</sub>
 
+<a name="han"></a>
+### #&#8288;628 [han](https://github.com/testdouble/han) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 366 · MIT · Dec 2026</sub>
+
+**Coding agent plugins for planning, debugging, and review.**
+
+Han adds skills and specialist agents to Claude Code and Codex. Its planning skills write feature specifications, implementation plans, and work items that other skills can use for plan review and implementation.
+
+- **+** Claude Code installs the eight default plugins through one marketplace bundle.
+- **+** The coding, documentation, and other plugins can be installed individually.
+- **+** The GitHub plugin includes a skill for reviewing pull requests.
+- **−** Codex requires a separate install command for each of the eight default plugins.
+- **−** Publishing work items to Linear requires the optional plugin and a Linear MCP server.
+- **−** Support has no SLA, with a stated goal of responding to issues within two weeks.
+
+<sub>Needs Claude Code or Codex, Linear MCP server (for the optional Linear plugin) · [Repo](https://github.com/testdouble/han) · [📖 Docs ↗](https://github.com/testdouble/han/blob/main/docs/how-to/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/han/)</sub>
+
 <a name="vibex"></a>
-### #&#8288;626 [raja0sama/vibex](https://github.com/raja0sama/vibex) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 367 · MIT · Oct 2026</sub>
+### #&#8288;629 [raja0sama/vibex](https://github.com/raja0sama/vibex) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 366 · MIT · Oct 2026</sub>
 
 **Generates architecture diagrams and CI-checked docs from schemas and source code.**
 
@@ -11214,57 +11264,6 @@ vibeX imports Prisma, OpenAPI and GraphQL SDL (or reads NestJS, Express, TypeORM
 - **−** GitHub Action and hosted tier are roadmap items, not shipped
 
 <sub>no GPU · Needs Node.js 18+, yaml (optional, for YAML OpenAPI) · [Repo](https://github.com/raja0sama/vibex) · [▶️ Demo ↗](https://www.youtube.com/watch?v=SovgqAX7oSY) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vibex/)</sub>
-
-<a name="han"></a>
-### #&#8288;627 [han](https://github.com/testdouble/han) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 366 · MIT · Dec 2026</sub>
-
-**Coding agent plugins for planning, debugging, and review.**
-
-Han adds skills and specialist agents to Claude Code and Codex. Its planning skills write feature specifications, implementation plans, and work items that other skills can use for plan review and implementation.
-
-- **+** Claude Code installs the eight default plugins through one marketplace bundle.
-- **+** The coding, documentation, and other plugins can be installed individually.
-- **+** The GitHub plugin includes a skill for reviewing pull requests.
-- **−** Codex requires a separate install command for each of the eight default plugins.
-- **−** Publishing work items to Linear requires the optional plugin and a Linear MCP server.
-- **−** Support has no SLA, with a stated goal of responding to issues within two weeks.
-
-<sub>Needs Claude Code or Codex, Linear MCP server (for the optional Linear plugin) · [Repo](https://github.com/testdouble/han) · [📖 Docs ↗](https://github.com/testdouble/han/blob/main/docs/how-to/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/han/)</sub>
-
-<a name="verilog-generator"></a>
-### #&#8288;628 [verilog-generator](https://github.com/eriemon/verilog-generator) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 353 · Apache-2.0 · Dec 2026</sub>
-
-**Agent skill for writing and reviewing Verilog-2001 RTL with specs and waveforms.**
-
-An agent skill for Verilog-2001 work: generating synthesizable modules from a requirement, explaining existing RTL, adding semantic comments, and repairing designs from compiler, linter or simulator logs. For new modules it produces a spec and WaveDrom behavior preview to confirm before RTL is written. Reports keep static review, simulation, synthesis and hardware results separate, and checks that did not run are not reported as done.
-
-- **+** Preview step: module spec and WaveDrom waveform to confirm before RTL is generated
-- **+** Outputs .v source, <module>_spec.md, .json5/.svg waveforms and optional testbench scaffold
-- **+** Install scripts for Codex, Claude, Gemini and DeepSeek with dry-run and automatic backup
-- **+** Comment-only mode preserves RTL tokens and reports a verification result
-- **−** Verilog-2001 only; SystemVerilog is not mentioned as supported
-- **−** Simulation and synthesis need your own tools and testbench; none are bundled
-- **−** Published example check is static only, with no simulator or synthesis result
-
-<sub>no GPU · Needs AI coding agent (Codex, Claude, Gemini or DeepSeek), HDL simulator or synthesis tool (optional, for validation) · Models: Codex, Claude, Gemini, DeepSeek · [Repo](https://github.com/eriemon/verilog-generator) · [🌐 Site ↗](https://github.com/Eriemon/verilog-generator) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/verilog-generator/)</sub>
-
-<a name="lazyskills"></a>
-### #&#8288;629 [lazyskills](https://github.com/alvinunreal/lazyskills) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 341 · MIT · Nov 2026</sub>
-
-**Terminal UI for inspecting and repairing agent skills across coding agents.**
-
-LazySkills is a Go terminal UI that lists project, global, universal and agent-specific skills in one view and shows which agents (Claude Code, OpenCode, Codex, Cursor, Gemini CLI and others) can see each one. It flags broken installs such as missing SKILL.md, invalid frontmatter and broken symlinks. It also searches skills.sh and provides doctor, restore and find --json subcommands.
-
-- **+** Detects broken symlinks, bad frontmatter, missing lock entries and ghost agent skills
-- **+** Previews the exact command before install, update or remove; destructive actions need confirmation
-- **+** Read-only doctor --json and find --json output suit scripts and other agents
-- **+** restore reinstalls skills in project or global lock files that are missing on disk
-- **−** Updates are manual: it prints the upgrade command but does not self-update
-- **−** macOS binary is not notarized; quarantine flag may need clearing
-- **−** Skill discovery relies on skills.sh and GitHub sources
-- **−** Restore narrows but does not eliminate races with concurrent installs
-
-<sub>no GPU · Needs skills.sh, GitHub · [Repo](https://github.com/alvinunreal/lazyskills) · [🌐 Site ↗](https://lazyskills.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lazyskills/)</sub>
 
 <a name="mulch"></a>
 ### #&#8288;630 [mulch](https://github.com/jayminwest/mulch) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 341 · MIT · Nov 2026</sub>
@@ -11411,7 +11410,7 @@ An Agent Skills package, tested only with Claude Code, that records an animation
 <sub>GPU optional · Needs Bun 1.1+, ffmpeg (auto-installed), Playwright Chromium (auto-installed), Claude Code · Models: Claude Code · [Repo](https://github.com/niazmorshed2007/reanimate) · [▶️ Demo ↗](https://reanimate.niazmorshed.dev/demo.mp4) · [🌐 Site ↗](https://reanimate.niazmorshed.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/reanimate/)</sub>
 
 <a name="kotlin-footguns"></a>
-### #&#8288;638 [kotlin-footguns](https://github.com/maxrave-dev/kotlin-footguns) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · GPL-3.0 · Oct 2026</sub>
+### #&#8288;638 [kotlin-footguns](https://github.com/maxrave-dev/kotlin-footguns) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · GPL-3.0 · Oct 2026</sub>
 
 **Agent skills documenting 228 Kotlin and Compose Multiplatform pitfalls, with a scanner.**
 
@@ -11482,26 +11481,8 @@ A skill folder for coding agents that steers generated code away from common web
 
 <sub>no GPU · Needs Claude Code, Cursor, Codex, GitHub Copilot or Antigravity · Models: Any model used through a supported agent · [Repo](https://github.com/behisecc/vibesec-skill) · [🌐 Site ↗](https://vibesec.sh/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vibesec-skill/)</sub>
 
-<a name="ste80-humanizer"></a>
-### #&#8288;642 [ste80-humanizer](https://github.com/dodaios/ste80-humanizer) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (47) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Nov 2026</sub>
-
-**Agent skill that removes AI-writing tells and rewrites text in simple English.**
-
-A skill for Claude Code, Codex, Cursor and other agents that rewrites text in two passes. Pass 1 removes 26 AI-writing patterns from Wikipedia's catalog. Pass 2 applies 15 rules modeled on ASD-STE100 at about 80% strictness. It also ships a dependency-free Python linter, scripts/ste_check.py, that flags many of these patterns and compares a rewrite with its original.
-
-- **+** Installs via skills.sh for many agents, or as a Claude Code plugin
-- **+** Edits are reported by rule number (1 to 26, S1 to S15), so each change can be checked
-- **+** Standalone Python linter with no dependencies; --max-findings allows gradual CI adoption
-- **+** Three modes (default, light, strict STE) and optional matching of your own writing sample
-- **−** Built for English explanatory text; fiction and brand copy get Pass 1 only
-- **−** Not STE compliant: it does not include the official ASD-STE100 dictionary
-- **−** Checker is heuristic and does not verify meaning; rewrites still need reading
-- **−** Evals are four small cases; the README calls the results a hint, not proof
-
-<sub>no GPU · Needs Skills-compatible agent (Claude Code, Codex, Cursor and others), Python for the optional checker script, Node/npx for the skills.sh install · Models: Any model behind a skills-compatible agent · [Repo](https://github.com/dodaios/ste80-humanizer) · [🌐 Site ↗](https://skills.sh/Dodaios/ste80-humanizer) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ste80-humanizer/)</sub>
-
 <a name="mem9"></a>
-### #&#8288;643 [mem9](https://github.com/mem9-ai/mem9) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (45) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;642 [mem9](https://github.com/mem9-ai/mem9) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (45) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
 
 **Shared persistent memory server and plugins for coding agents.**
 
@@ -11519,7 +11500,7 @@ mem9 is a Go server (mnemo-server) that stores, searches, updates and deletes ag
 <sub>no GPU · Needs TiDB, PostgreSQL or db9, OpenAI-compatible LLM endpoint (optional, for smart ingest), Embedding provider (optional, or TiDB auto-embedding) · Models: OpenAI-compatible chat endpoints (default gpt-4o-mini), text-embedding-3-small (default embeddings), Cohere embed-multilingual-v3 via TiDB auto-embedding · port 8080 · [Repo](https://github.com/mem9-ai/mem9) · [🌐 Site ↗](https://mem9.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mem9/)</sub>
 
 <a name="hermes-official-plugins"></a>
-### #&#8288;644 [hermes-official-plugins](https://github.com/nousresearch/hermes-official-plugins) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (37) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 874 · MIT · Dec 2026</sub>
+### #&#8288;643 [hermes-official-plugins](https://github.com/nousresearch/hermes-official-plugins) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (37) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 875 · MIT · Dec 2026</sub>
 
 **Official plugins for Hermes Agent, installed from a reviewed catalog.**
 
@@ -11537,7 +11518,7 @@ Monorepo of Nous Research's first-party plugins for Hermes Agent, one directory 
 <sub>no GPU · Needs Hermes Agent, Node.js (some plugins), Blender 5.1+ (Blender plugin), Bubblewrap or Apptainer (terminal backends) · [Repo](https://github.com/nousresearch/hermes-official-plugins) · [📖 Docs ↗](https://hermes-agent.nousresearch.com/docs/) · [🌐 Site ↗](https://hermes-agent.nousresearch.com/docs/plugins) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hermes-official-plugins/)</sub>
 
 <a name="agnosticui"></a>
-### #&#8288;645 [agnosticui](https://github.com/agnosticui/agnosticui) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (35) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 834 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;644 [agnosticui](https://github.com/agnosticui/agnosticui) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (35) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 834 · Apache-2.0 · Nov 2026</sub>
 
 **Lit-based UI component library copied into your repo for React, Vue, Svelte or Lit.**
 
@@ -11555,7 +11536,7 @@ AgnosticUI v2 is a set of 55 accessible components written as Lit Web Components
 <sub>no GPU · Needs Node.js (npx) · [Repo](https://github.com/agnosticui/agnosticui) · [📖 Docs ↗](https://agnosticui.com/installation.html) · [🌐 Site ↗](https://agnosticui.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agnosticui/)</sub>
 
 <a name="codex-on-crack"></a>
-### #&#8288;646 [codex-on-crack](https://github.com/ethanplusai/codex-on-crack) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (35) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 827 · MIT · Oct 2026</sub>
+### #&#8288;645 [codex-on-crack](https://github.com/ethanplusai/codex-on-crack) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (35) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 827 · MIT · Oct 2026</sub>
 
 **Codex plugin that routes planning, building and review across multiple models.**
 
@@ -11573,7 +11554,7 @@ A Codex plugin set (crack-plan, crack-setup, crack) that lets the Codex model le
 <sub>no GPU · Needs Node.js 24.15+, Codex client with plugin support, Claude Code CLI (for Claude mode) · Models: Opus 5.5 (claude-opus-5-5), DeepSeek V4.1 Flash, Codex models, Codex Router models · [Repo](https://github.com/ethanplusai/codex-on-crack) · [📖 Docs ↗](https://github.com/ethanplusai/codex-on-crack/blob/main/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codex-on-crack/)</sub>
 
 <a name="plinth"></a>
-### #&#8288;647 [plinth](https://github.com/jabrena/plinth) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 470 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;646 [plinth](https://github.com/jabrena/plinth) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 470 · Apache-2.0 · Dec 2026</sub>
 
 **Agent skills, commands and subagents for Java enterprise development.**
 
@@ -11590,26 +11571,26 @@ Plinth is a library of 125 skills, 14 commands and 9 agents that add Java-specif
 
 <sub>no GPU · Needs Node.js (npx skills), OpenSpec CLI, GitHub Issues, Jira or Azure DevOps · Models: Cursor, Claude Code, Codex, GitHub Copilot · [Repo](https://github.com/jabrena/plinth) · [🌐 Site ↗](https://jabrena.github.io/plinth/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/plinth/)</sub>
 
-<a name="memstack"></a>
-### #&#8288;648 [memstack](https://github.com/cwinvestments/memstack) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 433 · MIT · Nov 2026</sub>
+<a name="lazyskills"></a>
+### #&#8288;647 [lazyskills](https://github.com/alvinunreal/lazyskills) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 341 · MIT · Nov 2026</sub>
 
-**Skill library and MCP skill loader for Claude Code, with free and Pro tiers.**
+**Terminal UI for inspecting and repairing agent skills across coding agents.**
 
-MemStack is a Claude Code plugin that ships 131 skills covering deployment, security audits, databases and content, loaded on demand through a Python MCP server (memstack-skill-loader on PyPI). The free base has 87 skills, SQLite-backed memory with vector search, hooks for commit safety and secret scanning, and a token-compression proxy. The other 44 skills are Pro-only and require a license key.
+LazySkills is a Go terminal UI that lists project, global, universal and agent-specific skills in one view and shows which agents (Claude Code, OpenCode, Codex, Cursor, Gemini CLI and others) can see each one. It flags broken installs such as missing SKILL.md, invalid frontmatter and broken symlinks. It also searches skills.sh and provides doctor, restore and find --json subcommands.
 
-- **+** Skills load on demand through MCP, so only the matching skill enters context
-- **+** 87 free skills plus persistent SQLite memory with semantic search
-- **+** Deterministic hooks for commit safety, build verification and secret scanning
-- **+** Includes a doctor command to check the loader install
-- **−** 44 of 131 skills are license-gated and downloaded from the vendor's server
-- **−** Four-step install across Claude Code and terminal; Python path mismatches are a common failure
-- **−** Works only with Claude Code
-- **−** Many skills target a specific stack (Next.js, Supabase, Railway)
+- **+** Detects broken symlinks, bad frontmatter, missing lock entries and ghost agent skills
+- **+** Previews the exact command before install, update or remove; destructive actions need confirmation
+- **+** Read-only doctor --json and find --json output suit scripts and other agents
+- **+** restore reinstalls skills in project or global lock files that are missing on disk
+- **−** Updates are manual: it prints the upgrade command but does not self-update
+- **−** macOS binary is not notarized; quarantine flag may need clearing
+- **−** Skill discovery relies on skills.sh and GitHub sources
+- **−** Restore narrows but does not eliminate races with concurrent installs
 
-<sub>no GPU · Needs Claude Code, Python, memstack-skill-loader (PyPI), Pro license key (optional) · Models: Claude · [Repo](https://github.com/cwinvestments/memstack) · [🌐 Site ↗](https://memstack.pro) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/memstack/)</sub>
+<sub>no GPU · Needs skills.sh, GitHub · [Repo](https://github.com/alvinunreal/lazyskills) · [🌐 Site ↗](https://lazyskills.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lazyskills/)</sub>
 
 <a name="jev-gateway"></a>
-### #&#8288;649 [jev-gateway](https://github.com/vinilana/jev-gateway) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 327 · MIT · Nov 2026</sub>
+### #&#8288;648 [jev-gateway](https://github.com/vinilana/jev-gateway) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 327 · MIT · Nov 2026</sub>
 
 **Local proxy that lets TypeSafe's Jev model pick tool calls for coding agents.**
 
@@ -11627,7 +11608,7 @@ jev-gateway is a Node.js local proxy that sits between coding agents (Codex, Cla
 <sub>no GPU · Needs Node.js 22.15+, Jev API key (TypeSafe, OpenRouter, Vercel AI Gateway or OpenCode Zen), An LLM upstream (OpenAI, ChatGPT, Anthropic or Gemini) · Models: Jev (jev-latest, jev-1.14), OpenAI Responses and Chat Completions APIs, Anthropic API, Google Gemini API · port 8790 · [Repo](https://github.com/vinilana/jev-gateway) · [📖 Docs ↗](https://docs.typesafe.ai/introduction) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jev-gateway/)</sub>
 
 <a name="qa-skills"></a>
-### #&#8288;650 [qa-skills](https://github.com/petrkindlmann/qa-skills) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 325 · MIT · Nov 2026</sub>
+### #&#8288;649 [qa-skills](https://github.com/petrkindlmann/qa-skills) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 327 · MIT · Nov 2026</sub>
 
 **Software testing skills for coding agents.**
 
@@ -11643,7 +11624,7 @@ QA Skills gives Claude Code, Codex, Cursor and other Agent Skills hosts 50 skill
 <sub>Needs Agent Skills-compatible host, npm for the local runner · [Repo](https://github.com/petrkindlmann/qa-skills) · [📖 Docs ↗](https://github.com/petrkindlmann/qa-skills/blob/509c87d7fa44c151355f67d67953d9929177a1e9/docs/QA-RUNNER.md) · [🌐 Site ↗](https://qa-skills.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/qa-skills/)</sub>
 
 <a name="codex-trajectory"></a>
-### #&#8288;651 [codex-trajectory](https://github.com/icesixgod/codex-trajectory) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 253 · MIT · Nov 2026</sub>
+### #&#8288;650 [codex-trajectory](https://github.com/icesixgod/codex-trajectory) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 253 · MIT · Nov 2026</sub>
 
 **Codex desktop plugin that shows task timelines, timing and token usage.**
 
@@ -11661,7 +11642,7 @@ Codex Trajectory is a plugin for Codex desktop that reads local task logs and re
 <sub>no GPU · Needs Codex desktop, uv · [Repo](https://github.com/icesixgod/codex-trajectory) · [📖 Docs ↗](https://github.com/icesixgod/codex-trajectory/blob/master/docs/interface.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codex-trajectory/)</sub>
 
 <a name="intent-driven-template"></a>
-### #&#8288;652 [intent-driven-template](https://github.com/intent-driven-dev/intent-driven-template) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 241 · MIT · Nov 2026</sub>
+### #&#8288;651 [intent-driven-template](https://github.com/intent-driven-dev/intent-driven-template) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 241 · MIT · Nov 2026</sub>
 
 **OpenSpec template for spec-driven development with several coding-agent CLIs.**
 
@@ -11679,7 +11660,7 @@ A repository template that preconfigures OpenSpec with a bundled intent-driven s
 <sub>no GPU · Needs OpenSpec 2.0+, OpenCode 2.0+, Codex CLI, GitHub Copilot CLI, or Claude Code · Models: Any model available in the chosen agent CLI · [Repo](https://github.com/intent-driven-dev/intent-driven-template) · [🌐 Site ↗](https://intent-driven.dev/blog/2026/05/10/spec-driven-development-openspec-opencode/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/intent-driven-template/)</sub>
 
 <a name="agentlint"></a>
-### #&#8288;653 [agentlint](https://github.com/mauhpr/agentlint) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 230 · MIT · Nov 2026</sub>
+### #&#8288;652 [agentlint](https://github.com/mauhpr/agentlint) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 231 · MIT · Nov 2026</sub>
 
 **Hook-based rule checker for coding agent file writes and commands.**
 
@@ -11697,7 +11678,7 @@ AgentLint hooks into coding agents (Claude Code, Codex, Cursor, Gemini CLI, Cont
 <sub>no GPU · Needs Python 3.11+, pipx or uv · [Repo](https://github.com/mauhpr/agentlint) · [▶️ Demo ↗](https://mauhpr.github.io/agentlint/media/agentlint-demo.mp4) · [📖 Docs ↗](https://mauhpr.github.io/agentlint/quickstart/) · [🌐 Site ↗](https://mauhpr.github.io/agentlint/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agentlint/)</sub>
 
 <a name="base"></a>
-### #&#8288;654 [iblai/base](https://github.com/iblai/base) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 221 · MIT · Dec 2026</sub>
+### #&#8288;653 [iblai/base](https://github.com/iblai/base) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 218 · MIT · Dec 2026</sub>
 
 **Agent skills that scaffold Next.js apps on the hosted ibl.ai platform.**
 
@@ -11715,7 +11696,7 @@ A set of 164 skills (63 UI, 67 REST API) installed into Claude Code, Codex, Curs
 <sub>no GPU · Needs ibl.ai hosted platform (iblai.app), Node.js / npx, Next.js · [Repo](https://github.com/iblai/base) · [🌐 Site ↗](https://ibl.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/base/)</sub>
 
 <a name="improve"></a>
-### #&#8288;655 [improve](https://github.com/shadcn/improve) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Sep 2026</sub>
+### #&#8288;654 [improve](https://github.com/shadcn/improve) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Sep 2026</sub>
 
 **Agent skill that audits a codebase and writes plans for cheaper agents to run.**
 
@@ -11733,7 +11714,7 @@ An Agent Skills-format skill, invoked as /improve, that maps a repo, runs parall
 <sub>no GPU · Needs Agent Skills-compatible coding agent, Node.js (npx) for install, git, GitHub (optional, for --issues) · [Repo](https://github.com/shadcn/improve) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/improve/)</sub>
 
 <a name="replica-skill"></a>
-### #&#8288;656 [replica-skill](https://github.com/jakeschincariol/replica-skill) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: weak (9) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Oct 2026</sub>
+### #&#8288;655 [replica-skill](https://github.com/jakeschincariol/replica-skill) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: weak (9) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Oct 2026</sub>
 
 **Claude skills that reverse-engineer, rebuild and launch a clone of an app.**
 
@@ -11751,7 +11732,7 @@ Eleven Claude skills run in sequence: recon, architecture, design, build, backen
 <sub>no GPU · Needs Claude (Claude Code or chat), Python 3.8+ · Models: Claude · [Repo](https://github.com/jakeschincariol/replica-skill) · [🌐 Site ↗](https://opusjake.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/replica-skill/)</sub>
 
 <a name="ag-kit"></a>
-### #&#8288;657 [ag-kit](https://github.com/vudovn/ag-kit) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: widely used (82) · Freshness: active (98) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · MIT · Aug 2026</sub>
+### #&#8288;656 [ag-kit](https://github.com/vudovn/ag-kit) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: widely used (82) · Freshness: active (98) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · MIT · Aug 2026</sub>
 
 **Rules, skills, agents and workflows for Google Antigravity projects.**
 
@@ -11769,7 +11750,7 @@ AG Kit installs an `.agents/` workspace into a project with 20 specialist agent 
 <sub>no GPU · Docker · Needs Node.js 22+, Python 3.10+, Git, Google Antigravity · [Repo](https://github.com/vudovn/ag-kit) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ag-kit/)</sub>
 
 <a name="claude-animated-shorts"></a>
-### #&#8288;658 [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · MIT · Nov 2026</sub>
+### #&#8288;657 [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Nov 2026</sub>
 
 **Claude skill for rendering 60-second 3D-style animated vertical shorts with Remotion.**
 
@@ -11787,7 +11768,7 @@ A Claude Code skill that guides the agent through topic, script, voice, shot pla
 <sub>Needs Claude Code, Remotion, @remotion/three, Node, Python 3, ffmpeg · Models: Claude · [Repo](https://github.com/mromidev/claude-animated-shorts) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-animated-shorts/)</sub>
 
 <a name="scroll-craft"></a>
-### #&#8288;659 [scroll-craft](https://github.com/nateherkai/scroll-craft) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: weak (18) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Sep 2026</sub>
+### #&#8288;658 [scroll-craft](https://github.com/nateherkai/scroll-craft) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: weak (18) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Sep 2026</sub>
 
 **Agent skill for building scroll-driven websites with a design standard.**
 
@@ -11805,7 +11786,7 @@ scroll-craft is a skill for Codex, Claude Code or other coding agents that build
 <sub>no GPU · Needs Node 18+, ffmpeg (full build), playwright-core, Chrome, KIE_AI_API_KEY (optional) · Models: Codex, Claude Code · [Repo](https://github.com/nateherkai/scroll-craft) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/scroll-craft/)</sub>
 
 <a name="demolab"></a>
-### #&#8288;660 [demolab](https://github.com/google-gemini/demolab) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: weak (19) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;659 [demolab](https://github.com/google-gemini/demolab) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: weak (19) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · Apache-2.0 · Nov 2026</sub>
 
 **Agent skills for deep research and frontend design, from the Gemini team.**
 
@@ -11823,7 +11804,7 @@ A collection of two agent skills: deep-research, which spawns parallel subagents
 <sub>no GPU · Needs npx (Node.js), A coding agent: Claude Code, Cursor, Codex or Antigravity · Models: Gemini 4 · [Repo](https://github.com/google-gemini/demolab) · [📖 Docs ↗](https://aistudio.google.com/docs/coding-agents.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/demolab/)</sub>
 
 <a name="tstack"></a>
-### #&#8288;661 [tstack](https://github.com/t3dotgg/tstack) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · MIT · Dec 2026</sub>
+### #&#8288;660 [tstack](https://github.com/t3dotgg/tstack) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Dec 2026</sub>
 
 **Agent skills that take a change to a merged PR in Claude Code or Codex.**
 
@@ -11841,7 +11822,7 @@ A set of nine skill folders you copy into ~/.claude/skills or ~/.codex/skills. T
 <sub>no GPU · Needs GitHub CLI (gh), python3, Claude Code or Codex, T3 Code (optional, for delegate_task) · Models: Claude Code, Codex, GPT Sol · [Repo](https://github.com/t3dotgg/tstack) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tstack/)</sub>
 
 <a name="effective-html"></a>
-### #&#8288;662 [effective-html](https://github.com/plannotator/effective-html) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: weak (21) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Oct 2026</sub>
+### #&#8288;661 [effective-html](https://github.com/plannotator/effective-html) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: weak (21) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Oct 2026</sub>
 
 **Agent skills that generate self-contained HTML wireframes, prototypes, plans and diagrams.**
 
@@ -11859,7 +11840,7 @@ A collection of eight skills for coding agents that produce single-file HTML art
 <sub>no GPU · Needs npx (skills CLI), Claude Code or Codex · [Repo](https://github.com/plannotator/effective-html) · [📖 Docs ↗](https://docs.plannotator.ai/learn/code-context/html-wireframes-and-prototypes-for-coding-agents) · [🌐 Site ↗](https://www.effectivehtml.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/effective-html/)</sub>
 
 <a name="claudeanimationbase"></a>
-### #&#8288;663 [claudeanimationbase](https://github.com/johnheibel/claudeanimationbase) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · MIT · Sep 2026</sub>
+### #&#8288;662 [claudeanimationbase](https://github.com/johnheibel/claudeanimationbase) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · MIT · Sep 2026</sub>
 
 **p5.js starter and guide for having Claude Code animate a character video.**
 
@@ -11877,7 +11858,7 @@ A JavaScript kit with a reusable character (Clawd), p5.js and p5.brush painting 
 <sub>GPU optional · Needs Node.js, Google Chrome, ffmpeg, p5.js, p5.brush · Models: Claude Opus 5.5 · [Repo](https://github.com/johnheibel/claudeanimationbase) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claudeanimationbase/)</sub>
 
 <a name="aiox-core"></a>
-### #&#8288;664 [aiox-core](https://github.com/synkraai/aiox-core) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (64) · Freshness: active (94) · Maintenance: weak (22) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · custom license · Aug 2026</sub>
+### #&#8288;663 [aiox-core](https://github.com/synkraai/aiox-core) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (64) · Freshness: active (94) · Maintenance: weak (22) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · custom license · Aug 2026</sub>
 
 **Role-based agent personas and workflows for Claude Code, Codex and Gemini CLI.**
 
@@ -11895,7 +11876,7 @@ AIOX is an npm CLI (`npx aiox-core init` or `install`) that writes role-based ag
 <sub>no GPU · Compose · Needs Node.js >=18 (v20+ recommended), npm >=9, Claude Code, Codex CLI, Gemini CLI, Cursor or Copilot, GitHub CLI (optional) · [Repo](https://github.com/synkraai/aiox-core) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aiox-core/)</sub>
 
 <a name="yao-meta-skill"></a>
-### #&#8288;665 [yao-meta-skill](https://github.com/yaojingang/yao-meta-skill) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Nov 2026</sub>
+### #&#8288;664 [yao-meta-skill](https://github.com/yaojingang/yao-meta-skill) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Nov 2026</sub>
 
 **Agent skill that creates, evaluates, packages and governs other agent skills.**
 
@@ -11913,7 +11894,7 @@ yao-meta-skill is a skill for Codex, Claude and other agents that turns workflow
 <sub>no GPU · Needs Python 3, Node.js (npx skills CLI), GitHub (update check, benchmark scan) · Models: OpenAI Codex, Claude, Agent Skills compatible agents, VS Code, WorkBuddy · [Repo](https://github.com/yaojingang/yao-meta-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yao-meta-skill/)</sub>
 
 <a name="maggy"></a>
-### #&#8288;666 [maggy](https://github.com/alinaqi/maggy) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: known (31) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 712 · MIT · Nov 2026</sub>
+### #&#8288;665 [maggy](https://github.com/alinaqi/maggy) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: known (31) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 712 · MIT · Nov 2026</sub>
 
 **Config pack and local router that adds TDD gates and memory to Claude Code.**
 
@@ -11931,7 +11912,7 @@ Claude Bootstrap installs skills, hooks, rules and templates into ~/.claude/ so 
 <sub>Needs Claude Code, Python 3.11+, Docker or OrbStack (optional, Polyphony), GITHUB_TOKEN / ANTHROPIC_API_KEY (optional) · Models: Claude Sonnet, Claude Opus, DeepSeek, Kimi, Gemini · port 8080 · [Repo](https://github.com/alinaqi/maggy) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/maggy/)</sub>
 
 <a name="prd-taskmaster"></a>
-### #&#8288;667 [prd-taskmaster](https://github.com/anombyte93/prd-taskmaster) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 613 · MIT · Nov 2026</sub>
+### #&#8288;666 [prd-taskmaster](https://github.com/anombyte93/prd-taskmaster) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 613 · MIT · Nov 2026</sub>
 
 **Claude Code plugin that turns a goal into a graded PRD and verified tasks.**
 
@@ -11947,6 +11928,24 @@ A Claude Code skill and plugin that interviews you about a goal, writes a PRD sc
 - **−** Cost-savings figures are estimates, not measured results
 
 <sub>no GPU · Needs Python 3.11+, Claude Code, task-master-ai >= 0.43.0 (optional), Codex CLI (optional), Gemini CLI (optional) · Models: Claude, Codex, Gemini · [Repo](https://github.com/anombyte93/prd-taskmaster) · [🌐 Site ↗](https://atlas-ai.au) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/prd-taskmaster/)</sub>
+
+<a name="memstack"></a>
+### #&#8288;667 [memstack](https://github.com/cwinvestments/memstack) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 433 · MIT · Nov 2026</sub>
+
+**Skill library and MCP skill loader for Claude Code, with free and Pro tiers.**
+
+MemStack is a Claude Code plugin that ships 131 skills covering deployment, security audits, databases and content, loaded on demand through a Python MCP server (memstack-skill-loader on PyPI). The free base has 87 skills, SQLite-backed memory with vector search, hooks for commit safety and secret scanning, and a token-compression proxy. The other 44 skills are Pro-only and require a license key.
+
+- **+** Skills load on demand through MCP, so only the matching skill enters context
+- **+** 87 free skills plus persistent SQLite memory with semantic search
+- **+** Deterministic hooks for commit safety, build verification and secret scanning
+- **+** Includes a doctor command to check the loader install
+- **−** 44 of 131 skills are license-gated and downloaded from the vendor's server
+- **−** Four-step install across Claude Code and terminal; Python path mismatches are a common failure
+- **−** Works only with Claude Code
+- **−** Many skills target a specific stack (Next.js, Supabase, Railway)
+
+<sub>no GPU · Needs Claude Code, Python, memstack-skill-loader (PyPI), Pro license key (optional) · Models: Claude · [Repo](https://github.com/cwinvestments/memstack) · [🌐 Site ↗](https://memstack.pro) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/memstack/)</sub>
 
 <a name="audio-plugin-coder"></a>
 ### #&#8288;668 [audio-plugin-coder](https://github.com/noizefield/audio-plugin-coder) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 382 · MIT · Dec 2026</sub>
@@ -11967,7 +11966,7 @@ Audio Plugin Coder is a repo of slash commands, skills, rules and an `apc` Node.
 <sub>no GPU · Needs Node.js 18+, Git, Python 3.8+, CMake 3.22+, JUCE 9, pluginval, C++ toolchain (VS 2022, Xcode or GCC 9+), LLM coding agent · Models: Codex, Claude Code, Cursor, OpenCode, Kilo · port 4872 · [Repo](https://github.com/noizefield/audio-plugin-coder) · [📖 Docs ↗](https://github.com/Noizefield/audio-plugin-coder/tree/main/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/audio-plugin-coder/)</sub>
 
 <a name="vbsec"></a>
-### #&#8288;669 [vbsec](https://github.com/tanviet12/vbsec) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 368 · MIT · Nov 2026</sub>
+### #&#8288;669 [vbsec](https://github.com/tanviet12/vbsec) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 370 · MIT · Nov 2026</sub>
 
 **Security scanning skill for Claude Code, Codex and Antigravity.**
 
@@ -12001,7 +12000,7 @@ GolemBot connects Cursor, Claude Code, OpenCode, and Codex to seven messaging pl
 <sub>Docker + Compose · Needs Node.js 18 or later, Cursor, Claude Code, OpenCode, or Codex · Models: anthropic/claude-sonnet-4 · port 3000 · [Repo](https://github.com/0xranx/golembot) · [📖 Docs ↗](https://0xranx.github.io/golembot/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/golembot/)</sub>
 
 <a name="spellbook"></a>
-### #&#8288;671 [spellbook](https://github.com/majiayu000/spellbook) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 303 · MIT · Nov 2026</sub>
+### #&#8288;671 [spellbook](https://github.com/majiayu000/spellbook) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 304 · MIT · Nov 2026</sub>
 
 **Skill library for Claude Code and Codex.**
 
@@ -12214,7 +12213,7 @@ Lynkr is a Node.js gateway that sits between tools like Claude Code, Cursor, Cod
 <sub>GPU optional · Docker + Compose · Needs Node.js 20+, Ollama (optional, for local models), Graphify (optional) · Models: Ollama, llama.cpp (GGUF), LM Studio, OpenRouter, AWS Bedrock · port 8081 · [Repo](https://github.com/fast-editor/lynkr) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lynkr/)</sub>
 
 <a name="posit-dev-skills"></a>
-### #&#8288;683 [posit-dev/skills](https://github.com/posit-dev/skills) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 582 · MIT · Nov 2026</sub>
+### #&#8288;683 [posit-dev/skills](https://github.com/posit-dev/skills) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 583 · MIT · Nov 2026</sub>
 
 **Agent Skills for R, Shiny, Quarto, GitHub PRs and Posit Connect work.**
 
@@ -12304,7 +12303,7 @@ cship renders a statusline for Claude Code from the session's JSON feed, showing
 <sub>no GPU · Needs Claude Code, Starship (optional, for passthrough modules), libsecret-tools (optional, Linux keyring fallback), Rust toolchain (only for cargo install) · Models: Claude · [Repo](https://github.com/stephenleo/cship) · [📖 Docs ↗](https://cship.dev) · [🌐 Site ↗](https://cship.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cship/)</sub>
 
 <a name="charles-skills"></a>
-### #&#8288;688 [charles-skills](https://github.com/lemonface0309/charles-skills) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 427 · MIT · Dec 2026</sub>
+### #&#8288;688 [charles-skills](https://github.com/lemonface0309/charles-skills) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 430 · MIT · Dec 2026</sub>
 
 **Agent skill collection for UI design, app audits and reel editing.**
 
@@ -12496,8 +12495,26 @@ Markdown rule sets for coding agents, each based on a book such as Clean Code, R
 
 <sub>no GPU · Needs Node.js with npm (for npx skills CLI) · Models: Codex, Cursor, Claude Code, GitHub Copilot · [Repo](https://github.com/ciembor/agent-rules-books) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-rules-books/)</sub>
 
+<a name="pixel2motion"></a>
+### #&#8288;699 [pixel2motion](https://github.com/nolangz/pixel2motion) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (61) · Freshness: active (94) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Aug 2026</sub>
+
+**Codex and Claude skill that turns raster logos into animated SVG and HTML.**
+
+Pixel2Motion is a Codex and Claude skill that fits a PNG, JPG or WebP logo to a smooth, semantically structured SVG, then authors CSS motion on top of it. It exports a dependency-free HTML showcase plus QA artifacts: fit overlays, motion frame strips and continuity probes. The workflow runs through Python scripts, with Playwright and Chromium for rendering.
+
+- **+** Vector fit is checked against the source with overlays and IoU, and smoothness is a hard gate
+- **+** Outputs separate SVG ids, motion.css and a standalone HTML page with replay and speed control
+- **+** Deterministic frame capture and continuity probes give reviewable motion QA evidence
+- **+** Live interactive demo on GitHub Pages and example before/after GIFs
+- **−** Requires Python 3.10+, Pillow, numpy, Playwright and Chromium installed locally
+- **−** README publishing checklist says to add a LICENSE file, though MIT was detected
+- **−** Aimed at single logos; no batch or API workflow is described
+- **−** README promotes a commercial service for more polished output
+
+<sub>no GPU · Needs Python 3.10+, Pillow, numpy, Playwright, Chrome or Chromium · Models: Codex, Claude · [Repo](https://github.com/nolangz/pixel2motion) · [▶️ Demo ↗](https://nolangz.github.io/pixel2motion/) · [📖 Docs ↗](https://github.com/nolangz/pixel2motion/blob/main/SKILL.md) · [🌐 Site ↗](https://www.pixel2motion.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pixel2motion/)</sub>
+
 <a name="deep-research-skills"></a>
-### #&#8288;699 [deep-research-skills](https://github.com/weizhena/deep-research-skills) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (60) · Freshness: active (95) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Aug 2026</sub>
+### #&#8288;700 [deep-research-skills](https://github.com/weizhena/deep-research-skills) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (60) · Freshness: active (95) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Aug 2026</sub>
 
 **Research workflow skills for Claude Code, OpenCode and Codex.**
 
@@ -12515,7 +12532,7 @@ A set of skills and sub-agent definitions that run a human-in-the-loop research 
 <sub>no GPU · Needs Claude Code, OpenCode or Codex, pyyaml, OPENCODE_ENABLE_EXA=1 (OpenCode) · Models: Claude Code models, OpenCode (default gpt-5.4), Codex · [Repo](https://github.com/weizhena/deep-research-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/deep-research-skills/)</sub>
 
 <a name="ai-animation"></a>
-### #&#8288;700 [ai_animation](https://github.com/unclecheng-li/ai_animation) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Oct 2026</sub>
+### #&#8288;701 [ai_animation](https://github.com/unclecheng-li/ai_animation) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Oct 2026</sub>
 
 **Agent Skills that generate single-file HTML animations, slides and diagrams.**
 
@@ -12533,7 +12550,7 @@ A collection of 17 Agent Skills for Claude Code, Cursor and WorkBuddy. Each skil
 <sub>Needs Claude Code, Cursor or WorkBuddy agent, Node.js (optional, for dynamic-archify renderer) · [Repo](https://github.com/unclecheng-li/ai_animation) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-animation/)</sub>
 
 <a name="cc-thinking-skills"></a>
-### #&#8288;701 [cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (53) · Freshness: active (92) · Maintenance: weak (17) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Aug 2026</sub>
+### #&#8288;702 [cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (53) · Freshness: active (92) · Maintenance: weak (17) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Aug 2026</sub>
 
 **28 Agent Skills that give coding agents structured reasoning procedures.**
 
@@ -12551,7 +12568,7 @@ A catalog of 28 Agent Skills, each a SKILL.md procedure for a reasoning method s
 <sub>no GPU · Needs Node.js, npx skills CLI · [Repo](https://github.com/tjboudreaux/cc-thinking-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cc-thinking-skills/)</sub>
 
 <a name="code-animation-prompts"></a>
-### #&#8288;702 [code-animation-prompts](https://github.com/xiaoyecodes/code-animation-prompts) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Nov 2026</sub>
+### #&#8288;703 [code-animation-prompts](https://github.com/xiaoyecodes/code-animation-prompts) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Nov 2026</sub>
 
 **Skill and library of 341 style prompts for code-generated animations.**
 
@@ -12567,23 +12584,6 @@ A collection of 341 Markdown style prompts (particles, ink wash, paper-cut, comi
 - **−** README and prompts are mainly in Chinese
 
 <sub>no GPU · Needs Python 3.10+, Git, Playwright, Chromium, FFmpeg · Models: Claude Code, Codex · [Repo](https://github.com/xiaoyecodes/code-animation-prompts) · [📖 Docs ↗](https://github.com/XiaoyeCodes/code-animation-prompts/blob/main/docs/INSTALL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/code-animation-prompts/)</sub>
-
-<a name="gamefactory-3a"></a>
-### #&#8288;703 [gamefactory-3a](https://github.com/opendcai/gamefactory-3a) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
-
-**Agent skills and pipelines that generate game assets and engine code.**
-
-A set of agent skills and Python pipelines that a coding agent (Codex, Claude Code, Gemini CLI) uses to turn a game requirement into assets and engine-specific code. Pipelines cover image, 3D object and scene, motion, audio and CG video generation, plus gameplay and UI code for UE5, Blender, Unity, Godot 4 and three.js. The agent starts from agent_skills/setting_overview.md.
-
-- **+** Covers five engines: UE5, Blender, Unity, Godot 4 and three.js, with per-engine API context
-- **+** One framework spans image, 3D, motion, audio and CG-video asset generation
-- **+** Works with any coding agent that reads the skill files, including Codex and Claude Code
-- **+** CPU-only smoke harness lets contributors test wrappers before downloading model weights
-- **−** Demos rely on external tools such as Meshy, Mixamo and Hunyuan3D; setup for each is not described
-- **−** No Docker image or release; per-asset environments are set up through separate scripts
-- **−** Third-party model and asset licenses vary and must be checked before shipping
-
-<sub>Needs Coding agent (Codex, Claude Code or Gemini CLI), UE5, Blender, Unity, Godot 4 or three.js, Meshy, Hunyuan3D, Mixamo · Models: Meshy, Hunyuan3D, Puppeteer, MoMask, MiniMax H3 · [Repo](https://github.com/opendcai/gamefactory-3a) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gamefactory-3a/)</sub>
 
 <a name="copilot-prompts"></a>
 ### #&#8288;704 [copilot-prompts](https://github.com/pnp/copilot-prompts) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 919 · MIT · Nov 2026</sub>
@@ -12676,7 +12676,7 @@ A marketplace of 40 plugins that give coding agents SAP knowledge: CAP, Fiori, S
 <sub>no GPU · Needs Claude Code, Codex or another skills-compatible agent, Node.js (npx) · [Repo](https://github.com/secondsky/sap-skills) · [🌐 Site ↗](https://sap-ai-skills.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sap-skills/)</sub>
 
 <a name="claude-code-rails-upgrade-skill"></a>
-### #&#8288;709 [claude-code_rails-upgrade-skill](https://github.com/ombulabs/claude-code_rails-upgrade-skill) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 415 · MIT · Nov 2026</sub>
+### #&#8288;709 [claude-code_rails-upgrade-skill](https://github.com/ombulabs/claude-code_rails-upgrade-skill) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 416 · MIT · Nov 2026</sub>
 
 **Claude Code skill that plans sequential Rails upgrades from 2.3 to 8.1.**
 
@@ -12712,7 +12712,7 @@ An installable skill (via `npx skills add`) that turns prompts, SOPs, transcript
 <sub>no GPU · Needs Node.js 18+, npx, Python 3.9+, GitHub CLI (for publishing), skills.sh, SkillsMP · [Repo](https://github.com/joeseesun/qiaomu-meta-skill) · [🌐 Site ↗](https://qiaomu.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/qiaomu-meta-skill/)</sub>
 
 <a name="gtm-cofounder"></a>
-### #&#8288;711 [gtm-cofounder](https://github.com/aidevgtm/gtm-cofounder) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 348 · MIT · Nov 2026</sub>
+### #&#8288;711 [gtm-cofounder](https://github.com/aidevgtm/gtm-cofounder) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 349 · MIT · Nov 2026</sub>
 
 **Agent skills that walk founders through developer-tool go-to-market strategy.**
 
@@ -12765,26 +12765,8 @@ Researcher is a single Markdown skill for Claude Code, Copilot CLI and Cursor. A
 
 <sub>no GPU · Needs git, Claude Code, GitHub Copilot CLI or Cursor · [Repo](https://github.com/krzysztofdudek/researcherskill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/researcherskill/)</sub>
 
-<a name="codex-plugin-cc"></a>
-### #&#8288;714 [codex-plugin-cc](https://github.com/openai/codex-plugin-cc) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: widely used (96) · Freshness: active (84) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 36k · Apache-2.0 · Jul 2026</sub>
-
-**Claude Code plugin that runs Codex reviews and delegates tasks.**
-
-A Claude Code plugin that adds slash commands for running Codex code reviews and handing tasks to Codex without leaving Claude Code. It wraps the local Codex CLI and app server, so it reuses your existing Codex login, config.toml and base URL settings. Background jobs can be tracked and cancelled, and sessions can be resumed in Codex.
-
-- **+** Reuses local Codex CLI auth and config.toml; no separate runtime
-- **+** Read-only /codex:review and steerable /codex:adversarial-review with --base <ref>
-- **+** Background jobs via /codex:status, /codex:result and /codex:cancel
-- **+** Sessions can be continued in Codex with codex resume <session-id>
-- **−** Requires Claude Code plus a ChatGPT subscription or OpenAI API key
-- **−** Usage counts against Codex limits; optional review gate can drain them quickly
-- **−** Multi-file reviews and rescue tasks can run long
-- **−** /codex:transfer needs a Codex version that supports session import
-
-<sub>no GPU · Needs Claude Code, Codex CLI (@openai/codex), Node.js 18.18+, ChatGPT account or OpenAI API key · Models: OpenAI Codex models (e.g. gpt-5.4-mini, gpt-5.3-codex-spark) · safety checks passed 11 of 12 · [Repo](https://github.com/openai/codex-plugin-cc) · [📖 Docs ↗](https://developers.openai.com/codex/app-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codex-plugin-cc/)</sub>
-
 <a name="appllama-skills"></a>
-### #&#8288;715 [appllama-skills](https://github.com/appllama/appllama-skills) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Nov 2026</sub>
+### #&#8288;714 [appllama-skills](https://github.com/appllama/appllama-skills) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Nov 2026</sub>
 
 **Agent skills for building native-feeling Expo and React Native apps.**
 
@@ -12802,7 +12784,7 @@ Two agent skills installed via `npx skills`: one researches top-grossing mobile 
 <sub>no GPU · Needs Appllama MCP (https://mcp.appllama.io/mcp, Pro plan), Node.js (npx), iOS simulator, Expo / React Native · Models: Claude Code, Cursor, Codex · [Repo](https://github.com/appllama/appllama-skills) · [📖 Docs ↗](https://appllama.io/mcp) · [🌐 Site ↗](https://appllama.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/appllama-skills/)</sub>
 
 <a name="openagentscontrol"></a>
-### #&#8288;716 [openagentscontrol](https://github.com/darrenhinde/openagentscontrol) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (75) · Freshness: active (89) · Maintenance: weak (21) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · MIT · Oct 2026</sub>
+### #&#8288;715 [openagentscontrol](https://github.com/darrenhinde/openagentscontrol) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (75) · Freshness: active (89) · Maintenance: weak (21) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · MIT · Oct 2026</sub>
 
 **Approval-gated agents and context files for OpenCode that follow your coding patterns.**
 
@@ -12820,7 +12802,7 @@ OpenAgents Control adds markdown-defined agents (OpenAgent, OpenCoder, SystemBui
 <sub>no GPU · Needs OpenCode CLI, Bash 3.2+, Git · Models: Claude, GPT, Gemini, MiniMax, Local models · [Repo](https://github.com/darrenhinde/openagentscontrol) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openagentscontrol/)</sub>
 
 <a name="animate"></a>
-### #&#8288;717 [animate](https://github.com/cth9191/animate) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Oct 2026</sub>
+### #&#8288;716 [animate](https://github.com/cth9191/animate) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Oct 2026</sub>
 
 **Claude Code skill that renders procedural canvas animations to MP4.**
 
@@ -12838,7 +12820,7 @@ A Claude Code skill and plugin that makes short animated videos from code: one c
 <sub>GPU optional · Needs Claude Code, Node 18+, Playwright (Chromium), ffmpeg, faster-whisper, ElevenLabs connector · Models: Claude (via Claude Code) · [Repo](https://github.com/cth9191/animate) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/animate/)</sub>
 
 <a name="agents-best-practices"></a>
-### #&#8288;718 [agents-best-practices](https://github.com/denissergeevitch/agents-best-practices) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: weak (24) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Oct 2026</sub>
+### #&#8288;717 [agents-best-practices](https://github.com/denissergeevitch/agents-best-practices) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: weak (24) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Oct 2026</sub>
 
 **Agent Skill with reference docs for designing and auditing agent harnesses.**
 
@@ -12856,7 +12838,7 @@ A provider-neutral Agent Skill, installed into Codex or Claude Code skill direct
 <sub>no GPU · Needs Codex or Claude Code (or another skills-compatible agent), Node.js/npx (for the skills installer) · Models: provider-neutral · [Repo](https://github.com/denissergeevitch/agents-best-practices) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agents-best-practices/)</sub>
 
 <a name="babysitter"></a>
-### #&#8288;719 [babysitter](https://github.com/a5c-ai/babysitter) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (55) · Freshness: active (98) · Maintenance: weak (0) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Aug 2026</sub>
+### #&#8288;718 [babysitter](https://github.com/a5c-ai/babysitter) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (55) · Freshness: active (98) · Maintenance: weak (0) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Aug 2026</sub>
 
 **Code-defined workflow orchestration with approval gates for AI coding harnesses.**
 
@@ -12874,7 +12856,7 @@ Babysitter lets you write a workflow as a JavaScript process that calls tasks, b
 <sub>no GPU · Needs Node.js 20+, AI coding harness (e.g. Claude Code) · Models: Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot · [Repo](https://github.com/a5c-ai/babysitter) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/babysitter/)</sub>
 
 <a name="3dviz-pro-max"></a>
-### #&#8288;720 [3dviz-pro-max](https://github.com/viettranx/3dviz-pro-max) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Sep 2026</sub>
+### #&#8288;719 [3dviz-pro-max](https://github.com/viettranx/3dviz-pro-max) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Sep 2026</sub>
 
 **Agent skill for building and inspecting interactive Three.js 3D scenes.**
 
@@ -12891,8 +12873,44 @@ A skill folder for Claude Code and Codex that gives a coding agent a ten-step wo
 
 <sub>GPU optional · Needs Claude Code or Codex, Playwright (optional, for capture), Blender 4.2+ (optional), pnpm, Python 3 · Models: Claude Code, Codex · port 4180 · [Repo](https://github.com/viettranx/3dviz-pro-max) · [🌐 Site ↗](https://3dviz.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/3dviz-pro-max/)</sub>
 
+<a name="ste80-humanizer"></a>
+### #&#8288;720 [ste80-humanizer](https://github.com/dodaios/ste80-humanizer) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (47) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Nov 2026</sub>
+
+**Agent skill that removes AI-writing tells and rewrites text in simple English.**
+
+A skill for Claude Code, Codex, Cursor and other agents that rewrites text in two passes. Pass 1 removes 26 AI-writing patterns from Wikipedia's catalog. Pass 2 applies 15 rules modeled on ASD-STE100 at about 80% strictness. It also ships a dependency-free Python linter, scripts/ste_check.py, that flags many of these patterns and compares a rewrite with its original.
+
+- **+** Installs via skills.sh for many agents, or as a Claude Code plugin
+- **+** Edits are reported by rule number (1 to 26, S1 to S15), so each change can be checked
+- **+** Standalone Python linter with no dependencies; --max-findings allows gradual CI adoption
+- **+** Three modes (default, light, strict STE) and optional matching of your own writing sample
+- **−** Built for English explanatory text; fiction and brand copy get Pass 1 only
+- **−** Not STE compliant: it does not include the official ASD-STE100 dictionary
+- **−** Checker is heuristic and does not verify meaning; rewrites still need reading
+- **−** Evals are four small cases; the README calls the results a hint, not proof
+
+<sub>no GPU · Needs Skills-compatible agent (Claude Code, Codex, Cursor and others), Python for the optional checker script, Node/npx for the skills.sh install · Models: Any model behind a skills-compatible agent · [Repo](https://github.com/dodaios/ste80-humanizer) · [🌐 Site ↗](https://skills.sh/Dodaios/ste80-humanizer) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ste80-humanizer/)</sub>
+
+<a name="agent-vision-toolkit"></a>
+### #&#8288;721 [agent-vision-toolkit](https://github.com/anionex/agent-vision-toolkit) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (46) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Oct 2026</sub>
+
+**Vision CLIs and skill that let text-only coding agents read images.**
+
+Provides shell CLIs (glance, ground, detect, trace, crop) that send images to a multimodal API for Q&A, OCR, bounding boxes and SVG tracing. It also ships a skill with playbooks for long-screenshot OCR, UI restoration and GUI operation. An optional local proxy (Codex, Claude Code) or single-file extensions (Pi, Oh My Pi, OpenCode) make pasted images work with text-only models such as DeepSeek.
+
+- **+** Passes the agent's current intent to the vision model as a focus hint
+- **+** Works with any agent that can run shell commands, no integration required
+- **+** Accepts OpenAI Chat Completions, Responses or Anthropic Messages endpoints
+- **+** trace fits SVG primitives locally, without an LLM
+- **−** Needs a separate multimodal API key, base URL and model for vision calls
+- **−** Descriptions default to Chinese; English requires setting LANG=en
+- **−** ground, detect, crop and trace need pillow; trace also needs numpy
+- **−** Proxy and extension integrations are verified only for five named agents
+
+<sub>no GPU · Needs Python 3.11+, multimodal vision API, pillow, numpy, vtracer (optional) · Models: OpenAI Chat Completions, OpenAI Responses, Anthropic Messages, DeepSeek (text-only host model) · [Repo](https://github.com/anionex/agent-vision-toolkit) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-vision-toolkit/)</sub>
+
 <a name="agent-plugins"></a>
-### #&#8288;721 [agent-plugins](https://github.com/awslabs/agent-plugins) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (39) · Freshness: active (91) · Maintenance: weak (29) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 959 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;722 [agent-plugins](https://github.com/awslabs/agent-plugins) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (39) · Freshness: active (91) · Maintenance: weak (29) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 959 · Apache-2.0 · Dec 2026</sub>
 
 **AWS plugin marketplace of skills, MCP servers and hooks for coding agents.**
 
@@ -12910,7 +12928,7 @@ Packages AWS guidance as plugins for Claude Code, Codex and Cursor. Each plugin 
 <sub>no GPU · Needs AWS CLI with credentials, Claude Code, Codex or Cursor, AWS MCP servers · [Repo](https://github.com/awslabs/agent-plugins) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-plugins/)</sub>
 
 <a name="ai-employees"></a>
-### #&#8288;722 [ai-employees](https://github.com/markfulton/ai-employees) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (39) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 958 · MIT · Nov 2026</sub>
+### #&#8288;723 [ai-employees](https://github.com/markfulton/ai-employees) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (39) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 958 · MIT · Nov 2026</sub>
 
 **Scheduled business-role routines that run on Claude Code or other agents.**
 
@@ -12928,7 +12946,7 @@ Eight folders of plain-text routines (SKILL.md files plus a schedule), each cove
 <sub>Needs Node.js, Claude Code or another supported agent, Browser signed in to target accounts · Models: Claude Code, OpenClaw, Hermes, OpenCode, Codex · [Repo](https://github.com/markfulton/ai-employees) · [🌐 Site ↗](https://club.reinventing.ai/ai-employees) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-employees/)</sub>
 
 <a name="theqtcompanyrnd-agent-skills"></a>
-### #&#8288;723 [theqtcompanyrnd/agent-skills](https://github.com/theqtcompanyrnd/agent-skills) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 586 · custom license · Dec 2026</sub>
+### #&#8288;724 [theqtcompanyrnd/agent-skills](https://github.com/theqtcompanyrnd/agent-skills) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 586 · custom license · Dec 2026</sub>
 
 **Qt and QML skills for Claude Code, Codex CLI and Copilot.**
 
@@ -12946,7 +12964,7 @@ A set of SKILL.md-based agent skills for Qt development: C++ and QML review with
 <sub>no GPU · Needs Qt 6, qmlprofiler, qmltestrunner, CMake, Figma (Figma skills) · Models: Claude, Gemini, GPT · [Repo](https://github.com/theqtcompanyrnd/agent-skills) · [📖 Docs ↗](https://doc.qt.io/agentictools/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/theqtcompanyrnd-agent-skills/)</sub>
 
 <a name="ok-skills"></a>
-### #&#8288;724 [ok-skills](https://github.com/mxyhi/ok-skills) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 519 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;725 [ok-skills](https://github.com/mxyhi/ok-skills) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 519 · Apache-2.0 · Nov 2026</sub>
 
 **Curated bundle of 33 SKILL.md skills for Codex, Claude Code, Cursor.**
 
@@ -12964,7 +12982,7 @@ A git-cloneable bundle of 33 agent skills, mostly vendored from upstream repos, 
 <sub>no GPU · Needs git, gh (some skills), Chrome/CDP (browser skills), Context7 CLI (find-docs) · [Repo](https://github.com/mxyhi/ok-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ok-skills/)</sub>
 
 <a name="keysmith-switch"></a>
-### #&#8288;725 [keysmith-switch](https://github.com/jia-ethan/keysmith-switch) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 501 · custom license · Nov 2026</sub>
+### #&#8288;726 [keysmith-switch](https://github.com/jia-ethan/keysmith-switch) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 501 · custom license · Nov 2026</sub>
 
 **Desktop app that deploys prompt libraries to Claude Code, Codex, Grok Build and more.**
 
@@ -12982,7 +13000,7 @@ Keysmith Switch is a Tauri 2 desktop app (Rust) for macOS Apple Silicon and Wind
 <sub>no GPU · Needs Node 20+ and Rust 1.90+ (build only), Python 3.9+ and PyInstaller (sidecar build only) · Models: Claude Code, Codex, Grok Build, ZCode, pi · [Repo](https://github.com/jia-ethan/keysmith-switch) · [🌐 Site ↗](https://jia-ethan.github.io/keysmith-switch-site/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/keysmith-switch/)</sub>
 
 <a name="funzzy"></a>
-### #&#8288;726 [funzzy](https://github.com/cristianoliveira/funzzy) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 331 · MIT · Nov 2026</sub>
+### #&#8288;727 [funzzy](https://github.com/cristianoliveira/funzzy) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 331 · MIT · Nov 2026</sub>
 
 **File watcher that runs YAML-defined jobs and exposes run results to agents.**
 
@@ -13000,7 +13018,7 @@ Funzzy (`fzz`) is a Rust file watcher that runs matching jobs from a single `.wa
 <sub>no GPU · [Repo](https://github.com/cristianoliveira/funzzy) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/funzzy/)</sub>
 
 <a name="probity"></a>
-### #&#8288;727 [probity](https://github.com/nizos/probity) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 260 · MIT · Nov 2026</sub>
+### #&#8288;728 [probity](https://github.com/nizos/probity) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 260 · MIT · Nov 2026</sub>
 
 **Rule enforcement hooks for AI coding agents, including a TDD rule.**
 
@@ -13017,8 +13035,26 @@ Probity hooks into Claude Code, Codex and GitHub Copilot CLI and checks each fil
 
 <sub>no GPU · Needs Node.js, npm, Claude Code, Codex or GitHub Copilot CLI · Models: Claude Code, Codex, GitHub Copilot CLI · [Repo](https://github.com/nizos/probity) · [📖 Docs ↗](https://github.com/nizos/probity/blob/main/docs/setup.md) · [🌐 Site ↗](https://www.npmjs.com/package/@nizos/probity) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/probity/)</sub>
 
+<a name="codex-plugin-cc"></a>
+### #&#8288;729 [codex-plugin-cc](https://github.com/openai/codex-plugin-cc) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: widely used (96) · Freshness: active (84) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 36k · Apache-2.0 · Jul 2026</sub>
+
+**Claude Code plugin that runs Codex reviews and delegates tasks.**
+
+A Claude Code plugin that adds slash commands for running Codex code reviews and handing tasks to Codex without leaving Claude Code. It wraps the local Codex CLI and app server, so it reuses your existing Codex login, config.toml and base URL settings. Background jobs can be tracked and cancelled, and sessions can be resumed in Codex.
+
+- **+** Reuses local Codex CLI auth and config.toml; no separate runtime
+- **+** Read-only /codex:review and steerable /codex:adversarial-review with --base <ref>
+- **+** Background jobs via /codex:status, /codex:result and /codex:cancel
+- **+** Sessions can be continued in Codex with codex resume <session-id>
+- **−** Requires Claude Code plus a ChatGPT subscription or OpenAI API key
+- **−** Usage counts against Codex limits; optional review gate can drain them quickly
+- **−** Multi-file reviews and rescue tasks can run long
+- **−** /codex:transfer needs a Codex version that supports session import
+
+<sub>no GPU · Needs Claude Code, Codex CLI (@openai/codex), Node.js 18.18+, ChatGPT account or OpenAI API key · Models: OpenAI Codex models (e.g. gpt-5.4-mini, gpt-5.3-codex-spark) · safety checks passed 11 of 12 · [Repo](https://github.com/openai/codex-plugin-cc) · [📖 Docs ↗](https://developers.openai.com/codex/app-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codex-plugin-cc/)</sub>
+
 <a name="frontend-slides"></a>
-### #&#8288;728 [frontend-slides](https://github.com/zarazhangrui/frontend-slides) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: widely used (95) · Freshness: recent (79) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · MIT · Jun 2026</sub>
+### #&#8288;730 [frontend-slides](https://github.com/zarazhangrui/frontend-slides) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: widely used (95) · Freshness: recent (79) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · MIT · Jun 2026</sub>
 
 **Claude Code skill that generates HTML slide decks or converts PowerPoint files.**
 
@@ -13036,7 +13072,7 @@ A skill for Claude Code, packaged as a plugin, that builds single-file HTML pres
 <sub>no GPU · Needs Claude Code or another coding agent, Python (scripts/extract-pptx.py) · Models: Claude Code, Codex, Kimi Code, OpenCode, Gemini CLI · safety checks passed 9 of 10 · [Repo](https://github.com/zarazhangrui/frontend-slides) · [📖 Docs ↗](https://github.com/zarazhangrui/frontend-slides) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/frontend-slides/)</sub>
 
 <a name="seedance2-skill"></a>
-### #&#8288;729 [seedance2-skill](https://github.com/dexhunter/seedance2-skill) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Sep 2026</sub>
+### #&#8288;731 [seedance2-skill](https://github.com/dexhunter/seedance2-skill) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Sep 2026</sub>
 
 **Agent skill for writing prompts for ByteDance's Seedance 2.0 video model.**
 
@@ -13054,7 +13090,7 @@ A set of agent skill files, in English and Chinese, that teach a coding agent ho
 <sub>no GPU · Needs Claude Code, Cursor, Cline or another Agent Skills-compatible agent, Node.js (only for npx skills install) · Models: Jimeng Seedance 2.0 · [Repo](https://github.com/dexhunter/seedance2-skill) · [📖 Docs ↗](https://bytedance.larkoffice.com/wiki/A5RHwWhoBiOnjukIIw6cu5ybnXQ) · [🌐 Site ↗](https://jimeng.jianying.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/seedance2-skill/)</sub>
 
 <a name="designer-skills"></a>
-### #&#8288;730 [designer-skills](https://github.com/owl-listener/designer-skills) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: weak (12) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Nov 2026</sub>
+### #&#8288;732 [designer-skills](https://github.com/owl-listener/designer-skills) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: weak (12) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Nov 2026</sub>
 
 **Design-practice skills and commands for Claude Code and Gemini CLI.**
 
@@ -13072,7 +13108,7 @@ A Claude Code plugin marketplace of markdown skills and slash commands for desig
 <sub>no GPU · Needs Claude Code or Gemini CLI · Models: Claude Code, Gemini CLI · [Repo](https://github.com/owl-listener/designer-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/designer-skills/)</sub>
 
 <a name="papercraft"></a>
-### #&#8288;731 [papercraft](https://github.com/xikhar/papercraft) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Nov 2026</sub>
+### #&#8288;733 [papercraft](https://github.com/xikhar/papercraft) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Nov 2026</sub>
 
 **Agent skill for building scenes, pages and videos in a pop-up papercraft style.**
 
@@ -13090,7 +13126,7 @@ An Agent Skills package that teaches a coding agent to produce three.js and Canv
 <sub>Needs three.js, Playwright with Chrome, ffmpeg, Node.js, Python · [Repo](https://github.com/xikhar/papercraft) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/papercraft/)</sub>
 
 <a name="opensrc"></a>
-### #&#8288;732 [opensrc](https://github.com/vercel-labs/opensrc) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;734 [opensrc](https://github.com/vercel-labs/opensrc) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Sep 2026</sub>
 
 **CLI that fetches and caches package source for coding agents to read.**
 
@@ -13107,7 +13143,7 @@ opensrc is a Rust CLI that downloads the source code of a package from npm, PyPI
 <sub>no GPU · Needs Node.js 24+ and pnpm 11 (development only), npm (install) · [Repo](https://github.com/vercel-labs/opensrc) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opensrc/)</sub>
 
 <a name="mcollina-skills"></a>
-### #&#8288;733 [mcollina/skills](https://github.com/mcollina/skills) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Oct 2026</sub>
+### #&#8288;735 [mcollina/skills](https://github.com/mcollina/skills) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Oct 2026</sub>
 
 **Agent skills for Node.js, Fastify, TypeScript, OAuth and GitHub workflows.**
 
@@ -13125,7 +13161,7 @@ A collection of eleven skills for AI coding agents, written by Matteo Collina. T
 <sub>no GPU · Needs gh CLI (octocat skill) · [Repo](https://github.com/mcollina/skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcollina-skills/)</sub>
 
 <a name="opc-skills"></a>
-### #&#8288;734 [opc-skills](https://github.com/resciencelab/opc-skills) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (55) · Freshness: active (91) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;736 [opc-skills](https://github.com/resciencelab/opc-skills) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (55) · Freshness: active (91) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Dec 2026</sub>
 
 **Agent skills for SEO, market research, domains and branding assets.**
 
@@ -13143,7 +13179,7 @@ A collection of ten SKILL.md-based skills for solopreneur tasks: SEO/GEO optimiz
 <sub>no GPU · Needs Node.js (npx skills), twitterapi.io, Gemini 3 Pro Image, Reddit public JSON API · Models: Claude Code, Cursor, Windsurf, Codex, GitHub Copilot · [Repo](https://github.com/resciencelab/opc-skills) · [📖 Docs ↗](https://skills.sh/ReScienceLab/opc-skills) · [🌐 Site ↗](https://opc.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opc-skills/)</sub>
 
 <a name="claude-code-settings"></a>
-### #&#8288;735 [claude-code-settings](https://github.com/feiskyer/claude-code-settings) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
+### #&#8288;737 [claude-code-settings](https://github.com/feiskyer/claude-code-settings) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
 
 **Claude Code plugin with skills, subagents and provider settings templates.**
 
@@ -13161,7 +13197,7 @@ A Claude Code plugin marketplace repo bundling 12 skills (deep-research, github-
 <sub>no GPU · Needs Claude Code, Node.js (npx), Python 3, GEMINI_API_KEY, OPENAI_API_KEY, Codex CLI, yt-dlp, copilot-gateway or LiteLLM (optional) · Models: Anthropic Claude, GitHub Copilot, LiteLLM, DeepSeek, Qwen · [Repo](https://github.com/feiskyer/claude-code-settings) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-settings/)</sub>
 
 <a name="caldoai-skills"></a>
-### #&#8288;736 [caldoai/skills](https://github.com/caldoai/skills) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
+### #&#8288;738 [caldoai/skills](https://github.com/caldoai/skills) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
 
 **Agent skill collection installed via the skills CLI or Claude Code marketplace.**
 
@@ -13179,7 +13215,7 @@ A repository of agent skills for Claude Code, Cursor, Codex and other agents, in
 <sub>no GPU · Needs Node.js (npx), skills CLI, Claude Code, Cursor, Codex or another compatible agent · [Repo](https://github.com/caldoai/skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/caldoai-skills/)</sub>
 
 <a name="skill-codex"></a>
-### #&#8288;737 [skill-codex](https://github.com/skills-directory/skill-codex) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (50) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Oct 2026</sub>
+### #&#8288;739 [skill-codex](https://github.com/skills-directory/skill-codex) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (50) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Oct 2026</sub>
 
 **Claude Code skill that delegates tasks to the Codex CLI.**
 
@@ -13197,7 +13233,7 @@ A Claude Code plugin and skill that lets Claude run `codex exec` and resume Code
 <sub>no GPU · Needs Claude Code, Codex CLI · Models: gpt-6-astra, gpt-6.1-sol, gpt-6-sol, gpt-6-luna, gpt-5.6-sol · [Repo](https://github.com/skills-directory/skill-codex) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/skill-codex/)</sub>
 
 <a name="cavekit"></a>
-### #&#8288;738 [cavekit](https://github.com/juliusbrussee/cavekit) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (44) · Freshness: active (96) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
+### #&#8288;740 [cavekit](https://github.com/juliusbrussee/cavekit) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (44) · Freshness: active (96) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
 
 **Spec-driven build loop for Claude Code using one compressed SPEC.md file.**
 
@@ -13215,7 +13251,7 @@ Cavekit installs nine skills and seven /ck: slash commands into Claude Code. The
 <sub>no GPU · Needs Claude Code, Node.js (npx skills CLI) · Models: Claude · [Repo](https://github.com/juliusbrussee/cavekit) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cavekit/)</sub>
 
 <a name="oxylabs-agent-skills"></a>
-### #&#8288;739 [oxylabs/agent-skills](https://github.com/oxylabs/agent-skills) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (36) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 865 · MIT · Dec 2026</sub>
+### #&#8288;741 [oxylabs/agent-skills](https://github.com/oxylabs/agent-skills) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (36) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 865 · MIT · Dec 2026</sub>
 
 **Oxylabs skill pack teaching coding agents its proxy and scraping APIs.**
 
@@ -13232,8 +13268,24 @@ Five SKILL.md instruction sets for Oxylabs products: Proxies, Web Unblocker, Web
 
 <sub>no GPU · Needs Oxylabs account, Claude Code or skills-compatible agent, Node.js (npx) · [Repo](https://github.com/oxylabs/agent-skills) · [📖 Docs ↗](https://developers.oxylabs.io/products/proxies/residential-proxies/agent-skills/?utm_content=agent-skills&groupid=877) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/oxylabs-agent-skills/)</sub>
 
+<a name="qu-ai-wei"></a>
+### #&#8288;742 [qu-ai-wei](https://github.com/lifelonglazylearner/qu-ai-wei) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (36) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 842 · MIT · Nov 2026</sub>
+
+**Agent skill for rewriting stiff Simplified Chinese.**
+
+qu-ai-wei rewrites Simplified Chinese to remove boilerplate, repetitive sentence patterns, and phrasing that reads like a literal translation. It can reorganize paragraphs and sections while preserving facts, citations, the author's voice, and the level of formality.
+
+- **+** The same skill files load in Codex, Claude Code, Kimi Code CLI, Cursor, and OpenCode.
+- **+** Preserves numbers, technical terms, and causal relationships when rewriting.
+- **+** Can return only the revised text for use in another workflow.
+- **−** Supports Simplified Chinese only.
+- **−** Requires an existing draft and provides no translation.
+- **−** Rules and output formats may change during the 0.x release series.
+
+<sub>Needs Node.js and npm for the documented installer, Agent Skills-compatible host · [Repo](https://github.com/lifelonglazylearner/qu-ai-wei) · [📖 Docs ↗](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/08e7bbc1713980e978aaa447bfaf9e7d1e9fbbd4/SKILL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/qu-ai-wei/)</sub>
+
 <a name="compass-skills"></a>
-### #&#8288;740 [compass-skills](https://github.com/dongshuyan/compass-skills) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (33) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 772 · MIT · Dec 2026</sub>
+### #&#8288;743 [compass-skills](https://github.com/dongshuyan/compass-skills) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (33) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 772 · MIT · Dec 2026</sub>
 
 **Eleven SKILL.md skills for task planning, handoff and clear writing in coding agents.**
 
@@ -13251,7 +13303,7 @@ A set of eleven portable SKILL.md skills for Claude Code and Codex, installed wi
 <sub>no GPU · Needs Node.js (npx skills), Python 3.9+ (task-planner helper), Python 3.11+ and Git (title plugin) · Models: Claude Code, Codex · [Repo](https://github.com/dongshuyan/compass-skills) · [📖 Docs ↗](https://dongshuyan.com/compass-skills/skill-writing-tutorial.html) · [🌐 Site ↗](https://dongshuyan.com/compass-skills/skill-writing-tutorial.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/compass-skills/)</sub>
 
 <a name="design-how"></a>
-### #&#8288;741 [design.how](https://github.com/arla6ka/design.how) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 663 · MIT · Nov 2026</sub>
+### #&#8288;744 [design.how](https://github.com/arla6ka/design.how) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 664 · MIT · Nov 2026</sub>
 
 **Agent skills and shadcn design systems for fixing and migrating app UI.**
 
@@ -13269,7 +13321,7 @@ A collection of Agent Skills for Claude Code, Cursor, Codex and other agents tha
 <sub>no GPU · Needs Node 18+, Playwright, Chromium or Chrome, Python 3.9+ (make-font), Python 3.10+ (make-logo), potrace, shadcn · Models: Claude Code, Cursor, Codex, any agent that reads Agent Skills · [Repo](https://github.com/arla6ka/design.how) · [📖 Docs ↗](https://design.how/skills) · [🌐 Site ↗](https://design.how) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/design-how/)</sub>
 
 <a name="claude-code-hooks"></a>
-### #&#8288;742 [karanb192/claude-code-hooks](https://github.com/karanb192/claude-code-hooks) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 593 · MIT · Dec 2026</sub>
+### #&#8288;745 [karanb192/claude-code-hooks](https://github.com/karanb192/claude-code-hooks) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 593 · MIT · Dec 2026</sub>
 
 **Claude Code and Codex CLI hook plugins that block risky agent actions.**
 
@@ -13287,7 +13339,7 @@ A Claude Code plugin marketplace of 22 hook plugins, installable one at a time. 
 <sub>no GPU · Needs Claude Code or Codex CLI, Node.js · [Repo](https://github.com/karanb192/claude-code-hooks) · [🌐 Site ↗](https://karanb192.github.io/claude-code-hooks/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-hooks/)</sub>
 
 <a name="token-tracker"></a>
-### #&#8288;743 [token-tracker](https://github.com/stormzhang/token-tracker) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 548 · MIT · Oct 2026</sub>
+### #&#8288;746 [token-tracker](https://github.com/stormzhang/token-tracker) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 548 · MIT · Oct 2026</sub>
 
 **Local token and cost tracker for Claude Code, Codex and Kimi Code.**
 
@@ -13305,7 +13357,7 @@ Python CLI (`tt`) that reads local session logs from Claude Code, Codex and Kimi
 <sub>no GPU · Needs Python 3.11+, Rich, LiteLLM pricing data (online, with built-in fallback) · Models: Claude Code, Codex, Kimi Code · [Repo](https://github.com/stormzhang/token-tracker) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/token-tracker/)</sub>
 
 <a name="munger-skill"></a>
-### #&#8288;744 [munger-skill](https://github.com/alchaincyf/munger-skill) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 415 · MIT · Dec 2026</sub>
+### #&#8288;747 [munger-skill](https://github.com/alchaincyf/munger-skill) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 415 · MIT · Dec 2026</sub>
 
 **Agent Skill that answers questions using Charlie Munger's mental models.**
 
@@ -13323,7 +13375,7 @@ An Agent Skills package (SKILL.md plus reference files) that makes a coding agen
 <sub>no GPU · Needs Agent Skills compatible runtime (Claude Code, Codex, Cursor, OpenClaw, Hermes), Node.js with npx for the installer · [Repo](https://github.com/alchaincyf/munger-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/munger-skill/)</sub>
 
 <a name="refero-skill"></a>
-### #&#8288;745 [refero_skill](https://github.com/referodesign/refero_skill) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 384 · MIT · Nov 2026</sub>
+### #&#8288;748 [refero_skill](https://github.com/referodesign/refero_skill) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 384 · MIT · Nov 2026</sub>
 
 **Design research skill and read-only MCP connection for coding agents.**
 
@@ -13341,7 +13393,7 @@ Packages one design skill, refero-design, plus a read-only MCP connection to api
 <sub>no GPU · Needs Refero MCP (https://api.refero.design/mcp), Refero account (paid plan for live research) · [Repo](https://github.com/referodesign/refero_skill) · [📖 Docs ↗](https://doc.refero.design/mcp/getting-started) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/refero-skill/)</sub>
 
 <a name="emulo"></a>
-### #&#8288;746 [emulo](https://github.com/ohad6k/emulo) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 307 · MIT · Oct 2026</sub>
+### #&#8288;749 [emulo](https://github.com/ohad6k/emulo) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 307 · MIT · Oct 2026</sub>
 
 **Coding agent profiles mined from your session history.**
 
@@ -13357,7 +13409,7 @@ Emulo reads your messages from Claude Code, Codex, Copilot CLI, OpenCode, and Go
 <sub>Docker · Needs Python, Language model for profile mining · Models: Local models, Hosted models · [Repo](https://github.com/ohad6k/emulo) · [📖 Docs ↗](https://github.com/ohad6k/emulo/blob/8defcfeaa7d06e6b99d6d970ce1471f4db5670c2/docs/PROFILE-FLOW.md) · [🌐 Site ↗](https://emulo.vercel.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/emulo/)</sub>
 
 <a name="gc-minimal-zine-poster"></a>
-### #&#8288;747 [gc-minimal-zine-poster](https://github.com/liamgvchi/gc-minimal-zine-poster) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: widely used (81) · Freshness: active (94) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · MIT · Aug 2026</sub>
+### #&#8288;750 [gc-minimal-zine-poster](https://github.com/liamgvchi/gc-minimal-zine-poster) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: widely used (81) · Freshness: active (94) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · MIT · Aug 2026</sub>
 
 **Codex skill that turns a theme or photo into a sparse zine-style poster prompt.**
 
@@ -13375,7 +13427,7 @@ A Codex skill (callable as `gc-minimal-zine-poster-v0-3`) that compiles a theme,
 <sub>no GPU · Needs Codex or compatible Skill runtime, Host image generation and image inspection · [Repo](https://github.com/liamgvchi/gc-minimal-zine-poster) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gc-minimal-zine-poster/)</sub>
 
 <a name="awesome-claude-design"></a>
-### #&#8288;748 [awesome-claude-design](https://github.com/voltagent/awesome-claude-design) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (74) · Freshness: recent (71) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Jun 2026</sub>
+### #&#8288;751 [awesome-claude-design](https://github.com/voltagent/awesome-claude-design) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (74) · Freshness: recent (71) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Jun 2026</sub>
 
 **Curated DESIGN.md brand styles that Claude Design expands into a design system.**
 
@@ -13393,7 +13445,7 @@ An index of 68 DESIGN.md files, each describing the visual language of a known b
 <sub>no GPU · Needs Claude Design (claude.ai/design), getdesign.md · Models: Claude Design · [Repo](https://github.com/voltagent/awesome-claude-design) · [📖 Docs ↗](https://getdesign.md/what-is-design-md) · [🌐 Site ↗](https://getdesign.md/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/awesome-claude-design/)</sub>
 
 <a name="dream-loop"></a>
-### #&#8288;749 [dream-loop](https://github.com/achimala/dream-loop) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Sep 2026</sub>
+### #&#8288;752 [dream-loop](https://github.com/achimala/dream-loop) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Sep 2026</sub>
 
 **Agent skill that builds visuals by looping against an AI-generated target screenshot.**
 
@@ -13411,7 +13463,7 @@ An agent skill that has the model generate a target screenshot with image genera
 <sub>Needs Image generation (built-in or API, e.g. Gemini), Vision-capable agent, Blender (optional) · Models: GPT-6 Astra (Codex) · [Repo](https://github.com/achimala/dream-loop) · [▶️ Demo ↗](https://dream-loop-demo.anshu.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dream-loop/)</sub>
 
 <a name="nocturne-memory"></a>
-### #&#8288;750 [nocturne_memory](https://github.com/dataojitori/nocturne_memory) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (49) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
+### #&#8288;753 [nocturne_memory](https://github.com/dataojitori/nocturne_memory) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (49) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
 
 **Long-term memory MCP server with URI-addressed memories and a review dashboard.**
 
@@ -13428,42 +13480,8 @@ Python MCP server (stdio, SSE, Streamable HTTP) that stores agent memories in SQ
 
 <sub>no GPU · Compose · Needs Python 3.10+, Node.js, SQLite or PostgreSQL, Docker Compose (optional) · Models: Any MCP client (Claude Code, Cursor, Gemini CLI, OpenAI Codex, Cline, etc.) · port 8233 · [Repo](https://github.com/dataojitori/nocturne_memory) · [▶️ Demo ↗](https://misaligned.top/memory) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nocturne-memory/)</sub>
 
-<a name="agent-vision-toolkit"></a>
-### #&#8288;751 [agent-vision-toolkit](https://github.com/anionex/agent-vision-toolkit) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (46) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Oct 2026</sub>
-
-**Vision CLIs and skill that let text-only coding agents read images.**
-
-Provides shell CLIs (glance, ground, detect, trace, crop) that send images to a multimodal API for Q&A, OCR, bounding boxes and SVG tracing. It also ships a skill with playbooks for long-screenshot OCR, UI restoration and GUI operation. An optional local proxy (Codex, Claude Code) or single-file extensions (Pi, Oh My Pi, OpenCode) make pasted images work with text-only models such as DeepSeek.
-
-- **+** Passes the agent's current intent to the vision model as a focus hint
-- **+** Works with any agent that can run shell commands, no integration required
-- **+** Accepts OpenAI Chat Completions, Responses or Anthropic Messages endpoints
-- **+** trace fits SVG primitives locally, without an LLM
-- **−** Needs a separate multimodal API key, base URL and model for vision calls
-- **−** Descriptions default to Chinese; English requires setting LANG=en
-- **−** ground, detect, crop and trace need pillow; trace also needs numpy
-- **−** Proxy and extension integrations are verified only for five named agents
-
-<sub>no GPU · Needs Python 3.11+, multimodal vision API, pillow, numpy, vtracer (optional) · Models: OpenAI Chat Completions, OpenAI Responses, Anthropic Messages, DeepSeek (text-only host model) · [Repo](https://github.com/anionex/agent-vision-toolkit) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-vision-toolkit/)</sub>
-
-<a name="qu-ai-wei"></a>
-### #&#8288;752 [qu-ai-wei](https://github.com/lifelonglazylearner/qu-ai-wei) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (35) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 826 · MIT · Nov 2026</sub>
-
-**Agent skill for rewriting stiff Simplified Chinese.**
-
-qu-ai-wei rewrites Simplified Chinese to remove boilerplate, repetitive sentence patterns, and phrasing that reads like a literal translation. It can reorganize paragraphs and sections while preserving facts, citations, the author's voice, and the level of formality.
-
-- **+** The same skill files load in Codex, Claude Code, Kimi Code CLI, Cursor, and OpenCode.
-- **+** Preserves numbers, technical terms, and causal relationships when rewriting.
-- **+** Can return only the revised text for use in another workflow.
-- **−** Supports Simplified Chinese only.
-- **−** Requires an existing draft and provides no translation.
-- **−** Rules and output formats may change during the 0.x release series.
-
-<sub>Needs Node.js and npm for the documented installer, Agent Skills-compatible host · [Repo](https://github.com/lifelonglazylearner/qu-ai-wei) · [📖 Docs ↗](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/08e7bbc1713980e978aaa447bfaf9e7d1e9fbbd4/SKILL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/qu-ai-wei/)</sub>
-
 <a name="claude-token-optimizer"></a>
-### #&#8288;753 [claude-token-optimizer](https://github.com/nadimtuhin/claude-token-optimizer) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (30) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 678 · MIT · Nov 2026</sub>
+### #&#8288;754 [claude-token-optimizer](https://github.com/nadimtuhin/claude-token-optimizer) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (30) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 678 · MIT · Nov 2026</sub>
 
 **CLI that shrinks the CLAUDE.md and notes Claude Code loads at session start.**
 
@@ -13481,7 +13499,7 @@ A Node CLI (`cto`) that measures how many tokens Claude Code loads at startup, t
 <sub>no GPU · Needs Node 20+, Claude Code · Models: Claude · [Repo](https://github.com/nadimtuhin/claude-token-optimizer) · [🌐 Site ↗](https://www.npmjs.com/package/claude-token-optimizer) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-token-optimizer/)</sub>
 
 <a name="elastic-agent-skills"></a>
-### #&#8288;754 [elastic/agent-skills](https://github.com/elastic/agent-skills) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 615 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;755 [elastic/agent-skills](https://github.com/elastic/agent-skills) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 615 · Apache-2.0 · Nov 2026</sub>
 
 **Official Elastic skills that teach coding agents the Elastic stack.**
 
@@ -13499,7 +13517,7 @@ A library of 32 SKILL.md packages in the Agent Skills open standard, covering El
 <sub>no GPU · Needs Elasticsearch, Kibana, Node.js (npx install), elastic CLI · [Repo](https://github.com/elastic/agent-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/elastic-agent-skills/)</sub>
 
 <a name="elon-musk-skill"></a>
-### #&#8288;755 [elon-musk-skill](https://github.com/alchaincyf/elon-musk-skill) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 593 · MIT · Dec 2026</sub>
+### #&#8288;756 [elon-musk-skill](https://github.com/alchaincyf/elon-musk-skill) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 593 · MIT · Dec 2026</sub>
 
 **Agent Skill that answers using Elon Musk's decision frameworks and speaking style.**
 
@@ -13517,7 +13535,7 @@ A SKILL.md persona for Agent Skills-compatible runtimes such as Claude Code, Cod
 <sub>no GPU · Needs Agent Skills-compatible runtime, Node.js (npx) for the one-line install · [Repo](https://github.com/alchaincyf/elon-musk-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/elon-musk-skill/)</sub>
 
 <a name="learn-anything"></a>
-### #&#8288;756 [learn-anything](https://github.com/chenchenyaqi/learn-anything) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (26) · Freshness: active (95) · Maintenance: patchy (33) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 585 · MIT · Aug 2026</sub>
+### #&#8288;757 [learn-anything](https://github.com/chenchenyaqi/learn-anything) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (26) · Freshness: active (95) · Maintenance: patchy (33) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 585 · MIT · Aug 2026</sub>
 
 **CLI that adds tutoring slash commands to 30+ AI coding tools.**
 
@@ -13535,7 +13553,7 @@ Generates skill and command files for Claude Code, Cursor, Codex, Gemini CLI and
 <sub>no GPU · Needs Node.js >= 20, An AI coding assistant (Claude Code, Cursor, Codex, etc.), Context7 (optional) · Models: Any model via supported assistants (Claude Code, Cursor, Codex, Gemini CLI, OpenCode, Copilot and others) · [Repo](https://github.com/chenchenyaqi/learn-anything) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/learn-anything/)</sub>
 
 <a name="allium"></a>
-### #&#8288;757 [allium](https://github.com/juxt/allium) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 550 · MIT · Nov 2026</sub>
+### #&#8288;758 [allium](https://github.com/juxt/allium) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 550 · MIT · Nov 2026</sub>
 
 **Behavioural specification language and skills that keep coding agents aligned with intent.**
 
@@ -13553,7 +13571,7 @@ Allium is a set of agent skills (/elicit, /distill, /propagate, /tend, /weed) th
 <sub>no GPU · Needs allium-cli (Homebrew or cargo), An agent harness that reads skills or AGENTS.md · [Repo](https://github.com/juxt/allium) · [📖 Docs ↗](https://allium-lang.org/) · [🌐 Site ↗](https://allium-lang.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/allium/)</sub>
 
 <a name="cc-thingz"></a>
-### #&#8288;758 [cc-thingz](https://github.com/umputun/cc-thingz) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 504 · MIT · Nov 2026</sub>
+### #&#8288;759 [cc-thingz](https://github.com/umputun/cc-thingz) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 504 · MIT · Nov 2026</sub>
 
 **Marketplace of Claude Code plugins for planning, review and releases.**
 
@@ -13571,7 +13589,7 @@ A personal, opinionated marketplace of seven independent Claude Code plugins: br
 <sub>no GPU · Needs Claude Code, gh CLI, git, codex (optional), tmux/kitty/wezterm/agterm (optional), revdiff (optional) · Models: Claude · [Repo](https://github.com/umputun/cc-thingz) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cc-thingz/)</sub>
 
 <a name="dryforge-plugin"></a>
-### #&#8288;759 [dryforge-plugin](https://github.com/dryforge-ai/dryforge-plugin) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 452 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;760 [dryforge-plugin](https://github.com/dryforge-ai/dryforge-plugin) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 452 · Apache-2.0 · Nov 2026</sub>
 
 **Intent-first plugin adding ready, go and migration commands to coding agents.**
 
@@ -13589,7 +13607,7 @@ Dryforge is a plugin for Claude Code, Codex, Grok Build, GitHub Copilot CLI and 
 <sub>no GPU · Needs Git, Claude Code, Codex, Grok Build, GitHub Copilot CLI or Antigravity CLI · [Repo](https://github.com/dryforge-ai/dryforge-plugin) · [🌐 Site ↗](https://dryforge.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dryforge-plugin/)</sub>
 
 <a name="cross-code-organizer"></a>
-### #&#8288;760 [cross-code-organizer](https://github.com/mcpware/cross-code-organizer) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (14) · Freshness: active (96) · Maintenance: fair (63) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 395 · MIT · Nov 2026</sub>
+### #&#8288;761 [cross-code-organizer](https://github.com/mcpware/cross-code-organizer) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (14) · Freshness: active (96) · Maintenance: fair (63) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 395 · MIT · Nov 2026</sub>
 
 **Local dashboard to inspect and clean config for Claude Code, Codex CLI and others.**
 
@@ -13607,7 +13625,7 @@ Cross-Code Organizer runs a local web dashboard that inventories the memories, s
 <sub>no GPU · Docker · Needs Node.js >=20 · [Repo](https://github.com/mcpware/cross-code-organizer) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cross-code-organizer/)</sub>
 
 <a name="lgpd-skills"></a>
-### #&#8288;761 [lgpd-skills](https://github.com/goul4rt/lgpd-skills) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 350 · MIT · Nov 2026</sub>
+### #&#8288;762 [lgpd-skills](https://github.com/goul4rt/lgpd-skills) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 351 · MIT · Nov 2026</sub>
 
 **Agent Skills that audit code for LGPD compliance and generate privacy controls.**
 
@@ -13625,7 +13643,7 @@ A bundle of 19 Agent Skills: one orchestrator, lgpd-audit, and 18 sub-skills for
 <sub>no GPU · Needs Node.js and npm (for repo tests), Prisma, One of: Claude Code, Codex, Gemini CLI, Cursor, OpenCode · [Repo](https://github.com/goul4rt/lgpd-skills) · [🌐 Site ↗](https://skills.sh/goul4rt/lgpd-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lgpd-skills/)</sub>
 
 <a name="sage"></a>
-### #&#8288;762 [sage](https://github.com/gendigitalinc/sage) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 332 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;763 [sage](https://github.com/gendigitalinc/sage) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 332 · Apache-2.0 · Dec 2026</sub>
 
 **Security layer that checks AI coding agents' tool calls before they run.**
 
@@ -13643,7 +13661,7 @@ Sage intercepts tool calls from AI coding assistants (shell commands, URL fetche
 <sub>Needs Node.js >= 18, Gen Digital cloud URL reputation service · [Repo](https://github.com/gendigitalinc/sage) · [📖 Docs ↗](https://github.com/gendigitalinc/sage/blob/main/docs/user-guide.md) · [🌐 Site ↗](https://ai.gendigital.com/sage) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sage/)</sub>
 
 <a name="dsh-agent-team-gui"></a>
-### #&#8288;763 [dsh-agent-team-gui](https://github.com/toolclub/dsh-agent-team-gui) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 287 · MIT · Oct 2026</sub>
+### #&#8288;764 [dsh-agent-team-gui](https://github.com/toolclub/dsh-agent-team-gui) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 287 · MIT · Oct 2026</sub>
 
 **DeepSeek Harness plugin for reusable multi-agent teams with a run inspector.**
 
@@ -13661,7 +13679,7 @@ Unofficial plugin for the DeepSeek Harness (DSH) Web profile. You define a team 
 <sub>Needs DeepSeek Harness Web profile (>=0.1.5-rc.1 <0.1.6-0), Node.js >=22.19.0 <23 or >=24, pnpm, at least one configured provider/model · Models: Any provider/model route configured in DSH · [Repo](https://github.com/toolclub/dsh-agent-team-gui) · [📖 Docs ↗](https://github.com/toolclub/dsh-agent-team-gui/blob/main/docs/first-team.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-agent-team-gui/)</sub>
 
 <a name="copilotchat-nvim"></a>
-### #&#8288;764 [copilotchat.nvim](https://github.com/copilotc-nvim/copilotchat.nvim) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (68) · Freshness: recent (79) · Maintenance: weak (15) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · GPL-3.0 · Oct 2026</sub>
+### #&#8288;765 [copilotchat.nvim](https://github.com/copilotc-nvim/copilotchat.nvim) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (68) · Freshness: recent (79) · Maintenance: weak (15) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · GPL-3.0 · Oct 2026</sub>
 
 **Neovim plugin for GitHub Copilot Chat with tool calling and diffs.**
 
@@ -13679,7 +13697,7 @@ CopilotChat.nvim opens a chat buffer inside Neovim backed by GitHub Copilot mode
 <sub>no GPU · Needs Neovim 0.10.0+, curl 8.0.0+, plenary.nvim, GitHub Copilot Chat enabled, tiktoken_core (optional), git (optional), ripgrep (optional), lynx (optional) · Models: GitHub Copilot models, GitHub Models, Ollama, Mistral.ai · [Repo](https://github.com/copilotc-nvim/copilotchat.nvim) · [📖 Docs ↗](https://copilotc-nvim.github.io/CopilotChat.nvim/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/copilotchat-nvim/)</sub>
 
 <a name="typesafe-ai-skills"></a>
-### #&#8288;765 [typesafe-ai/skills](https://github.com/typesafe-ai/skills) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Oct 2026</sub>
+### #&#8288;766 [typesafe-ai/skills](https://github.com/typesafe-ai/skills) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Oct 2026</sub>
 
 **Agent skill for building TypeSafe typed-decision integrations from a coding agent.**
 
@@ -13697,7 +13715,7 @@ A skill and Claude Code plugin that teaches a coding agent to build integrations
 <sub>no GPU · Needs TypeSafe service, Claude Code or skills.sh-compatible agent, Node.js (npx) · Models: System One models (TypeSafe) · [Repo](https://github.com/typesafe-ai/skills) · [📖 Docs ↗](https://docs.typesafe.ai/agent-skill#installation) · [🌐 Site ↗](https://typesafe.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/typesafe-ai-skills/)</sub>
 
 <a name="trader-skill"></a>
-### #&#8288;766 [trader-skill](https://github.com/jakeschincariol/trader-skill) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: weak (15) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Oct 2026</sub>
+### #&#8288;767 [trader-skill](https://github.com/jakeschincariol/trader-skill) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: weak (15) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Oct 2026</sub>
 
 **Eleven Claude skills for copying 13F investors and sizing trades with approval.**
 
@@ -13715,7 +13733,7 @@ A set of 11 Claude skills backed by standard-library Python scripts that read SE
 <sub>no GPU · Needs Python 3.8+, SEC EDGAR, House Clerk disclosures, Yahoo Finance chart endpoint, news RSS feeds, Alpaca MCP server (optional, for orders) · Models: Claude · [Repo](https://github.com/jakeschincariol/trader-skill) · [🌐 Site ↗](https://opusjake.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/trader-skill/)</sub>
 
 <a name="agent-apprenticeship"></a>
-### #&#8288;767 [agent-apprenticeship](https://github.com/ray-r-ren/agent-apprenticeship) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Oct 2026</sub>
+### #&#8288;768 [agent-apprenticeship](https://github.com/ray-r-ren/agent-apprenticeship) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Oct 2026</sub>
 
 **CLI that loops local coding agents with mentor models and saves reusable lessons.**
 
@@ -13733,7 +13751,7 @@ An npm CLI (`apprentice`) that runs a task through a local agent such as Codex, 
 <sub>Needs Node.js/npm, A supported agent CLI (Codex, Cursor, Claude Code, etc.), Mentor provider API key · Models: OpenAI, Anthropic, Gemini, OpenRouter · [Repo](https://github.com/ray-r-ren/agent-apprenticeship) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-apprenticeship/)</sub>
 
 <a name="jev-browser-use"></a>
-### #&#8288;768 [jev-browser-use](https://github.com/wy-coliney/jev-browser-use) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (45) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Oct 2026</sub>
+### #&#8288;769 [jev-browser-use](https://github.com/wy-coliney/jev-browser-use) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (45) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Oct 2026</sub>
 
 **Codex skill that delegates browser clicks and scrolling to the Jev model.**
 
@@ -13751,7 +13769,7 @@ A Skill and Codex plugin that hands browser navigation, clicks, toggles and scro
 <sub>no GPU · Needs Node.js 22+, Codex with Computer Use, Chrome or Codex in-app browser, TypeSafe or OpenRouter Jev API key · Models: Jev 1.13 (TypeSafe), Jev (OpenRouter) · [Repo](https://github.com/wy-coliney/jev-browser-use) · [📖 Docs ↗](https://docs.typesafe.ai/introduction) · [🌐 Site ↗](https://ezcollegeapp.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jev-browser-use/)</sub>
 
 <a name="dsh-guizang-design"></a>
-### #&#8288;769 [dsh-guizang-design](https://github.com/op7418/dsh-guizang-design) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (45) · Freshness: active (100) · Maintenance: weak (29) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;770 [dsh-guizang-design](https://github.com/op7418/dsh-guizang-design) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (45) · Freshness: active (100) · Maintenance: weak (29) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · AGPL-3.0 · Nov 2026</sub>
 
 **DeepSeek Harness plugin with skills for web slides, social cards and page layout.**
 
@@ -13769,7 +13787,7 @@ A plugin for DeepSeek Harness (dsh) that bundles five skills: HTML slide decks, 
 <sub>no GPU · Needs DeepSeek Harness (dsh) 0.2.1-rc.2 to <0.3.0, Node.js 22.19+ and pnpm (CLI install), Playwright Chromium, Local Chrome (PDF/long image export) · Models: DeepSeek (whichever model is selected in dsh) · [Repo](https://github.com/op7418/dsh-guizang-design) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-guizang-design/)</sub>
 
 <a name="vibe-knowledge"></a>
-### #&#8288;770 [vibe-knowledge](https://github.com/andyhuo520/vibe-knowledge) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (42) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Oct 2026</sub>
+### #&#8288;771 [vibe-knowledge](https://github.com/andyhuo520/vibe-knowledge) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (42) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Oct 2026</sub>
 
 **Claude Code skill for making narrated educational videos with citations.**
 
@@ -13785,7 +13803,7 @@ vibe-knowledge researches a topic, writes a script with citations, and uses Xiao
 <sub>Needs Claude Code, ai-teardown, Python 3, NumPy, SciPy, Pillow, Playwright, Chromium Headless Shell, FFmpeg, macOS Vision and swiftc for OCR, Xiaomi MiMo API, Renoise MCP for enhanced mode · Models: Claude Opus, Xiaomi MiMo, Midjourney via Renoise, Wan 3.0 via Renoise · [Repo](https://github.com/andyhuo520/vibe-knowledge) · [▶️ Demo ↗](https://github.com/andyhuo520/vibe-knowledge/releases/download/v1.0.0/style-flash-42s.mp4) · [📖 Docs ↗](https://github.com/andyhuo520/vibe-knowledge/blob/601bffa758cd5e95021a55623cb8608b74d3360f/skills/vibe-knowledge/SKILL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vibe-knowledge/)</sub>
 
 <a name="remory"></a>
-### #&#8288;771 [remory](https://github.com/fudan-generative-vision/remory) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (39) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 959 · MIT · Nov 2026</sub>
+### #&#8288;772 [remory](https://github.com/fudan-generative-vision/remory) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (39) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 959 · MIT · Nov 2026</sub>
 
 **Learned residual memory that supplements agent context-compaction summaries.**
 
@@ -13803,7 +13821,7 @@ Remory adds learned soft-token memory after an agent's compaction summary so a f
 <sub>GPU required · Needs SGLang (pinned), Hugging Face model weights, Codex (installed on first use), SERPER_API_KEY and MINERU_API_KEY (optional research tools), SQLite (.remory/memory.sqlite) · Models: Qwen3.8-27B, GLM-5.3-Flash · port 8421 · [Repo](https://github.com/fudan-generative-vision/remory) · [📖 Docs ↗](https://github.com/fudan-generative-vision/Remory/blob/main/docs/deployment.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/remory/)</sub>
 
 <a name="re-gent"></a>
-### #&#8288;772 [re_gent](https://github.com/regent-vcs/re_gent) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (34) · Freshness: active (99) · Maintenance: weak (10) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 808 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;773 [re_gent](https://github.com/regent-vcs/re_gent) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (34) · Freshness: active (99) · Maintenance: weak (10) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 808 · Apache-2.0 · Nov 2026</sub>
 
 **Git-like audit log of what coding agents changed and which prompt caused it.**
 
@@ -13821,7 +13839,7 @@ re_gent is a Go CLI (`rgt`) that hooks into Claude Code, Codex CLI and OpenCode 
 <sub>no GPU · [Repo](https://github.com/regent-vcs/re_gent) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/re-gent/)</sub>
 
 <a name="graph-memory"></a>
-### #&#8288;773 [graph-memory](https://github.com/adoresever/graph-memory) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (30) · Freshness: active (93) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 683 · MIT · Oct 2026</sub>
+### #&#8288;774 [graph-memory](https://github.com/adoresever/graph-memory) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (30) · Freshness: active (93) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 683 · MIT · Oct 2026</sub>
 
 **Context-window memory plugin for DeepSeek Harness and OpenClaw, backed by SQLite.**
 
@@ -13839,7 +13857,7 @@ Graph Memory is a plugin for DeepSeek Harness (DSH) that keeps the newest five c
 <sub>no GPU · Needs Node.js 22.13+, DeepSeek Harness or OpenClaw, SQLite, OpenAI-compatible embedding endpoint (optional) · Models: GLM-5.2 (benchmarked), OpenAI-compatible embeddings (e.g. text-embedding-v4), any model configured in DSH · [Repo](https://github.com/adoresever/graph-memory) · [📖 Docs ↗](https://github.com/adoresever/graph-memory/blob/main/benchmarks/dsh-context-takeover/README.md) · [🌐 Site ↗](https://www.dsh.so/artifact/graph-memory) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/graph-memory/)</sub>
 
 <a name="jev-router"></a>
-### #&#8288;774 [jev-router](https://github.com/gargpratyush/jev-router) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (30) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 677 · MIT · Sep 2026</sub>
+### #&#8288;775 [jev-router](https://github.com/gargpratyush/jev-router) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (30) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 677 · MIT · Sep 2026</sub>
 
 **Per-turn model router for Claude Code and OpenAI Codex CLIs.**
 
@@ -13855,24 +13873,6 @@ jev-router wraps the real Claude Code and Codex CLIs with a local loopback proxy
 - **−** Tested on Windows against Claude Code v2.1.101 and Codex v0.154.0; no releases
 
 <sub>no GPU · Needs Node.js 20.12+, Claude Code or OpenAI Codex CLI, TypeSafe (Jev) API key · Models: Claude Haiku/Sonnet/Opus, Claude Fable (opt-in long tier), OpenAI gpt-5.6-luna/terra/sol, gpt-6-astra (opt-in long tier) · [Repo](https://github.com/gargpratyush/jev-router) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jev-router/)</sub>
-
-<a name="ai-studio-skill"></a>
-### #&#8288;775 [ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 670 · custom license · Dec 2026</sub>
-
-**Claude skill that builds scroll-driven websites from real Scrolltide source.**
-
-A Claude skill and Claude Code plugin that starts from one of nine complete Scrolltide builds (scroll-played video film, layered parallax, WebGL face, cinematic heroes), then adapts copy, palette and media. It includes a house style measured from 317 builds, vanilla scroll patterns, and a Node + Playwright script that screenshots the page at 0, 25, 50, 75 and 100% scroll on desktop and phone. It can also write full-source prompts for Lovable, Bolt, v0, Cursor or Windsurf.
-
-- **+** Starts from complete shipped source, not a description of a design
-- **+** Checkpoint screenshots flag pinned scenes that stop moving between scroll positions
-- **+** Installs as Claude Code plugin, manual skill folder, or Claude.ai zip upload
-- **+** Can emit full-source prompts for Lovable, Bolt, v0, Cursor and Windsurf
-- **−** Only nine builds are free; the 370+ library needs a paid plan for MCP access
-- **−** Library builds are not MIT: no redistribution as templates
-- **−** Screenshot checks require Playwright and a Chromium download per project
-- **−** Output is limited to scroll-driven marketing-style sites
-
-<sub>no GPU · Needs Node.js, Playwright (Chromium), Scrolltide MCP (optional, paid plans) · Models: Claude · [Repo](https://github.com/scrolltide/ai-studio-skill) · [🌐 Site ↗](https://www.scrolltide.co/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-studio-skill/)</sub>
 
 <a name="skill-based-architecture"></a>
 ### #&#8288;776 [skill-based-architecture](https://github.com/wojisama/skill-based-architecture) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (28) · Freshness: active (97) · Maintenance: weak (23) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 631 · MIT · Nov 2026</sub>
@@ -13910,26 +13910,8 @@ Maestro adds an orchestrate command to four coding-agent runtimes. It classifies
 
 <sub>no GPU · Needs Node.js 20+, Antigravity, Claude Code, Codex or Qwen Code · [Repo](https://github.com/josstei/maestro-orchestrate) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/maestro-orchestrate/)</sub>
 
-<a name="openagentskill"></a>
-### #&#8288;778 [openagentskill](https://github.com/leon-drq/openagentskill) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 373 · MIT · Nov 2026</sub>
-
-**Registry and resolver API that recommends and audits Agent Skills for a task.**
-
-OpenAgentSkill indexes third-party Agent Skills and exposes a resolve API that maps a task description to one recommended Skill plus alternatives, with a Trust Score v5, risk level and install receipt. It ships a dependency-free CLI, a TypeScript SDK source, a web registry, rankings and audit pages, and an outcome-reporting endpoint that feeds results back into ranking. The web app is Next.js with Supabase.
-
-- **+** Resolve endpoint returns JSON, plain text or lockfile output, usable with one curl call
-- **+** Install receipts target Codex, Claude Code, Cursor or CLI; CLI refuses blocked Skills
-- **+** Ranking combines task fit, license, maintenance, risk signals and reported agent outcomes
-- **+** Publishes OpenAPI, llms.txt, agent manifest and a public Skill dataset
-- **−** Running the full website locally requires a Supabase project
-- **−** Trust Score and audits are advisory; README says they are not safety guarantees
-- **−** SDK is not published to npm; it must be imported from repo source
-- **−** CLI is run from a GitHub release tarball URL, not a registry package
-
-<sub>no GPU · Needs Supabase, Node.js 22, pnpm 10.28.2 · [Repo](https://github.com/leon-drq/openagentskill) · [▶️ Demo ↗](https://www.openagentskill.com/resolve) · [📖 Docs ↗](https://www.openagentskill.com/api-docs) · [🌐 Site ↗](https://www.openagentskill.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openagentskill/)</sub>
-
 <a name="advise-project-approach"></a>
-### #&#8288;779 [advise-project-approach](https://github.com/aaravkashyap12/advise-project-approach) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 331 · MIT · Dec 2026</sub>
+### #&#8288;778 [advise-project-approach](https://github.com/aaravkashyap12/advise-project-approach) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 331 · MIT · Dec 2026</sub>
 
 **Agent skill that researches comparables before advising on stack and architecture.**
 
@@ -13947,7 +13929,7 @@ A portable SKILL.md for Codex, Claude Code, pi, Hermes and other Agent Skills-co
 <sub>no GPU · Needs Node.js/npm (for npx skills installer), Agent Skills-compatible agent harness · [Repo](https://github.com/aaravkashyap12/advise-project-approach) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/advise-project-approach/)</sub>
 
 <a name="scroll-world"></a>
-### #&#8288;780 [scroll-world](https://github.com/oso95/scroll-world) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: widely used (86) · Freshness: active (85) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Jul 2026</sub>
+### #&#8288;779 [scroll-world](https://github.com/oso95/scroll-world) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: widely used (86) · Freshness: active (85) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Jul 2026</sub>
 
 **Agent skill that builds scroll-scrubbed fly-through landing pages from AI-generated video.**
 
@@ -13965,7 +13947,7 @@ A SKILL.md-compatible skill for Claude Code, Codex and other agents. It intervie
 <sub>no GPU · Needs Monid CLI, Higgsfield CLI, ffmpeg, ffprobe, Python 3, Pillow, Codex CLI (optional) · Models: Seedance 2.0, Kling 3.0, GPT Image 2 · safety checks passed 9 of 10 · [Repo](https://github.com/oso95/scroll-world) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/scroll-world/)</sub>
 
 <a name="claude-code-infrastructure-showcase"></a>
-### #&#8288;781 [claude-code-infrastructure-showcase](https://github.com/diet103/claude-code-infrastructure-showcase) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: widely used (84) · Freshness: recent (79) · Maintenance: weak (0) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Jul 2026</sub>
+### #&#8288;780 [claude-code-infrastructure-showcase](https://github.com/diet103/claude-code-infrastructure-showcase) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: widely used (84) · Freshness: recent (79) · Maintenance: weak (0) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Jul 2026</sub>
 
 **Reference library of Claude Code skills, hooks and agents with auto-activation.**
 
@@ -13983,7 +13965,7 @@ A copy-into-your-project .claude/ directory holding 4 skills, 9 hooks, 8 agents 
 <sub>no GPU · Needs Node.js 18+, npm, jq (optional Stop hooks), bash (macOS, Linux or WSL2), Gemini/OpenAI/Anthropic API key or Ollama (optional AI mode) · Models: Gemini gemini-3-flash-preview, OpenAI gpt-4o-mini, Anthropic claude-haiku-4-5, Ollama llama3.2 · safety checks passed 8 of 9 · [Repo](https://github.com/diet103/claude-code-infrastructure-showcase) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-infrastructure-showcase/)</sub>
 
 <a name="unlazy"></a>
-### #&#8288;782 [unlazy](https://github.com/leonxlnx/unlazy) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (73) · Freshness: active (99) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Sep 2026</sub>
+### #&#8288;781 [unlazy](https://github.com/leonxlnx/unlazy) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (72) · Freshness: active (99) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Sep 2026</sub>
 
 **Agent skill that requires runnable acceptance gates before work is reported complete.**
 
@@ -14001,7 +13983,7 @@ unlazy is a skill for Claude Code and Codex CLI that has the agent write an acce
 <sub>no GPU · Needs Node.js 16+ · Models: Claude Code, Codex CLI · [Repo](https://github.com/leonxlnx/unlazy) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/unlazy/)</sub>
 
 <a name="inference-optimisation-skill"></a>
-### #&#8288;783 [inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Nov 2026</sub>
+### #&#8288;782 [inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Nov 2026</sub>
 
 **Agent skill for hill-climbing local LLM server speed with measured controls.**
 
@@ -14019,7 +14001,7 @@ A SKILL.md-style agent skill, also usable as a plain prompt, that guides an agen
 <sub>Needs Python 3, bash, OpenAI-compatible LLM server (vLLM, SGLang, llama.cpp or ExLlama) · Models: EXL3, GGUF (llama.cpp Q4_K_M), any model served over an OpenAI-compatible API · [Repo](https://github.com/sybil-solutions/inference-optimisation-skill) · [📖 Docs ↗](https://github.com/sybil-solutions/inference-optimisation-skill/blob/main/skills/inference-optimisation/SKILL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/inference-optimisation-skill/)</sub>
 
 <a name="browser-control"></a>
-### #&#8288;784 [browser-control](https://github.com/keon/browser-control) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (64) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Aug 2026</sub>
+### #&#8288;783 [browser-control](https://github.com/keon/browser-control) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (64) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Aug 2026</sub>
 
 **Rust CLI that lets coding agents drive Chrome over the DevTools Protocol.**
 
@@ -14036,26 +14018,8 @@ browser-control is a single Rust binary that exposes a local or cloud Chrome as 
 
 <sub>Needs Chrome or Chromium, Rust toolchain (only when building from source), Optional cloud browser API: Browser Use, Steel, Hyperbrowser, Browserbase · [Repo](https://github.com/keon/browser-control) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/browser-control/)</sub>
 
-<a name="pixel2motion"></a>
-### #&#8288;785 [pixel2motion](https://github.com/nolangz/pixel2motion) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (61) · Freshness: active (94) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Aug 2026</sub>
-
-**Codex and Claude skill that turns raster logos into animated SVG and HTML.**
-
-Pixel2Motion is a Codex and Claude skill that fits a PNG, JPG or WebP logo to a smooth, semantically structured SVG, then authors CSS motion on top of it. It exports a dependency-free HTML showcase plus QA artifacts: fit overlays, motion frame strips and continuity probes. The workflow runs through Python scripts, with Playwright and Chromium for rendering.
-
-- **+** Vector fit is checked against the source with overlays and IoU, and smoothness is a hard gate
-- **+** Outputs separate SVG ids, motion.css and a standalone HTML page with replay and speed control
-- **+** Deterministic frame capture and continuity probes give reviewable motion QA evidence
-- **+** Live interactive demo on GitHub Pages and example before/after GIFs
-- **−** Requires Python 3.10+, Pillow, numpy, Playwright and Chromium installed locally
-- **−** README publishing checklist says to add a LICENSE file, though MIT was detected
-- **−** Aimed at single logos; no batch or API workflow is described
-- **−** README promotes a commercial service for more polished output
-
-<sub>no GPU · Needs Python 3.10+, Pillow, numpy, Playwright, Chrome or Chromium · Models: Codex, Claude · [Repo](https://github.com/nolangz/pixel2motion) · [▶️ Demo ↗](https://nolangz.github.io/pixel2motion/) · [📖 Docs ↗](https://github.com/nolangz/pixel2motion/blob/main/SKILL.md) · [🌐 Site ↗](https://www.pixel2motion.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pixel2motion/)</sub>
-
 <a name="dimensional-drawing"></a>
-### #&#8288;786 [dimensional-drawing](https://github.com/enesozturk/dimensional-drawing) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Oct 2026</sub>
+### #&#8288;784 [dimensional-drawing](https://github.com/enesozturk/dimensional-drawing) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Oct 2026</sub>
 
 **Agent skills that draw UI components as Apple-style dimensional drawings.**
 
@@ -14073,7 +14037,7 @@ Two agent skills. One takes a UI component (repo file, Storybook story, URL or s
 <sub>no GPU · Needs Node 18+ (headless motion), ffmpeg (headless motion), Playwright with Chromium (headless motion) · Models: Claude, Codex, Cursor, Gemini CLI · [Repo](https://github.com/enesozturk/dimensional-drawing) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dimensional-drawing/)</sub>
 
 <a name="design-dna"></a>
-### #&#8288;787 [design-dna](https://github.com/zanwei/design-dna) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (57) · Freshness: active (96) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Aug 2026</sub>
+### #&#8288;785 [design-dna](https://github.com/zanwei/design-dna) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (57) · Freshness: active (96) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Aug 2026</sub>
 
 **Agent skill that extracts a design's tokens and style into JSON, then rebuilds it.**
 
@@ -14091,7 +14055,7 @@ An Agent Skills package that analyzes screenshots, images or URLs and writes a J
 <sub>no GPU · Needs Node.js, npx, skills CLI, A host agent such as Cursor or Claude Code · [Repo](https://github.com/zanwei/design-dna) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/design-dna/)</sub>
 
 <a name="chops"></a>
-### #&#8288;788 [chops](https://github.com/shpigford/chops) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (57) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · custom license · Aug 2026</sub>
+### #&#8288;786 [chops](https://github.com/shpigford/chops) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (57) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · custom license · Aug 2026</sub>
 
 **macOS app to browse and edit coding-agent skills across tools.**
 
@@ -14109,7 +14073,7 @@ Chops is a native SwiftUI/SwiftData macOS app that scans the skill and agent dir
 <sub>no GPU · Needs macOS 15+, Xcode (build from source), xcodegen (build from source), Sparkle · [Repo](https://github.com/shpigford/chops) · [🌐 Site ↗](https://chops.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chops/)</sub>
 
 <a name="context-engineering-kit"></a>
-### #&#8288;789 [context-engineering-kit](https://github.com/neolabhq/context-engineering-kit) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (54) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · GPL-3.0 · Aug 2026</sub>
+### #&#8288;787 [context-engineering-kit](https://github.com/neolabhq/context-engineering-kit) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (54) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · GPL-3.0 · Aug 2026</sub>
 
 **Plugin marketplace of context-engineering skills and commands for coding agents.**
 
@@ -14127,7 +14091,7 @@ A marketplace of plugins for Claude Code, also installable on Gemini CLI, Antigr
 <sub>no GPU · Needs Claude Code or another supported coding agent, bun (for the automatic reflect hook) · [Repo](https://github.com/neolabhq/context-engineering-kit) · [📖 Docs ↗](https://neolab.gitbook.io/cek/) · [🌐 Site ↗](https://neolab.gitbook.io/cek/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/context-engineering-kit/)</sub>
 
 <a name="line-art-animation"></a>
-### #&#8288;790 [line-art-animation](https://github.com/jdhruv14/line-art-animation) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Nov 2026</sub>
+### #&#8288;788 [line-art-animation](https://github.com/jdhruv14/line-art-animation) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Nov 2026</sub>
 
 **Claude skill and TypeScript library for animated SVG line-art scenes.**
 
@@ -14145,7 +14109,7 @@ A Claude Code skill plus four dependency-free TypeScript modules for drawing ink
 <sub>no GPU · Needs Node 22.18+, ffmpeg (video rendering), Chrome or Chromium (frame capture) · Models: Claude (Claude Code skill) · port 5173 · [Repo](https://github.com/jdhruv14/line-art-animation) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/line-art-animation/)</sub>
 
 <a name="superdesign-skill"></a>
-### #&#8288;791 [superdesign-skill](https://github.com/superdesigndev/superdesign-skill) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (43) · Freshness: active (94) · Maintenance: weak (10) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Aug 2026</sub>
+### #&#8288;789 [superdesign-skill](https://github.com/superdesigndev/superdesign-skill) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (43) · Freshness: active (94) · Maintenance: weak (10) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Aug 2026</sub>
 
 **Skill that lets coding agents generate and iterate UI designs on a canvas.**
 
@@ -14163,7 +14127,7 @@ An agent skill and Claude Code plugin that drives the @superdesign/cli to search
 <sub>no GPU · Needs superdesign.dev account, @superdesign/cli (npm), Node.js · [Repo](https://github.com/superdesigndev/superdesign-skill) · [▶️ Demo ↗](https://youtu.be/AZYJWyWZ6pQ) · [🌐 Site ↗](https://superdesign.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/superdesign-skill/)</sub>
 
 <a name="hero-anti-overdefense"></a>
-### #&#8288;792 [hero-anti-overdefense](https://github.com/wanshuiyin/hero-anti-overdefense) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (39) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 952 · MIT · Dec 2026</sub>
+### #&#8288;790 [hero-anti-overdefense](https://github.com/wanshuiyin/hero-anti-overdefense) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (39) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 952 · MIT · Dec 2026</sub>
 
 **Rules block that stops coding agents from over-hardening and over-building.**
 
@@ -14181,7 +14145,7 @@ A nine-rule text block you paste into CLAUDE.md, AGENTS.md, .cursorrules or simi
 <sub>no GPU · Models: Claude Code, Codex, Antigravity, Cursor, GitHub Copilot · [Repo](https://github.com/wanshuiyin/hero-anti-overdefense) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hero-anti-overdefense/)</sub>
 
 <a name="claude-motion-design"></a>
-### #&#8288;793 [claude-motion-design](https://github.com/howseen-ai/claude-motion-design) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (38) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 931 · MIT · Oct 2026</sub>
+### #&#8288;791 [claude-motion-design](https://github.com/howseen-ai/claude-motion-design) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (38) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 932 · MIT · Oct 2026</sub>
 
 **Claude Code skill that renders motion design videos from HTML and ffmpeg.**
 
@@ -14199,7 +14163,7 @@ A skill for Claude Code that builds motion design videos as code. The whole film
 <sub>GPU optional · Needs Claude Code, Python, Playwright, Chromium, ffmpeg (imageio-ffmpeg), numpy, pillow · Models: Claude Opus 5.5 · port 8000 · [Repo](https://github.com/howseen-ai/claude-motion-design) · [🌐 Site ↗](https://howseen.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-motion-design/)</sub>
 
 <a name="gongwen-gbt9704-skill"></a>
-### #&#8288;794 [gongwen-gbt9704-skill](https://github.com/mizzlelover/gongwen-gbt9704-skill) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (37) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 879 · MIT · Sep 2026</sub>
+### #&#8288;792 [gongwen-gbt9704-skill](https://github.com/mizzlelover/gongwen-gbt9704-skill) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (37) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 880 · MIT · Sep 2026</sub>
 
 **Agent skill that generates GB/T 9704-2012 official-document DOCX files.**
 
@@ -14216,8 +14180,26 @@ A SKILL.md add-on for coding agents that runs Node scripts to generate editable 
 
 <sub>no GPU · Needs Node.js, Word or WPS, 小标宋体 and 仿宋 fonts · Models: Codex, Claude Code, OpenCode, Trae Code, Kimi Code · [Repo](https://github.com/mizzlelover/gongwen-gbt9704-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gongwen-gbt9704-skill/)</sub>
 
+<a name="ai-studio-skill"></a>
+### #&#8288;793 [ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (31) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 689 · custom license · Dec 2026</sub>
+
+**Claude skill that builds scroll-driven websites from real Scrolltide source.**
+
+A Claude skill and Claude Code plugin that starts from one of nine complete Scrolltide builds (scroll-played video film, layered parallax, WebGL face, cinematic heroes), then adapts copy, palette and media. It includes a house style measured from 317 builds, vanilla scroll patterns, and a Node + Playwright script that screenshots the page at 0, 25, 50, 75 and 100% scroll on desktop and phone. It can also write full-source prompts for Lovable, Bolt, v0, Cursor or Windsurf.
+
+- **+** Starts from complete shipped source, not a description of a design
+- **+** Checkpoint screenshots flag pinned scenes that stop moving between scroll positions
+- **+** Installs as Claude Code plugin, manual skill folder, or Claude.ai zip upload
+- **+** Can emit full-source prompts for Lovable, Bolt, v0, Cursor and Windsurf
+- **−** Only nine builds are free; the 370+ library needs a paid plan for MCP access
+- **−** Library builds are not MIT: no redistribution as templates
+- **−** Screenshot checks require Playwright and a Chromium download per project
+- **−** Output is limited to scroll-driven marketing-style sites
+
+<sub>no GPU · Needs Node.js, Playwright (Chromium), Scrolltide MCP (optional, paid plans) · Models: Claude · [Repo](https://github.com/scrolltide/ai-studio-skill) · [🌐 Site ↗](https://www.scrolltide.co/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-studio-skill/)</sub>
+
 <a name="rpg-zerorepo"></a>
-### #&#8288;795 [rpg-zerorepo](https://github.com/microsoft/rpg-zerorepo) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 556 · MIT · Oct 2026</sub>
+### #&#8288;794 [rpg-zerorepo](https://github.com/microsoft/rpg-zerorepo) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 556 · MIT · Oct 2026</sub>
 
 **Repository Planning Graph workspace for Claude Code and Copilot, plus research pipelines.**
 
@@ -14235,7 +14217,7 @@ CoderMind installs a CLI (`cmind`) and slash commands into Claude Code or GitHub
 <sub>no GPU · Needs Claude Code or GitHub Copilot, uv, Python 3.11+ · Models: Claude Code, GitHub Copilot · [Repo](https://github.com/microsoft/rpg-zerorepo) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rpg-zerorepo/)</sub>
 
 <a name="ai-memory-skillpack"></a>
-### #&#8288;796 [ai-memory-skillpack](https://github.com/tudoumashu/ai-memory-skillpack) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 491 · MIT · Sep 2026</sub>
+### #&#8288;795 [ai-memory-skillpack](https://github.com/tudoumashu/ai-memory-skillpack) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 491 · MIT · Sep 2026</sub>
 
 **Size-capped project memory skills and installer for Codex CLI.**
 
@@ -14251,6 +14233,24 @@ A set of Codex skills plus a constitution (SYSTEM.md), an agent-executable INSTA
 - **−** Shipped skills contain example absolute paths and actor strings to adapt
 
 <sub>no GPU · Needs Codex CLI, bash >= 4.4, git, ripgrep, sha256sum, flock, Python >= 3.10 (project-mastery-coach only) · Models: Codex CLI, Claude Code · [Repo](https://github.com/tudoumashu/ai-memory-skillpack) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-memory-skillpack/)</sub>
+
+<a name="openagentskill"></a>
+### #&#8288;796 [openagentskill](https://github.com/leon-drq/openagentskill) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 373 · MIT · Nov 2026</sub>
+
+**Registry and resolver API that recommends and audits Agent Skills for a task.**
+
+OpenAgentSkill indexes third-party Agent Skills and exposes a resolve API that maps a task description to one recommended Skill plus alternatives, with a Trust Score v5, risk level and install receipt. It ships a dependency-free CLI, a TypeScript SDK source, a web registry, rankings and audit pages, and an outcome-reporting endpoint that feeds results back into ranking. The web app is Next.js with Supabase.
+
+- **+** Resolve endpoint returns JSON, plain text or lockfile output, usable with one curl call
+- **+** Install receipts target Codex, Claude Code, Cursor or CLI; CLI refuses blocked Skills
+- **+** Ranking combines task fit, license, maintenance, risk signals and reported agent outcomes
+- **+** Publishes OpenAPI, llms.txt, agent manifest and a public Skill dataset
+- **−** Running the full website locally requires a Supabase project
+- **−** Trust Score and audits are advisory; README says they are not safety guarantees
+- **−** SDK is not published to npm; it must be imported from repo source
+- **−** CLI is run from a GitHub release tarball URL, not a registry package
+
+<sub>no GPU · Needs Supabase, Node.js 22, pnpm 10.28.2 · [Repo](https://github.com/leon-drq/openagentskill) · [▶️ Demo ↗](https://www.openagentskill.com/resolve) · [📖 Docs ↗](https://www.openagentskill.com/api-docs) · [🌐 Site ↗](https://www.openagentskill.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openagentskill/)</sub>
 
 <a name="lemmalog"></a>
 ### #&#8288;797 [lemmalog](https://github.com/jordyzomer/lemmalog) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 355 · MIT · Oct 2026</sub>
@@ -14358,7 +14358,7 @@ A Claude Code plugin marketplace with ten plugins and about 50 skills, each a re
 <sub>no GPU · Needs Claude Code · Models: Claude · [Repo](https://github.com/jezweb/claude-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jezweb-claude-skills/)</sub>
 
 <a name="thegreencedar-codex-autoresearch"></a>
-### #&#8288;803 [thegreencedar/codex-autoresearch](https://github.com/thegreencedar/codex-autoresearch) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (36) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 841 · Apache-2.0 · Oct 2026</sub>
+### #&#8288;803 [thegreencedar/codex-autoresearch](https://github.com/thegreencedar/codex-autoresearch) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (35) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 841 · Apache-2.0 · Oct 2026</sub>
 
 **Codex plugin that optimizes code against a benchmark through repeatable experiments.**
 
@@ -14376,7 +14376,7 @@ A plugin for Codex that improves local code against a repeatable benchmark. You 
 <sub>no GPU · Needs Codex, Git, Node.js 24+ (source development) · [Repo](https://github.com/thegreencedar/codex-autoresearch) · [📖 Docs ↗](https://github.com/thegreencedar/codex-autoresearch/blob/main/plugins/codex-autoresearch/docs/index.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/thegreencedar-codex-autoresearch/)</sub>
 
 <a name="microsoftdocs-agent-skills"></a>
-### #&#8288;804 [microsoftdocs/agent-skills](https://github.com/microsoftdocs/agent-skills) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (35) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 830 · CC-BY-4.0 · Nov 2026</sub>
+### #&#8288;804 [microsoftdocs/agent-skills](https://github.com/microsoftdocs/agent-skills) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (35) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 831 · CC-BY-4.0 · Nov 2026</sub>
 
 **Azure documentation packaged as 193 SKILL.md skills for coding agents.**
 
@@ -14394,7 +14394,7 @@ A collection of 193 skills in the Agent Skills SKILL.md format, built from Micro
 <sub>no GPU · Needs Microsoft Learn MCP server or a web fetch tool, An agent-skills-compatible AI coding assistant · [Repo](https://github.com/microsoftdocs/agent-skills) · [🌐 Site ↗](https://agentskills.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/microsoftdocs-agent-skills/)</sub>
 
 <a name="diorama"></a>
-### #&#8288;805 [diorama](https://github.com/sloemo01/diorama) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (34) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 806 · MIT · Nov 2026</sub>
+### #&#8288;805 [diorama](https://github.com/sloemo01/diorama) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (34) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 807 · MIT · Nov 2026</sub>
 
 **Playbook and code kit for building Three.js dioramas with an agent.**
 
@@ -14664,7 +14664,7 @@ Skills Manager is a Tauri 2.0 and React 19 desktop app that keeps coding-agent s
 <sub>no GPU · Needs Tauri 2.0, LLM provider (optional, for AI translation) · [Repo](https://github.com/jiweiyeah/skills-manager) · [🌐 Site ↗](https://skillsmanager.freeourdays.com/?ref=gh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jiweiyeah-skills-manager/)</sub>
 
 <a name="guizang-product-video-skill"></a>
-### #&#8288;820 [guizang-product-video-skill](https://github.com/op7418/guizang-product-video-skill) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (41) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 998 · AGPL-3.0 · Oct 2026</sub>
+### #&#8288;820 [guizang-product-video-skill](https://github.com/op7418/guizang-product-video-skill) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (40) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 998 · AGPL-3.0 · Oct 2026</sub>
 
 **Agent skill that turns a product codebase into a promo video.**
 
@@ -14842,7 +14842,7 @@ Habit Hooks is a Python CLI that runs detectors such as ruff, eslint, knip, jscp
 <sub>no GPU · Needs Python 3.11+, ruff, deptry, eslint, knip, ts-morph, jscpd, pmd, rubocop, node · [Repo](https://github.com/habit-hooks/habit-hooks) · [📖 Docs ↗](https://github.com/habit-hooks/habit-hooks/blob/main/docs/config.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/habit-hooks/)</sub>
 
 <a name="instalanding-ai"></a>
-### #&#8288;830 [instalanding.ai](https://github.com/rayvelez27/instalanding.ai) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 292 · MIT · Dec 2026</sub>
+### #&#8288;830 [instalanding.ai](https://github.com/rayvelez27/instalanding.ai) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 293 · MIT · Dec 2026</sub>
 
 **Single-file HTML landing pages, each paired with a one-shot build prompt.**
 
@@ -14860,7 +14860,7 @@ A library of landing pages, design systems, motion studies, videos, icon sets an
 <sub>Needs Google Fonts, GSAP (CDN, some pages), Three.js (CDN, some pages) · [Repo](https://github.com/rayvelez27/instalanding.ai) · [▶️ Demo ↗](https://instalanding.ai/pages) · [🌐 Site ↗](https://instalanding.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/instalanding-ai/)</sub>
 
 <a name="ros2-engineering-skills"></a>
-### #&#8288;831 [ros2-engineering-skills](https://github.com/dbwls99706/ros2-engineering-skills) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 258 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;831 [ros2-engineering-skills](https://github.com/dbwls99706/ros2-engineering-skills) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 260 · Apache-2.0 · Nov 2026</sub>
 
 **ROS 2 engineering skill and hooks for coding agents, with static checkers.**
 
@@ -14932,7 +14932,7 @@ SkillForge is a Claude Code skill, also usable with Codex CLI, that routes skill
 <sub>no GPU · Needs Claude Code or Codex CLI, Python 3.8+, PyYAML (optional) · Models: Claude Code, Codex CLI, agentskills · [Repo](https://github.com/tripleyak/skillforge) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/skillforge/)</sub>
 
 <a name="mcode-stack"></a>
-### #&#8288;835 [mcode-stack](https://github.com/minimax-ai/mcode-stack) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: known (33) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 761 · MIT · Nov 2026</sub>
+### #&#8288;835 [mcode-stack](https://github.com/minimax-ai/mcode-stack) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: known (33) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 762 · MIT · Nov 2026</sub>
 
 **Skills and checklists for agent code review, context budgets and long sessions.**
 
@@ -14950,7 +14950,7 @@ A set of SKILL.md skills and checklists the MiniMax Code team uses, packaged as 
 <sub>no GPU · Needs MiniMax Code, Claude Code or Codex, meegle CLI (req-tpm stack), lark-cli (req-tpm stack) · [Repo](https://github.com/minimax-ai/mcode-stack) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcode-stack/)</sub>
 
 <a name="ruic-card-skill"></a>
-### #&#8288;836 [ruic-card-skill](https://github.com/hruiccc/ruic-card-skill) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: known (32) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 722 · custom license · Nov 2026</sub>
+### #&#8288;836 [ruic-card-skill](https://github.com/hruiccc/ruic-card-skill) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: known (32) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 723 · custom license · Nov 2026</sub>
 
 **Agent skill that generates 3D holographic trading cards as a Three.js page.**
 
@@ -15004,7 +15004,7 @@ A static gallery of 480 dependency-free UI elements (sign-in, cookie banner, pri
 <sub>no GPU · Needs Node.js (only to build the gallery locally) · [Repo](https://github.com/seokwoooo/lucian-uxui-prompt) · [▶️ Demo ↗](https://lucianlabs.dev/uxui-prompt/) · [🌐 Site ↗](https://lucianlabs.dev/uxui-prompt/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lucian-uxui-prompt/)</sub>
 
 <a name="material-design-3-ui-skill"></a>
-### #&#8288;839 [material-design-3-ui-skill](https://github.com/skydashnet/material-design-3-ui-skill) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 468 · MIT · Sep 2026</sub>
+### #&#8288;839 [material-design-3-ui-skill](https://github.com/skydashnet/material-design-3-ui-skill) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 471 · MIT · Sep 2026</sub>
 
 **Agent skill that guides AI agents to build Material Design 3 interfaces.**
 
@@ -15094,7 +15094,7 @@ Hue is a skill for Claude Code and Codex that analyzes a brand from a URL, name,
 <sub>no GPU · Needs Claude Code or Codex, Node.js (for scripts/validate.mjs) · Models: Claude Code, Codex · [Repo](https://github.com/dominikmartn/hue) · [▶️ Demo ↗](https://hueapp.io) · [🌐 Site ↗](https://hueapp.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hue/)</sub>
 
 <a name="machine-skill"></a>
-### #&#8288;844 [machine-skill](https://github.com/airsuphq/machine-skill) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (34) · Freshness: active (100) · Maintenance: weak (21) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 796 · MIT · Oct 2026</sub>
+### #&#8288;844 [machine-skill](https://github.com/airsuphq/machine-skill) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (34) · Freshness: active (100) · Maintenance: weak (21) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 798 · MIT · Oct 2026</sub>
 
 **Claude Code skill that builds 3D machine simulations as one HTML file.**
 
@@ -15166,7 +15166,7 @@ ctx fit profiles a repository, derives tasks from its git history, and runs cand
 <sub>Needs Python 3.11+, Node.js with npx, Bubblewrap (Linux), git, GitHub CLI (gh) for --pr, model provider credential · [Repo](https://github.com/stevesolun/ctx) · [📖 Docs ↗](https://stevesolun.github.io/ctx/) · [🌐 Site ↗](https://stevesolun.github.io/ctx/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/stevesolun-ctx/)</sub>
 
 <a name="ppt-design-skill"></a>
-### #&#8288;848 [ppt-design-skill](https://github.com/sunchaokun/ppt-design-skill) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 540 · MIT · Sep 2026</sub>
+### #&#8288;848 [ppt-design-skill](https://github.com/sunchaokun/ppt-design-skill) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 541 · MIT · Sep 2026</sub>
 
 **Skill that drives PowerPoint generation with design review of rendered PNGs.**
 
@@ -15201,26 +15201,8 @@ TerraShark is a skill for Claude Code, Codex, Antigravity and Gemini CLI that wa
 
 <sub>no GPU · Needs Claude Code, Codex, Antigravity or Gemini CLI, Terraform or OpenTofu · Models: Claude Code, Codex, Gemini CLI, Antigravity · [Repo](https://github.com/lukasniessen/terrashark) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/terrashark/)</sub>
 
-<a name="spring-boot-skills"></a>
-### #&#8288;850 [spring-boot-skills](https://github.com/rrezartprebreza/spring-boot-skills) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 378 · MIT · Nov 2026</sub>
-
-**Spring Boot skill files for Claude Code and Codex agents.**
-
-A collection of markdown SKILL.md folders, 44 topics in separate Spring Boot 3 and Spring Boot 4 trees, that tell a coding agent your Spring conventions. Topics include REST envelopes, JPA, Flyway, security, Spring AI, MCP servers and testing. Copy folders into .claude/skills or .codex/skills, or install the Boot 3 or Boot 4 plugin through the Claude Code marketplace.
-
-- **+** Separate Boot 3 and Boot 4 trees for the same topics
-- **+** Covers persistence, security, messaging, batch, observability and Spring AI/MCP
-- **+** Installable by copying folders or as Claude Code marketplace plugins
-- **+** Includes starter CLAUDE.md and AGENTS.md templates per Boot version
-- **−** Skills are guidance text; scaffolding is not a bundled generator
-- **−** Some skills are templates you must fill in with your own conventions
-- **−** Planned workflow commands like /generate-endpoint are roadmap items, not shipped
-- **−** No tagged release; fast-moving integrations last verified August 2026
-
-<sub>no GPU · Needs Claude Code or Codex · [Repo](https://github.com/rrezartprebreza/spring-boot-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/spring-boot-skills/)</sub>
-
 <a name="developer-kit"></a>
-### #&#8288;851 [developer-kit](https://github.com/giuseppe-trisciuoglio/developer-kit) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 375 · MIT · Sep 2026</sub>
+### #&#8288;850 [developer-kit](https://github.com/giuseppe-trisciuoglio/developer-kit) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 375 · MIT · Sep 2026</sub>
 
 **Claude Code plugins with skills, agents and rules for Java, TypeScript and AWS.**
 
@@ -15238,7 +15220,7 @@ Developer Kit is a set of Claude Code plugins bundling 150+ skills, 45+ sub-agen
 <sub>no GPU · Needs Claude Code, OpenCode, GitHub Copilot CLI or Codex CLI, make · [Repo](https://github.com/giuseppe-trisciuoglio/developer-kit) · [📖 Docs ↗](https://github.com/giuseppe-trisciuoglio/developer-kit/blob/main/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/developer-kit/)</sub>
 
 <a name="feynman-skill"></a>
-### #&#8288;852 [feynman-skill](https://github.com/alchaincyf/feynman-skill) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 327 · MIT · Dec 2026</sub>
+### #&#8288;851 [feynman-skill](https://github.com/alchaincyf/feynman-skill) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 327 · MIT · Dec 2026</sub>
 
 **Agent skill that answers questions using Richard Feynman's mental models.**
 
@@ -15256,7 +15238,7 @@ A persona skill in the Agent Skills format (SKILL.md with YAML frontmatter) that
 <sub>no GPU · Needs Agent Skills-compatible runtime (Claude Code, Codex, Cursor, OpenClaw, Hermes), Node.js/npx for the installer · [Repo](https://github.com/alchaincyf/feynman-skill) · [🌐 Site ↗](https://bookai.top) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/feynman-skill/)</sub>
 
 <a name="jdrhyne-agent-skills"></a>
-### #&#8288;853 [jdrhyne/agent-skills](https://github.com/jdrhyne/agent-skills) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 239 · MIT · Nov 2026</sub>
+### #&#8288;852 [jdrhyne/agent-skills](https://github.com/jdrhyne/agent-skills) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 239 · MIT · Nov 2026</sub>
 
 **Collection of skills and prompts for OpenClaw, Claude Code and Codex agents.**
 
@@ -15274,7 +15256,7 @@ A repository of agent skill folders and plain instruction prompts for OpenClaw, 
 <sub>no GPU · Needs OpenClaw, Claude Code or Codex CLI, Salesforce CLI (sf) for the salesforce skill, Credentials for GA4, Google Ads, GSC, Jira, Zendesk and Gong APIs · [Repo](https://github.com/jdrhyne/agent-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jdrhyne-agent-skills/)</sub>
 
 <a name="loopy"></a>
-### #&#8288;854 [loopy](https://github.com/forward-future/loopy) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (65) · Freshness: recent (77) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Jul 2026</sub>
+### #&#8288;853 [loopy](https://github.com/forward-future/loopy) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (65) · Freshness: recent (77) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Jul 2026</sub>
 
 **Agent skill and catalog of bounded, self-checking prompt loops.**
 
@@ -15292,7 +15274,7 @@ Loopy is an installable skill for Codex, Cursor and Claude Code that finds, audi
 <sub>no GPU · Needs Node.js, npx, Cloudflare Workers (website only) · Models: Codex, Cursor, Claude Code · port 4173 · [Repo](https://github.com/forward-future/loopy) · [▶️ Demo ↗](https://signals.forwardfuture.com/loop-library/) · [📖 Docs ↗](https://signals.forwardfuture.com/loop-library/agents/) · [🌐 Site ↗](https://signals.forwardfuture.com/loop-library/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/loopy/)</sub>
 
 <a name="vibecode-pro-max-kit"></a>
-### #&#8288;855 [vibecode-pro-max-kit](https://github.com/withkynam/vibecode-pro-max-kit) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (44) · Freshness: active (80) · Maintenance: weak (0) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Jun 2026</sub>
+### #&#8288;854 [vibecode-pro-max-kit](https://github.com/withkynam/vibecode-pro-max-kit) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (44) · Freshness: active (80) · Maintenance: weak (0) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Jun 2026</sub>
 
 **Plan-first workflow kit of agents, skills and hooks for AI coding tools.**
 
@@ -15310,7 +15292,7 @@ Installs 15 agent definitions, 33 skills and 10 hooks into a project via a curl-
 <sub>no GPU · Needs Node.js >= 22, git, bash · Models: Claude Code, Codex CLI, Cursor, Windsurf, Antigravity · [Repo](https://github.com/withkynam/vibecode-pro-max-kit) · [🌐 Site ↗](https://flowser.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vibecode-pro-max-kit/)</sub>
 
 <a name="spec-driven-develop"></a>
-### #&#8288;856 [spec_driven_develop](https://github.com/zhu1090093659/spec_driven_develop) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (40) · Freshness: active (89) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 991 · MIT · Jul 2026</sub>
+### #&#8288;855 [spec_driven_develop](https://github.com/zhu1090093659/spec_driven_develop) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (40) · Freshness: active (89) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 991 · MIT · Jul 2026</sub>
 
 **Markdown skills that plan, track and review large AI-agent code changes.**
 
@@ -15328,7 +15310,7 @@ Three Markdown skills for coding agents: spec-driven-develop, deep-discuss and r
 <sub>no GPU · Needs A Markdown-skill coding agent (Claude Code, Codex, OpenCode, Cursor), gh CLI (optional, for GitHub mode), Python (review-context.py helper) · [Repo](https://github.com/zhu1090093659/spec_driven_develop) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/spec-driven-develop/)</sub>
 
 <a name="codealmanac"></a>
-### #&#8288;857 [codealmanac](https://github.com/almanaccode/codealmanac) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (39) · Freshness: active (87) · Maintenance: weak (0) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 953 · Apache-2.0 · Jul 2026</sub>
+### #&#8288;856 [codealmanac](https://github.com/almanaccode/codealmanac) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (39) · Freshness: active (87) · Maintenance: weak (0) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 953 · Apache-2.0 · Jul 2026</sub>
 
 **CLI that keeps a markdown wiki of your codebase, updated by coding agents.**
 
@@ -15346,7 +15328,7 @@ CodeAlmanac creates and maintains an `almanac/` markdown wiki inside your repo, 
 <sub>no GPU · Needs Python 3.12+, uv, Codex CLI or Claude Code CLI, macOS launchd, almanac-yoke · Models: Codex (default gpt-5.5), Claude Code · [Repo](https://github.com/almanaccode/codealmanac) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codealmanac/)</sub>
 
 <a name="agents-observe"></a>
-### #&#8288;858 [agents-observe](https://github.com/simple10/agents-observe) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (32) · Freshness: active (99) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 740 · MIT · Sep 2026</sub>
+### #&#8288;857 [agents-observe](https://github.com/simple10/agents-observe) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (32) · Freshness: active (99) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 740 · MIT · Sep 2026</sub>
 
 **Live dashboard for Claude Code hook events and subagent activity.**
 
@@ -15364,7 +15346,7 @@ Agents Observe is a Claude Code plugin that sends hook events through a Node CLI
 <sub>no GPU · Docker + Compose · Needs Docker, Node.js, Bash, SQLite · Models: Claude Code · port 4981 · [Repo](https://github.com/simple10/agents-observe) · [▶️ Demo ↗](https://raw.githubusercontent.com/simple10/agents-observe/videos/docs/assets/demo.mp4) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agents-observe/)</sub>
 
 <a name="cursor-commands"></a>
-### #&#8288;859 [cursor-commands](https://github.com/hamzafer/cursor-commands) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (30) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 676 · MIT · Nov 2026</sub>
+### #&#8288;858 [cursor-commands](https://github.com/hamzafer/cursor-commands) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 676 · MIT · Nov 2026</sub>
 
 **Markdown slash-command prompts for Cursor covering review, testing, git and docs.**
 
@@ -15382,7 +15364,7 @@ A set of about 32 Markdown prompt files meant for `.cursor/commands/`, which Cur
 <sub>no GPU · Needs Cursor IDE · [Repo](https://github.com/hamzafer/cursor-commands) · [📖 Docs ↗](https://cursor.com/docs/agent/chat/commands) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cursor-commands/)</sub>
 
 <a name="refactoring-ui-skill"></a>
-### #&#8288;860 [refactoring-ui-skill](https://github.com/edisonmbli/refactoring-ui-skill) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 603 · custom license · Nov 2026</sub>
+### #&#8288;859 [refactoring-ui-skill](https://github.com/edisonmbli/refactoring-ui-skill) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 603 · custom license · Nov 2026</sub>
 
 **Claude skill that applies Refactoring UI design rules and audits interfaces.**
 
@@ -15400,7 +15382,7 @@ A Claude Code plugin and skill that turns the book Refactoring UI into 151 trace
 <sub>no GPU · Needs Claude Code, Python 3.9+ (optional) · Models: Claude, Codex, Cursor, GitHub Copilot, Windsurf · [Repo](https://github.com/edisonmbli/refactoring-ui-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/refactoring-ui-skill/)</sub>
 
 <a name="ainativelang"></a>
-### #&#8288;861 [ainativelang](https://github.com/sbhooley/ainativelang) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (26) · Freshness: active (96) · Maintenance: weak (20) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 597 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;860 [ainativelang](https://github.com/sbhooley/ainativelang) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (26) · Freshness: active (96) · Maintenance: weak (20) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 595 · Apache-2.0 · Nov 2026</sub>
 
 **Workflow language that compiles agent jobs to a deterministic graph, no LLM routing.**
 
@@ -15418,7 +15400,7 @@ AINL is a workflow language: you write .ainl files, compile them to a determinis
 <sub>no GPU · Needs Python 3.10+, MCP-capable agent host (optional) · Models: BYO LLM via MCP host · [Repo](https://github.com/sbhooley/ainativelang) · [📖 Docs ↗](https://ainativelang.com/docs) · [🌐 Site ↗](https://ainativelang.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ainativelang/)</sub>
 
 <a name="mlview"></a>
-### #&#8288;862 [mlview](https://github.com/realmyang/mlview) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: patchy (35) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 464 · MIT · Oct 2026</sub>
+### #&#8288;861 [mlview](https://github.com/realmyang/mlview) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: patchy (35) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 464 · MIT · Oct 2026</sub>
 
 **Skill and VS Code viewer that turn ML code into source-linked diagrams.**
 
@@ -15434,6 +15416,24 @@ MLView is a skill for GitHub Copilot, Codex and Claude Code plus a VS Code exten
 - **−** Viewer is VS Code only; install is a manual VSIX plus skill ZIP
 
 <sub>no GPU · Needs VS Code, GitHub Copilot, Codex or Claude Code, Python 3.10+ (helper), Node 20.18.1+ (building from source) · Models: Whatever model the host assistant supplies (Copilot, Codex, Claude Code) · [Repo](https://github.com/realmyang/mlview) · [📖 Docs ↗](https://github.com/realmyang/MLView/blob/main/docs/user-guide.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mlview/)</sub>
+
+<a name="spring-boot-skills"></a>
+### #&#8288;862 [spring-boot-skills](https://github.com/rrezartprebreza/spring-boot-skills) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 378 · MIT · Nov 2026</sub>
+
+**Spring Boot skill files for Claude Code and Codex agents.**
+
+A collection of markdown SKILL.md folders, 44 topics in separate Spring Boot 3 and Spring Boot 4 trees, that tell a coding agent your Spring conventions. Topics include REST envelopes, JPA, Flyway, security, Spring AI, MCP servers and testing. Copy folders into .claude/skills or .codex/skills, or install the Boot 3 or Boot 4 plugin through the Claude Code marketplace.
+
+- **+** Separate Boot 3 and Boot 4 trees for the same topics
+- **+** Covers persistence, security, messaging, batch, observability and Spring AI/MCP
+- **+** Installable by copying folders or as Claude Code marketplace plugins
+- **+** Includes starter CLAUDE.md and AGENTS.md templates per Boot version
+- **−** Skills are guidance text; scaffolding is not a bundled generator
+- **−** Some skills are templates you must fill in with your own conventions
+- **−** Planned workflow commands like /generate-endpoint are roadmap items, not shipped
+- **−** No tagged release; fast-moving integrations last verified August 2026
+
+<sub>no GPU · Needs Claude Code or Codex · [Repo](https://github.com/rrezartprebreza/spring-boot-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/spring-boot-skills/)</sub>
 
 <a name="mck-ppt-design-skill"></a>
 ### #&#8288;863 [mck-ppt-design-skill](https://github.com/likaku/mck-ppt-design-skill) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 361 · Apache-2.0 · Nov 2026</sub>
@@ -15541,8 +15541,26 @@ SkillPort is a Python toolkit that validates SKILL.md files against the Agent Sk
 
 <sub>no GPU · Needs Python 3.10+, uv · [Repo](https://github.com/gotalab/skillport) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/skillport/)</sub>
 
+<a name="ralph-loop"></a>
+### #&#8288;869 [ralph-loop](https://github.com/pageai-pro/ralph-loop) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 354 · MIT · Dec 2026</sub>
+
+**Shell loop that runs a coding agent through a task list until done.**
+
+ralph.sh repeatedly launches a coding agent CLI (Claude Code by default; Codex, Cursor, Gemini and others via --agent) inside a named Docker Sandbox. Each round it picks one task from .agent/tasks.json, implements it, smoke tests, runs tests and lint, then commits. A bundled prd-creator skill turns requirements into a PRD and task files, and installation is through npx @pageai/ralph-loop.
+
+- **+** Agent runs in a Docker Sandbox microVM, so unattended runs stay off the host
+- **+** Fresh context per iteration, one task per round, committed each time
+- **+** Works with several agent CLIs via --agent; the script is plain shell to edit
+- **+** Steering file, per-iteration history logs and distinct exit codes (complete, blocked, decide)
+- **−** Default prompt assumes Playwright, Vitest, TypeScript, ESLint and Prettier; other stacks need PROMPT.md edits
+- **−** Requires Docker Sandboxes (sbx) and Docker sign-in; first round takes about 5 minutes
+- **−** PRD and task creation happens in a separate agent session, not inside the loop
+- **−** Needs an agent login or API keys; README says API keys usually cost more
+
+<sub>no GPU · Needs Docker Sandboxes (sbx CLI), Node.js (npx), A supported agent CLI such as Claude Code, Codex, Cursor or Gemini CLI · Models: Claude Code, Codex, Cursor, Gemini CLI, OpenCode · [Repo](https://github.com/pageai-pro/ralph-loop) · [📖 Docs ↗](https://ralphloop.sh) · [🌐 Site ↗](https://ralphloop.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ralph-loop/)</sub>
+
 <a name="can-bus-reverse-engineering-skills"></a>
-### #&#8288;869 [can-bus-reverse-engineering-skills](https://github.com/css-electronics/can-bus-reverse-engineering-skills) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 268 · MIT · Nov 2026</sub>
+### #&#8288;870 [can-bus-reverse-engineering-skills](https://github.com/css-electronics/can-bus-reverse-engineering-skills) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 268 · MIT · Nov 2026</sub>
 
 **Claude Code skills that reverse engineer raw CAN bus logs into DBC files.**
 
@@ -15560,7 +15578,7 @@ Three Claude Code skills, auto-loaded from .claude/skills/, guide an LLM through
 <sub>no GPU · Needs Claude Code, Python 3.10+, python-can, CSS Electronics CANsub, OBD2-DB9 adapter cable · Models: Claude · [Repo](https://github.com/css-electronics/can-bus-reverse-engineering-skills) · [📖 Docs ↗](https://www.csselectronics.com/pages/can-bus-reverse-engineering-ai-llm-claude) · [🌐 Site ↗](https://www.csselectronics.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/can-bus-reverse-engineering-skills/)</sub>
 
 <a name="codex-claude-academic-skills"></a>
-### #&#8288;870 [codex-claude-academic-skills](https://github.com/zlanqing/codex-claude-academic-skills) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: popular (79) · Freshness: recent (58) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · May 2026</sub>
+### #&#8288;871 [codex-claude-academic-skills](https://github.com/zlanqing/codex-claude-academic-skills) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: popular (79) · Freshness: recent (58) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · May 2026</sub>
 
 **Chinese-first skills for paper writing, academic Word/PPT and scientific computing.**
 
@@ -15578,7 +15596,7 @@ Three SKILL.md-based skills that load into both Claude Code and Codex CLI. They 
 <sub>Needs Claude Code or Codex CLI, MATLAB/Octave, Python scientific libraries, PowerPoint (thesis-defense scripts) · Models: Claude Code, Codex CLI · [Repo](https://github.com/zlanqing/codex-claude-academic-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codex-claude-academic-skills/)</sub>
 
 <a name="claude-to-im-skill"></a>
-### #&#8288;871 [claude-to-im-skill](https://github.com/op7418/claude-to-im-skill) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: popular (62) · Freshness: slowing (39) · Maintenance: patchy (33) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Mar 2026</sub>
+### #&#8288;872 [claude-to-im-skill](https://github.com/op7418/claude-to-im-skill) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: popular (62) · Freshness: slowing (39) · Maintenance: patchy (33) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Mar 2026</sub>
 
 **Skill that bridges Claude Code or Codex to Telegram, Discord, Feishu, QQ, WeChat.**
 
@@ -15596,7 +15614,7 @@ A Node.js background daemon, installed as a Claude Code or Codex skill, that for
 <sub>no GPU · Needs Node.js >= 20, Claude Code CLI, Codex CLI, Telegram/Discord/Feishu/QQ/WeChat bot credentials · Models: Claude (via Claude Agent SDK), Codex (via Codex SDK) · [Repo](https://github.com/op7418/claude-to-im-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-to-im-skill/)</sub>
 
 <a name="karpathy-llm-wiki"></a>
-### #&#8288;872 [karpathy-llm-wiki](https://github.com/astro-han/karpathy-llm-wiki) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: popular (62) · Freshness: active (83) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Jul 2026</sub>
+### #&#8288;873 [karpathy-llm-wiki](https://github.com/astro-han/karpathy-llm-wiki) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: popular (62) · Freshness: active (83) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Jul 2026</sub>
 
 **Agent Skill that maintains a markdown wiki from ingested sources.**
 
@@ -15614,7 +15632,7 @@ An Agent Skills package that has a coding agent ingest URLs, files or pasted tex
 <sub>no GPU · Needs Agent Skills-compatible coding agent, Node.js (npx) · [Repo](https://github.com/astro-han/karpathy-llm-wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/karpathy-llm-wiki/)</sub>
 
 <a name="fluent-korean"></a>
-### #&#8288;873 [fluent-korean](https://github.com/snflkd/fluent-korean) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: popular (50) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Aug 2026</sub>
+### #&#8288;874 [fluent-korean](https://github.com/snflkd/fluent-korean) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: popular (50) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Aug 2026</sub>
 
 **Claude Code output style that makes Claude write clear, grammatical Korean.**
 
@@ -15632,7 +15650,7 @@ A Claude Code plugin with two output styles that instruct Claude to keep Korean 
 <sub>no GPU · Needs Claude Code · Models: Claude · [Repo](https://github.com/snflkd/fluent-korean) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fluent-korean/)</sub>
 
 <a name="swift-ios-skills"></a>
-### #&#8288;874 [swift-ios-skills](https://github.com/dpearson2699/swift-ios-skills) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: known (47) · Freshness: active (90) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · custom license · Jul 2026</sub>
+### #&#8288;875 [swift-ios-skills](https://github.com/dpearson2699/swift-ios-skills) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: known (47) · Freshness: active (90) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · custom license · Jul 2026</sub>
 
 **86 agent skills for iOS 26, Swift 6.3 and SwiftUI development.**
 
@@ -15650,7 +15668,7 @@ A set of 86 self-contained Agent Skills covering SwiftUI, Swift concurrency, Swi
 <sub>no GPU · Needs Node.js (for the npx skills CLI), A compatible coding agent such as Claude Code, Codex, Cursor or Copilot · Models: Claude Code, OpenAI Codex, Cursor, GitHub Copilot · [Repo](https://github.com/dpearson2699/swift-ios-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/swift-ios-skills/)</sub>
 
 <a name="agentic-seo-skill"></a>
-### #&#8288;875 [agentic-seo-skill](https://github.com/bhanunamikaze/agentic-seo-skill) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: known (43) · Freshness: active (98) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Oct 2026</sub>
+### #&#8288;876 [agentic-seo-skill](https://github.com/bhanunamikaze/agentic-seo-skill) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: known (43) · Freshness: active (98) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Oct 2026</sub>
 
 **SEO audit skill for Claude Code, Codex, Cursor and other coding agents.**
 
@@ -15668,7 +15686,7 @@ Installs as a skill or rule in nine agent IDEs, including Claude Code, Codex, Cu
 <sub>no GPU · Needs Python 3, requests, beautifulsoup4, Playwright (optional) · Models: Claude Code, Codex CLI, Cursor, Windsurf, GitHub Copilot · [Repo](https://github.com/bhanunamikaze/agentic-seo-skill) · [📖 Docs ↗](https://github.com/Bhanunamikaze/Agentic-SEO-Skill/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agentic-seo-skill/)</sub>
 
 <a name="better-design"></a>
-### #&#8288;876 [better-design](https://github.com/marvkr/better-design) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 621 · MIT · Nov 2026</sub>
+### #&#8288;877 [better-design](https://github.com/marvkr/better-design) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 622 · MIT · Nov 2026</sub>
 
 **MCP server and skill giving coding agents design systems, UI/UX guidance and icons.**
 
@@ -15685,7 +15703,7 @@ Better Design exposes MCP tools that let a coding agent look up a design system 
 <sub>no GPU · Needs Node.js (npx), better-design.com hosted service, shadcn CLI (for registry installs) · [Repo](https://github.com/marvkr/better-design) · [📖 Docs ↗](https://better-design.com/docs) · [🌐 Site ↗](https://better-design.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/better-design/)</sub>
 
 <a name="onewave-ai-claude-skills"></a>
-### #&#8288;877 [onewave-ai/claude-skills](https://github.com/onewave-ai/claude-skills) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 460 · MIT · Dec 2026</sub>
+### #&#8288;878 [onewave-ai/claude-skills](https://github.com/onewave-ai/claude-skills) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 461 · MIT · Dec 2026</sub>
 
 **Library of 230 single-file SKILL.md skills for Claude Code and compatible agents.**
 
@@ -15703,7 +15721,7 @@ A collection of 230 self-contained SKILL.md files covering business (sales, mark
 <sub>no GPU · Needs Claude Code or another Agent Skills-compatible tool · Models: Claude Opus, Claude Sonnet, Claude Haiku · [Repo](https://github.com/onewave-ai/claude-skills) · [🌐 Site ↗](https://www.onewave-ai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/onewave-ai-claude-skills/)</sub>
 
 <a name="robotics-agent-skills"></a>
-### #&#8288;878 [robotics-agent-skills](https://github.com/arpitg1304/robotics-agent-skills) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 445 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;879 [robotics-agent-skills](https://github.com/arpitg1304/robotics-agent-skills) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 445 · Apache-2.0 · Nov 2026</sub>
 
 **SKILL.md robotics knowledge for coding agents, plus a simulation test harness.**
 
@@ -15721,7 +15739,7 @@ A collection of 230 self-contained SKILL.md files covering business (sales, mark
 <sub>no GPU · Needs Python 3.10+, Node.js 22+, ARMATURE simulator · [Repo](https://github.com/arpitg1304/robotics-agent-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/robotics-agent-skills/)</sub>
 
 <a name="sloptrim"></a>
-### #&#8288;879 [sloptrim](https://github.com/seyedehsanhadi/sloptrim) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 442 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;880 [sloptrim](https://github.com/seyedehsanhadi/sloptrim) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 442 · Apache-2.0 · Dec 2026</sub>
 
 **Local detector for AI-writing patterns in prose files saved by coding agents.**
 
@@ -15739,7 +15757,7 @@ Sloptrim is a Claude Code plugin and CLI that scores prose files from 0 to 100 a
 <sub>no GPU · Needs Python 3.9+, Node (for hooks) · [Repo](https://github.com/seyedehsanhadi/sloptrim) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sloptrim/)</sub>
 
 <a name="awesome-design-skills"></a>
-### #&#8288;880 [awesome-design-skills](https://github.com/bergside/awesome-design-skills) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (69) · Freshness: recent (74) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · Jun 2026</sub>
+### #&#8288;881 [awesome-design-skills](https://github.com/bergside/awesome-design-skills) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (69) · Freshness: recent (74) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · Jun 2026</sub>
 
 **Registry of 67 design-system skill files for AI coding agents.**
 
@@ -15757,7 +15775,7 @@ A catalog of 67 named visual styles (Brutalism, Glassmorphism, Material, Neobrut
 <sub>no GPU · Needs Node.js (npx), typeui.sh CLI · Models: Claude Code, Cursor, Codex · [Repo](https://github.com/bergside/awesome-design-skills) · [▶️ Demo ↗](https://typeui.sh/design-skills) · [🌐 Site ↗](https://typeui.sh/design-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/awesome-design-skills/)</sub>
 
 <a name="gepetto"></a>
-### #&#8288;881 [gepetto](https://github.com/justicerage/gepetto) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (67) · Freshness: recent (77) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · GPL-3.0 · Aug 2026</sub>
+### #&#8288;882 [gepetto](https://github.com/justicerage/gepetto) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (67) · Freshness: recent (77) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · GPL-3.0 · Aug 2026</sub>
 
 **IDA Pro plugin that explains and renames decompiled functions using LLMs.**
 
@@ -15775,7 +15793,7 @@ Gepetto is a Python plugin for IDA Pro (7.6 or later) that sends Hex-Rays pseudo
 <sub>no GPU · Needs IDA Pro >= 7.6, Hex-Rays decompiler, Python packages from requirements.txt · Models: Anthropic, OpenAI, Google Gemini, Azure OpenAI, Ollama · [Repo](https://github.com/justicerage/gepetto) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gepetto/)</sub>
 
 <a name="resumeskills"></a>
-### #&#8288;882 [resumeskills](https://github.com/paramchoudhary/resumeskills) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (66) · Freshness: recent (71) · Maintenance: weak (0) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · MIT · Jun 2026</sub>
+### #&#8288;883 [resumeskills](https://github.com/paramchoudhary/resumeskills) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (66) · Freshness: recent (71) · Maintenance: weak (0) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · MIT · Jun 2026</sub>
 
 **Markdown skills for resume, cover letter and interview prep in coding agents.**
 
@@ -15793,7 +15811,7 @@ A set of markdown skill files that teach coding agents resume and job-search wor
 <sub>no GPU · Needs Node.js (npx) for CLI install, A skills-capable coding agent · Models: Claude Code, Cursor, Windsurf, Codex, Gemini CLI · [Repo](https://github.com/paramchoudhary/resumeskills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/resumeskills/)</sub>
 
 <a name="narrator-ai-cli-skill"></a>
-### #&#8288;883 [narrator-ai-cli-skill](https://github.com/narratorai-studio/narrator-ai-cli-skill) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (66) · Freshness: recent (78) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Jul 2026</sub>
+### #&#8288;884 [narrator-ai-cli-skill](https://github.com/narratorai-studio/narrator-ai-cli-skill) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (66) · Freshness: recent (78) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Jul 2026</sub>
 
 **Agent skill that drives narrator-ai-cli to produce movie narration videos.**
 
@@ -15811,7 +15829,7 @@ A SKILL.md file plus a references/ directory that teaches agents (OpenClaw, Wind
 <sub>Needs narrator-ai-cli v1.0.0+, Python 3.10+, Narrator AI API key, typer, httpx[socks], httpx-sse, pyyaml, rich · [Repo](https://github.com/narratorai-studio/narrator-ai-cli-skill) · [📖 Docs ↗](https://ceex7z9m67.feishu.cn/wiki/WLPnwBysairenFkZDbicZOfKnbc) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/narrator-ai-cli-skill/)</sub>
 
 <a name="stash"></a>
-### #&#8288;884 [stash](https://github.com/alash3al/stash) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: known (33) · Freshness: active (99) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 771 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;885 [stash](https://github.com/alash3al/stash) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: known (33) · Freshness: active (99) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 771 · Apache-2.0 · Nov 2026</sub>
 
 **Persistent memory server for MCP agents, backed by Postgres and pgvector.**
 
@@ -15829,7 +15847,7 @@ Stash is a Go service that exposes an MCP server over SSE so agents can store an
 <sub>Docker + Compose · Needs Postgres with pgvector, OpenAI-compatible embeddings and chat API, or Ollama, Docker Compose · Models: OpenAI-compatible APIs, Ollama, Atlas Cloud · port 8080 · [Repo](https://github.com/alash3al/stash) · [🌐 Site ↗](https://alash3al.github.io/stash/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/stash/)</sub>
 
 <a name="memory-cpp"></a>
-### #&#8288;885 [memory.cpp](https://github.com/kirtiramchandani/memory.cpp) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 642 · MIT · Nov 2026</sub>
+### #&#8288;886 [memory.cpp](https://github.com/kirtiramchandani/memory.cpp) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 642 · MIT · Nov 2026</sub>
 
 **Local CLI that compiles repo memory into cache-stable context for coding agents.**
 
@@ -15847,7 +15865,7 @@ memory.cpp stores repo decisions, fixes and rules in a local SQLite vault and co
 <sub>Needs Rust toolchain (cargo), SQLite (local vault) · Models: Anthropic, OpenAI, Gemini, generic · [Repo](https://github.com/kirtiramchandani/memory.cpp) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/memory-cpp/)</sub>
 
 <a name="smart-ralph"></a>
-### #&#8288;886 [smart-ralph](https://github.com/tzachbon/smart-ralph) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (25) · Freshness: active (90) · Maintenance: weak (0) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 567 · MIT · Sep 2026</sub>
+### #&#8288;887 [smart-ralph](https://github.com/tzachbon/smart-ralph) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (25) · Freshness: active (90) · Maintenance: weak (0) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 567 · MIT · Sep 2026</sub>
 
 **Spec-driven development plugin for Claude Code and Codex, one task at a time.**
 
@@ -15865,7 +15883,7 @@ Smart Ralph is a plugin for Claude Code and Codex that turns a feature request i
 <sub>no GPU · Needs Claude Code or OpenAI Codex · [Repo](https://github.com/tzachbon/smart-ralph) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/smart-ralph/)</sub>
 
 <a name="lambdatest-agent-skills"></a>
-### #&#8288;887 [lambdatest/agent-skills](https://github.com/lambdatest/agent-skills) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 403 · MIT · Nov 2026</sub>
+### #&#8288;888 [lambdatest/agent-skills](https://github.com/lambdatest/agent-skills) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 403 · MIT · Nov 2026</sub>
 
 **Agent skills that teach coding assistants to write and migrate test automation.**
 
@@ -15883,7 +15901,7 @@ A collection of installable skills for Claude Code, Copilot, Cursor and Gemini C
 <sub>no GPU · Needs Node.js, npm, TestMu AI account (LT_USERNAME, LT_ACCESS_KEY) · Models: Claude Code, GitHub Copilot, Cursor, Gemini CLI · [Repo](https://github.com/lambdatest/agent-skills) · [📖 Docs ↗](https://www.testmuai.com/support/docs/agent-skills/) · [🌐 Site ↗](https://www.testmuai.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lambdatest-agent-skills/)</sub>
 
 <a name="arex-skill"></a>
-### #&#8288;888 [arex-skill](https://github.com/vectorspacelab/arex-skill) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (10) · Freshness: active (99) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 359 · Apache-2.0 · Sep 2026</sub>
+### #&#8288;889 [arex-skill](https://github.com/vectorspacelab/arex-skill) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (10) · Freshness: active (99) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 359 · Apache-2.0 · Sep 2026</sub>
 
 **Library of 5,000+ repo-derived agent skills for ML research, plus a CLI.**
 
@@ -15899,24 +15917,6 @@ AREX-Skill is a library of SKILL.md-based skills distilled from 1,000 ML reposit
 - **−** DisCo CLI needs Node.js >=22.19.0 and a configured LLM provider key
 
 <sub>Needs Node.js >=22.19.0, LLM provider API key (OpenAI, Anthropic or Gemini) · Models: OpenAI, Anthropic, Gemini · [Repo](https://github.com/vectorspacelab/arex-skill) · [📖 Docs ↗](https://github.com/VectorSpaceLab/AREX-Skill/blob/main/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/arex-skill/)</sub>
-
-<a name="ralph-loop"></a>
-### #&#8288;889 [ralph-loop](https://github.com/pageai-pro/ralph-loop) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 354 · MIT · Nov 2026</sub>
-
-**Shell loop that runs a coding agent through a task list until done.**
-
-ralph.sh repeatedly launches a coding agent CLI (Claude Code by default; Codex, Cursor, Gemini and others via --agent) inside a named Docker Sandbox. Each round it picks one task from .agent/tasks.json, implements it, smoke tests, runs tests and lint, then commits. A bundled prd-creator skill turns requirements into a PRD and task files, and installation is through npx @pageai/ralph-loop.
-
-- **+** Agent runs in a Docker Sandbox microVM, so unattended runs stay off the host
-- **+** Fresh context per iteration, one task per round, committed each time
-- **+** Works with several agent CLIs via --agent; the script is plain shell to edit
-- **+** Steering file, per-iteration history logs and distinct exit codes (complete, blocked, decide)
-- **−** Default prompt assumes Playwright, Vitest, TypeScript, ESLint and Prettier; other stacks need PROMPT.md edits
-- **−** Requires Docker Sandboxes (sbx) and Docker sign-in; first round takes about 5 minutes
-- **−** PRD and task creation happens in a separate agent session, not inside the loop
-- **−** Needs an agent login or API keys; README says API keys usually cost more
-
-<sub>no GPU · Needs Docker Sandboxes (sbx CLI), Node.js (npx), A supported agent CLI such as Claude Code, Codex, Cursor or Gemini CLI · Models: Claude Code, Codex, Cursor, Gemini CLI, OpenCode · [Repo](https://github.com/pageai-pro/ralph-loop) · [📖 Docs ↗](https://ralphloop.sh) · [🌐 Site ↗](https://ralphloop.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ralph-loop/)</sub>
 
 <a name="rpocket-agentower"></a>
 ### #&#8288;890 [rpocket-agentower](https://github.com/mddark826/rpocket-agentower) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (1) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 213 · MIT · Nov 2026</sub>
@@ -16115,7 +16115,7 @@ This collection gives coding assistants instructions for tasks such as querying 
 <sub>Needs Agent Skills-compatible assistant · [Repo](https://github.com/samber/cc-skills) · [📖 Docs ↗](https://github.com/samber/cc-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cc-skills/)</sub>
 
 <a name="html-explainer"></a>
-### #&#8288;901 [html-explainer](https://github.com/onemoh/html-explainer) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 338 · MIT · Nov 2026</sub>
+### #&#8288;901 [html-explainer](https://github.com/onemoh/html-explainer) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 339 · MIT · Nov 2026</sub>
 
 **Agent skill that turns a topic into a narrated, subtitled explainer MP4.**
 
@@ -16292,7 +16292,7 @@ CodexPotter adds a `$loop` skill to Codex CLI and Codex Desktop that re-runs Cod
 <sub>no GPU · Needs Codex CLI or Codex Desktop, Codex subscription, Node.js (npx) · Models: Codex · [Repo](https://github.com/breezewish/codexpotter) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codexpotter/)</sub>
 
 <a name="bro-skill"></a>
-### #&#8288;911 [bro-skill](https://github.com/luchasarie/bro-skill) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 492 · MIT · Oct 2026</sub>
+### #&#8288;911 [bro-skill](https://github.com/luchasarie/bro-skill) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 494 · MIT · Oct 2026</sub>
 
 **Agent skill that re-explains the last reply in plain language via /bro.**
 
@@ -16328,7 +16328,7 @@ KubeShark is a skill for Claude Code and Codex that runs a seven-step failure-mo
 <sub>no GPU · Needs Claude Code or Codex · Models: Claude Code, Codex · [Repo](https://github.com/lukasniessen/kubernetes-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kubernetes-skill/)</sub>
 
 <a name="xilo-opus-video"></a>
-### #&#8288;913 [xilo-opus-video](https://github.com/kianzzz/xilo-opus-video) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 475 · MIT · Sep 2026</sub>
+### #&#8288;913 [xilo-opus-video](https://github.com/kianzzz/xilo-opus-video) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 476 · MIT · Sep 2026</sub>
 
 **Claude Code skill that proposes three video plans, then renders the chosen one to MP4.**
 
@@ -16362,7 +16362,7 @@ Reviewable HTML Workbench adds browser-based review to HTML documents generated 
 <sub>Needs Python 3.11+, Claude Code or Codex CLI · [Repo](https://github.com/u-ichi/reviewable-html-workbench) · [📖 Docs ↗](https://github.com/u-ichi/reviewable-html-workbench/blob/429c90d6af2ddf27857c08c5bf74609dcdda2dc2/docs/breadcrumbs.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/reviewable-html-workbench/)</sub>
 
 <a name="claude-code-cybersecurity-skill"></a>
-### #&#8288;915 [claude-code-cybersecurity-skill](https://github.com/masriyan/claude-code-cybersecurity-skill) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2 · custom license · Dec 2026</sub>
+### #&#8288;915 [claude-code-cybersecurity-skill](https://github.com/masriyan/claude-code-cybersecurity-skill) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3 · custom license · Dec 2026</sub>
 
 **22 Claude Code skills for offensive, defensive and GRC security work.**
 
@@ -16523,8 +16523,26 @@ A written TypeScript style guide covering types, discriminated unions, functions
 
 <sub>no GPU · Needs Node.js (npx), skills CLI · [Repo](https://github.com/mkosir/typescript-style-guide) · [📖 Docs ↗](https://mkosir.github.io/typescript-style-guide/) · [🌐 Site ↗](https://mkosir.github.io/typescript-style-guide/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/typescript-style-guide/)</sub>
 
+<a name="helloagents"></a>
+### #&#8288;924 [helloagents](https://github.com/hellowind777/helloagents) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (31) · Freshness: active (85) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 711 · custom license · Jul 2026</sub>
+
+**Workflow rules and skills added to Claude Code, Codex, Gemini CLI and Cursor.**
+
+HelloAGENTS is an npm package that installs Markdown rules, 14 task-specific skills and small runtime scripts into AI coding CLIs: Claude Code, Gemini CLI, Grok Build, Cursor and Codex CLI. It adds `~` chat commands such as ~plan, ~build, ~qa and ~init, keeps a project knowledge base under `.helloagents/`, and gates delivery on recorded verification evidence.
+
+- **+** Supports five host CLIs with standby or global install modes
+- **+** Plan packages and per-session STATE.md on disk let long tasks resume
+- **+** Delivery gates can require QA, advisor and visual evidence receipts
+- **+** `doctor` command reports drift in hooks, links and config entries per host
+- **−** Running sessions must be restarted to pick up injected rules
+- **−** Writes into several host config locations, which adds surface to audit
+- **−** README badge says Apache-2.0 but license is detected as NOASSERTION
+- **−** Long README with many lifecycle and environment-variable edge cases
+
+<sub>no GPU · Needs Node.js >=18, npm, Claude Code, Gemini CLI, Grok Build, Cursor or Codex CLI · [Repo](https://github.com/hellowind777/helloagents) · [🌐 Site ↗](https://www.npmjs.com/package/helloagents) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/helloagents/)</sub>
+
 <a name="dsh-at-file"></a>
-### #&#8288;924 [dsh-at-file](https://github.com/fsmargoo/dsh-at-file) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (25) · Freshness: active (98) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 581 · MIT · Sep 2026</sub>
+### #&#8288;925 [dsh-at-file](https://github.com/fsmargoo/dsh-at-file) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (26) · Freshness: active (98) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 581 · MIT · Sep 2026</sub>
 
 **@-mention file and directory picker plugin for the DeepSeek Harness web UI.**
 
@@ -16542,7 +16560,7 @@ A plugin for the DeepSeek Harness web interface that opens a path picker when yo
 <sub>no GPU · Needs DeepSeek Harness (dsh web) · [Repo](https://github.com/fsmargoo/dsh-at-file) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dsh-at-file/)</sub>
 
 <a name="guizang-game-skill"></a>
-### #&#8288;925 [guizang-game-skill](https://github.com/op7418/guizang-game-skill) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 557 · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;926 [guizang-game-skill](https://github.com/op7418/guizang-game-skill) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 558 · AGPL-3.0 · Nov 2026</sub>
 
 **Skill that guides coding agents through building a browser 3D action game.**
 
@@ -16560,7 +16578,7 @@ A skill for Claude Code, Codex and similar agents that walks them through buildi
 <sub>Needs Node.js 18+, Tripo, Jimeng, Suno · Models: Claude Code, Codex · [Repo](https://github.com/op7418/guizang-game-skill) · [▶️ Demo ↗](https://op7418.github.io/guizang-game-skill/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/guizang-game-skill/)</sub>
 
 <a name="bencium-marketplace"></a>
-### #&#8288;926 [bencium-marketplace](https://github.com/bencium/bencium-marketplace) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 509 · MIT · Nov 2026</sub>
+### #&#8288;927 [bencium-marketplace](https://github.com/bencium/bencium-marketplace) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 509 · MIT · Nov 2026</sub>
 
 **Claude Code plugin marketplace with 17 design, writing and architecture skills.**
 
@@ -16578,7 +16596,7 @@ A Claude Code plugin marketplace from bencium.io that packages 17 SKILL.md skill
 <sub>no GPU · Needs Claude Code or another SKILL.md-compatible tool, Node.js (npx) for skills.sh install · Models: Claude · [Repo](https://github.com/bencium/bencium-marketplace) · [🌐 Site ↗](https://bencium.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bencium-marketplace/)</sub>
 
 <a name="ai-skills"></a>
-### #&#8288;927 [ai-skills](https://github.com/sanjay3290/ai-skills) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 465 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;928 [ai-skills](https://github.com/sanjay3290/ai-skills) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 465 · Apache-2.0 · Nov 2026</sub>
 
 **Agent Skills for coding assistants: read-only SQL, Google Workspace, Jira, TTS.**
 
@@ -16596,7 +16614,7 @@ A repository of 25 skills following the Agent Skills Standard, each a SKILL.md p
 <sub>no GPU · Needs Python, Node.js (npx skills), ffmpeg (TTS skills), Playwright Chromium (NotebookLM), keyring · Models: Gemini, ElevenLabs, Google Cloud TTS, Manus, Jules · [Repo](https://github.com/sanjay3290/ai-skills) · [📖 Docs ↗](https://agentskills.io) · [🌐 Site ↗](https://skills.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-skills/)</sub>
 
 <a name="safe-agentic-workflow"></a>
-### #&#8288;928 [safe-agentic-workflow](https://github.com/bybren-llc/safe-agentic-workflow) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (16) · Freshness: active (88) · Maintenance: weak (0) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 431 · MIT · Jul 2026</sub>
+### #&#8288;929 [safe-agentic-workflow](https://github.com/bybren-llc/safe-agentic-workflow) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (16) · Freshness: active (88) · Maintenance: weak (0) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 431 · MIT · Jul 2026</sub>
 
 **Agent roles, skills and commands template for Claude Code, Gemini CLI, Codex and Cursor.**
 
@@ -16614,7 +16632,7 @@ SAW is a template repository of shell scripts and config files that you copy int
 <sub>no GPU · Needs Git, Node.js (Gemini and Codex CLIs, vault validator), Linear (optional), tmux (Dark Factory) · Models: Claude (Opus, Sonnet, Haiku), Gemini 3 Flash, Gemini 3.1 Pro Preview, OpenAI Codex CLI · [Repo](https://github.com/bybren-llc/safe-agentic-workflow) · [📖 Docs ↗](https://deepwiki.com/bybren-llc/safe-agentic-workflow) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/safe-agentic-workflow/)</sub>
 
 <a name="free-claude-code"></a>
-### #&#8288;929 [free-claude-code](https://github.com/codeaashu/free-claude-code) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (14) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 396 · MIT · Aug 2026</sub>
+### #&#8288;930 [free-claude-code](https://github.com/codeaashu/free-claude-code) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (14) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 396 · MIT · Aug 2026</sub>
 
 **Proxy that routes Claude Code's Anthropic API calls to other LLM providers.**
 
@@ -16632,7 +16650,7 @@ A FastAPI proxy that accepts Anthropic Messages API requests from Claude Code (C
 <sub>GPU optional · Needs uv, Claude Code CLI, NVIDIA NIM / OpenRouter / DeepSeek API key, or LM Studio / llama-server locally, fzf (optional, for claude-pick) · Models: NVIDIA NIM, OpenRouter, DeepSeek, LM Studio (GGUF), llama.cpp (llama-server, GGUF) · port 8082 · [Repo](https://github.com/codeaashu/free-claude-code) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/free-claude-code/)</sub>
 
 <a name="claude-code-lsp-enforcement-kit"></a>
-### #&#8288;930 [claude-code-lsp-enforcement-kit](https://github.com/nesaminua/claude-code-lsp-enforcement-kit) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 345 · MIT · Nov 2026</sub>
+### #&#8288;931 [claude-code-lsp-enforcement-kit](https://github.com/nesaminua/claude-code-lsp-enforcement-kit) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 345 · MIT · Nov 2026</sub>
 
 **Claude Code hooks that block symbol Grep and force LSP navigation.**
 
@@ -16650,7 +16668,7 @@ Node.js hooks for Claude Code that intercept Grep, Glob, shell grep and Read cal
 <sub>no GPU · Needs Claude Code, Node.js, cclsp or Serena (LSP MCP server), typescript-lsp plugin · Models: Claude Code · [Repo](https://github.com/nesaminua/claude-code-lsp-enforcement-kit) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-lsp-enforcement-kit/)</sub>
 
 <a name="awesome-claude-code-toolkit"></a>
-### #&#8288;931 [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (62) · Freshness: recent (68) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · May 2026</sub>
+### #&#8288;932 [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (62) · Freshness: recent (68) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · May 2026</sub>
 
 **Curated collection of agents, skills, hooks, and plugins for Claude Code.**
 
@@ -16668,7 +16686,7 @@ An awesome-list style repository bundling Claude Code add-ons: 135 agents, 35 cu
 <sub>no GPU · Needs Claude Code · Models: Claude · [Repo](https://github.com/rohitg00/awesome-claude-code-toolkit) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/awesome-claude-code-toolkit/)</sub>
 
 <a name="open-ralph-wiggum"></a>
-### #&#8288;932 [open-ralph-wiggum](https://github.com/th0rgal/open-ralph-wiggum) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (55) · Freshness: recent (74) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Jun 2026</sub>
+### #&#8288;933 [open-ralph-wiggum](https://github.com/th0rgal/open-ralph-wiggum) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (55) · Freshness: recent (74) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Jun 2026</sub>
 
 **Loop runner that re-prompts a coding agent until the task is done.**
 
@@ -16686,7 +16704,7 @@ Open Ralph Wiggum is a Bun and TypeScript CLI (`ralph`) that implements the Ralp
 <sub>no GPU · Needs Bun, At least one agent CLI: Claude Code, Codex, Copilot CLI, Cursor Agent, Qwen Code or OpenCode · Models: Claude Code, OpenAI Codex, Copilot CLI, Cursor Agent, Qwen Code · [Repo](https://github.com/th0rgal/open-ralph-wiggum) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-ralph-wiggum/)</sub>
 
 <a name="cli-continues"></a>
-### #&#8288;933 [cli-continues](https://github.com/yigitkonur/cli-continues) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (51) · Freshness: recent (55) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · May 2026</sub>
+### #&#8288;934 [cli-continues](https://github.com/yigitkonur/cli-continues) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (51) · Freshness: recent (55) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · May 2026</sub>
 
 **CLI that moves a coding session between 16 AI coding tools.**
 
@@ -16704,7 +16722,7 @@ continues reads local session files from 16 AI coding CLIs and editors, includin
 <sub>no GPU · Needs Node.js 22.5+, At least one supported AI coding tool installed · Models: Claude Code, Codex, GitHub Copilot CLI, Gemini CLI, Cursor · [Repo](https://github.com/yigitkonur/cli-continues) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cli-continues/)</sub>
 
 <a name="antivibe"></a>
-### #&#8288;934 [antivibe](https://github.com/mohi-devhub/antivibe) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (44) · Freshness: active (86) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Jul 2026</sub>
+### #&#8288;935 [antivibe](https://github.com/mohi-devhub/antivibe) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (44) · Freshness: active (86) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Jul 2026</sub>
 
 **Claude Code skill that explains or audits existing code as learning guides.**
 
@@ -16722,7 +16740,7 @@ AntiVibe is a Claude Code skill, built from shell scripts and markdown agent def
 <sub>no GPU · Needs Claude Code · Models: Claude · [Repo](https://github.com/mohi-devhub/antivibe) · [📖 Docs ↗](https://github.com/mohi-devhub/antivibe/blob/main/docs/setup.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/antivibe/)</sub>
 
 <a name="auteur"></a>
-### #&#8288;935 [auteur](https://github.com/agiwhitelist/auteur) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (39) · Freshness: active (92) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 940 · MIT · Aug 2026</sub>
+### #&#8288;936 [auteur](https://github.com/agiwhitelist/auteur) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (39) · Freshness: active (92) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 940 · MIT · Aug 2026</sub>
 
 **Agent skill that builds cinematic websites with anti-slop lint and motion checks.**
 
@@ -16738,24 +16756,6 @@ auteur is an Agent Skill (SKILL.md, reference recipes, Node scripts) that has a 
 - **−** Recon and sourcing phases fetch from third-party sites such as awwwards and Poly Haven
 
 <sub>GPU optional · Needs Node 18+, Playwright (Chromium), Claude Code or another SKILL.md-compatible agent, Codex, Gemini CLI, Blender, ffmpeg (optional) · Models: Claude Code, Codex, Cursor, OpenCode, Gemini CLI · [Repo](https://github.com/agiwhitelist/auteur) · [▶️ Demo ↗](https://agiwhitelist.github.io/auteur/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/auteur/)</sub>
-
-<a name="helloagents"></a>
-### #&#8288;936 [helloagents](https://github.com/hellowind777/helloagents) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (31) · Freshness: active (85) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 710 · custom license · Jul 2026</sub>
-
-**Workflow rules and skills added to Claude Code, Codex, Gemini CLI and Cursor.**
-
-HelloAGENTS is an npm package that installs Markdown rules, 14 task-specific skills and small runtime scripts into AI coding CLIs: Claude Code, Gemini CLI, Grok Build, Cursor and Codex CLI. It adds `~` chat commands such as ~plan, ~build, ~qa and ~init, keeps a project knowledge base under `.helloagents/`, and gates delivery on recorded verification evidence.
-
-- **+** Supports five host CLIs with standby or global install modes
-- **+** Plan packages and per-session STATE.md on disk let long tasks resume
-- **+** Delivery gates can require QA, advisor and visual evidence receipts
-- **+** `doctor` command reports drift in hooks, links and config entries per host
-- **−** Running sessions must be restarted to pick up injected rules
-- **−** Writes into several host config locations, which adds surface to audit
-- **−** README badge says Apache-2.0 but license is detected as NOASSERTION
-- **−** Long README with many lifecycle and environment-variable edge cases
-
-<sub>no GPU · Needs Node.js >=18, npm, Claude Code, Gemini CLI, Grok Build, Cursor or Codex CLI · [Repo](https://github.com/hellowind777/helloagents) · [🌐 Site ↗](https://www.npmjs.com/package/helloagents) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/helloagents/)</sub>
 
 <a name="claude-skills-marketplace"></a>
 ### #&#8288;937 [claude-skills-marketplace](https://github.com/mhattingpete/claude-skills-marketplace) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (31) · Freshness: active (84) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 700 · Apache-2.0 · Jul 2026</sub>
@@ -16776,7 +16776,7 @@ A Claude Code plugin marketplace with four plugins: engineering workflow, visual
 <sub>no GPU · Needs Claude Code, Python (execution-runtime), FastMCP (execution-runtime) · Models: Claude (Sonnet, Opus, Haiku) · [Repo](https://github.com/mhattingpete/claude-skills-marketplace) · [📖 Docs ↗](https://docs.claude.com/en/docs/claude-code/skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-skills-marketplace/)</sub>
 
 <a name="svg-diagram"></a>
-### #&#8288;938 [svg-diagram](https://github.com/bybit-exchange/svg-diagram) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (31) · Freshness: active (99) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 693 · MIT · Sep 2026</sub>
+### #&#8288;938 [svg-diagram](https://github.com/bybit-exchange/svg-diagram) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (31) · Freshness: active (99) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 694 · MIT · Sep 2026</sub>
 
 **Agent skill for hand-written SVG diagrams, with a dependency-free linter.**
 
@@ -16812,7 +16812,7 @@ A Bash statusline script for Claude Code that renders 1 to 9 lines from 28 singl
 <sub>no GPU · Docker + Compose · Needs bash, jq, curl, Claude Code, AlAdhan API (optional) · [Repo](https://github.com/rz1989s/claude-code-statusline) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-statusline/)</sub>
 
 <a name="ddc-skills-for-ai-agents-in-construction"></a>
-### #&#8288;940 [ddc_skills_for_ai_agents_in_construction](https://github.com/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 471 · MIT · Oct 2026</sub>
+### #&#8288;940 [ddc_skills_for_ai_agents_in_construction](https://github.com/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 472 · MIT · Oct 2026</sub>
 
 **238 SKILL.md files for construction data automation with coding agents.**
 
@@ -16880,8 +16880,26 @@ The skill gives Claude Code, OpenAI Codex, and Windsurf guidance on Obsidian plu
 
 <sub>Needs Agent Skills-compatible coding agent, Node.js for the generator, Node.js 20.19+, 22.13+, or 24+ for eslint-plugin-obsidianmd v0.5.0 and later · [Repo](https://github.com/gapmiss/obsidian-plugin-skill) · [📖 Docs ↗](https://github.com/gapmiss/obsidian-plugin-skill/blob/f219af07dd27d80b3e2e3b03143550a0c48dc527/.agents/skills/obsidian/reference/eslint-setup.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/obsidian-plugin-skill/)</sub>
 
+<a name="skillkit"></a>
+### #&#8288;944 [skillkit](https://github.com/rohitg00/skillkit) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: popular (51) · Freshness: recent (71) · Maintenance: weak (3) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Jun 2026</sub>
+
+**Package manager that installs and translates agent skills across 46 coding agents.**
+
+SkillKit is a TypeScript CLI that installs skills from GitHub, GitLab, gists or local paths and translates them between agent formats such as SKILL.md and Cursor .mdc. It recommends skills from your repo's stack, scans skills for security issues, and can serve skill search over REST or MCP. Extras include session memory, AI skill generation and a terminal UI.
+
+- **+** Translates one skill into formats for 46 agents, including Claude Code, Cursor, Codex and Copilot
+- **+** Installs from GitHub, GitLab, gists and local paths; runs via npx with no setup
+- **+** Slim install with --omit=optional: 118 packages versus 418 for the full install
+- **+** Exposes skill search over REST on port 3737, an MCP server and a Python client
+- **−** Broad scope: memory, mesh, messaging, issue planner and workflows all bundled in one tool
+- **−** Skill quality depends on third-party sources; the 400K+ skills count comes from the README
+- **−** AI skill generation needs an external model provider such as Claude, GPT-4, Gemini or Ollama
+- **−** Install demo detects 32 agents while the README claims 46 supported
+
+<sub>no GPU · Needs Node.js, npm · Models: Claude, GPT-4, Gemini, Ollama, OpenRouter · port 3737 · [Repo](https://github.com/rohitg00/skillkit) · [📖 Docs ↗](https://skillkit.sh/docs) · [🌐 Site ↗](https://skillkit.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/skillkit/)</sub>
+
 <a name="claude-skill-web-clone"></a>
-### #&#8288;944 [claude-skill-web-clone](https://github.com/jane-xiaoer/claude-skill-web-clone) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: known (44) · Freshness: active (82) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Jun 2026</sub>
+### #&#8288;945 [claude-skill-web-clone](https://github.com/jane-xiaoer/claude-skill-web-clone) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: known (44) · Freshness: active (82) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Jun 2026</sub>
 
 **Claude Code skill for cloning websites from real source, not AI guesses.**
 
@@ -16899,7 +16917,7 @@ A Claude Code skill (SKILL.md plus reference docs) that walks an agent through a
 <sub>Needs Node.js, gh CLI, wget, a real browser · Models: Claude Code, Codex, Cursor · [Repo](https://github.com/jane-xiaoer/claude-skill-web-clone) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-skill-web-clone/)</sub>
 
 <a name="s1dashu-director"></a>
-### #&#8288;945 [s1dashu/director](https://github.com/s1dashu/director) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: known (37) · Freshness: active (90) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 899 · MIT · Aug 2026</sub>
+### #&#8288;946 [s1dashu/director](https://github.com/s1dashu/director) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: known (37) · Freshness: active (90) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 899 · MIT · Aug 2026</sub>
 
 **Agent skill that directs full videos from idea or script to editable clips.**
 
@@ -16917,7 +16935,7 @@ An Agent Skill that guides a coding agent through producing complete video foota
 <sub>Needs LibTV CLI, Jimeng CLI (alternative), An agent that supports skills (e.g. Codex) · [Repo](https://github.com/s1dashu/director) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/s1dashu-director/)</sub>
 
 <a name="code-migration-kit-with-claude-code"></a>
-### #&#8288;946 [code-migration-kit-with-claude-code](https://github.com/anthropics/code-migration-kit-with-claude-code) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: known (34) · Freshness: recent (78) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 810 · custom license · Jul 2026</sub>
+### #&#8288;947 [code-migration-kit-with-claude-code](https://github.com/anthropics/code-migration-kit-with-claude-code) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: known (34) · Freshness: recent (78) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 810 · custom license · Jul 2026</sub>
 
 **Prompts, templates and scripts for language migrations driven by Claude Code.**
 
@@ -16935,7 +16953,7 @@ A reference kit of prompts, a rulebook template, dependency mappers (Python, JS/
 <sub>no GPU · Needs Claude Code · Models: Claude · [Repo](https://github.com/anthropics/code-migration-kit-with-claude-code) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/code-migration-kit-with-claude-code/)</sub>
 
 <a name="mingli-master"></a>
-### #&#8288;947 [mingli-master](https://github.com/learnwithu/mingli-master) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: known (34) · Freshness: active (94) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 803 · MIT · Aug 2026</sub>
+### #&#8288;948 [mingli-master](https://github.com/learnwithu/mingli-master) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: known (34) · Freshness: active (94) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 803 · MIT · Aug 2026</sub>
 
 **Agent skill that generates Zi Wei Dou Shu birth charts.**
 
@@ -16950,7 +16968,7 @@ The skill turns birth details into a 12-palace Zi Wei Dou Shu chart using Python
 <sub>Needs Python 3.8+, iztro-py >= 0.5.0, AI agent runtime · [Repo](https://github.com/learnwithu/mingli-master) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mingli-master/)</sub>
 
 <a name="goal-workflow"></a>
-### #&#8288;948 [goal-workflow](https://github.com/smallnest/goal-workflow) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 305 · MIT · Dec 2026</sub>
+### #&#8288;949 [goal-workflow](https://github.com/smallnest/goal-workflow) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 306 · MIT · Dec 2026</sub>
 
 **Claude Code skills for turning requirements into merged pull requests.**
 
@@ -16963,24 +16981,6 @@ The skills turn a product requirements document or technical spec into issue tic
 - **−** The shipping command bundles committing, opening a PR, merging, and closing the issue.
 
 <sub>Needs Claude Code, ListenHub (text-to-speech only) · [Repo](https://github.com/smallnest/goal-workflow) · [📖 Docs ↗](https://github.com/smallnest/goal-workflow/blob/41c115252dbc54ec63b9e8feb665045b9338593f/docs/index.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/goal-workflow/)</sub>
-
-<a name="skillkit"></a>
-### #&#8288;949 [skillkit](https://github.com/rohitg00/skillkit) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: popular (51) · Freshness: recent (71) · Maintenance: weak (3) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Jun 2026</sub>
-
-**Package manager that installs and translates agent skills across 46 coding agents.**
-
-SkillKit is a TypeScript CLI that installs skills from GitHub, GitLab, gists or local paths and translates them between agent formats such as SKILL.md and Cursor .mdc. It recommends skills from your repo's stack, scans skills for security issues, and can serve skill search over REST or MCP. Extras include session memory, AI skill generation and a terminal UI.
-
-- **+** Translates one skill into formats for 46 agents, including Claude Code, Cursor, Codex and Copilot
-- **+** Installs from GitHub, GitLab, gists and local paths; runs via npx with no setup
-- **+** Slim install with --omit=optional: 118 packages versus 418 for the full install
-- **+** Exposes skill search over REST on port 3737, an MCP server and a Python client
-- **−** Broad scope: memory, mesh, messaging, issue planner and workflows all bundled in one tool
-- **−** Skill quality depends on third-party sources; the 400K+ skills count comes from the README
-- **−** AI skill generation needs an external model provider such as Claude, GPT-4, Gemini or Ollama
-- **−** Install demo detects 32 agents while the README claims 46 supported
-
-<sub>no GPU · Needs Node.js, npm · Models: Claude, GPT-4, Gemini, Ollama, OpenRouter · port 3737 · [Repo](https://github.com/rohitg00/skillkit) · [📖 Docs ↗](https://skillkit.sh/docs) · [🌐 Site ↗](https://skillkit.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/skillkit/)</sub>
 
 <a name="shortcuts-playground-plugin"></a>
 ### #&#8288;950 [shortcuts-playground-plugin](https://github.com/viticci/shortcuts-playground-plugin) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: known (45) · Freshness: recent (79) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Jun 2026</sub>
@@ -17091,7 +17091,7 @@ Nelson is a Claude Code plugin that wraps complex, multi-file work in a Royal Na
 <sub>no GPU · Needs Claude Code CLI, tmux (optional, for split panes) · Models: Claude (via Claude Code) · [Repo](https://github.com/aspegio/nelson) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nelson/)</sub>
 
 <a name="deepseek-stack"></a>
-### #&#8288;956 [deepseek-stack](https://github.com/aicodeking/deepseek-stack) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 380 · MIT · Oct 2026</sub>
+### #&#8288;956 [deepseek-stack](https://github.com/aicodeking/deepseek-stack) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 381 · MIT · Oct 2026</sub>
 
 **SKILL.md pack that adds plan, verify and review loops for DeepSeek models.**
 
@@ -17178,7 +17178,7 @@ fablize is a Claude Code plugin that applies task-specific work procedures: run 
 <sub>no GPU · Needs Claude Code · Models: Claude Opus, Any Claude model · [Repo](https://github.com/fivetaku/fablize) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fablize/)</sub>
 
 <a name="econ-writing-skill"></a>
-### #&#8288;961 [econ-writing-skill](https://github.com/hanlulong/econ-writing-skill) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: known (33) · Freshness: active (82) · Maintenance: weak (0) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 774 · MIT · Jul 2026</sub>
+### #&#8288;961 [econ-writing-skill](https://github.com/hanlulong/econ-writing-skill) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: known (33) · Freshness: active (82) · Maintenance: weak (0) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 775 · MIT · Jul 2026</sub>
 
 **Agent Skill that guides AI assistants in drafting and revising economics papers.**
 
@@ -17196,7 +17196,7 @@ A set of markdown skill files for Claude Code and OpenAI Codex that encode writi
 <sub>no GPU · Needs Claude Code or OpenAI Codex · Models: Claude Code, OpenAI Codex · [Repo](https://github.com/hanlulong/econ-writing-skill) · [📖 Docs ↗](https://github.com/hanlulong/econ-writing-skill/blob/main/INSTALL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/econ-writing-skill/)</sub>
 
 <a name="agent-html"></a>
-### #&#8288;962 [agent-html](https://github.com/sayhi-bzb/agent-html) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (10) · Freshness: active (83) · Maintenance: weak (0) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 349 · Apache-2.0 · Jul 2026</sub>
+### #&#8288;962 [agent-html](https://github.com/sayhi-bzb/agent-html) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (9) · Freshness: active (83) · Maintenance: weak (0) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 349 · Apache-2.0 · Jul 2026</sub>
 
 **Workspace where agents write React artifacts rendered in a Canvas host.**
 
@@ -17304,7 +17304,7 @@ A Claude Code skill that takes a PRD, reference URL or screenshot and first prod
 <sub>no GPU · Needs Claude Code, Playwright, Unsplash · Models: Claude · [Repo](https://github.com/xiaopu-ai/web-design) · [▶️ Demo ↗](https://kaopu-xiaopu.github.io/web-design/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/web-design/)</sub>
 
 <a name="claude-code-tresor"></a>
-### #&#8288;968 [claude-code-tresor](https://github.com/alirezarezvani/claude-code-tresor) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: known (34) · Freshness: slowing (34) · Maintenance: patchy (33) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 790 · MIT · Feb 2026</sub>
+### #&#8288;968 [claude-code-tresor](https://github.com/alirezarezvani/claude-code-tresor) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: known (33) · Freshness: slowing (34) · Maintenance: patchy (33) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 790 · MIT · Feb 2026</sub>
 
 **Claude Code skills, agents, slash commands and prompt templates.**
 
@@ -17448,7 +17448,7 @@ Vibe Check is an MCP server exposing a vibe_check tool that sends the agent's go
 <sub>no GPU · Docker · Needs Node.js >=20, LLM provider API key (Gemini, OpenAI, OpenRouter or Anthropic) · Models: Gemini, Anthropic Claude, OpenAI GPT, OpenRouter · port 2091 · [Repo](https://github.com/pv-bhat/vibe-check-mcp-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vibe-check-mcp-server/)</sub>
 
 <a name="travel-plan-viz"></a>
-### #&#8288;976 [travel-plan-viz](https://github.com/zexuanw958-svg/travel-plan-viz) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: niche (16) · Freshness: active (80) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 429 · MIT · Jul 2026</sub>
+### #&#8288;976 [travel-plan-viz](https://github.com/zexuanw958-svg/travel-plan-viz) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: niche (16) · Freshness: active (80) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 430 · MIT · Jul 2026</sub>
 
 **Agent skill that turns a trip request into a single-file HTML itinerary.**
 
@@ -17657,7 +17657,7 @@ Select page elements and leave inline notes with /annotate. Pi receives selector
 <sub>Needs Pi, Google Chrome, Google Chrome for Testing, or Chromium, Pi Annotate native messaging host, SSH for remote annotation · [Repo](https://github.com/nicobailon/pi-annotate) · [▶️ Demo ↗](https://github.com/user-attachments/assets/115b10ca-86e8-4b1c-b8a4-492c68759c58) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pi-annotate/)</sub>
 
 <a name="ralph-wiggum"></a>
-### #&#8288;988 [ralph-wiggum](https://github.com/fstandhartinger/ralph-wiggum) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: niche (6) · Freshness: recent (57) · Maintenance: weak (19) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 320 · MIT · May 2026</sub>
+### #&#8288;988 [ralph-wiggum](https://github.com/fstandhartinger/ralph-wiggum) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: niche (7) · Freshness: recent (57) · Maintenance: weak (19) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 321 · MIT · May 2026</sub>
 
 **Shell loop that runs coding agents through spec files until criteria pass.**
 
@@ -17693,7 +17693,7 @@ A collection of markdown prompts for coding agents: one system prompt, 11 tool p
 <sub>no GPU · [Repo](https://github.com/repowise-dev/claude-code-prompts) · [🌐 Site ↗](https://repowise.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-prompts/)</sub>
 
 <a name="megamemory"></a>
-### #&#8288;990 [megamemory](https://github.com/0xk3vin/megamemory) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: known (38) · Freshness: recent (65) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 933 · MIT · May 2026</sub>
+### #&#8288;990 [megamemory](https://github.com/0xk3vin/megamemory) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: known (38) · Freshness: recent (65) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 936 · MIT · May 2026</sub>
 
 **MCP server that stores a persistent concept graph of your project for coding agents.**
 
@@ -17765,7 +17765,7 @@ A single markdown system prompt, appended to Claude Code or Pi via --append-syst
 <sub>no GPU · Needs just, claude (Claude Code CLI), herdr (compare loop), jq (compare loop), pi (optional) · Models: Claude Opus 5 · [Repo](https://github.com/disler/fixing-smartass-opus-5) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fixing-smartass-opus-5/)</sub>
 
 <a name="project-butler"></a>
-### #&#8288;994 [project-butler](https://github.com/jamesshi96/project-butler) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (12) · Freshness: active (90) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 377 · MIT · Jul 2026</sub>
+### #&#8288;994 [project-butler](https://github.com/jamesshi96/project-butler) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (12) · Freshness: active (90) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 376 · MIT · Jul 2026</sub>
 
 **Claude Code skill that keeps project memory in Markdown files across sessions.**
 
@@ -17871,8 +17871,24 @@ A Claude Code plugin marketplace with five AWS plugins: common MCP setup, CDK an
 
 <sub>no GPU · Needs Claude Code, AWS account and credentials, AWS MCP servers, Node.js (npx) · [Repo](https://github.com/zxkane/aws-skills) · [📖 Docs ↗](https://awslabs.github.io/mcp/) · [🌐 Site ↗](https://skills.sh/zxkane/aws-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aws-skills/)</sub>
 
+<a name="leanspec"></a>
+### #&#8288;1000 [leanspec](https://github.com/codervisor/leanspec) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (5) · Freshness: recent (66) · Maintenance: weak (0) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 307 · MIT · May 2026</sub>
+
+**Markdown spec tracking for AI coding assistants.**
+
+LeanSpec keeps project specs in local Markdown files and exposes them to coding assistants such as Claude Code, Cursor, and GitHub Copilot through a CLI and MCP server. It tracks dependencies between specs, searches by content or metadata, and shows project status in a Kanban view and a web dashboard.
+
+- **+** The local Markdown provider works without configuration.
+- **+** Specs can record dependencies and link related work.
+- **+** An installable agent skill teaches assistants when to create or reuse specs.
+- **−** GitHub Issues and Azure DevOps providers are still planned.
+- **−** The CLI requires Node.js 20 or later.
+- **−** The desktop app is maintained in a separate repository.
+
+<sub>Docker + Compose · Needs Node.js >= 20.0.0, pnpm >= 10.0.0 (preferred package manager) · port 3000 · [Repo](https://github.com/codervisor/leanspec) · [▶️ Demo ↗](https://web.lean-spec.dev) · [📖 Docs ↗](https://www.lean-spec.dev) · [🌐 Site ↗](https://www.lean-spec.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/leanspec/)</sub>
+
 <a name="nopus"></a>
-### #&#8288;1000 [nopus](https://github.com/vistyy/nopus) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (5) · Freshness: active (95) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 307 · MIT · Aug 2026</sub>
+### #&#8288;1001 [nopus](https://github.com/vistyy/nopus) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (5) · Freshness: active (95) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 307 · MIT · Aug 2026</sub>
 
 **Stop-hook plugin that asks coding agents to rewrite hard-to-read replies.**
 
@@ -17888,22 +17904,6 @@ nopus scores each completed coding-agent response with deterministic prose check
 - **−** Hiding the rejected response is available only in Pi
 
 <sub>no GPU · Needs Node.js 22+ · Models: Pi, Claude Code, Codex · [Repo](https://github.com/vistyy/nopus) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nopus/)</sub>
-
-<a name="leanspec"></a>
-### #&#8288;1001 [leanspec](https://github.com/codervisor/leanspec) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (5) · Freshness: recent (66) · Maintenance: weak (0) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 306 · MIT · May 2026</sub>
-
-**Markdown spec tracking for AI coding assistants.**
-
-LeanSpec keeps project specs in local Markdown files and exposes them to coding assistants such as Claude Code, Cursor, and GitHub Copilot through a CLI and MCP server. It tracks dependencies between specs, searches by content or metadata, and shows project status in a Kanban view and a web dashboard.
-
-- **+** The local Markdown provider works without configuration.
-- **+** Specs can record dependencies and link related work.
-- **+** An installable agent skill teaches assistants when to create or reuse specs.
-- **−** GitHub Issues and Azure DevOps providers are still planned.
-- **−** The CLI requires Node.js 20 or later.
-- **−** The desktop app is maintained in a separate repository.
-
-<sub>Docker + Compose · Needs Node.js >= 20.0.0, pnpm >= 10.0.0 (preferred package manager) · port 3000 · [Repo](https://github.com/codervisor/leanspec) · [▶️ Demo ↗](https://web.lean-spec.dev) · [📖 Docs ↗](https://www.lean-spec.dev) · [🌐 Site ↗](https://www.lean-spec.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/leanspec/)</sub>
 
 <a name="uspec"></a>
 ### #&#8288;1002 [uspec](https://github.com/redongreen/uspec) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (2) · Freshness: active (99) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 252 · MIT · Sep 2026</sub>
@@ -17960,7 +17960,7 @@ smell-check is an Agent Skill, installed with `npx skills add`, that has a codin
 <sub>no GPU · Needs git, wc, Python 3, jscpd (optional), lizard (optional), node (optional) · [Repo](https://github.com/zhen-bo/smell-check) · [📖 Docs ↗](https://github.com/Zhen-Bo/smell-check/blob/main/SKILL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/smell-check/)</sub>
 
 <a name="humanizer-ru"></a>
-### #&#8288;1005 [humanizer-ru](https://github.com/smixs/humanizer-ru) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (2) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 236 · MIT · Aug 2026</sub>
+### #&#8288;1005 [humanizer-ru](https://github.com/smixs/humanizer-ru) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (2) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 237 · MIT · Aug 2026</sub>
 
 **Agent skill that strips AI-writing tells from Russian text.**
 
@@ -18068,7 +18068,7 @@ FableCodex is a Codex plugin and skill (`@codex-fable5`) that makes Codex inspec
 <sub>no GPU · Needs Codex CLI, Python 3, LiteLLM or other OpenAI-compatible gateway (optional, provider bridge) · Models: Codex, Anthropic via OpenAI-compatible gateway (optional) · [Repo](https://github.com/baskduf/fablecodex) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fablecodex/)</sub>
 
 <a name="prompt-architect"></a>
-### #&#8288;1011 [prompt-architect](https://github.com/ckelsoe/prompt-architect) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (9) · Freshness: active (89) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 343 · MIT · Jul 2026</sub>
+### #&#8288;1011 [prompt-architect](https://github.com/ckelsoe/prompt-architect) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (9) · Freshness: active (89) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 344 · MIT · Jul 2026</sub>
 
 **Agent skill that rewrites vague prompts using 31 prompt-engineering frameworks.**
 
@@ -18176,7 +18176,7 @@ An installable skill pack for coding agents, added with `npx skills add`. The on
 <sub>no GPU · Needs Node.js/npx, Swapper Finance hosted service, Chainlink CRE and CCIP, Mastercard card processing · [Repo](https://github.com/swapperfinance/swapper-toolkit) · [🌐 Site ↗](https://swapper.finance) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/swapper-toolkit/)</sub>
 
 <a name="security"></a>
-### #&#8288;1017 [security](https://github.com/gemini-cli-extensions/security) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: known (34) · Freshness: recent (61) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 794 · Apache-2.0 · Apr 2026</sub>
+### #&#8288;1017 [security](https://github.com/gemini-cli-extensions/security) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: known (34) · Freshness: recent (61) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 795 · Apache-2.0 · Apr 2026</sub>
 
 **Gemini CLI extension that reviews code changes for security vulnerabilities.**
 
@@ -18193,24 +18193,8 @@ Adds /security:analyze to Gemini CLI, which runs a Gemini-driven review of the c
 
 <sub>no GPU · Needs Gemini CLI v0.4.0+, OSV-Scanner, OSV.dev, git, run-gemini-cli (for GitHub workflow) · Models: Gemini · [Repo](https://github.com/gemini-cli-extensions/security) · [📖 Docs ↗](https://github.com/google-gemini/gemini-cli/blob/main/docs/extensions/index.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/security/)</sub>
 
-<a name="claude-task-viewer"></a>
-### #&#8288;1018 [claude-task-viewer](https://github.com/l1ad/claude-task-viewer) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: known (33) · Freshness: quiet (25) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 771 · MIT · Feb 2026</sub>
-
-**Live Kanban board for Claude Code tasks.**
-
-Claude Task Viewer discovers local Claude Code sessions and streams task updates to a browser on port 3456 using Server-Sent Events. Its Kanban board shows what is blocking each task, and a Gantt-style timeline shows task durations.
-
-- **+** Automatically discovers local Claude Code sessions and streams updates without polling.
-- **+** Desktop notifications and an audio chime flag task completion.
-- **+** Checks task dependencies before deletion.
-- **+** Collapses sessions after more than seven days without changes if no tasks are in progress.
-- **−** Only Claude Code can change task status, titles, or descriptions.
-- **−** Session data export is still planned.
-
-<sub>Needs Claude Code, npm · port 3456 · [Repo](https://github.com/l1ad/claude-task-viewer) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-task-viewer/)</sub>
-
 <a name="claude-code-mastery"></a>
-### #&#8288;1019 [claude-code-mastery](https://github.com/thedecipherist/claude-code-mastery) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (25) · Freshness: recent (55) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 561 · MIT · May 2026</sub>
+### #&#8288;1018 [claude-code-mastery](https://github.com/thedecipherist/claude-code-mastery) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (25) · Freshness: recent (55) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 561 · MIT · May 2026</sub>
 
 **Hooks, skills and CLAUDE.md templates for hardening Claude Code sessions.**
 
@@ -18228,7 +18212,7 @@ A set of shell and Python hook scripts, two skills (commit-messages, security-au
 <sub>no GPU · Needs Claude Code, Python 3.8+, jq · Models: Claude Code · [Repo](https://github.com/thedecipherist/claude-code-mastery) · [🌐 Site ↗](https://thedecipherist.github.io/claude-code-mastery/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-mastery/)</sub>
 
 <a name="compose-performance-skills"></a>
-### #&#8288;1020 [compose-performance-skills](https://github.com/skydoves/compose-performance-skills) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (23) · Freshness: recent (70) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 537 · Apache-2.0 · Jun 2026</sub>
+### #&#8288;1019 [compose-performance-skills](https://github.com/skydoves/compose-performance-skills) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (23) · Freshness: recent (70) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 537 · Apache-2.0 · Jun 2026</sub>
 
 **Agent Skills library for diagnosing and fixing Jetpack Compose performance problems.**
 
@@ -18246,7 +18230,7 @@ A set of 26 SKILL.md files in the Agent Skills format that teach a coding agent 
 <sub>no GPU · Needs Jetpack Compose toolchain (for verification steps), Agent runtime that reads SKILL.md (Claude Code, Android Studio Agent mode, Gemini) · [Repo](https://github.com/skydoves/compose-performance-skills) · [🌐 Site ↗](https://howcomposeworks.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/compose-performance-skills/)</sub>
 
 <a name="pavedpath-code"></a>
-### #&#8288;1021 [pavedpath-code](https://github.com/jia-ethan/pavedpath-code) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (17) · Freshness: recent (75) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 438 · MIT · Jun 2026</sub>
+### #&#8288;1020 [pavedpath-code](https://github.com/jia-ethan/pavedpath-code) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (17) · Freshness: recent (75) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 438 · MIT · Jun 2026</sub>
 
 **Agent skill that researches GitHub issues, PRs and repos to fix code problems.**
 
@@ -18264,7 +18248,7 @@ PavedPath Code is a Skill (SKILL.md, agents/openai.yaml, references/) that tells
 <sub>no GPU · Needs GitHub CLI (gh), git · [Repo](https://github.com/jia-ethan/pavedpath-code) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pavedpath-code/)</sub>
 
 <a name="archscribe"></a>
-### #&#8288;1022 [archscribe](https://github.com/lazypay/archscribe) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (14) · Freshness: active (80) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 392 · MIT · Jul 2026</sub>
+### #&#8288;1021 [archscribe](https://github.com/lazypay/archscribe) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (14) · Freshness: active (80) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 392 · MIT · Jul 2026</sub>
 
 **Codex/Claude skill that renders animated hand-drawn diagrams from JSON specs.**
 
@@ -18282,7 +18266,7 @@ Archscribe is a Codex/Claude skill with a local Python renderer. It turns a JSON
 <sub>no GPU · Needs Python 3.9+, Pillow, svg.path, Playwright with Chromium (recommended), ffmpeg (optional, for MP4) · [Repo](https://github.com/lazypay/archscribe) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/archscribe/)</sub>
 
 <a name="productspec"></a>
-### #&#8288;1023 [productspec](https://github.com/gokulrajaram/productspec) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (7) · Freshness: active (87) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 322 · MIT · Jul 2026</sub>
+### #&#8288;1022 [productspec](https://github.com/gokulrajaram/productspec) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (7) · Freshness: active (87) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 322 · MIT · Jul 2026</sub>
 
 **Structured product specs for coding agents.**
 
@@ -18297,7 +18281,7 @@ ProductSpec 0.1 defines a Markdown format for product scope, acceptance criteria
 <sub>Needs npm · port 4317 · [Repo](https://github.com/gokulrajaram/productspec) · [▶️ Demo ↗](https://productspec.io) · [📖 Docs ↗](https://github.com/gokulrajaram/ProductSpec/blob/82b8a3559f5ea1632bac56664c97fb9725ef41fc/docs/get-started-with-agents.md) · [🌐 Site ↗](https://productspec.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/productspec/)</sub>
 
 <a name="skills-vote"></a>
-### #&#8288;1024 [skills-vote](https://github.com/memtensor/skills-vote) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (5) · Freshness: active (88) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 309 · MIT · Aug 2026</sub>
+### #&#8288;1023 [skills-vote](https://github.com/memtensor/skills-vote) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (5) · Freshness: active (88) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 309 · MIT · Aug 2026</sub>
 
 **Agent skills that recommend relevant SKILL.md files per task and feed back results.**
 
@@ -18313,6 +18297,22 @@ SkillsVote installs as an agent skill (via `npx skills add`) for Codex, Claude C
 - **−** No tagged releases; hosted service is closed, so only the client side is inspectable
 
 <sub>Docker · Needs SKILLS_VOTE_API_KEY (hosted skill), GH_TOKEN (hosted setup prompt), npx · Models: Codex, Claude Code, OpenClaw · [Repo](https://github.com/memtensor/skills-vote) · [📖 Docs ↗](https://github.com/MemTensor/skills-vote/blob/main/integration/skills/INSTALL.md) · [🌐 Site ↗](https://skills.vote) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/skills-vote/)</sub>
+
+<a name="claude-task-viewer"></a>
+### #&#8288;1024 [claude-task-viewer](https://github.com/l1ad/claude-task-viewer) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: known (33) · Freshness: quiet (25) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 771 · MIT · Feb 2026</sub>
+
+**Live Kanban board for Claude Code tasks.**
+
+Claude Task Viewer discovers local Claude Code sessions and streams task updates to a browser on port 3456 using Server-Sent Events. Its Kanban board shows what is blocking each task, and a Gantt-style timeline shows task durations.
+
+- **+** Automatically discovers local Claude Code sessions and streams updates without polling.
+- **+** Desktop notifications and an audio chime flag task completion.
+- **+** Checks task dependencies before deletion.
+- **+** Collapses sessions after more than seven days without changes if no tasks are in progress.
+- **−** Only Claude Code can change task status, titles, or descriptions.
+- **−** Session data export is still planned.
+
+<sub>Needs Claude Code, npm · port 3456 · [Repo](https://github.com/l1ad/claude-task-viewer) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-task-viewer/)</sub>
 
 <a name="hermes-agent-control-room"></a>
 ### #&#8288;1025 [hermes-agent-control-room](https://github.com/shannhk/hermes-agent-control-room) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: known (32) · Freshness: recent (59) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 742 · MIT · May 2026</sub>
@@ -18830,7 +18830,7 @@ mcphub.nvim manages MCP servers from inside Neovim and exposes their tools, reso
 <sub>no GPU · Needs Neovim, Avante.nvim, CodeCompanion.nvim or CopilotChat.nvim · [Repo](https://github.com/ravitemer/mcphub.nvim) · [📖 Docs ↗](https://ravitemer.github.io/mcphub.nvim/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcphub-nvim/)</sub>
 
 <a name="manim-skill"></a>
-### #&#8288;1054 [manim_skill](https://github.com/adithya-s-k/manim_skill) <sub>score [20](../README.md#-how-we-rank "Score 20/100. Adoption: known (48) · Freshness: quiet (17) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Jan 2026</sub>
+### #&#8288;1054 [manim_skill](https://github.com/adithya-s-k/manim_skill) <sub>score [20](../README.md#-how-we-rank "Score 20/100. Adoption: known (49) · Freshness: quiet (17) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Jan 2026</sub>
 
 **Agent skills with tested Manim CE and ManimGL animation guidance.**
 
@@ -19148,7 +19148,7 @@ A collection of SKILL.md bundles grouped into six role workflows: content creato
 <sub>no GPU · Needs Node.js (npx), add-skill CLI · Models: Claude Code, Cursor, GitHub Copilot, Codex, OpenCode · [Repo](https://github.com/nicepkg/ai-workflow) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-workflow/)</sub>
 
 <a name="llm-council-skill"></a>
-### #&#8288;1072 [llm-council-skill](https://github.com/gcpdev/llm-council-skill) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (22) · Freshness: quiet (12) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 523 · MIT · Jan 2026</sub>
+### #&#8288;1072 [llm-council-skill](https://github.com/gcpdev/llm-council-skill) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (22) · Freshness: quiet (12) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 524 · MIT · Jan 2026</sub>
 
 **Claude skill that polls ChatGPT and Gemini, then merges their advice into one plan.**
 
