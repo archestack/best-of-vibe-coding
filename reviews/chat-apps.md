@@ -95,7 +95,7 @@ Ling Stack is a TypeScript workspace with a local daemon, Web UI and CLI. It con
 <sub>TypeScript, OpenAI, Anthropic, Volcengine Ark, DeepSeek-compatible · Needs Node.js 22.22.1+, pnpm 10 via Corepack, Rust 1.89+ with Cargo, Git, Model provider API key · env example file · [Repo](https://github.com/ling-stack-org/ling-stack) · [📖 Docs ↗](https://github.com/ling-stack-org/ling-stack/blob/main/docs/getting-started.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ling-stack/)</sub>
 
 <a name="vercel-chatbot"></a>
-### #&#8288;6 [chatbot](https://github.com/vercel/chatbot) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: weak (24) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;6 [chatbot](https://github.com/vercel/chatbot) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · Apache-2.0 · Nov 2026</sub>
 
 **Next.js chat template with Auth.js, Postgres history and AI Gateway models.**
 
@@ -354,7 +354,7 @@ A Python project where langgraph.json mounts both a ReAct agent graph and a Fast
 <sub>Python, langgraph, anthropic, openai · Needs anthropic-or-openai-api-key, tavily-api-key, uv · env example file · [Repo](https://github.com/langchain-ai/langgraph-fullstack-python) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/langgraph-fullstack-python/)</sub>
 
 <a name="openai-responses-starter-app"></a>
-### #&#8288;21 [openai-responses-starter-app](https://github.com/openai/openai-responses-starter-app) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (29) · Freshness: quiet (3) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 888 · MIT · Dec 2025</sub>
+### #&#8288;21 [openai-responses-starter-app](https://github.com/openai/openai-responses-starter-app) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (29) · Freshness: quiet (3) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 889 · MIT · Dec 2025</sub>
 
 **Next.js chat on the OpenAI Responses API with hosted tools.**
 
