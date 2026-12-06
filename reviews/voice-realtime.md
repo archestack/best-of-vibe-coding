@@ -39,26 +39,8 @@ pnpm workspace publishing @pipecat-ai/voice-ui-kit: React components (connect bu
 
 <sub>TypeScript · Needs Pipecat bot server, Daily account (optional transport) · [Repo](https://github.com/pipecat-ai/voice-ui-kit) · [📖 Docs ↗](https://voiceuikit.pipecat.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/voice-ui-kit/)</sub>
 
-<a name="jarvis"></a>
-### 🥉 [ethanplusai/jarvis](https://github.com/ethanplusai/jarvis) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · custom license · Sep 2026</sub>
-
-**Voice interface that brainstorms specs and drives Claude Code sessions on macOS.**
-
-JARVIS is a voice front end for Claude Code on macOS. A long-lived `claude -p` process on your own subscription brainstorms a design with you, writes it to a spec file in the project, then starts Claude Code runs that plan, review and execute it. It also watches every Claude Code session on the machine and says aloud which ones are waiting on you. Runs are logged in SQLite and shown on a local dashboard.
-
-- **+** Runs on the Claude subscription login; strips ANTHROPIC_* env vars so no API key is billed
-- **+** Watches all local Claude Code sessions and can answer a Terminal permission prompt
-- **+** Every run is recorded in SQLite with prompt, status, tokens and events; six-tab dashboard
-- **+** Extra tools via any MCP server in connections.json; other MCP configs are ignored
-- **−** macOS only; terminal control, screenshots and notifications depend on AppleScript
-- **−** Requires Chrome for Web Speech API; no server-side transcription fallback
-- **−** Fish Audio API key is required; without it replies appear only as text
-- **−** Spawned runs use --dangerously-skip-permissions by default, with full privileges on your machine
-
-<sub>Python, Claude (Sonnet by default, via Claude Code) · Needs Claude Code CLI 2.1.224+ (logged in), Fish Audio API key, Google Chrome, Python 3.11+, Node.js 18+, Playwright Chromium, OpenSSL (self-signed certs) · env example file · [Repo](https://github.com/ethanplusai/jarvis) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jarvis/)</sub>
-
 <a name="aisearch-openai-rag-audio"></a>
-### #&#8288;4 [aisearch-openai-rag-audio](https://github.com/azure-samples/aisearch-openai-rag-audio) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (41) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 567 · MIT · Nov 2026</sub>
+### 🥉 [aisearch-openai-rag-audio](https://github.com/azure-samples/aisearch-openai-rag-audio) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (41) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 567 · MIT · Nov 2026</sub>
 
 **Voice-driven RAG sample using Azure AI Search and the GPT-4o Realtime API.**
 
@@ -76,7 +58,7 @@ Sample app where the browser captures microphone audio and sends it to a Python 
 <sub>Python, gpt-4o-realtime-preview, text-embedding-3-large · Needs Azure OpenAI, Azure AI Search, Azure Container Apps, Azure Blob Storage, Azure Developer CLI, Node.js, Python 3.11+ · [Repo](https://github.com/azure-samples/aisearch-openai-rag-audio) · [🌐 Site ↗](https://aka.ms/voicerag) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aisearch-openai-rag-audio/)</sub>
 
 <a name="agent-starter-react"></a>
-### #&#8288;5 [agent-starter-react](https://github.com/livekit-examples/agent-starter-react) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 972 · MIT · Nov 2026</sub>
+### #&#8288;4 [agent-starter-react](https://github.com/livekit-examples/agent-starter-react) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 972 · MIT · Nov 2026</sub>
 
 **Next.js voice assistant frontend for LiveKit Agents.**
 
@@ -91,6 +73,24 @@ Next.js app on LiveKit Agents UI components and the LiveKit JS SDK: welcome and 
 - **−** No tests or Docker
 
 <sub>TypeScript · Needs LiveKit Cloud or self-hosted LiveKit server, a LiveKit agent · GitHub template · env example file · [Repo](https://github.com/livekit-examples/agent-starter-react) · [📖 Docs ↗](https://docs.livekit.io/agents) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-starter-react/)</sub>
+
+<a name="jarvis"></a>
+### #&#8288;5 [ethanplusai/jarvis](https://github.com/ethanplusai/jarvis) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · custom license · Sep 2026</sub>
+
+**Voice interface that brainstorms specs and drives Claude Code sessions on macOS.**
+
+JARVIS is a voice front end for Claude Code on macOS. A long-lived `claude -p` process on your own subscription brainstorms a design with you, writes it to a spec file in the project, then starts Claude Code runs that plan, review and execute it. It also watches every Claude Code session on the machine and says aloud which ones are waiting on you. Runs are logged in SQLite and shown on a local dashboard.
+
+- **+** Runs on the Claude subscription login; strips ANTHROPIC_* env vars so no API key is billed
+- **+** Watches all local Claude Code sessions and can answer a Terminal permission prompt
+- **+** Every run is recorded in SQLite with prompt, status, tokens and events; six-tab dashboard
+- **+** Extra tools via any MCP server in connections.json; other MCP configs are ignored
+- **−** macOS only; terminal control, screenshots and notifications depend on AppleScript
+- **−** Requires Chrome for Web Speech API; no server-side transcription fallback
+- **−** Fish Audio API key is required; without it replies appear only as text
+- **−** Spawned runs use --dangerously-skip-permissions by default, with full privileges on your machine
+
+<sub>Python, Claude (Sonnet by default, via Claude Code) · Needs Claude Code CLI 2.1.224+ (logged in), Fish Audio API key, Google Chrome, Python 3.11+, Node.js 18+, Playwright Chromium, OpenSSL (self-signed certs) · env example file · [Repo](https://github.com/ethanplusai/jarvis) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jarvis/)</sub>
 
 <a name="pipecat-examples"></a>
 ### #&#8288;6 [pipecat-examples](https://github.com/pipecat-ai/pipecat-examples) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (32) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 445 · BSD-2-Clause · Dec 2026</sub>
