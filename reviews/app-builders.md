@@ -58,7 +58,7 @@ E2B provides JavaScript and Python SDKs that start isolated cloud sandboxes and 
 <sub>Python · Needs E2B API key (hosted), Terraform (self-hosting) · Docker · [Repo](https://github.com/e2b-dev/e2b) · [📖 Docs ↗](https://e2b.dev/docs) · [🌐 Site ↗](https://e2b.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/e2b/)</sub>
 
 <a name="open-slide"></a>
-### #&#8288;4 [open-slide](https://github.com/open-slide/open-slide) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Dec 2026</sub>
+### #&#8288;4 [open-slide](https://github.com/open-slide/open-slide) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Dec 2026</sub>
 
 **React slide deck framework that coding agents write and edit.**
 
@@ -147,7 +147,7 @@ Vizro is a Python package (`pip install vizro`) that assembles multi-page data d
 <sub>Python · Needs Plotly, Dash, Pydantic · [Repo](https://github.com/mckinsey/vizro) · [▶️ Demo ↗](https://huggingface.co/spaces/vizro/demo-first-dashboard) · [📖 Docs ↗](https://vizro.readthedocs.io/en/stable/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vizro/)</sub>
 
 <a name="raea"></a>
-### #&#8288;9 [raea](https://github.com/shinyobjectz/raea) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · custom license · Dec 2026</sub>
+### #&#8288;9 [raea](https://github.com/shinyobjectz/raea) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · custom license · Dec 2026</sub>
 
 **Render video, 3D and games from React and TypeScript on a local GPU.**
 
@@ -201,7 +201,7 @@ Claudable is a web workspace that wraps locally installed coding CLIs (Claude Co
 <sub>Swift, Claude Code, Codex CLI, Gemini (Antigravity CLI), OpenCode · Needs Node.js 20+, Git, Claude Code, Codex CLI, Antigravity CLI or OpenCode, GitHub, Vercel, Supabase (optional) · [Repo](https://github.com/anymorph-ai/claudable) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claudable/)</sub>
 
 <a name="loopforge"></a>
-### #&#8288;12 [loopforge](https://github.com/tencent/loopforge) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · custom license · Dec 2026</sub>
+### #&#8288;12 [loopforge](https://github.com/tencent/loopforge) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · custom license · Dec 2026</sub>
 
 **Runs coding-agent CLIs in sandboxes with repeatable SOP workflows and approvals.**
 
@@ -322,26 +322,8 @@ Llama Coder sends a text prompt to Llama 3.1 405B through Together AI and render
 
 <sub>TypeScript, Llama 3.1 405B · Needs Together AI API, PostgreSQL (Neon), Prisma, S3 bucket (screenshot uploads), Braintrust (optional), esm.sh · [Repo](https://github.com/nutlope/llamacoder) · [▶️ Demo ↗](https://www.llamacoder.io) · [🌐 Site ↗](https://www.llamacoder.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/llamacoder/)</sub>
 
-<a name="open-agents"></a>
-### #&#8288;19 [open-agents](https://github.com/vercel-labs/open-agents) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · MIT · Dec 2026</sub>
-
-**Migration notice and website source for Vercel's former cloud coding agent.**
-
-Open Agents was a Vercel Labs project for running background coding agents in the cloud. The README now says it has moved to the eve framework, and this repository holds only the site served at open-agents.dev (apps/web). The legacy agent code is reachable only through an older commit, cf865e94.
-
-- **+** README maps each Open Agents feature to its eve Coding Agent equivalent
-- **+** Legacy implementation stays available at a pinned commit, cf865e94
-- **+** Points to eve templates for Slack and GitHub coding agents
-- **+** MIT licensed, TypeScript
-- **−** Agent code is no longer in the default branch; only the website remains
-- **−** Successor eve templates run on Vercel Sandbox, Workflows and AI Gateway
-- **−** No release published
-- **−** Legacy version is not maintained here, per the migration notice
-
-<sub>TypeScript · [Repo](https://github.com/vercel-labs/open-agents) · [▶️ Demo ↗](https://open-agents.dev/) · [📖 Docs ↗](https://eve.dev/docs/getting-started) · [🌐 Site ↗](https://open-agents.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-agents/)</sub>
-
 <a name="vibesdk"></a>
-### #&#8288;20 [vibesdk](https://github.com/cloudflare/vibesdk) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (64) · Freshness: active (90) · Maintenance: patchy (36) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · MIT · Oct 2026</sub>
+### #&#8288;19 [vibesdk](https://github.com/cloudflare/vibesdk) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (64) · Freshness: active (90) · Maintenance: patchy (36) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · MIT · Oct 2026</sub>
 
 **Self-hosted prompt-to-app platform on Cloudflare Workers and Durable Objects.**
 
@@ -357,6 +339,24 @@ Bun and Vite project that runs a coding agent (Cloudflare Think) in a Durable Ob
 - **−** Long setup guide with several API token permissions to get right
 
 <sub>TypeScript, Cloudflare AI Gateway (configured providers) · Needs Cloudflare account with Workers Paid plan, Cloudflare AI Gateway, D1, model provider API key, custom domain with wildcard DNS · [Repo](https://github.com/cloudflare/vibesdk) · [▶️ Demo ↗](https://build.cloudflare.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vibesdk/)</sub>
+
+<a name="open-agents"></a>
+### #&#8288;20 [open-agents](https://github.com/vercel-labs/open-agents) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · MIT · Dec 2026</sub>
+
+**Migration notice and website source for Vercel's former cloud coding agent.**
+
+Open Agents was a Vercel Labs project for running background coding agents in the cloud. The README now says it has moved to the eve framework, and this repository holds only the site served at open-agents.dev (apps/web). The legacy agent code is reachable only through an older commit, cf865e94.
+
+- **+** README maps each Open Agents feature to its eve Coding Agent equivalent
+- **+** Legacy implementation stays available at a pinned commit, cf865e94
+- **+** Points to eve templates for Slack and GitHub coding agents
+- **+** MIT licensed, TypeScript
+- **−** Agent code is no longer in the default branch; only the website remains
+- **−** Successor eve templates run on Vercel Sandbox, Workflows and AI Gateway
+- **−** No release published
+- **−** Legacy version is not maintained here, per the migration notice
+
+<sub>TypeScript · [Repo](https://github.com/vercel-labs/open-agents) · [▶️ Demo ↗](https://open-agents.dev/) · [📖 Docs ↗](https://eve.dev/docs/getting-started) · [🌐 Site ↗](https://open-agents.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-agents/)</sub>
 
 <a name="open-lovable"></a>
 ### #&#8288;21 [open-lovable](https://github.com/firecrawl/open-lovable) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · MIT · Oct 2026</sub>
@@ -377,7 +377,7 @@ Next.js app where you describe a React app in chat and an LLM generates and edit
 <sub>TypeScript, Gemini, Anthropic, OpenAI, Groq · Needs Firecrawl API, Vercel Sandbox or E2B, Morph (optional) · env example file · [Repo](https://github.com/firecrawl/open-lovable) · [🌐 Site ↗](https://firecrawl.dev/?ref=open-lovable-github) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-lovable/)</sub>
 
 <a name="monkeycode"></a>
-### #&#8288;22 [monkeycode](https://github.com/chaitin/monkeycode) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;22 [monkeycode](https://github.com/chaitin/monkeycode) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · AGPL-3.0 · Dec 2026</sub>
 
 **Team AI workbench for office, coding and design tasks with admin controls.**
 
@@ -395,7 +395,7 @@ MonkeyAI (百智办公) is a self-hostable workbench where team members describe
 <sub>TypeScript, Team-configured model services, MCP connectors · Needs External LLM provider, MCP connectors (optional) · [Repo](https://github.com/chaitin/monkeycode) · [▶️ Demo ↗](https://demo.work.baizhi.cloud/) · [📖 Docs ↗](https://work.docs.baizhi.cloud/) · [🌐 Site ↗](https://work.baizhi.cloud/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/monkeycode/)</sub>
 
 <a name="grasp"></a>
-### #&#8288;23 [grasp](https://github.com/cocofhu/grasp) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 355 · MIT · Dec 2026</sub>
+### #&#8288;23 [grasp](https://github.com/cocofhu/grasp) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 356 · MIT · Dec 2026</sub>
 
 **Self-hosted workspace running coding agent CLIs in sandboxes with approval gates.**
 
@@ -569,8 +569,24 @@ Tinykit is a prompt-to-app builder in the vein of Lovable or v0 that runs on you
 
 <sub>Svelte, OpenAI, Anthropic, Gemini, DeepSeek · Needs PocketBase, Node.js 22+ · Docker · env example file · [Repo](https://github.com/tinykit-studio/tinykit) · [📖 Docs ↗](https://docs.tinykit.studio) · [🌐 Site ↗](https://tinykit.studio) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tinykit/)</sub>
 
+<a name="micracode"></a>
+### #&#8288;33 [micracode](https://github.com/jamessdevops/micracode) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 304 · MIT · Nov 2026</sub>
+
+**Web app builder from natural language prompts.**
+
+Micracode streams generated code into a workspace where you can iterate by chat, edit files in Monaco, and preview the app live. The Electron 33 desktop app runs the backend in-process and saves projects as plain folders in ~/opener-apps/ by default. It uses an API key from OpenAI, Google Gemini, or Anthropic.
+
+- **+** The macOS app runs without a separate backend or database.
+- **+** Generated projects are saved as plain folders you can edit outside Micracode.
+- **+** Public static previews through temp.md can be updated at the same URL or revoked.
+- **−** Code generation requires an API key from OpenAI, Google Gemini, or Anthropic.
+- **−** Version control, checkpoints, snapshots, and project download endpoints return HTTP 501.
+- **−** Shared previews are public and static.
+
+<sub>TypeScript, OpenAI, Google Gemini, Anthropic · Needs API key for OpenAI, Google Gemini, or Anthropic, Node.js 22.18.0 and Bun >= 1.1.0 for source development, temp.md for optional public static previews · env example file · [Repo](https://github.com/jamessdevops/micracode) · [📖 Docs ↗](https://github.com/jamessdevops/micracode/blob/3a163645706a32b6679228cd3ecc7fbd0645006b/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/micracode/)</sub>
+
 <a name="adorable"></a>
-### #&#8288;33 [adorable](https://github.com/freestyle-sh/adorable) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (26) · Freshness: active (95) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 842 · MIT · Aug 2026</sub>
+### #&#8288;34 [adorable](https://github.com/freestyle-sh/adorable) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (26) · Freshness: active (95) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 843 · MIT · Aug 2026</sub>
 
 **Prompt-to-app builder running agents in persistent Freestyle VMs.**
 
@@ -588,7 +604,7 @@ Adorable is a Next.js app where a chat agent writes and runs code inside a Frees
 <sub>TypeScript, OpenAI, Anthropic · Needs Freestyle VMs (API key), OpenAI or Anthropic API key · [Repo](https://github.com/freestyle-sh/adorable) · [🌐 Site ↗](https://freestyle.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/adorable/)</sub>
 
 <a name="writer-framework"></a>
-### #&#8288;34 [writer-framework](https://github.com/writer/writer-framework) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: known (37) · Freshness: recent (70) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;35 [writer-framework](https://github.com/writer/writer-framework) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: known (37) · Freshness: recent (70) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Sep 2026</sub>
 
 **Python framework with a drag-and-drop visual editor for AI apps.**
 
@@ -603,22 +619,6 @@ Writer Framework lets you build a web UI in a browser-based visual editor and wr
 - **−** No Dockerfile or compose file provided
 
 <sub>Python · [Repo](https://github.com/writer/writer-framework) · [📖 Docs ↗](https://dev.writer.com/framework/quickstart) · [🌐 Site ↗](https://www.writer.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/writer-framework/)</sub>
-
-<a name="micracode"></a>
-### #&#8288;35 [micracode](https://github.com/jamessdevops/micracode) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 304 · MIT · Nov 2026</sub>
-
-**Web app builder from natural language prompts.**
-
-Micracode streams generated code into a workspace where you can iterate by chat, edit files in Monaco, and preview the app live. The Electron 33 desktop app runs the backend in-process and saves projects as plain folders in ~/opener-apps/ by default. It uses an API key from OpenAI, Google Gemini, or Anthropic.
-
-- **+** The macOS app runs without a separate backend or database.
-- **+** Generated projects are saved as plain folders you can edit outside Micracode.
-- **+** Public static previews through temp.md can be updated at the same URL or revoked.
-- **−** Code generation requires an API key from OpenAI, Google Gemini, or Anthropic.
-- **−** Version control, checkpoints, snapshots, and project download endpoints return HTTP 501.
-- **−** Shared previews are public and static.
-
-<sub>TypeScript, OpenAI, Google Gemini, Anthropic · Needs API key for OpenAI, Google Gemini, or Anthropic, Node.js 22.18.0 and Bun >= 1.1.0 for source development, temp.md for optional public static previews · env example file · [Repo](https://github.com/jamessdevops/micracode) · [📖 Docs ↗](https://github.com/jamessdevops/micracode/blob/3a163645706a32b6679228cd3ecc7fbd0645006b/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/micracode/)</sub>
 
 <a name="chef"></a>
 ### #&#8288;36 [chef](https://github.com/convex/chef) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: popular (59) · Freshness: slowing (32) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Mar 2026</sub>
@@ -657,7 +657,7 @@ Next.js 15 app with Drizzle on Postgres that lets signed-in users (GitHub or Ver
 <sub>TypeScript, Claude Code, OpenAI Codex CLI, GitHub Copilot CLI, Cursor CLI · Needs PostgreSQL (Neon), Vercel Sandbox credentials, GitHub or Vercel OAuth app, agent API keys (Anthropic, OpenAI, Cursor, Gemini, AI Gateway) · GitHub template · [Repo](https://github.com/vercel-labs/coding-agent-template) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/coding-agent-template/)</sub>
 
 <a name="formcms"></a>
-### #&#8288;38 [formcms](https://github.com/formcms/formcms) <sub>score [22](../README.md#-how-we-rank "Score 22/100. Adoption: niche (2) · Freshness: recent (71) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 269 · MIT · May 2026</sub>
+### #&#8288;38 [formcms](https://github.com/formcms/formcms) <sub>score [22](../README.md#-how-we-rank "Score 22/100. Adoption: niche (1) · Freshness: recent (71) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 269 · MIT · May 2026</sub>
 
 **.NET CMS that generates schemas, APIs and pages from prompts, with a built-in MCP server.**
 
