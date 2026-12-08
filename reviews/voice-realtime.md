@@ -23,7 +23,7 @@ LiveKit server is a distributed WebRTC SFU written in Go on Pion. People, device
 <sub>Go · Docker · [Repo](https://github.com/livekit/livekit) · [▶️ Demo ↗](https://meet.livekit.io) · [📖 Docs ↗](https://docs.livekit.io) · [🌐 Site ↗](https://livekit.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/livekit/)</sub>
 
 <a name="voice-ui-kit"></a>
-### 🥈 [voice-ui-kit](https://github.com/pipecat-ai/voice-ui-kit) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 420 · BSD-2-Clause · Nov 2026</sub>
+### 🥈 [voice-ui-kit](https://github.com/pipecat-ai/voice-ui-kit) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 420 · BSD-2-Clause · Nov 2026</sub>
 
 **React components and templates for Pipecat voice agent frontends.**
 
@@ -58,7 +58,7 @@ Sample app where the browser captures microphone audio and sends it to a Python 
 <sub>Python, gpt-4o-realtime-preview, text-embedding-3-large · Needs Azure OpenAI, Azure AI Search, Azure Container Apps, Azure Blob Storage, Azure Developer CLI, Node.js, Python 3.11+ · [Repo](https://github.com/azure-samples/aisearch-openai-rag-audio) · [🌐 Site ↗](https://aka.ms/voicerag) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aisearch-openai-rag-audio/)</sub>
 
 <a name="agent-starter-react"></a>
-### #&#8288;4 [agent-starter-react](https://github.com/livekit-examples/agent-starter-react) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 972 · MIT · Nov 2026</sub>
+### #&#8288;4 [agent-starter-react](https://github.com/livekit-examples/agent-starter-react) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 973 · MIT · Nov 2026</sub>
 
 **Next.js voice assistant frontend for LiveKit Agents.**
 
@@ -128,26 +128,8 @@ A Python starter for a voice assistant built on LiveKit Agents and LiveKit Cloud
 
 <sub>Python, LiveKit Inference, Gemma 4 31B, Fish Audio S2.1 Pro, OpenAI · Needs LiveKit Cloud, LiveKit CLI, uv · GitHub template · Docker · env example file · [Repo](https://github.com/livekit-examples/agent-starter-python) · [📖 Docs ↗](https://docs.livekit.io/agents/start/voice-ai/) · [🌐 Site ↗](https://livekit.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-starter-python/)</sub>
 
-<a name="agent-starter-node"></a>
-### #&#8288;8 [agent-starter-node](https://github.com/livekit-examples/agent-starter-node) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 119 · MIT · Dec 2026</sub>
-
-**Node.js voice AI agent starter for LiveKit Agents.**
-
-TypeScript starter for a voice AI assistant built on LiveKit Agents for Node.js. It wires up a speech pipeline through LiveKit Inference (default LLM Gemma 4 31B, default TTS Fish Audio S2.1 Pro), with turn detection, interruption handling and noise cancellation. It also includes simulation tests that run in CI and a Dockerfile for LiveKit Cloud deployment.
-
-- **+** Models via LiveKit Inference need no separate provider API keys, including realtime models
-- **+** Turn detector covers 14 languages; adaptive interruption handling and noise cancellation included
-- **+** Simulation scenarios in scenarios.yaml run in GitHub Actions on every merge to main
-- **+** Ships AGENTS.md, a CLI debugger and a Dockerfile; pairs with React, Swift, Flutter, Android starters
-- **−** Defaults assume a LiveKit Cloud account; self-hosting means swapping in model plugins
-- **−** Noise cancellation plugin is LiveKit Cloud only and must be removed when self-hosting
-- **−** Simulations use real inference on LiveKit Cloud, so CI runs cost money
-- **−** No frontend included; web or mobile client lives in a separate repo
-
-<sub>TypeScript, Gemma 4 31B, Fish Audio S2.1 Pro, OpenAI, Cartesia · Needs LiveKit Cloud, LiveKit CLI 2.18.8+, pnpm · GitHub template · Docker · env example file · [Repo](https://github.com/livekit-examples/agent-starter-node) · [📖 Docs ↗](https://docs.livekit.io/agents/start/voice-ai/) · [🌐 Site ↗](https://livekit.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-starter-node/)</sub>
-
 <a name="elevenlabs-examples"></a>
-### #&#8288;9 [elevenlabs/examples](https://github.com/elevenlabs/examples) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (46) · Freshness: recent (70) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 638 · MIT · Dec 2026</sub>
+### #&#8288;8 [elevenlabs/examples](https://github.com/elevenlabs/examples) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (46) · Freshness: recent (70) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 638 · MIT · Dec 2026</sub>
 
 **Runnable ElevenLabs SDK examples for speech, music, sound effects and voice agents.**
 
@@ -163,6 +145,24 @@ A collection of small ElevenLabs projects covering text-to-speech, Scribe v2 spe
 - **−** Illustrative samples, not a product or production-ready app base
 
 <sub>TypeScript, ElevenLabs TTS, Scribe v2, ElevenLabs Music, ElevenLabs Agents Platform · Needs ElevenLabs API, pnpm, cursor CLI (for generation) · [Repo](https://github.com/elevenlabs/examples) · [📖 Docs ↗](https://elevenlabs.io/docs/api-reference/getting-started) · [🌐 Site ↗](https://elevenlabs.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/elevenlabs-examples/)</sub>
+
+<a name="agent-starter-node"></a>
+### #&#8288;9 [agent-starter-node](https://github.com/livekit-examples/agent-starter-node) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 119 · MIT · Dec 2026</sub>
+
+**Node.js voice AI agent starter for LiveKit Agents.**
+
+TypeScript starter for a voice AI assistant built on LiveKit Agents for Node.js. It wires up a speech pipeline through LiveKit Inference (default LLM Gemma 4 31B, default TTS Fish Audio S2.1 Pro), with turn detection, interruption handling and noise cancellation. It also includes simulation tests that run in CI and a Dockerfile for LiveKit Cloud deployment.
+
+- **+** Models via LiveKit Inference need no separate provider API keys, including realtime models
+- **+** Turn detector covers 14 languages; adaptive interruption handling and noise cancellation included
+- **+** Simulation scenarios in scenarios.yaml run in GitHub Actions on every merge to main
+- **+** Ships AGENTS.md, a CLI debugger and a Dockerfile; pairs with React, Swift, Flutter, Android starters
+- **−** Defaults assume a LiveKit Cloud account; self-hosting means swapping in model plugins
+- **−** Noise cancellation plugin is LiveKit Cloud only and must be removed when self-hosting
+- **−** Simulations use real inference on LiveKit Cloud, so CI runs cost money
+- **−** No frontend included; web or mobile client lives in a separate repo
+
+<sub>TypeScript, Gemma 4 31B, Fish Audio S2.1 Pro, OpenAI, Cartesia · Needs LiveKit Cloud, LiveKit CLI 2.18.8+, pnpm · GitHub template · Docker · env example file · [Repo](https://github.com/livekit-examples/agent-starter-node) · [📖 Docs ↗](https://docs.livekit.io/agents/start/voice-ai/) · [🌐 Site ↗](https://livekit.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-starter-node/)</sub>
 
 <a name="agent-starter-android"></a>
 ### #&#8288;10 [agent-starter-android](https://github.com/livekit-examples/agent-starter-android) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 109 · MIT · Nov 2026</sub>
