@@ -270,7 +270,7 @@ Giselle is a TypeScript app with a visual node editor for building AI agents tha
 <sub>TypeScript, OpenAI, Anthropic, Google AI · Needs Node.js, pnpm, OpenAI, Anthropic or Google AI API key · [Repo](https://github.com/giselles-ai/giselle) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/giselle/)</sub>
 
 <a name="plate-playground-template"></a>
-### #&#8288;16 [plate-playground-template](https://github.com/udecode/plate-playground-template) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 243 · MIT · Dec 2026</sub>
+### #&#8288;16 [plate-playground-template](https://github.com/udecode/plate-playground-template) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 243 · MIT · Dec 2026</sub>
 
 **Next.js rich-text editor template on Plate with AI commands.**
 
@@ -358,7 +358,7 @@ Next.js 15 app with a ReactFlow canvas where you connect text, image and video n
 <sub>TypeScript, Vercel AI SDK Gateway · Needs Vercel AI Gateway credentials, Vercel Blob · [Repo](https://github.com/vercel-labs/tersa) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tersa/)</sub>
 
 <a name="monacopilot"></a>
-### #&#8288;21 [monacopilot](https://github.com/arshad-yaseen/monacopilot) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (7) · Freshness: quiet (26) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 298 · MIT · Jan 2026</sub>
+### #&#8288;21 [monacopilot](https://github.com/arshad-yaseen/monacopilot) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (7) · Freshness: quiet (25) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 298 · MIT · Jan 2026</sub>
 
 **AI inline code completions for the Monaco editor.**
 
