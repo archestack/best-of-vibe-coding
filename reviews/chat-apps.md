@@ -181,7 +181,7 @@ An earlier cut of the Vercel chatbot template pinned to Google Gemini: Next.js A
 <sub>TypeScript, google, ai-sdk · Needs postgres, vercel-blob, google-api-key · GitHub template · env example file · sign-in: Auth.js · [Repo](https://github.com/vercel-labs/gemini-chatbot) · [▶️ Demo ↗](https://gemini.vercel.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gemini-chatbot/)</sub>
 
 <a name="nuxt-ui-chat"></a>
-### #&#8288;11 [chat](https://github.com/nuxt-ui-templates/chat) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 383 · MIT · Dec 2026</sub>
+### #&#8288;11 [chat](https://github.com/nuxt-ui-templates/chat) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 382 · MIT · Dec 2026</sub>
 
 **Nuxt chat app template with GitHub auth, SQLite history and AI SDK streaming.**
 
@@ -268,26 +268,8 @@ Four ChatKit scenarios, each a FastAPI backend on the ChatKit Python SDK plus a 
 
 <sub>openai, chatkit · Needs openai-api-key, uv · [Repo](https://github.com/openai/openai-chatkit-advanced-samples) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openai-chatkit-advanced-samples/)</sub>
 
-<a name="chatgpt-android"></a>
-### #&#8288;16 [chatgpt-android](https://github.com/skydoves/chatgpt-android) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: popular (75) · Freshness: quiet (7) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Jan 2026</sub>
-
-**Android ChatGPT client sample built with Jetpack Compose and Stream Chat SDK.**
-
-A Kotlin Android app that sends messages to the OpenAI Chat API and shows the conversation using Stream Chat SDK for Compose UI components. It follows Google's app architecture guidance (UI and data layers, Hilt, Room, WorkManager, Coroutines/Flow) and is split into modules. The README states that features other than chat are not completed.
-
-- **+** Reference for Compose, Hilt, Room and WorkManager in a modularized Android app
-- **+** Minimum SDK 21, so it covers a wide range of Android devices
-- **+** Chat UI uses Stream's Compose components instead of hand-built screens
-- **+** Apache-2.0 licensed
-- **−** Requires a Stream account and API key, plus manual dashboard setup
-- **−** Needs an OpenAI API key; README says rate limits unlock after $5 minimum spend
-- **−** Only the chat feature is finished, per the README
-- **−** Last release was July 2024
-
-<sub>Kotlin, OpenAI Chat API · Needs OpenAI API key, Stream Chat account and API key, Android SDK (min API 21) · [Repo](https://github.com/skydoves/chatgpt-android) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chatgpt-android/)</sub>
-
 <a name="ai-chat"></a>
-### #&#8288;17 [ai-chat](https://github.com/pushpak1300/ai-chat) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (8) · Freshness: recent (71) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 383 · MIT · Jun 2026</sub>
+### #&#8288;16 [ai-chat](https://github.com/pushpak1300/ai-chat) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: niche (10) · Freshness: recent (71) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 383 · MIT · Jun 2026</sub>
 
 **Laravel 12 chat starter streaming replies through Prism to eight providers.**
 
@@ -303,6 +285,24 @@ A Laravel 12 application with Inertia and Vue 3 that streams model replies over 
 - **−** PHP 8.3+ and Composer required
 
 <sub>PHP, prism, openai, anthropic, google · Needs php-8.3, composer, sqlite-or-mysql-or-postgres, provider-api-keys · GitHub template · env example file · [Repo](https://github.com/pushpak1300/ai-chat) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-chat/)</sub>
+
+<a name="chatgpt-android"></a>
+### #&#8288;17 [chatgpt-android](https://github.com/skydoves/chatgpt-android) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: popular (75) · Freshness: quiet (7) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Jan 2026</sub>
+
+**Android ChatGPT client sample built with Jetpack Compose and Stream Chat SDK.**
+
+A Kotlin Android app that sends messages to the OpenAI Chat API and shows the conversation using Stream Chat SDK for Compose UI components. It follows Google's app architecture guidance (UI and data layers, Hilt, Room, WorkManager, Coroutines/Flow) and is split into modules. The README states that features other than chat are not completed.
+
+- **+** Reference for Compose, Hilt, Room and WorkManager in a modularized Android app
+- **+** Minimum SDK 21, so it covers a wide range of Android devices
+- **+** Chat UI uses Stream's Compose components instead of hand-built screens
+- **+** Apache-2.0 licensed
+- **−** Requires a Stream account and API key, plus manual dashboard setup
+- **−** Needs an OpenAI API key; README says rate limits unlock after $5 minimum spend
+- **−** Only the chat feature is finished, per the README
+- **−** Last release was July 2024
+
+<sub>Kotlin, OpenAI Chat API · Needs OpenAI API key, Stream Chat account and API key, Android SDK (min API 21) · [Repo](https://github.com/skydoves/chatgpt-android) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chatgpt-android/)</sub>
 
 <a name="zola"></a>
 ### #&#8288;18 [zola](https://github.com/ibelick/zola) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: popular (53) · Freshness: quiet (1) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Dec 2025</sub>
