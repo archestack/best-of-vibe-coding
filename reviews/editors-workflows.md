@@ -323,7 +323,7 @@ A Nuxt and Nuxt UI starter that wraps TipTap in a Notion-style WYSIWYG editor wi
 <sub>TypeScript, Any model via Vercel AI Gateway · Needs Vercel AI Gateway (optional), NuxtHub Blob (optional), PartyKit (optional) · GitHub template · env example file · [Repo](https://github.com/nuxt-ui-templates/editor) · [▶️ Demo ↗](https://editor-template.nuxt.dev/) · [📖 Docs ↗](https://ui.nuxt.com/docs/getting-started/installation/nuxt) · [🌐 Site ↗](https://ui.nuxt.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nuxt-ui-editor/)</sub>
 
 <a name="slickflow"></a>
-### #&#8288;19 [slickflow](https://github.com/besley/slickflow) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (27) · Freshness: recent (72) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 927 · MIT · Jun 2026</sub>
+### #&#8288;19 [slickflow](https://github.com/besley/slickflow) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (27) · Freshness: recent (72) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 928 · MIT · Jun 2026</sub>
 
 **BPMN workflow engine for .NET with LLM, RAG and agent nodes.**
 
@@ -341,7 +341,7 @@ Slickflow is a .NET 8 workflow engine with an HTML5 BPMN designer, human approva
 <sub>C#, OpenAI API, QianWen · Needs PostgreSQL, MySQL, SQL Server or Oracle, OpenAI API or QianWen (for AI nodes) · [Repo](https://github.com/besley/slickflow) · [▶️ Demo ↗](http://www.slickflow.com/demo/index) · [📖 Docs ↗](http://doc.slickflow.net) · [🌐 Site ↗](http://www.slickflow.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/slickflow/)</sub>
 
 <a name="tersa"></a>
-### #&#8288;20 [tersa](https://github.com/vercel-labs/tersa) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: known (31) · Freshness: slowing (40) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Feb 2026</sub>
+### #&#8288;20 [tersa](https://github.com/vercel-labs/tersa) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: known (31) · Freshness: slowing (39) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Feb 2026</sub>
 
 **Node canvas for chaining text, image and video models via AI Gateway.**
 
