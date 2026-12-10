@@ -216,26 +216,8 @@ Bot on Anything connects a chosen model (OpenAI-compatible API, LinkAI, ERNIE Bo
 
 <sub>Python, OpenAI-compatible API, LinkAI, ERNIE Bot, New Bing · Needs Python 3.7.1-3.10, openai<1.0.0, flask, flask_socketio, slack_bolt, pyTelegramBotAPI, werobot, go-cqhttp (QQ channel) · Docker · [Repo](https://github.com/zhayujie/bot-on-anything) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bot-on-anything/)</sub>
 
-<a name="chatgpt-vue3-light-mvp"></a>
-### #&#8288;13 [chatgpt-vue3-light-mvp](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (19) · Freshness: active (89) · Maintenance: weak (0) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 586 · MIT · Jul 2026</sub>
-
-**Vue 3 front-end template for a single-turn streaming LLM chat page.**
-
-A front-end-only Vue 3, Vite 8, TypeScript and Naive UI prototype for a chat page that streams answers from LLM APIs with a typewriter effect. A model mapping table adapts DeepSeek, Spark, Moonshot, SiliconFlow, Ollama and a mock model, and output renders Markdown, highlighted code, KaTeX and Mermaid. It is single-turn only: each question is answered independently with no conversation context.
-
-- **+** Model mapping list isolates each provider's stream format; adding a model means one entry
-- **+** Renders Markdown, highlight.js code, KaTeX math, Mermaid diagrams and DeepSeek-R1 think blocks
-- **+** Mock model works without API keys, so UI development needs no network
-- **+** Ships Agent Skill docs describing the streaming and rendering design for reuse
-- **−** Single-turn only; no conversation history or context, and no multi-turn plan
-- **−** No backend: API keys sit in VITE_ env vars, exposed to the browser bundle
-- **−** Vite dev proxy for providers works only in development; production needs Nginx or CORS
-- **−** No auth, database or chat persistence included
-
-<sub>Vue, DeepSeek-V3, DeepSeek-R1, Spark, Moonshot Kimi · Needs Node >= 22.12, pnpm 10, LLM provider API key or local Ollama (localhost:11434) · env example file · [Repo](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) · [▶️ Demo ↗](https://pdsuwwz.github.io/chatgpt-vue3-light-mvp) · [🌐 Site ↗](https://botkit.likemashang.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chatgpt-vue3-light-mvp/)</sub>
-
 <a name="motorhead"></a>
-### #&#8288;14 [motorhead](https://github.com/getmetal/motorhead) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: known (34) · Freshness: recent (70) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 915 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;13 [motorhead](https://github.com/getmetal/motorhead) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: known (34) · Freshness: recent (70) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 915 · Apache-2.0 · Dec 2026</sub>
 
 **Chat memory server with incremental summaries and session-scoped vector search.**
 
@@ -251,6 +233,24 @@ Motorhead is a Rust server that stores chat messages per session in Redis and ex
 - **−** Long-term memory is off by default and depends on Redisearch
 
 <sub>Rust, gpt-3.5-turbo, gpt-4 · Needs Redis, Redisearch (long-term memory), OpenAI or Azure OpenAI API · Docker · env example file · [Repo](https://github.com/getmetal/motorhead) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/motorhead/)</sub>
+
+<a name="chatgpt-vue3-light-mvp"></a>
+### #&#8288;14 [chatgpt-vue3-light-mvp](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (19) · Freshness: active (89) · Maintenance: weak (0) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 586 · MIT · Jul 2026</sub>
+
+**Vue 3 front-end template for a single-turn streaming LLM chat page.**
+
+A front-end-only Vue 3, Vite 8, TypeScript and Naive UI prototype for a chat page that streams answers from LLM APIs with a typewriter effect. A model mapping table adapts DeepSeek, Spark, Moonshot, SiliconFlow, Ollama and a mock model, and output renders Markdown, highlighted code, KaTeX and Mermaid. It is single-turn only: each question is answered independently with no conversation context.
+
+- **+** Model mapping list isolates each provider's stream format; adding a model means one entry
+- **+** Renders Markdown, highlight.js code, KaTeX math, Mermaid diagrams and DeepSeek-R1 think blocks
+- **+** Mock model works without API keys, so UI development needs no network
+- **+** Ships Agent Skill docs describing the streaming and rendering design for reuse
+- **−** Single-turn only; no conversation history or context, and no multi-turn plan
+- **−** No backend: API keys sit in VITE_ env vars, exposed to the browser bundle
+- **−** Vite dev proxy for providers works only in development; production needs Nginx or CORS
+- **−** No auth, database or chat persistence included
+
+<sub>Vue, DeepSeek-V3, DeepSeek-R1, Spark, Moonshot Kimi · Needs Node >= 22.12, pnpm 10, LLM provider API key or local Ollama (localhost:11434) · env example file · [Repo](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) · [▶️ Demo ↗](https://pdsuwwz.github.io/chatgpt-vue3-light-mvp) · [🌐 Site ↗](https://botkit.likemashang.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chatgpt-vue3-light-mvp/)</sub>
 
 <a name="openai-chatkit-advanced-samples"></a>
 ### #&#8288;15 [openai-chatkit-advanced-samples](https://github.com/openai/openai-chatkit-advanced-samples) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: niche (23) · Freshness: active (85) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 676 · MIT · Aug 2026</sub>
