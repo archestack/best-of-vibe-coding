@@ -23,7 +23,7 @@ Windmill turns plain scripts in Python, TypeScript, Go, Bash, SQL and other lang
 <sub>Rust · Needs PostgreSQL, Caddy (in the compose setup) · Docker · ⚠️ .env file committed · README: alternative to Lovable · [Repo](https://github.com/windmill-labs/windmill) · [▶️ Demo ↗](https://app.windmill.dev) · [📖 Docs ↗](https://www.windmill.dev/docs/intro/) · [🌐 Site ↗](https://www.windmill.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/windmill/)</sub>
 
 <a name="penpot"></a>
-### 🥈 [penpot](https://github.com/penpot/penpot) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 64k · MPL-2.0 · Dec 2026</sub>
+### 🥈 [penpot](https://github.com/penpot/penpot) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 64k · MPL-2.0 · Dec 2026</sub>
 
 **Open-source design and prototyping tool with real-time collaboration and design tokens.**
 
@@ -270,7 +270,7 @@ LiveCodes is a client-side code playground that compiles and runs React, Vue, Sv
 <sub>TypeScript · Needs static file server · Docker · [Repo](https://github.com/live-codes/livecodes) · [▶️ Demo ↗](https://livecodes.io) · [📖 Docs ↗](https://livecodes.io/docs) · [🌐 Site ↗](https://livecodes.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/livecodes/)</sub>
 
 <a name="plate-playground-template"></a>
-### #&#8288;16 [plate-playground-template](https://github.com/udecode/plate-playground-template) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 244 · MIT · Dec 2026</sub>
+### #&#8288;16 [plate-playground-template](https://github.com/udecode/plate-playground-template) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 244 · MIT · Dec 2026</sub>
 
 **Next.js rich-text editor template on Plate with AI commands.**
 
@@ -304,26 +304,8 @@ Next.js 16 app with a React Flow canvas, Monaco editor, Better Auth, Drizzle on 
 
 <sub>TypeScript, Vercel AI Gateway (OpenAI GPT-5) · Needs PostgreSQL, Vercel AI Gateway API key, integration API keys (Resend, Linear, Slack, Stripe and others) · GitHub template · sign-in: Better Auth · [Repo](https://github.com/vercel-labs/workflow-builder-template) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/workflow-builder-template/)</sub>
 
-<a name="slickflow"></a>
-### #&#8288;18 [slickflow](https://github.com/besley/slickflow) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (27) · Freshness: active (91) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 930 · custom license · Dec 2026</sub>
-
-**BPMN workflow engine for .NET with LLM, RAG and agent nodes.**
-
-Slickflow is a .NET 8 workflow engine with an HTML5 BPMN designer, human approval tasks (withdraw, send back, jump, multi-instance) and a business rules engine for gateway routing. It adds LLM, RAG and ReAct-style Agent nodes that call OpenAI or QianWen, and a code-first C# API for in-memory workflows. An MCP server (sfmcp) exposes 14 tools for managing processes, tasks and variables.
-
-- **+** LLM, RAG and Agent nodes sit in BPMN diagrams next to ordinary service tasks
-- **+** Workflows can be defined in C# and run in memory without a database
-- **+** Stores data in SQL Server, Oracle, MySQL or PostgreSQL via Dapper
-- **+** Ships an MCP server with 14 tools for processes, tasks, variables and documents
-- **−** Built-in LLM providers are only OpenAI and QianWen; others need custom extension
-- **−** C# and .NET only; no SDKs for other languages are mentioned
-- **−** Technical support and upgrade services are offered only with paid editions
-- **−** Requires an external relational database for designer-based processes and the API
-
-<sub>C#, OpenAI API, QianWen · Needs PostgreSQL, MySQL, SQL Server or Oracle, OpenAI API or QianWen (for AI nodes) · [Repo](https://github.com/besley/slickflow) · [▶️ Demo ↗](http://www.slickflow.com/demo/index) · [📖 Docs ↗](http://doc.slickflow.net) · [🌐 Site ↗](http://www.slickflow.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/slickflow/)</sub>
-
 <a name="nuxt-ui-editor"></a>
-### #&#8288;19 [editor](https://github.com/nuxt-ui-templates/editor) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 173 · MIT · Dec 2026</sub>
+### #&#8288;18 [editor](https://github.com/nuxt-ui-templates/editor) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 173 · MIT · Dec 2026</sub>
 
 **Nuxt template for a Notion-like TipTap editor with AI completions.**
 
@@ -339,6 +321,24 @@ A Nuxt and Nuxt UI starter that wraps TipTap in a Notion-style WYSIWYG editor wi
 - **−** No Docker setup and no tagged releases
 
 <sub>TypeScript, Any model via Vercel AI Gateway · Needs Vercel AI Gateway (optional), NuxtHub Blob (optional), PartyKit (optional) · GitHub template · env example file · [Repo](https://github.com/nuxt-ui-templates/editor) · [▶️ Demo ↗](https://editor-template.nuxt.dev/) · [📖 Docs ↗](https://ui.nuxt.com/docs/getting-started/installation/nuxt) · [🌐 Site ↗](https://ui.nuxt.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nuxt-ui-editor/)</sub>
+
+<a name="slickflow"></a>
+### #&#8288;19 [slickflow](https://github.com/besley/slickflow) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: niche (27) · Freshness: active (91) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 930 · custom license · Dec 2026</sub>
+
+**BPMN workflow engine for .NET with LLM, RAG and agent nodes.**
+
+Slickflow is a .NET 8 workflow engine with an HTML5 BPMN designer, human approval tasks (withdraw, send back, jump, multi-instance) and a business rules engine for gateway routing. It adds LLM, RAG and ReAct-style Agent nodes that call OpenAI or QianWen, and a code-first C# API for in-memory workflows. An MCP server (sfmcp) exposes 14 tools for managing processes, tasks and variables.
+
+- **+** LLM, RAG and Agent nodes sit in BPMN diagrams next to ordinary service tasks
+- **+** Workflows can be defined in C# and run in memory without a database
+- **+** Stores data in SQL Server, Oracle, MySQL or PostgreSQL via Dapper
+- **+** Ships an MCP server with 14 tools for processes, tasks, variables and documents
+- **−** Built-in LLM providers are only OpenAI and QianWen; others need custom extension
+- **−** C# and .NET only; no SDKs for other languages are mentioned
+- **−** Technical support and upgrade services are offered only with paid editions
+- **−** Requires an external relational database for designer-based processes and the API
+
+<sub>C#, OpenAI API, QianWen · Needs PostgreSQL, MySQL, SQL Server or Oracle, OpenAI API or QianWen (for AI nodes) · [Repo](https://github.com/besley/slickflow) · [▶️ Demo ↗](http://www.slickflow.com/demo/index) · [📖 Docs ↗](http://doc.slickflow.net) · [🌐 Site ↗](http://www.slickflow.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/slickflow/)</sub>
 
 <a name="tersa"></a>
 ### #&#8288;20 [tersa](https://github.com/vercel-labs/tersa) <sub>score [20](../README.md#-how-we-rank "Score 20/100. Adoption: known (31) · Freshness: slowing (35) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Feb 2026</sub>

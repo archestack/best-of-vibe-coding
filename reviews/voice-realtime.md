@@ -5,7 +5,7 @@ Voice agents, realtime speech-to-speech apps and their web, phone and native cli
 <sub>🌐 Also on the web: [Voice and realtime on archestack.com](https://archestack.com/best-of-vibe-coding/voice-realtime/), each project on its own page.</sub>
 
 <a name="livekit"></a>
-### 🥇 [livekit](https://github.com/livekit/livekit) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Dec 2026</sub>
+### 🥇 [livekit](https://github.com/livekit/livekit) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Dec 2026</sub>
 
 **WebRTC SFU server for realtime audio, video and AI agent rooms.**
 
@@ -22,8 +22,26 @@ LiveKit server is a distributed WebRTC SFU written in Go on Pion. People, device
 
 <sub>Go · Docker · [Repo](https://github.com/livekit/livekit) · [▶️ Demo ↗](https://meet.livekit.io) · [📖 Docs ↗](https://docs.livekit.io) · [🌐 Site ↗](https://livekit.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/livekit/)</sub>
 
+<a name="pipecat-examples"></a>
+### 🥈 [pipecat-examples](https://github.com/pipecat-ai/pipecat-examples) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (32) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 451 · BSD-2-Clause · Dec 2026</sub>
+
+**Intermediate and advanced example bots built on the Pipecat voice framework.**
+
+Python example apps for Pipecat, an open-source framework for voice and multimodal AI. They cover phone bots (Twilio, Telnyx, Plivo, Exotel, Genesys, Daily PSTN/SIP), web and mobile clients, WebRTC and WebSocket transports, plus deployment and tracing samples. Learning-level examples live in the main Pipecat repo.
+
+- **+** Telephony coverage across Twilio, Telnyx, Plivo, Exotel, Genesys and Daily PSTN/SIP
+- **+** simple-chatbot has clients for React, JavaScript, Swift, Kotlin and React Native
+- **+** Deployment samples for Pipecat Cloud, Fly.io, Modal and Cerebrium
+- **+** OpenTelemetry examples using Langfuse, LangSmith and Jaeger
+- **−** Separate example directories, not a single app to fork
+- **−** Needs third-party API keys such as OpenAI, Deepgram and Cartesia
+- **−** Tied to the Pipecat framework; examples do not carry over to other stacks
+- **−** No tagged releases to pin examples against
+
+<sub>TypeScript, OpenAI, Gemini Live, Deepgram, Cartesia · Needs Python 3.11+, OpenAI, Deepgram, Cartesia, Twilio, Daily · Docker · [Repo](https://github.com/pipecat-ai/pipecat-examples) · [📖 Docs ↗](https://docs.pipecat.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pipecat-examples/)</sub>
+
 <a name="voice-ui-kit"></a>
-### 🥈 [voice-ui-kit](https://github.com/pipecat-ai/voice-ui-kit) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 420 · BSD-2-Clause · Nov 2026</sub>
+### 🥉 [voice-ui-kit](https://github.com/pipecat-ai/voice-ui-kit) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 420 · BSD-2-Clause · Nov 2026</sub>
 
 **React components and templates for Pipecat voice agent frontends.**
 
@@ -40,7 +58,7 @@ pnpm workspace publishing @pipecat-ai/voice-ui-kit: React components (connect bu
 <sub>TypeScript · Needs Pipecat bot server, Daily account (optional transport) · [Repo](https://github.com/pipecat-ai/voice-ui-kit) · [📖 Docs ↗](https://voiceuikit.pipecat.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/voice-ui-kit/)</sub>
 
 <a name="aisearch-openai-rag-audio"></a>
-### 🥉 [aisearch-openai-rag-audio](https://github.com/azure-samples/aisearch-openai-rag-audio) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (41) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 567 · MIT · Nov 2026</sub>
+### #&#8288;4 [aisearch-openai-rag-audio](https://github.com/azure-samples/aisearch-openai-rag-audio) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (41) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 567 · MIT · Nov 2026</sub>
 
 **Voice-driven RAG sample using Azure AI Search and the GPT-4o Realtime API.**
 
@@ -58,7 +76,7 @@ Sample app where the browser captures microphone audio and sends it to a Python 
 <sub>Python, gpt-4o-realtime-preview, text-embedding-3-large · Needs Azure OpenAI, Azure AI Search, Azure Container Apps, Azure Blob Storage, Azure Developer CLI, Node.js, Python 3.11+ · [Repo](https://github.com/azure-samples/aisearch-openai-rag-audio) · [🌐 Site ↗](https://aka.ms/voicerag) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aisearch-openai-rag-audio/)</sub>
 
 <a name="agent-starter-react"></a>
-### #&#8288;4 [agent-starter-react](https://github.com/livekit-examples/agent-starter-react) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 980 · MIT · Dec 2026</sub>
+### #&#8288;5 [agent-starter-react](https://github.com/livekit-examples/agent-starter-react) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 980 · MIT · Dec 2026</sub>
 
 **Next.js voice assistant frontend for LiveKit Agents.**
 
@@ -73,24 +91,6 @@ Next.js app on LiveKit Agents UI components and the LiveKit JS SDK: welcome and 
 - **−** No tests or Docker
 
 <sub>TypeScript · Needs LiveKit Cloud or self-hosted LiveKit server, a LiveKit agent · GitHub template · env example file · [Repo](https://github.com/livekit-examples/agent-starter-react) · [📖 Docs ↗](https://docs.livekit.io/agents) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-starter-react/)</sub>
-
-<a name="pipecat-examples"></a>
-### #&#8288;5 [pipecat-examples](https://github.com/pipecat-ai/pipecat-examples) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (32) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 451 · BSD-2-Clause · Dec 2026</sub>
-
-**Intermediate and advanced example bots built on the Pipecat voice framework.**
-
-Python example apps for Pipecat, an open-source framework for voice and multimodal AI. They cover phone bots (Twilio, Telnyx, Plivo, Exotel, Genesys, Daily PSTN/SIP), web and mobile clients, WebRTC and WebSocket transports, plus deployment and tracing samples. Learning-level examples live in the main Pipecat repo.
-
-- **+** Telephony coverage across Twilio, Telnyx, Plivo, Exotel, Genesys and Daily PSTN/SIP
-- **+** simple-chatbot has clients for React, JavaScript, Swift, Kotlin and React Native
-- **+** Deployment samples for Pipecat Cloud, Fly.io, Modal and Cerebrium
-- **+** OpenTelemetry examples using Langfuse, LangSmith and Jaeger
-- **−** Separate example directories, not a single app to fork
-- **−** Needs third-party API keys such as OpenAI, Deepgram and Cartesia
-- **−** Tied to the Pipecat framework; examples do not carry over to other stacks
-- **−** No tagged releases to pin examples against
-
-<sub>TypeScript, OpenAI, Gemini Live, Deepgram, Cartesia · Needs Python 3.11+, OpenAI, Deepgram, Cartesia, Twilio, Daily · Docker · [Repo](https://github.com/pipecat-ai/pipecat-examples) · [📖 Docs ↗](https://docs.pipecat.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pipecat-examples/)</sub>
 
 <a name="agent-starter-python"></a>
 ### #&#8288;6 [agent-starter-python](https://github.com/livekit-examples/agent-starter-python) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: weak (30) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 281 · MIT · Dec 2026</sub>
@@ -268,7 +268,7 @@ Flutter project on the LiveKit Flutter SDK with voice, text and optional camera 
 <sub>Dart · Needs LiveKit Cloud project, a LiveKit agent, token server · GitHub template · env example file · [Repo](https://github.com/livekit-examples/agent-starter-flutter) · [📖 Docs ↗](https://docs.livekit.io/agents/overview/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-starter-flutter/)</sub>
 
 <a name="openai-realtime-agents"></a>
-### #&#8288;16 [openai-realtime-agents](https://github.com/openai/openai-realtime-agents) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: widely used (86) · Freshness: quiet (6) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.0k · MIT · Jan 2026</sub>
+### #&#8288;16 [openai-realtime-agents](https://github.com/openai/openai-realtime-agents) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: widely used (86) · Freshness: quiet (6) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · MIT · Jan 2026</sub>
 
 **Next.js demo of multi-agent voice flows on the OpenAI Realtime API.**
 
