@@ -304,26 +304,8 @@ Next.js 16 app with a React Flow canvas, Monaco editor, Better Auth, Drizzle on 
 
 <sub>TypeScript, Vercel AI Gateway (OpenAI GPT-5) · Needs PostgreSQL, Vercel AI Gateway API key, integration API keys (Resend, Linear, Slack, Stripe and others) · GitHub template · sign-in: Better Auth · [Repo](https://github.com/vercel-labs/workflow-builder-template) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/workflow-builder-template/)</sub>
 
-<a name="nuxt-ui-editor"></a>
-### #&#8288;18 [editor](https://github.com/nuxt-ui-templates/editor) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 173 · MIT · Dec 2026</sub>
-
-**Nuxt template for a Notion-like TipTap editor with AI completions.**
-
-A Nuxt and Nuxt UI starter that wraps TipTap in a Notion-style WYSIWYG editor with slash commands, tables, mentions, drag handles and markdown content. AI completions and text transformations (fix, extend, summarize, translate) stream through the Vercel AI SDK and AI Gateway. Image uploads use NuxtHub Blob, and Y.js collaboration via PartyKit is optional.
-
-- **+** Inline completions with Tab accept, plus selection actions like summarize and translate
-- **+** Image upload supports local disk, Vercel Blob, Cloudflare R2 or S3 through NuxtHub
-- **+** Collaboration is optional and the Y.js provider can be swapped for Liveblocks or Tiptap
-- **+** Content type is markdown, which keeps serialization simple
-- **−** AI features need a Vercel AI Gateway key for local development
-- **−** Collaboration requires deploying a separate PartyKit server
-- **−** Tied to Vue, Nuxt and Nuxt UI; not usable from React
-- **−** No Docker setup and no tagged releases
-
-<sub>TypeScript, Any model via Vercel AI Gateway · Needs Vercel AI Gateway (optional), NuxtHub Blob (optional), PartyKit (optional) · GitHub template · env example file · [Repo](https://github.com/nuxt-ui-templates/editor) · [▶️ Demo ↗](https://editor-template.nuxt.dev/) · [📖 Docs ↗](https://ui.nuxt.com/docs/getting-started/installation/nuxt) · [🌐 Site ↗](https://ui.nuxt.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nuxt-ui-editor/)</sub>
-
 <a name="slickflow"></a>
-### #&#8288;19 [slickflow](https://github.com/besley/slickflow) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (27) · Freshness: recent (68) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 930 · MIT · Jun 2026</sub>
+### #&#8288;18 [slickflow](https://github.com/besley/slickflow) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (27) · Freshness: active (91) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 930 · custom license · Dec 2026</sub>
 
 **BPMN workflow engine for .NET with LLM, RAG and agent nodes.**
 
@@ -339,6 +321,24 @@ Slickflow is a .NET 8 workflow engine with an HTML5 BPMN designer, human approva
 - **−** Requires an external relational database for designer-based processes and the API
 
 <sub>C#, OpenAI API, QianWen · Needs PostgreSQL, MySQL, SQL Server or Oracle, OpenAI API or QianWen (for AI nodes) · [Repo](https://github.com/besley/slickflow) · [▶️ Demo ↗](http://www.slickflow.com/demo/index) · [📖 Docs ↗](http://doc.slickflow.net) · [🌐 Site ↗](http://www.slickflow.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/slickflow/)</sub>
+
+<a name="nuxt-ui-editor"></a>
+### #&#8288;19 [editor](https://github.com/nuxt-ui-templates/editor) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 173 · MIT · Dec 2026</sub>
+
+**Nuxt template for a Notion-like TipTap editor with AI completions.**
+
+A Nuxt and Nuxt UI starter that wraps TipTap in a Notion-style WYSIWYG editor with slash commands, tables, mentions, drag handles and markdown content. AI completions and text transformations (fix, extend, summarize, translate) stream through the Vercel AI SDK and AI Gateway. Image uploads use NuxtHub Blob, and Y.js collaboration via PartyKit is optional.
+
+- **+** Inline completions with Tab accept, plus selection actions like summarize and translate
+- **+** Image upload supports local disk, Vercel Blob, Cloudflare R2 or S3 through NuxtHub
+- **+** Collaboration is optional and the Y.js provider can be swapped for Liveblocks or Tiptap
+- **+** Content type is markdown, which keeps serialization simple
+- **−** AI features need a Vercel AI Gateway key for local development
+- **−** Collaboration requires deploying a separate PartyKit server
+- **−** Tied to Vue, Nuxt and Nuxt UI; not usable from React
+- **−** No Docker setup and no tagged releases
+
+<sub>TypeScript, Any model via Vercel AI Gateway · Needs Vercel AI Gateway (optional), NuxtHub Blob (optional), PartyKit (optional) · GitHub template · env example file · [Repo](https://github.com/nuxt-ui-templates/editor) · [▶️ Demo ↗](https://editor-template.nuxt.dev/) · [📖 Docs ↗](https://ui.nuxt.com/docs/getting-started/installation/nuxt) · [🌐 Site ↗](https://ui.nuxt.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nuxt-ui-editor/)</sub>
 
 <a name="tersa"></a>
 ### #&#8288;20 [tersa](https://github.com/vercel-labs/tersa) <sub>score [20](../README.md#-how-we-rank "Score 20/100. Adoption: known (31) · Freshness: slowing (35) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Feb 2026</sub>
