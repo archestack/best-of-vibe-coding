@@ -1,5 +1,5 @@
 # Generated. CC BY 4.0 (see LICENSE-DATA). Do not edit by hand; use the issue forms.
-updated_at: 2026-12-21
+updated_at: 2026-12-24
 entries:
   - id: openai-fm
     repo: openai/openai-fm
@@ -338,7 +338,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 23
+    score: 22
   - id: openai-realtime-meeting-assistant
     repo: openai/openai-realtime-meeting-assistant
     name: openai-realtime-meeting-assistant
@@ -3012,7 +3012,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 54
+    score: 53
   - id: github-mcp-server
     repo: github/github-mcp-server
     name: github-mcp-server
@@ -5988,7 +5988,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 43
+    score: 42
   - id: notebooklm-py
     repo: teng-lin/notebooklm-py
     name: notebooklm-py
@@ -6315,7 +6315,7 @@ entries:
       has_compose: false
       is_template: false
       language: null
-    score: 48
+    score: 47
   - id: saas-starter
     repo: nextjs/saas-starter
     name: saas-starter
@@ -7258,7 +7258,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 42
+    score: 41
   - id: copilot-vim
     repo: github/copilot.vim
     name: copilot.vim
@@ -9001,7 +9001,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 43
+    score: 42
   - id: e2e
     repo: tester-army/e2e
     name: e2e
@@ -9272,7 +9272,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 58
+    score: 57
   - id: deepsec
     repo: vercel-labs/deepsec
     name: vercel-labs/deepsec
@@ -9770,7 +9770,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 55
+    score: 54
   - id: pxpipe
     repo: teamchong/pxpipe
     name: pxpipe
@@ -10132,7 +10132,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 57
+    score: 56
   - id: tech-leads-club-agent-skills
     repo: tech-leads-club/agent-skills
     name: tech-leads-club/agent-skills
@@ -10595,7 +10595,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 40
+    score: 39
   - id: dev-browser
     repo: sawyerhood/dev-browser
     name: dev-browser
@@ -13716,7 +13716,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 55
+    score: 54
   - id: aiac
     repo: gofireflyio/aiac
     name: aiac
@@ -14321,7 +14321,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 40
+    score: 39
   - id: sol-pi
     repo: nvlabs/sol-pi
     name: sol-pi
@@ -15187,7 +15187,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 40
+    score: 39
   - id: typescript-sdk
     repo: modelcontextprotocol/typescript-sdk
     name: typescript-sdk
@@ -16175,7 +16175,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 59
+    score: 58
   - id: mcp-server-cloudflare
     repo: cloudflare/mcp-server-cloudflare
     name: mcp-server-cloudflare
@@ -17000,7 +17000,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 47
+    score: 46
   - id: lint
     repo: shadcn-ui/lint
     name: lint
@@ -17090,7 +17090,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 44
+    score: 43
   - id: awesome-design-skills
     repo: bergside/awesome-design-skills
     name: awesome-design-skills
@@ -17135,7 +17135,7 @@ entries:
       has_compose: false
       is_template: false
       language: null
-    score: 42
+    score: 41
   - id: full-stack-fastapi-template
     repo: fastapi/full-stack-fastapi-template
     name: full-stack-fastapi-template
@@ -19149,7 +19149,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 35
+    score: 34
   - id: memsearch
     repo: zilliztech/memsearch
     name: memsearch
@@ -21277,7 +21277,7 @@ entries:
       has_compose: true
       is_template: false
       language: Go
-    score: 27
+    score: 26
   - id: webcodex
     repo: yyjeqhc/webcodex
     name: webcodex
@@ -23315,7 +23315,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 59
+    score: 58
   - id: happier
     repo: happier-dev/happier
     name: happier
@@ -24985,7 +24985,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 43
+    score: 42
   - id: zerostack
     repo: gi-dellav/zerostack
     name: zerostack
@@ -27958,7 +27958,7 @@ entries:
       has_compose: true
       is_template: true
       language: TypeScript
-    score: 32
+    score: 31
   - id: skillsgate
     repo: skillsgate/skillsgate
     name: skillsgate
@@ -28339,7 +28339,7 @@ entries:
   - id: sudolang
     repo: paralleldrive/sudolang
     name: sudolang
-    status: listed
+    status: stale
     tagline: Pseudocode language for writing structured prompts that LLMs interpret directly
     summary: SudoLang is a pseudocode language for prompting LLMs, with interfaces, constraints, /commands, pattern matching and a |> function composition operator. Programs are plain text that models such as ChatGPT, Claude, Gemini and Llama interpret without a pasted spec. The repo holds the language documentation, examples and a VS Code/Cursor extension (.vsix) for highlighting .sudo, .sudo.md and .mdc files.
     categories:
@@ -30371,7 +30371,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 39
+    score: 38
   - id: repository-harness
     repo: hoangnb24/repository-harness
     name: repository-harness
@@ -30735,7 +30735,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 41
+    score: 40
   - id: playwright-cli
     repo: microsoft/playwright-cli
     name: playwright-cli
@@ -35522,7 +35522,7 @@ entries:
       has_compose: false
       is_template: false
       language: Shell
-    score: 32
+    score: 31
   - id: sourcebot
     repo: sourcebot-dev/sourcebot
     name: sourcebot
@@ -38815,7 +38815,7 @@ entries:
       has_compose: false
       is_template: false
       language: null
-    score: 48
+    score: 47
   - id: typescript-express-starter
     repo: ljlm0402/typescript-express-starter
     name: typescript-express-starter
@@ -39752,7 +39752,7 @@ entries:
       has_compose: false
       is_template: false
       language: HTML
-    score: 50
+    score: 49
   - id: antigravity-skills
     repo: rmyndharis/antigravity-skills
     name: antigravity-skills
@@ -39883,7 +39883,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 48
+    score: 47
   - id: gf
     repo: gogf/gf
     name: gf
@@ -40801,7 +40801,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 59
+    score: 58
   - id: gitdiagram
     repo: ahmedkhaleel2004/gitdiagram
     name: gitdiagram
@@ -42993,7 +42993,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 56
+    score: 55
   - id: devpush
     repo: hunvreus/devpush
     name: devpush
@@ -44321,7 +44321,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 52
+    score: 51
   - id: kubevela
     repo: kubevela/kubevela
     name: kubevela
@@ -45693,7 +45693,7 @@ entries:
   - id: typedai
     repo: trafficguard/typedai
     name: typedai
-    status: listed
+    status: stale
     tagline: TypeScript platform for autonomous agents, code editing and PR review
     summary: TypedAI is a TypeScript platform for running LLM agents, workflows and chatbots, with a CLI (`ai`, `aid`) and a web UI. It bundles an autonomous agent, a code-editing agent with compile/lint/test loops, a GitLab merge request reviewer, a Slack chatbot and a chat interface. Function-calling schemas are generated from decorated class methods instead of zod or JSON definitions.
     categories:
@@ -47302,7 +47302,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 48
+    score: 47
   - id: clawhub
     repo: openclaw/clawhub
     name: clawhub
@@ -47534,7 +47534,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 36
+    score: 35
   - id: osgrep
     repo: ryandonofrio3/osgrep
     name: osgrep
@@ -48258,7 +48258,7 @@ entries:
       has_compose: false
       is_template: false
       language: null
-    score: 29
+    score: 28
   - id: autoprompt-skill
     repo: spielewoy/autoprompt-skill
     name: autoprompt-skill
@@ -48455,7 +48455,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 39
+    score: 38
   - id: bb-browser
     repo: epiral/bb-browser
     name: bb-browser
@@ -48498,7 +48498,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 48
+    score: 47
   - id: pinot
     repo: apache/pinot
     name: pinot
@@ -48980,7 +48980,7 @@ entries:
       has_compose: false
       is_template: true
       language: CMake
-    score: 41
+    score: 40
   - id: tabularis
     repo: tabularisdb/tabularis
     name: tabularis
@@ -49152,7 +49152,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 52
+    score: 51
   - id: react-native-firebase
     repo: invertase/react-native-firebase
     name: react-native-firebase
@@ -49698,7 +49698,7 @@ entries:
       has_compose: false
       is_template: false
       language: null
-    score: 41
+    score: 40
   - id: mcpm-sh
     repo: pathintegral-institute/mcpm.sh
     name: mcpm.sh
@@ -51209,7 +51209,7 @@ entries:
       has_compose: false
       is_template: false
       language: PHP
-    score: 58
+    score: 57
   - id: integuru
     repo: integuru-ai/integuru
     name: integuru
@@ -51258,7 +51258,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 39
+    score: 38
   - id: graphql-php
     repo: webonyx/graphql-php
     name: graphql-php
@@ -54303,7 +54303,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 43
+    score: 42
   - id: golf
     repo: golf-mcp/golf
     name: golf
@@ -54831,7 +54831,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 42
+    score: 41
   - id: mysti
     repo: deepmyst/mysti
     name: mysti
@@ -56771,7 +56771,7 @@ entries:
       has_compose: false
       is_template: false
       language: Shell
-    score: 33
+    score: 32
   - id: threejs-skills
     repo: cloudai-x/threejs-skills
     name: threejs-skills
@@ -58768,7 +58768,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 35
+    score: 34
   - id: helloagents
     repo: hellowind777/helloagents
     name: helloagents
@@ -58811,7 +58811,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 39
+    score: 38
   - id: ack-nestjs-boilerplate
     repo: andrechristikan/ack-nestjs-boilerplate
     name: ack-nestjs-boilerplate
@@ -58860,7 +58860,7 @@ entries:
       has_compose: true
       is_template: true
       language: TypeScript
-    score: 42
+    score: 41
   - id: obsidian-mcp-server
     repo: cyanheads/obsidian-mcp-server
     name: obsidian-mcp-server
@@ -58949,7 +58949,7 @@ entries:
       has_compose: false
       is_template: false
       language: null
-    score: 36
+    score: 35
   - id: codag-visualizer
     repo: codag-megalith/codag-visualizer
     name: codag-visualizer
@@ -58994,7 +58994,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 15
+    score: 14
   - id: copilot-api
     repo: caozhiyuan/copilot-api
     name: copilot-api
@@ -59153,7 +59153,7 @@ entries:
       has_compose: false
       is_template: false
       language: Rust
-    score: 39
+    score: 38
   - id: pyscn
     repo: ludo-technologies/pyscn
     name: pyscn
@@ -60350,7 +60350,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 55
+    score: 54
   - id: godogen
     repo: htdt/godogen
     name: godogen
@@ -61082,7 +61082,7 @@ entries:
       has_compose: true
       is_template: false
       language: JavaScript
-    score: 22
+    score: 21
   - id: pashov-skills
     repo: pashov/skills
     name: pashov/skills
@@ -62517,7 +62517,7 @@ entries:
       has_compose: false
       is_template: false
       language: null
-    score: 53
+    score: 52
   - id: mongo-go-driver
     repo: mongodb/mongo-go-driver
     name: mongo-go-driver
@@ -63732,7 +63732,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 31
+    score: 30
   - id: laravel-mongodb
     repo: mongodb/laravel-mongodb
     name: laravel-mongodb
@@ -65626,7 +65626,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 51
+    score: 50
   - id: alumnium
     repo: alumnium-hq/alumnium
     name: alumnium
@@ -66626,7 +66626,7 @@ entries:
       has_compose: false
       is_template: false
       language: Rust
-    score: 57
+    score: 56
   - id: huashu-art-motion
     repo: alchaincyf/huashu-art-motion
     name: huashu-art-motion
@@ -67348,7 +67348,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 29
+    score: 28
   - id: seo-promt-master
     repo: umutxyp/seo-promt-master
     name: seo-promt-master
@@ -67594,7 +67594,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 29
+    score: 28
   - id: line-art-animation
     repo: jdhruv14/line-art-animation
     name: line-art-animation
@@ -69148,7 +69148,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 52
+    score: 51
   - id: shaders
     repo: shader-effects-inc/shaders
     name: shaders
@@ -69896,7 +69896,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 24
+    score: 23
   - id: cortexdb
     repo: liliang-cn/cortexdb
     name: cortexdb
@@ -70850,7 +70850,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 27
+    score: 26
   - id: bootstrap-admin-template
     repo: puikinsh/bootstrap-admin-template
     name: bootstrap-admin-template
@@ -71291,7 +71291,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 24
+    score: 23
   - id: readyset
     repo: readysettech/readyset
     name: readyset
@@ -71421,7 +71421,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 40
+    score: 39
   - id: pi-harness
     repo: wangmiaozero/pi-harness
     name: pi-harness
@@ -71688,7 +71688,7 @@ entries:
       has_compose: false
       is_template: false
       language: HTML
-    score: 35
+    score: 34
   - id: warren
     repo: jayminwest/warren
     name: warren
@@ -72611,7 +72611,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 24
+    score: 23
   - id: devise-token-auth
     repo: lynndylanhurley/devise_token_auth
     name: devise_token_auth
@@ -74005,7 +74005,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 9
+    score: 8
   - id: projectatlas
     repo: styler-ai/projectatlas
     name: projectatlas
@@ -74981,7 +74981,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 16
+    score: 15
   - id: tinyfish-cookbook
     repo: tinyfish-io/tinyfish-cookbook
     name: tinyfish-cookbook
@@ -75963,7 +75963,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 54
+    score: 53
   - id: karpathy-llm-wiki
     repo: astro-han/karpathy-llm-wiki
     name: karpathy-llm-wiki
@@ -76178,7 +76178,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 53
+    score: 52
   - id: yupi-skill
     repo: liyupi/yupi-skill
     name: yupi-skill
@@ -77429,7 +77429,7 @@ entries:
       has_compose: false
       is_template: true
       language: TypeScript
-    score: 35
+    score: 34
   - id: data-client
     repo: reactive/data-client
     name: data-client
@@ -78568,7 +78568,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 36
+    score: 35
   - id: flutter-skill
     repo: ai-dashboad/flutter-skill
     name: flutter-skill
@@ -79013,7 +79013,7 @@ entries:
       has_compose: false
       is_template: false
       language: Shell
-    score: 40
+    score: 39
   - id: projectmem
     repo: riponcm/projectmem
     name: projectmem
@@ -80496,7 +80496,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 26
+    score: 25
   - id: taotao-cloud-project
     repo: shuigedeng/taotao-cloud-project
     name: taotao-cloud-project
@@ -81047,7 +81047,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 38
+    score: 37
   - id: claude-motion-design
     repo: howseen-ai/claude-motion-design
     name: claude-motion-design
@@ -82995,7 +82995,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 35
+    score: 34
   - id: vibeue
     repo: kevinpbuckley/vibeue
     name: vibeue
@@ -83774,7 +83774,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 33
+    score: 32
   - id: ccx
     repo: benedictking/ccx
     name: ccx
@@ -84860,7 +84860,7 @@ entries:
       has_compose: false
       is_template: true
       language: TypeScript
-    score: 22
+    score: 21
   - id: juggler
     repo: juggler-ai/juggler
     name: juggler
@@ -86033,7 +86033,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 48
+    score: 47
   - id: casos
     repo: casosorg/casos
     name: casos
@@ -86134,7 +86134,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 48
+    score: 47
   - id: express-typescript
     repo: geekyants/express-typescript
     name: geekyants/express-typescript
@@ -86177,7 +86177,7 @@ entries:
       has_compose: true
       is_template: true
       language: TypeScript
-    score: 15
+    score: 14
   - id: edwinhern-express-typescript
     repo: edwinhern/express-typescript
     name: edwinhern/express-typescript
@@ -88008,7 +88008,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 27
+    score: 26
   - id: nanocode
     repo: nanocodexyz/nanocode
     name: nanocode
@@ -88146,7 +88146,7 @@ entries:
       has_compose: false
       is_template: false
       language: Shell
-    score: 26
+    score: 25
   - id: renderlint
     repo: ngocanhnckh/renderlint
     name: renderlint
@@ -89535,7 +89535,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 34
+    score: 33
   - id: graymatter
     repo: angelnicolasc/graymatter
     name: graymatter
@@ -89806,7 +89806,7 @@ entries:
       has_compose: false
       is_template: false
       language: null
-    score: 26
+    score: 25
   - id: travel-plan-viz
     repo: zexuanw958-svg/travel-plan-viz
     name: travel-plan-viz
@@ -89852,7 +89852,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 32
+    score: 31
   - id: yobiru
     repo: chekusu/yobiru
     name: yobiru
@@ -90209,7 +90209,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 39
+    score: 38
   - id: codanna
     repo: bartolli/codanna
     name: codanna
@@ -91614,7 +91614,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 41
+    score: 40
   - id: breeze
     repo: laravel/breeze
     name: breeze
@@ -92994,7 +92994,7 @@ entries:
       has_compose: false
       is_template: true
       language: TypeScript
-    score: 31
+    score: 30
   - id: electron-vite-react
     repo: electron-vite/electron-vite-react
     name: electron-vite-react
@@ -93036,7 +93036,7 @@ entries:
       has_compose: false
       is_template: true
       language: TypeScript
-    score: 29
+    score: 28
   - id: buildadmin
     repo: build-admin/buildadmin
     name: buildadmin
@@ -94001,7 +94001,7 @@ entries:
       has_compose: false
       is_template: false
       language: null
-    score: 14
+    score: 13
   - id: feynman-skill
     repo: alchaincyf/feynman-skill
     name: feynman-skill
@@ -95241,7 +95241,7 @@ entries:
       has_compose: false
       is_template: false
       language: Swift
-    score: 35
+    score: 34
   - id: delphimvcframework
     repo: danieleteti/delphimvcframework
     name: delphimvcframework
@@ -95754,7 +95754,7 @@ entries:
       has_compose: false
       is_template: false
       language: null
-    score: 42
+    score: 41
   - id: humanify
     repo: jehna/humanify
     name: humanify
@@ -96344,7 +96344,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 29
+    score: 28
   - id: pi-blackhole
     repo: k0valik/pi-blackhole
     name: pi-blackhole
@@ -98147,7 +98147,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 25
+    score: 24
   - id: svg-diagram
     repo: bybit-exchange/svg-diagram
     name: svg-diagram
@@ -99243,7 +99243,7 @@ entries:
       has_compose: false
       is_template: false
       language: Shell
-    score: 24
+    score: 23
   - id: skills-for-humanity
     repo: human-avatar/skills-for-humanity
     name: skills-for-humanity
@@ -101412,7 +101412,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 31
+    score: 30
   - id: agent-skills-playground
     repo: matlab/agent-skills-playground
     name: agent-skills-playground
@@ -101641,7 +101641,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 28
+    score: 27
   - id: sanity-io-agent-toolkit
     repo: sanity-io/agent-toolkit
     name: sanity-io/agent-toolkit
@@ -102237,7 +102237,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 25
+    score: 24
   - id: design-how
     repo: arla6ka/design.how
     name: design.how
@@ -102331,7 +102331,7 @@ entries:
       has_compose: true
       is_template: true
       language: TypeScript
-    score: 19
+    score: 18
   - id: oh-my-design
     repo: kwakseongjae/oh-my-design
     name: oh-my-design
@@ -103312,7 +103312,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 28
+    score: 27
   - id: shai
     repo: ovh/shai
     name: shai
@@ -104916,7 +104916,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 50
+    score: 49
   - id: 0security
     repo: 0sec-labs/0security
     name: 0security
@@ -105363,7 +105363,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 25
+    score: 24
   - id: dsh-skills-manager
     repo: michengai/dsh-skills-manager
     name: dsh-skills-manager
@@ -105619,7 +105619,7 @@ entries:
       has_compose: false
       is_template: false
       language: HTML
-    score: 30
+    score: 29
   - id: dsh-at-file
     repo: fsmargoo/dsh-at-file
     name: dsh-at-file
@@ -106103,7 +106103,7 @@ entries:
       has_compose: false
       is_template: false
       language: HTML
-    score: 21
+    score: 20
   - id: main
     repo: fireact-dev/main
     name: main
@@ -106534,7 +106534,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 11
+    score: 10
   - id: rpg-zerorepo
     repo: microsoft/rpg-zerorepo
     name: rpg-zerorepo
@@ -108017,7 +108017,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 12
+    score: 11
   - id: prime-nestjs
     repo: josephgoksu/prime-nestjs
     name: prime-nestjs
@@ -108102,7 +108102,7 @@ entries:
       has_compose: false
       is_template: true
       language: Vue
-    score: 39
+    score: 38
   - id: claude-paper
     repo: alaliqing/claude-paper
     name: claude-paper
@@ -108146,7 +108146,7 @@ entries:
       has_compose: false
       is_template: false
       language: Vue
-    score: 29
+    score: 28
   - id: create-uni
     repo: uni-helper/create-uni
     name: create-uni
@@ -108874,7 +108874,7 @@ entries:
       has_compose: false
       is_template: false
       language: Rust
-    score: 32
+    score: 31
   - id: react-native-boilerplate
     repo: wataru-maeda/react-native-boilerplate
     name: react-native-boilerplate
@@ -109012,7 +109012,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 35
+    score: 34
   - id: gemini-cli-desktop
     repo: piebald-ai/gemini-cli-desktop
     name: gemini-cli-desktop
@@ -110314,7 +110314,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 12
+    score: 11
   - id: humanizer-ru
     repo: smixs/humanizer-ru
     name: humanizer-ru
@@ -111287,7 +111287,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 28
+    score: 27
   - id: gito
     repo: nayjest/gito
     name: gito
@@ -111610,7 +111610,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 33
+    score: 32
   - id: nextjs-saas-starter-kit-lite
     repo: makerkit/nextjs-saas-starter-kit-lite
     name: nextjs-saas-starter-kit-lite
@@ -112273,7 +112273,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 16
+    score: 15
   - id: pg-durable
     repo: microsoft/pg_durable
     name: pg_durable
@@ -112357,7 +112357,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 27
+    score: 26
   - id: speak-human-tw
     repo: raymondhou0917/speak-human-tw
     name: speak-human-tw
@@ -113135,7 +113135,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 45
+    score: 44
   - id: kindly-web-search-mcp-server
     repo: shelpuk-ai-technology-consulting/kindly-web-search-mcp-server
     name: kindly-web-search-mcp-server
@@ -113721,7 +113721,7 @@ entries:
       has_compose: false
       is_template: false
       language: Shell
-    score: 23
+    score: 22
   - id: onewave-ai-claude-skills
     repo: onewave-ai/claude-skills
     name: onewave-ai/claude-skills
@@ -114085,7 +114085,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 28
+    score: 27
   - id: devcodex
     repo: devcodex-labs/devcodex
     name: devcodex
@@ -114315,7 +114315,7 @@ entries:
       has_compose: false
       is_template: true
       language: Shell
-    score: 42
+    score: 41
   - id: cozempic
     repo: ruya-ai/cozempic
     name: cozempic
@@ -114944,7 +114944,7 @@ entries:
       has_compose: false
       is_template: false
       language: HTML
-    score: 28
+    score: 27
   - id: testdino-hq-playwright-skill
     repo: testdino-hq/playwright-skill
     name: testdino-hq/playwright-skill
@@ -115160,7 +115160,7 @@ entries:
       has_compose: true
       is_template: false
       language: Go
-    score: 41
+    score: 40
   - id: memdoor
     repo: guregodevo/memdoor
     name: memdoor
@@ -115905,7 +115905,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 16
+    score: 15
   - id: mars
     repo: andrea-magni/mars
     name: andrea-magni/mars
@@ -116173,7 +116173,7 @@ entries:
   - id: prompt-tower
     repo: backnotprop/prompt-tower
     name: prompt-tower
-    status: listed
+    status: stale
     tagline: VS Code extension that packs selected files into one prompt for AI assistants
     summary: Prompt Tower adds a checkbox file tree to the VS Code Activity Bar. It builds a single prompt from the selected files, a directory tree with file sizes, and optionally GitHub issues and PR diffs, then copies it to the clipboard. Live token counts show prompt size, and a `.towerignore` file excludes paths using .gitignore syntax.
     categories:
@@ -116389,7 +116389,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 27
+    score: 26
   - id: ypi
     repo: rawwerks/ypi
     name: ypi
@@ -116565,7 +116565,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 23
+    score: 22
   - id: openrun
     repo: openrundev/openrun
     name: openrun
@@ -117440,7 +117440,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 12
+    score: 11
   - id: tingly-box
     repo: tingly-dev/tingly-box
     name: tingly-box
@@ -117768,7 +117768,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 5
+    score: 4
   - id: audio-plugin-coder
     repo: noizefield/audio-plugin-coder
     name: audio-plugin-coder
@@ -117872,7 +117872,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 39
+    score: 38
   - id: jev-browser
     repo: jkudish/jev-browser
     name: jev-browser
@@ -119860,7 +119860,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 42
+    score: 41
   - id: dorothy
     repo: charlie85270/dorothy
     name: dorothy
@@ -120103,7 +120103,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 32
+    score: 31
   - id: naksha-studio
     repo: adityaraj0421/naksha-studio
     name: naksha-studio
@@ -121046,7 +121046,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 35
+    score: 34
   - id: instagram-skills
     repo: sergebulaev/instagram-skills
     name: instagram-skills
@@ -121472,7 +121472,7 @@ entries:
       has_compose: false
       is_template: false
       language: Rust
-    score: 32
+    score: 31
   - id: model-hierarchy-skill
     repo: zscole/model-hierarchy-skill
     name: model-hierarchy-skill
@@ -121517,7 +121517,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 9
+    score: 8
   - id: pi-rust
     repo: bigfish1913/pi-rust
     name: pi-rust
@@ -121608,7 +121608,7 @@ entries:
       has_compose: false
       is_template: false
       language: PHP
-    score: 17
+    score: 16
   - id: reddit-mcp-server
     repo: jordanburke/reddit-mcp-server
     name: reddit-mcp-server
@@ -122193,7 +122193,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 12
+    score: 11
   - id: funplay-unity-mcp
     repo: funplayai/funplay-unity-mcp
     name: funplay-unity-mcp
@@ -122286,7 +122286,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 32
+    score: 31
   - id: debug-skill
     repo: almogbaku/debug-skill
     name: debug-skill
@@ -122331,7 +122331,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 23
+    score: 22
   - id: adobe-skills
     repo: adobe/skills
     name: adobe/skills
@@ -122467,7 +122467,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 30
+    score: 29
   - id: vibex-ai-vibex
     repo: vibex-ai/vibex
     name: vibex-ai/vibex
@@ -123060,7 +123060,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 26
+    score: 25
   - id: plur
     repo: plur-ai/plur
     name: plur
@@ -124538,7 +124538,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 22
+    score: 21
   - id: qa-skills
     repo: petrkindlmann/qa-skills
     name: qa-skills
@@ -124617,7 +124617,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 6
+    score: 5
   - id: gac
     repo: thomwebb/gac
     name: gac
@@ -124706,7 +124706,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 26
+    score: 25
   - id: ai-prd-workflow
     repo: nurettincoban/ai-prd-workflow
     name: ai-prd-workflow
@@ -124869,7 +124869,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 9
+    score: 8
   - id: superlite
     repo: iha2/superlite
     name: superlite
@@ -125421,7 +125421,7 @@ entries:
       has_compose: false
       is_template: false
       language: null
-    score: 13
+    score: 12
   - id: artifact-server
     repo: plannotator/artifact-server
     name: artifact-server
@@ -126196,7 +126196,7 @@ entries:
       has_compose: false
       is_template: false
       language: HTML
-    score: 26
+    score: 25
   - id: resolve
     repo: reimagined/resolve
     name: resolve
@@ -126233,7 +126233,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 24
+    score: 23
   - id: threejs-game-skills
     repo: majidmanzarpour/threejs-game-skills
     name: threejs-game-skills
@@ -126286,7 +126286,7 @@ entries:
   - id: titan
     repo: rudrodip/titan
     name: titan
-    status: listed
+    status: stale
     tagline: Next.js starter with social login and Postgres
     summary: Titan is a TypeScript template that pairs Next.js 15-canary with Better Auth for Google, GitHub, and Discord sign-in. It uses Drizzle ORM with Neon Postgres by default and includes Next.js API routes, server actions, and middleware.
     categories:
@@ -128444,7 +128444,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 30
+    score: 29
   - id: rag-postgres-openai-python
     repo: azure-samples/rag-postgres-openai-python
     name: rag-postgres-openai-python
@@ -128584,7 +128584,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 16
+    score: 15
   - id: azure-search-openai-javascript
     repo: azure-samples/azure-search-openai-javascript
     name: azure-search-openai-javascript
@@ -129891,7 +129891,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 28
+    score: 27
   - id: live-api-web-console
     repo: google-gemini/live-api-web-console
     name: live-api-web-console
@@ -130470,7 +130470,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 32
+    score: 31
   - id: mcp-for-next-js
     repo: vercel-labs/mcp-for-next.js
     name: mcp-for-next.js
@@ -130881,7 +130881,7 @@ entries:
       has_compose: false
       is_template: true
       language: TypeScript
-    score: 21
+    score: 20
   - id: workflow-builder-template
     repo: vercel-labs/workflow-builder-template
     name: workflow-builder-template
@@ -130967,7 +130967,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 20
+    score: 19
   - id: plate-playground-template
     repo: udecode/plate-playground-template
     name: plate-playground-template
@@ -131439,7 +131439,7 @@ entries:
       has_compose: false
       is_template: true
       language: TypeScript
-    score: 15
+    score: 14
   - id: react-native-ai
     repo: dabit3/react-native-ai
     name: react-native-ai
