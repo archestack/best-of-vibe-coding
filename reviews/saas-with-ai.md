@@ -521,26 +521,8 @@ Open SaaS is a full-stack SaaS template built on the Wasp framework (React, Node
 
 <sub>TypeScript, OpenAI API · Needs Wasp CLI, Node.js, Prisma database, Stripe, Polar.sh or Lemon Squeezy, OpenAI API, AWS S3, SendGrid, Mailgun or SMTP · [Repo](https://github.com/wasp-lang/open-saas) · [▶️ Demo ↗](https://opensaas.sh) · [📖 Docs ↗](https://docs.opensaas.sh) · [🌐 Site ↗](https://opensaas.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-saas/)</sub>
 
-<a name="aspnetboilerplate"></a>
-### #&#8288;30 [aspnetboilerplate](https://github.com/aspnetboilerplate/aspnetboilerplate) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Dec 2026</sub>
-
-**Modular multi-tenant .NET framework with user, role and tenant management.**
-
-ASP.NET Boilerplate is a C# application framework on ASP.NET Core and EF Core, with support for ASP.NET MVC 5 and EF 6. It ships as NuGet packages for DDD-style layering, modules and multi-tenancy. Module Zero adds Identity-based user, role, permission, tenant and edition management, with Angular and MVC/jQuery startup templates. Support ends May 2026, and the README recommends ABP Framework.
-
-- **+** Integrated multi-tenancy and edition management through Module Zero
-- **+** NuGet packages for EF Core, NHibernate, Dapper, Hangfire, Quartz, Redis and SignalR
-- **+** Startup templates for ASP.NET Core with Angular or MVC/jQuery
-- **+** LDAP and Identity Server 4 integration in Module Zero
-- **−** Official support ends May 2026, continuing only for ASP.NET Zero customers
-- **−** No AI features; it is a general .NET framework
-- **−** Maintainers point open-source users to ABP Framework instead
-- **−** Some templates target legacy stacks such as MVC 5 and AngularJS
-
-<sub>C# · Needs ASP.NET Core, EF Core · [Repo](https://github.com/aspnetboilerplate/aspnetboilerplate) · [📖 Docs ↗](https://aspnetboilerplate.com/Pages/Documents) · [🌐 Site ↗](https://aspnetboilerplate.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aspnetboilerplate/)</sub>
-
 <a name="shadcn-svelte"></a>
-### #&#8288;31 [shadcn-svelte](https://github.com/huntabyte/shadcn-svelte) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Dec 2026</sub>
+### #&#8288;30 [shadcn-svelte](https://github.com/huntabyte/shadcn-svelte) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Dec 2026</sub>
 
 **Copy-paste accessible UI components for Svelte, ported from shadcn/ui.**
 
@@ -556,6 +538,24 @@ shadcn-svelte is a community port of shadcn/ui for Svelte. It provides accessibl
 - **−** Copied components must be updated by hand when upstream changes
 
 <sub>TypeScript · Needs Svelte · [Repo](https://github.com/huntabyte/shadcn-svelte) · [📖 Docs ↗](https://shadcn-svelte.com/docs) · [🌐 Site ↗](https://www.shadcn-svelte.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shadcn-svelte/)</sub>
+
+<a name="aspnetboilerplate"></a>
+### #&#8288;31 [aspnetboilerplate](https://github.com/aspnetboilerplate/aspnetboilerplate) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Dec 2026</sub>
+
+**Modular multi-tenant .NET framework with user, role and tenant management.**
+
+ASP.NET Boilerplate is a C# application framework on ASP.NET Core and EF Core, with support for ASP.NET MVC 5 and EF 6. It ships as NuGet packages for DDD-style layering, modules and multi-tenancy. Module Zero adds Identity-based user, role, permission, tenant and edition management, with Angular and MVC/jQuery startup templates. Support ends May 2026, and the README recommends ABP Framework.
+
+- **+** Integrated multi-tenancy and edition management through Module Zero
+- **+** NuGet packages for EF Core, NHibernate, Dapper, Hangfire, Quartz, Redis and SignalR
+- **+** Startup templates for ASP.NET Core with Angular or MVC/jQuery
+- **+** LDAP and Identity Server 4 integration in Module Zero
+- **−** Official support ends May 2026, continuing only for ASP.NET Zero customers
+- **−** No AI features; it is a general .NET framework
+- **−** Maintainers point open-source users to ABP Framework instead
+- **−** Some templates target legacy stacks such as MVC 5 and AngularJS
+
+<sub>C# · Needs ASP.NET Core, EF Core · [Repo](https://github.com/aspnetboilerplate/aspnetboilerplate) · [📖 Docs ↗](https://aspnetboilerplate.com/Pages/Documents) · [🌐 Site ↗](https://aspnetboilerplate.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aspnetboilerplate/)</sub>
 
 <a name="next-shadcn-dashboard-starter"></a>
 ### #&#8288;32 [next-shadcn-dashboard-starter](https://github.com/kiranism/next-shadcn-dashboard-starter) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · MIT · Dec 2026</sub>
@@ -952,7 +952,7 @@ Composer package that wires the AdminLTE v4 template (Bootstrap 5.3, Bootstrap I
 <sub>PHP · Needs Laravel 12.x or 13.x, PHP >= 8.2, almasaeed2010/adminlte ^4.9 · [Repo](https://github.com/jeroennoten/laravel-adminlte) · [📖 Docs ↗](https://jeroennoten.github.io/Laravel-AdminLTE) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/laravel-adminlte/)</sub>
 
 <a name="jeesite5"></a>
-### #&#8288;54 [jeesite5](https://github.com/thinkgem/jeesite5) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;54 [jeesite5](https://github.com/thinkgem/jeesite5) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (46) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Nov 2026</sub>
 
 **Spring Boot and Vue3 admin platform with code generation and AI chat modules.**
 
@@ -2473,7 +2473,7 @@ A repository of 145 standalone UI experiments grouped into nine folders: landing
 <sub>CSS · [Repo](https://github.com/pulkitxm/claude-directory) · [▶️ Demo ↗](https://claude-directory.pulkitxm.com/) · [🌐 Site ↗](https://pulkit.page/claude-directory/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-directory/)</sub>
 
 <a name="skyve"></a>
-### #&#8288;139 [skyve](https://github.com/skyvers/skyve) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 501 · LGPL-2.1 · Dec 2026</sub>
+### #&#8288;139 [skyve](https://github.com/skyvers/skyve) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 501 · LGPL-2.1 · Dec 2026</sub>
 
 **Java low-code framework that builds enterprise apps from XML metadata.**
 
