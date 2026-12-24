@@ -327,8 +327,26 @@ ELADMIN is a front/back-separated admin system built on Spring Boot 2.7.18, Spri
 
 <sub>Java · Needs Redis, Java, Vue frontend (eladmin-web), JWT_BASE64_SECRET env var for prod · [Repo](https://github.com/elunez/eladmin) · [▶️ Demo ↗](https://eladmin.vip/demo) · [📖 Docs ↗](https://eladmin.vip) · [🌐 Site ↗](https://eladmin.vip) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/eladmin/)</sub>
 
+<a name="yudao-cloud"></a>
+### #&#8288;19 [yudao-cloud](https://github.com/yunaiv/yudao-cloud) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · MIT · Dec 2026</sub>
+
+**Spring Cloud Alibaba admin platform with multi-tenancy, workflow and code generator.**
+
+Yudao-cloud is a Java microservice backend for admin and business systems on Spring Cloud Alibaba (Nacos, Gateway, Sentinel, Seata, XXL-Job). It ships RBAC, SaaS multi-tenancy, Flowable workflows, payments, a code generator for Java/Vue/SQL, and optional ERP, CRM, mall and AI modules. Vue3 admin frontends are separate repositories.
+
+- **+** MIT license; README states no commercial edition and all code is open
+- **+** Code generator emits Java, Vue, SQL and tests for single, tree and master-detail tables
+- **+** Supports MySQL, PostgreSQL, Oracle, SQL Server and several Chinese domestic databases
+- **+** Built-in multi-tenancy, SSO/OAuth2, and Flowable workflow with BPMN and DingTalk-style designers
+- **−** AI is one optional module in the full edition; the core is a generic admin platform
+- **−** Needs Nacos, Redis and a database; full microservice stack is heavy to run
+- **−** Default master branch is JDK 8 + Spring Boot 2.7; newer JDKs sit on other branches
+- **−** README and docs are mainly in Chinese; frontends and the mini edition live in separate repos
+
+<sub>Java · Needs Nacos, Redis, MySQL, XXL-Job, Sentinel, Seata · [Repo](https://github.com/yunaiv/yudao-cloud) · [▶️ Demo ↗](http://dashboard-vue3.yudao.iocoder.cn) · [📖 Docs ↗](https://cloud.iocoder.cn/quick-start/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yudao-cloud/)</sub>
+
 <a name="nuxt-ui"></a>
-### #&#8288;19 [nuxt/ui](https://github.com/nuxt/ui) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Dec 2026</sub>
+### #&#8288;20 [nuxt/ui](https://github.com/nuxt/ui) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Dec 2026</sub>
 
 **Accessible Vue component library for Nuxt and Vite, built on Reka UI and Tailwind.**
 
@@ -346,7 +364,7 @@ Nuxt UI is a library of typed Vue components built on Reka UI, Tailwind CSS and 
 <sub>TypeScript · Needs Vue, Tailwind CSS, Reka UI, Nuxt or Vite · [Repo](https://github.com/nuxt/ui) · [📖 Docs ↗](https://ui.nuxt.com/docs/getting-started/installation/nuxt) · [🌐 Site ↗](https://ui.nuxt.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nuxt-ui/)</sub>
 
 <a name="wave"></a>
-### #&#8288;20 [wave](https://github.com/thedevdojo/wave) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Dec 2026</sub>
+### #&#8288;21 [wave](https://github.com/thedevdojo/wave) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Dec 2026</sub>
 
 **Laravel SaaS framework with auth, billing, roles, blog and themes.**
 
@@ -363,7 +381,7 @@ Wave is a Laravel-based SaaS framework that ships the common product pieces: aut
 <sub>PHP · Needs PHP, Laravel · env example file · [Repo](https://github.com/thedevdojo/wave) · [▶️ Demo ↗](https://devdojo.com/wave/demo) · [📖 Docs ↗](https://devdojo.com/wave/docs) · [🌐 Site ↗](https://devdojo.com/wave) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wave/)</sub>
 
 <a name="adminator-admin-dashboard"></a>
-### #&#8288;21 [adminator-admin-dashboard](https://github.com/puikinsh/adminator-admin-dashboard) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Dec 2026</sub>
+### #&#8288;22 [adminator-admin-dashboard](https://github.com/puikinsh/adminator-admin-dashboard) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Dec 2026</sub>
 
 **Vanilla-JS admin dashboard template with CSS-variable theming and dark mode.**
 
@@ -379,24 +397,6 @@ Adminator 4 is a static admin dashboard template with 18 pages (dashboard, email
 - **−** README promotes paid DashboardPack templates for advanced features and support
 
 <sub>JavaScript · Needs Node.js 22.22.2+, npm 10+ · [Repo](https://github.com/puikinsh/adminator-admin-dashboard) · [▶️ Demo ↗](https://preview.colorlib.com/theme/adminator/index.html) · [📖 Docs ↗](https://adminator.colorlib.com/docs/) · [🌐 Site ↗](https://adminator.colorlib.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/adminator-admin-dashboard/)</sub>
-
-<a name="yudao-cloud"></a>
-### #&#8288;22 [yudao-cloud](https://github.com/yunaiv/yudao-cloud) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · MIT · Dec 2026</sub>
-
-**Spring Cloud Alibaba admin platform with multi-tenancy, workflow and code generator.**
-
-Yudao-cloud is a Java microservice backend for admin and business systems on Spring Cloud Alibaba (Nacos, Gateway, Sentinel, Seata, XXL-Job). It ships RBAC, SaaS multi-tenancy, Flowable workflows, payments, a code generator for Java/Vue/SQL, and optional ERP, CRM, mall and AI modules. Vue3 admin frontends are separate repositories.
-
-- **+** MIT license; README states no commercial edition and all code is open
-- **+** Code generator emits Java, Vue, SQL and tests for single, tree and master-detail tables
-- **+** Supports MySQL, PostgreSQL, Oracle, SQL Server and several Chinese domestic databases
-- **+** Built-in multi-tenancy, SSO/OAuth2, and Flowable workflow with BPMN and DingTalk-style designers
-- **−** AI is one optional module in the full edition; the core is a generic admin platform
-- **−** Needs Nacos, Redis and a database; full microservice stack is heavy to run
-- **−** Default master branch is JDK 8 + Spring Boot 2.7; newer JDKs sit on other branches
-- **−** README and docs are mainly in Chinese; frontends and the mini edition live in separate repos
-
-<sub>Java · Needs Nacos, Redis, MySQL, XXL-Job, Sentinel, Seata · [Repo](https://github.com/yunaiv/yudao-cloud) · [▶️ Demo ↗](http://dashboard-vue3.yudao.iocoder.cn) · [📖 Docs ↗](https://cloud.iocoder.cn/quick-start/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yudao-cloud/)</sub>
 
 <a name="abp"></a>
 ### #&#8288;23 [abp](https://github.com/abpframework/abp) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · LGPL-3.0 · Dec 2026</sub>
@@ -1381,26 +1381,8 @@ Lightswind UI is a shadcn-style library of 160+ React components (Tailwind, Fram
 
 <sub>TypeScript · Needs Node.js 18+, React 18 or 19, Tailwind CSS v3 or v4 · [Repo](https://github.com/codewithmuhilan/lightswind-ui-library) · [📖 Docs ↗](https://lightswind.com/components/introduction) · [🌐 Site ↗](https://lightswind.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lightswind-ui-library/)</sub>
 
-<a name="railsui"></a>
-### #&#8288;78 [railsui](https://github.com/getrailsui/railsui) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 620 · MIT · Dec 2026</sub>
-
-**Rails engine with SaaS app kits and Stimulus components in ERB and Tailwind.**
-
-Rails UI is a Rails gem that installs app kits (prebuilt SaaS screens, components, assets and color palettes) into new or existing Rails 7+ apps. Views are plain ERB styled with Tailwind CSS v4 via tailwindcss-rails, and components use Stimulus. It works with importmap or a JS bundler, and a config screen at /railsui sets app name, kit and theme. It contains no AI features.
-
-- **+** Installs into existing Rails apps as well as new ones
-- **+** Supports importmap (no Node.js) and JS bundler modes, switchable in config/railsui.yml
-- **+** Plain ERB and Tailwind views you can copy out and edit
-- **+** Config UI at /railsui for app name, kit selection and theme preview
-- **−** No built-in AI features despite the list's category
-- **−** Pages in app/views/rui are overwritten on config changes unless copied
-- **−** Version 2 has no upgrade path to v3
-- **−** License is not identified by detection (NOASSERTION); no auth or billing mentioned
-
-<sub>HTML · Needs Rails 7.0+, tailwindcss-rails, Node.js and jsbundling-rails (build mode only) · [Repo](https://github.com/getrailsui/railsui) · [📖 Docs ↗](https://railsui.com/docs) · [🌐 Site ↗](https://railsui.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/railsui/)</sub>
-
 <a name="laradashboard"></a>
-### #&#8288;79 [laradashboard](https://github.com/laradashboard/laradashboard) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 421 · MIT · Dec 2026</sub>
+### #&#8288;78 [laradashboard](https://github.com/laradashboard/laradashboard) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 421 · MIT · Dec 2026</sub>
 
 **Laravel admin panel and CMS starter with RBAC, modules and an MCP server.**
 
@@ -1418,7 +1400,7 @@ Laravel 13 / Livewire 3 admin panel and headless CMS with users, roles and permi
 <sub>PHP, OpenAI, Anthropic, Gemini, Ollama · Needs PHP 8.3 or 8.4, Node.js >= 20.19, MySQL, Composer · env example file · [Repo](https://github.com/laradashboard/laradashboard) · [▶️ Demo ↗](https://laradashboard.com/try-demo/) · [📖 Docs ↗](https://laradashboard.com/docs/) · [🌐 Site ↗](https://laradashboard.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/laradashboard/)</sub>
 
 <a name="jetstream"></a>
-### #&#8288;80 [jetstream](https://github.com/laravel/jetstream) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Dec 2026</sub>
+### #&#8288;79 [jetstream](https://github.com/laravel/jetstream) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Dec 2026</sub>
 
 **Laravel starter kit for Laravel 11.x and earlier.**
 
@@ -1434,7 +1416,7 @@ Jetstream is a PHP application starter kit for Laravel 11.x and prior versions. 
 <sub>PHP · [Repo](https://github.com/laravel/jetstream) · [🌐 Site ↗](https://laravel.com/starter-kits) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jetstream/)</sub>
 
 <a name="shipswift"></a>
-### #&#8288;81 [shipswift](https://github.com/signerlabs/shipswift) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Dec 2026</sub>
+### #&#8288;80 [shipswift](https://github.com/signerlabs/shipswift) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Dec 2026</sub>
 
 **SwiftUI component library with skills and an MCP server for AI coding tools.**
 
@@ -1450,6 +1432,24 @@ ShipSwift is a MIT-licensed set of SwiftUI source files for iOS 18+: 44 animatio
 - **−** No tagged releases; consumed by copying files, not as a package
 
 <sub>Swift · Needs Xcode, iOS 18+, Amplify SDK (Cognito), StoreKit 2, VolcEngine ASR · [Repo](https://github.com/signerlabs/shipswift) · [▶️ Demo ↗](https://apps.apple.com/us/app/shipswift-mcp-codebase/id6759209764) · [🌐 Site ↗](https://www.shipswift.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shipswift/)</sub>
+
+<a name="railsui"></a>
+### #&#8288;81 [railsui](https://github.com/getrailsui/railsui) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 620 · MIT · Dec 2026</sub>
+
+**Rails engine with SaaS app kits and Stimulus components in ERB and Tailwind.**
+
+Rails UI is a Rails gem that installs app kits (prebuilt SaaS screens, components, assets and color palettes) into new or existing Rails 7+ apps. Views are plain ERB styled with Tailwind CSS v4 via tailwindcss-rails, and components use Stimulus. It works with importmap or a JS bundler, and a config screen at /railsui sets app name, kit and theme. It contains no AI features.
+
+- **+** Installs into existing Rails apps as well as new ones
+- **+** Supports importmap (no Node.js) and JS bundler modes, switchable in config/railsui.yml
+- **+** Plain ERB and Tailwind views you can copy out and edit
+- **+** Config UI at /railsui for app name, kit selection and theme preview
+- **−** No built-in AI features despite the list's category
+- **−** Pages in app/views/rui are overwritten on config changes unless copied
+- **−** Version 2 has no upgrade path to v3
+- **−** License is not identified by detection (NOASSERTION); no auth or billing mentioned
+
+<sub>HTML · Needs Rails 7.0+, tailwindcss-rails, Node.js and jsbundling-rails (build mode only) · [Repo](https://github.com/getrailsui/railsui) · [📖 Docs ↗](https://railsui.com/docs) · [🌐 Site ↗](https://railsui.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/railsui/)</sub>
 
 <a name="vue-pure-admin"></a>
 ### #&#8288;82 [vue-pure-admin](https://github.com/pure-admin/vue-pure-admin) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (90) · Freshness: active (93) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · MIT · Dec 2026</sub>
@@ -3491,26 +3491,8 @@ Next.js and TypeScript boilerplate for multi-tenant SaaS apps, using Prisma on P
 
 <sub>TypeScript · Needs PostgreSQL, Node.js >=18, SMTP provider, Svix, Retraced, Stripe, BoxyHQ SAML Jackson · env example file · sign-in: Auth.js · [Repo](https://github.com/boxyhq/saas-starter-kit) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/saas-starter-kit/)</sub>
 
-<a name="yas"></a>
-### #&#8288;196 [yas](https://github.com/nashtech-garage/yas) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: known (48) · Freshness: slowing (43) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Jun 2026</sub>
-
-**Java microservice e-commerce sample with Spring Boot, Keycloak, Kafka and Next.js.**
-
-YAS (Yet Another Shop) is a pet project for practicing a microservice e-commerce application in Java 25 and Spring Boot 4.0. It ships a Next.js storefront and backoffice, per-domain services (product, cart, order, payment, inventory, tax, search and others), and Keycloak, Kafka, Elasticsearch and Grafana-based observability. It runs locally with Docker Compose or on Kubernetes. It contains no AI features.
-
-- **+** Covers many services (cart, order, payment, inventory, tax, promotion) each with its own CI workflow
-- **+** Includes observability stack: OpenTelemetry, Grafana, Loki, Prometheus, Tempo
-- **+** Compose files split into core, search and observability, so a subset can run
-- **+** Kubernetes deploy manifests and Swagger UI for all service APIs are provided
-- **−** No AI functionality; it is a plain e-commerce reference, not an AI starter
-- **−** Full stack needs at least 16GB RAM via Docker Compose
-- **−** Requires editing the hosts file and manually running a source connectors script
-- **−** First run may fail and need a restart; last release was 2024-11-11
-
-<sub>Java · Needs Docker Compose, PostgreSQL, Keycloak, Kafka, Elasticsearch, Grafana, Loki, Prometheus, Tempo · Docker · ⚠️ .env file committed · [Repo](https://github.com/nashtech-garage/yas) · [📖 Docs ↗](https://github.com/nashtech-garage/yas/tree/main/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yas/)</sub>
-
 <a name="nextacular"></a>
-### #&#8288;197 [nextacular](https://github.com/nextacular/nextacular) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: known (41) · Freshness: slowing (40) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · May 2026</sub>
+### #&#8288;196 [nextacular](https://github.com/nextacular/nextacular) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: known (41) · Freshness: slowing (40) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · May 2026</sub>
 
 **Next.js starter for multi-tenant SaaS with workspaces, teams and billing.**
 
@@ -3528,7 +3510,7 @@ Nextacular is a Next.js, Tailwind and Prisma starter for multi-tenant SaaS apps.
 <sub>TypeScript · Needs PostgreSQL, Stripe, SMTP email service, Vercel · GitHub template · env example file · sign-in: Auth.js · [Repo](https://github.com/nextacular/nextacular) · [▶️ Demo ↗](https://demo.nextacular.co) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nextacular/)</sub>
 
 <a name="open-source-saas-boilerpate"></a>
-### #&#8288;198 [open-source-saas-boilerpate](https://github.com/saasforge/open-source-saas-boilerpate) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: known (31) · Freshness: recent (72) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 841 · MIT · Jul 2026</sub>
+### #&#8288;197 [open-source-saas-boilerpate](https://github.com/saasforge/open-source-saas-boilerpate) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: known (31) · Freshness: recent (72) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 841 · MIT · Jul 2026</sub>
 
 **Flask and React SaaS starter with JWT email auth and PostgreSQL.**
 
@@ -3546,7 +3528,7 @@ A SaaS web app boilerplate with a Flask backend, a React frontend built with Web
 <sub>JavaScript · Needs PostgreSQL, SMTP mail server, Python, Node.js · Docker · [Repo](https://github.com/saasforge/open-source-saas-boilerpate) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-source-saas-boilerpate/)</sub>
 
 <a name="nextjs-billing"></a>
-### #&#8288;199 [nextjs-billing](https://github.com/lmsqueezy/nextjs-billing) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (28) · Freshness: recent (64) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 743 · MIT · Jun 2026</sub>
+### #&#8288;198 [nextjs-billing](https://github.com/lmsqueezy/nextjs-billing) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (28) · Freshness: recent (64) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 743 · MIT · Jun 2026</sub>
 
 **Next.js subscription billing starter with Lemon Squeezy and GitHub auth.**
 
@@ -3564,7 +3546,7 @@ A Next.js 14 App Router demo for subscription SaaS apps, with Lemon Squeezy bill
 <sub>TypeScript · Needs Lemon Squeezy account, Neon Postgres, GitHub OAuth app, ngrok or similar tunnel for local webhooks · env example file · sign-in: Auth.js · [Repo](https://github.com/lmsqueezy/nextjs-billing) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nextjs-billing/)</sub>
 
 <a name="nuxt-primevue-starter"></a>
-### #&#8288;200 [nuxt-primevue-starter](https://github.com/sfxcode/nuxt-primevue-starter) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (8) · Freshness: active (85) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 369 · MIT · Oct 2026</sub>
+### #&#8288;199 [nuxt-primevue-starter](https://github.com/sfxcode/nuxt-primevue-starter) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (8) · Freshness: active (85) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 369 · MIT · Oct 2026</sub>
 
 **Nuxt 4 and PrimeVue 4 starter with FormKit validation and Pinia.**
 
@@ -3582,7 +3564,7 @@ A Vue starter built on Nuxt 4 with PrimeVue 4 (Aura theme) and the FormKit-Prime
 <sub>Vue · Needs Node.js 20, pnpm · [Repo](https://github.com/sfxcode/nuxt-primevue-starter) · [▶️ Demo ↗](https://vite-primevue-starter.netlify.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nuxt-primevue-starter/)</sub>
 
 <a name="unibest"></a>
-### #&#8288;201 [codercup/unibest](https://github.com/codercup/unibest) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (56) · Freshness: slowing (34) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Mar 2026</sub>
+### #&#8288;200 [codercup/unibest](https://github.com/codercup/unibest) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (56) · Freshness: slowing (34) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Mar 2026</sub>
 
 **uniapp starter template with Vue 3, TypeScript, Vite and UnoCSS, scaffolded by CLI.**
 
@@ -3600,7 +3582,7 @@ unibest is a uniapp project template built on Vue 3, TypeScript, Vite 5, UnoCSS,
 <sub>TypeScript · Needs Node >=18, pnpm >=9, HBuilderX (App builds), WeChat DevTools (mini-program) · GitHub template · [Repo](https://github.com/codercup/unibest) · [▶️ Demo ↗](https://unibest-tech.github.io/hello-unibest) · [📖 Docs ↗](https://unibest.tech/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/unibest/)</sub>
 
 <a name="django-react-boilerplate"></a>
-### #&#8288;202 [django-react-boilerplate](https://github.com/vintasoftware/django-react-boilerplate) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (51) · Freshness: slowing (48) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · May 2026</sub>
+### #&#8288;201 [django-react-boilerplate](https://github.com/vintasoftware/django-react-boilerplate) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (51) · Freshness: slowing (48) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · May 2026</sub>
 
 **Django REST and React TypeScript project template with Celery and Render deploy config.**
 
@@ -3616,6 +3598,24 @@ A Django project template, installed with `django-admin startproject --template`
 - **−** Schema and client must be regenerated manually after any view change unless pre-commit is enabled
 
 <sub>Python · Needs PostgreSQL, Redis, Celery, Mailhog, Sentry, SendGrid, Render.com · [Repo](https://github.com/vintasoftware/django-react-boilerplate) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/django-react-boilerplate/)</sub>
+
+<a name="yas"></a>
+### #&#8288;202 [yas](https://github.com/nashtech-garage/yas) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: known (48) · Freshness: slowing (43) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Jun 2026</sub>
+
+**Java microservice e-commerce sample with Spring Boot, Keycloak, Kafka and Next.js.**
+
+YAS (Yet Another Shop) is a pet project for practicing a microservice e-commerce application in Java 25 and Spring Boot 4.0. It ships a Next.js storefront and backoffice, per-domain services (product, cart, order, payment, inventory, tax, search and others), and Keycloak, Kafka, Elasticsearch and Grafana-based observability. It runs locally with Docker Compose or on Kubernetes. It contains no AI features.
+
+- **+** Covers many services (cart, order, payment, inventory, tax, promotion) each with its own CI workflow
+- **+** Includes observability stack: OpenTelemetry, Grafana, Loki, Prometheus, Tempo
+- **+** Compose files split into core, search and observability, so a subset can run
+- **+** Kubernetes deploy manifests and Swagger UI for all service APIs are provided
+- **−** No AI functionality; it is a plain e-commerce reference, not an AI starter
+- **−** Full stack needs at least 16GB RAM via Docker Compose
+- **−** Requires editing the hosts file and manually running a source connectors script
+- **−** First run may fail and need a restart; last release was 2024-11-11
+
+<sub>Java · Needs Docker Compose, PostgreSQL, Keycloak, Kafka, Elasticsearch, Grafana, Loki, Prometheus, Tempo · Docker · ⚠️ .env file committed · [Repo](https://github.com/nashtech-garage/yas) · [📖 Docs ↗](https://github.com/nashtech-garage/yas/tree/main/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yas/)</sub>
 
 <a name="extro"></a>
 ### #&#8288;203 [extro](https://github.com/turbostarter/extro) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (12) · Freshness: active (87) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 413 · MIT · Aug 2026</sub>
