@@ -5,7 +5,7 @@ Prompt-to-app builders and platforms that run coding agents in sandboxes. Back t
 <sub>🌐 Also on the web: [App builder starters on archestack.com](https://archestack.com/best-of-vibe-coding/app-builders/), each project on its own page.</sub>
 
 <a name="dyad"></a>
-### 🥇 [dyad](https://github.com/dyad-sh/dyad) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · custom license · Dec 2026</sub>
+### 🥇 [dyad](https://github.com/dyad-sh/dyad) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · custom license · Dec 2026</sub>
 
 **Desktop app that builds apps from prompts on your own machine.**
 
@@ -236,23 +236,8 @@ Magic Cloudlet is a .NET 10 backend with a React dashboard. It generates databas
 
 <sub>C#, OpenAI, Ollama, HuggingFace · Needs OpenAI API key (default), Docker Compose, SQLite · README: alternative to Cursor, Lovable, Replit · [Repo](https://github.com/polterguy/magic) · [📖 Docs ↗](https://docs.ainiro.io/getting-started/) · [🌐 Site ↗](https://hyperlambda.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/magic/)</sub>
 
-<a name="opengame"></a>
-### #&#8288;14 [opengame](https://github.com/nexu-io/opengame) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: patchy (36) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.7k · Apache-2.0 · Dec 2026</sub>
-
-**Prompt-driven game studio for building and remixing browser games.**
-
-OpenGame connects to 22 local coding agents, including Claude Code, Codex CLI, and Gemini CLI. Game Studio can start from a prompt or remix one of 25 editable HTML5 and Three.js templates, then run logic checks, balance simulations, and headless Chromium playtests.
-
-- **+** Templates include editable source, deterministic game logic, and automated test hooks.
-- **+** Remixing lets you replace art and music while keeping physics and win conditions.
-- **+** Exports 9:16 playable ads as single-file HTML for nine ad networks.
-- **−** Agent integration requires installing the OpenGame skill and connecting to the local MCP server.
-- **−** Playing or remixing most templates downloads assets on first use.
-
-<sub>TypeScript, DeepSeek V4.1 Flash, Claude Fable 5.2, Claude Opus, Gemini · Needs Git, Git LFS, npm, Node.js 22.18+, Compatible local coding agent for AI workflows · Docker · [Repo](https://github.com/nexu-io/opengame) · [📖 Docs ↗](https://github.com/nexu-io/opengame/blob/main/docs/opengame-setup.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opengame/)</sub>
-
 <a name="tkinter-designer"></a>
-### #&#8288;15 [tkinter-designer](https://github.com/parthjadhav/tkinter-designer) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · BSD-3-Clause · Dec 2026</sub>
+### #&#8288;14 [tkinter-designer](https://github.com/parthjadhav/tkinter-designer) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · BSD-3-Clause · Dec 2026</sub>
 
 **Generates Tkinter GUI code from Figma designs via the Figma API.**
 
@@ -268,6 +253,21 @@ Tkinter Designer is a Python CLI, installed with `pip install tkdesigner`, that 
 - **−** Output depends on how the Figma design is structured
 
 <sub>Python · Needs Python 3.9+, Figma API token, Figma · Docker · [Repo](https://github.com/parthjadhav/tkinter-designer) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tkinter-designer/)</sub>
+
+<a name="opengame"></a>
+### #&#8288;15 [opengame](https://github.com/nexu-io/opengame) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: patchy (36) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.7k · Apache-2.0 · Dec 2026</sub>
+
+**Prompt-driven game studio for building and remixing browser games.**
+
+OpenGame connects to 22 local coding agents, including Claude Code, Codex CLI, and Gemini CLI. Game Studio can start from a prompt or remix one of 25 editable HTML5 and Three.js templates, then run logic checks, balance simulations, and headless Chromium playtests.
+
+- **+** Templates include editable source, deterministic game logic, and automated test hooks.
+- **+** Remixing lets you replace art and music while keeping physics and win conditions.
+- **+** Exports 9:16 playable ads as single-file HTML for nine ad networks.
+- **−** Agent integration requires installing the OpenGame skill and connecting to the local MCP server.
+- **−** Playing or remixing most templates downloads assets on first use.
+
+<sub>TypeScript, DeepSeek V4.1 Flash, Claude Fable 5.2, Claude Opus, Gemini · Needs Git, Git LFS, npm, Node.js 22.18+, Compatible local coding agent for AI workflows · Docker · [Repo](https://github.com/nexu-io/opengame) · [📖 Docs ↗](https://github.com/nexu-io/opengame/blob/main/docs/opengame-setup.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opengame/)</sub>
 
 <a name="sandboxd"></a>
 ### #&#8288;16 [sandboxd](https://github.com/tastyeffectco/sandboxd) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Dec 2026</sub>
@@ -552,7 +552,7 @@ Lealone is a Java project that runs from a single jar and exposes an agent mode.
 <sub>Java, doubao, deepseek · Needs JDK 21+, Maven (to build), Doubao or DeepSeek API key · [Repo](https://github.com/lealone/lealone) · [🌐 Site ↗](https://lealone-plugins.github.io/lealone.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lealone/)</sub>
 
 <a name="tinykit"></a>
-### #&#8288;32 [tinykit](https://github.com/tinykit-studio/tinykit) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (18) · Freshness: active (86) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 540 · MIT · Nov 2026</sub>
+### #&#8288;32 [tinykit](https://github.com/tinykit-studio/tinykit) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (18) · Freshness: active (86) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 541 · MIT · Nov 2026</sub>
 
 **Self-hosted agentic app builder serving many apps from one PocketBase server.**
 
@@ -621,7 +621,7 @@ FormCMS is a .NET content platform with a Node.js (Fastify) admin UI called Form
 <sub>C# · Needs PostgreSQL (optional), SQL Server (optional), MySQL (optional) · GitHub template · [Repo](https://github.com/formcms/formcms) · [▶️ Demo ↗](https://demo.formcms.com/mate) · [📖 Docs ↗](https://github.com/formcms/formcms/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/formcms/)</sub>
 
 <a name="writer-framework"></a>
-### #&#8288;36 [writer-framework](https://github.com/writer/writer-framework) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: known (37) · Freshness: recent (69) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;36 [writer-framework](https://github.com/writer/writer-framework) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: known (36) · Freshness: recent (69) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Sep 2026</sub>
 
 **Python framework with a drag-and-drop visual editor for AI apps.**
 
