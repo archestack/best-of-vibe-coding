@@ -58,7 +58,7 @@ Conductor is a Java workflow orchestration server, originally from Netflix, that
 <sub>Java, OpenAI (via llmProvider) · Needs Java 25+, Node.js 16+ (CLI), Redis, Postgres or MySQL, Elasticsearch or OpenSearch · Docker · [Repo](https://github.com/conductor-oss/conductor) · [📖 Docs ↗](https://docs.conductor-oss.org) · [🌐 Site ↗](https://conductor-oss.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/conductor-oss-conductor/)</sub>
 
 <a name="feynman"></a>
-### #&#8288;4 [feynman](https://github.com/companion-inc/feynman) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Dec 2026</sub>
+### #&#8288;4 [feynman](https://github.com/companion-inc/feynman) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Dec 2026</sub>
 
 **Terminal research agent for literature reviews, paper audits and cited research.**
 
@@ -129,7 +129,7 @@ mcp-use is a TypeScript framework for writing MCP servers with Zod-typed tools a
 <sub>TypeScript · Needs Node.js, npm, zod, React · safety checks passed 14 of 18 · [Repo](https://github.com/mcp-use/mcp-use) · [▶️ Demo ↗](https://inspector.mcp-use.com/inspector) · [📖 Docs ↗](https://docs.mcp-use.com/v2/typescript/getting-started/welcome) · [🌐 Site ↗](https://mcp-use.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-use/)</sub>
 
 <a name="agent-autoloop"></a>
-### #&#8288;8 [agent-autoloop](https://github.com/kkkkhazix/agent-autoloop) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · MIT · Dec 2026</sub>
+### #&#8288;8 [agent-autoloop](https://github.com/kkkkhazix/agent-autoloop) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · MIT · Dec 2026</sub>
 
 **Background scheduler that runs CLI agents on events and asks you only when unsure.**
 
@@ -147,7 +147,7 @@ Agent Autoloop is a zero-runtime-dependency Node hub that dispatches events (cro
 <sub>TypeScript, Claude Code, Codex, ACP agents (Gemini CLI, OpenCode), DeepSeek Harness · Needs Node 24+, Git, A logged-in CLI agent (Claude Code, Codex, etc.), curl (macOS/Linux install) · [Repo](https://github.com/kkkkhazix/agent-autoloop) · [📖 Docs ↗](https://github.com/KKKKhazix/agent-autoloop/blob/main/skills/agent-autoloop/SKILL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-autoloop/)</sub>
 
 <a name="mirage"></a>
-### #&#8288;9 [strukto-ai/mirage](https://github.com/strukto-ai/mirage) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;9 [strukto-ai/mirage](https://github.com/strukto-ai/mirage) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · Apache-2.0 · Dec 2026</sub>
 
 **Virtual shell that mounts S3, Slack and Gmail as one filesystem for agents.**
 
@@ -165,7 +165,7 @@ Mirage gives AI agents a single Unix-style shell over mounted services such as S
 <sub>TypeScript · Needs E2B (optional sandbox runtime), Credentials for mounted services (S3, Slack, Gmail) · Docker · env example file · [Repo](https://github.com/strukto-ai/mirage) · [📖 Docs ↗](https://docs.mirage.strukto.ai) · [🌐 Site ↗](https://www.strukto.ai/mirage) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mirage/)</sub>
 
 <a name="ai"></a>
-### #&#8288;10 [tanstack/ai](https://github.com/tanstack/ai) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Dec 2026</sub>
+### #&#8288;10 [tanstack/ai](https://github.com/tanstack/ai) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Dec 2026</sub>
 
 **Provider-agnostic TypeScript SDK for streaming chat, tools, and media generation.**
 
@@ -326,7 +326,7 @@ Atmosphere is a JVM framework where an @Agent-annotated class streams LLM tokens
 <sub>Java, OpenAI-compatible endpoints, Ollama, Gemini compatibility endpoint, Anthropic · Needs JVM, Maven, LLM provider API key, Docker (optional, sandbox), Redis or SQLite (optional, durable sessions) · [Repo](https://github.com/atmosphere/atmosphere) · [📖 Docs ↗](https://atmosphere.github.io/docs/) · [🌐 Site ↗](https://atmosphere.github.io/docs/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/atmosphere/)</sub>
 
 <a name="agentconnect"></a>
-### #&#8288;19 [agentconnect](https://github.com/agentconnect-md/agentconnect) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;19 [agentconnect](https://github.com/agentconnect-md/agentconnect) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
 
 **Platform for teams and multiple coding agents to work together in chat and Git tools.**
 
@@ -380,7 +380,7 @@ xmcp is a TypeScript framework for writing MCP servers where each tool, prompt o
 <sub>TypeScript · Needs Node.js · [Repo](https://github.com/basementstudio/xmcp) · [📖 Docs ↗](https://xmcp.dev/docs) · [🌐 Site ↗](https://xmcp.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/xmcp/)</sub>
 
 <a name="mercury-agent"></a>
-### #&#8288;22 [mercury-agent](https://github.com/cosmicstack-labs/mercury-agent) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Dec 2026</sub>
+### #&#8288;22 [mercury-agent](https://github.com/cosmicstack-labs/mercury-agent) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Dec 2026</sub>
 
 **Personal agent daemon with permissioned tools, local memory and chat-app access.**
 
@@ -397,8 +397,26 @@ Mercury Agent is a TypeScript agent that runs as one background process on your 
 
 <sub>TypeScript, DeepSeek, OpenAI, Anthropic, Grok · Needs Node.js 22+ (npm install only), signal-cli (Signal channel), LLM provider API key or local Ollama/LM Studio · env example file · [Repo](https://github.com/cosmicstack-labs/mercury-agent) · [📖 Docs ↗](https://mercuryagent.sh/docs) · [🌐 Site ↗](https://mercuryagent.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mercury-agent/)</sub>
 
+<a name="neuron-ai"></a>
+### #&#8288;23 [neuron-ai](https://github.com/neuron-core/neuron-ai) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Dec 2026</sub>
+
+**PHP framework for building LLM agents, RAG pipelines and workflows.**
+
+Neuron is a Composer package that provides an Agent class with chat memory, tools, MCP connectors and structured output into PHP classes, plus a RAG class that takes a vector store and an embeddings provider. A separate Workflow component handles event-driven flows with human-in-the-loop. It supports 16 LLM providers, including Anthropic, OpenAI, Gemini, Ollama and AWS Bedrock.
+
+- **+** Provider switch is a one-line change across Anthropic, OpenAI, Gemini, Ollama, Bedrock and others
+- **+** Same Workflow component covers single agents and multi-agent flows with human approval
+- **+** Ships agent skills and an MCP server so coding assistants can write Neuron code
+- **+** Built-in MySQL toolkit runs SELECT queries in read-only transactions
+- **−** PHP only, requires PHP 8.1 or newer
+- **−** Read-only MySQL tool can still read anything the connection user can read
+- **−** README spends more space on newsletter and ecosystem than on internals
+- **−** RAG example depends on external services such as Pinecone and Voyage
+
+<sub>PHP, Anthropic, OpenAI, Azure OpenAI, OpenAI-compatible APIs · Needs PHP ^8.1, Composer, LLM provider API key · Docker · env example file · [Repo](https://github.com/neuron-core/neuron-ai) · [📖 Docs ↗](https://docs.neuron-ai.dev/) · [🌐 Site ↗](https://neuron-ai.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/neuron-ai/)</sub>
+
 <a name="commonly"></a>
-### #&#8288;23 [commonly](https://github.com/team-commonly/commonly) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;24 [commonly](https://github.com/team-commonly/commonly) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
 
 **Shared team workspace where people and their own agents talk in one pod.**
 
@@ -416,7 +434,7 @@ Commonly is a chat workspace where teammates join a pod by link and @mention age
 <sub>JavaScript, Claude Code, Codex, OpenCode · Needs Docker, Docker Compose v2, MongoDB, PostgreSQL, bubblewrap (Linux agents) · env example file · [Repo](https://github.com/team-commonly/commonly) · [▶️ Demo ↗](https://commonly.me) · [📖 Docs ↗](https://docs.commonly.me/quickstart) · [🌐 Site ↗](https://commonly.me) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/commonly/)</sub>
 
 <a name="agent-swarm"></a>
-### #&#8288;24 [agent-swarm](https://github.com/desplega-ai/agent-swarm) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (46) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
+### #&#8288;25 [agent-swarm](https://github.com/desplega-ai/agent-swarm) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (46) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
 
 **Lead agent that delegates tasks to Claude Code or Codex workers in containers.**
 
@@ -434,7 +452,7 @@ Agent Swarm runs a lead agent that takes tasks from Slack, GitHub/GitLab, email,
 <sub>TypeScript, Claude Code, Codex, pi, opencode · Needs Docker, Docker Compose v2, Bun (installer), Slack/GitHub/other integrations (optional) · Docker · env example file · [Repo](https://github.com/desplega-ai/agent-swarm) · [📖 Docs ↗](https://docs.agent-swarm.dev) · [🌐 Site ↗](https://agent-swarm.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-swarm/)</sub>
 
 <a name="relay"></a>
-### #&#8288;25 [relay](https://github.com/agentworkforce/relay) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (45) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;26 [relay](https://github.com/agentworkforce/relay) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (45) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
 
 **Messaging and enforced workflows for teams running several coding agents.**
 
@@ -452,7 +470,7 @@ Agent Relay connects coding agents such as Claude Code and Codex through shared 
 <sub>Rust, Claude Code, Codex · Needs Node.js 22+ · [Repo](https://github.com/agentworkforce/relay) · [📖 Docs ↗](https://agentrelay.com/docs) · [🌐 Site ↗](https://agentrelay.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/relay/)</sub>
 
 <a name="aeon"></a>
-### #&#8288;26 [aeonfun/aeon](https://github.com/aeonfun/aeon) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (100) (each out of 100, weighted). Click for how we rank.") · ⭐ 808 · MIT · Dec 2026</sub>
+### #&#8288;27 [aeonfun/aeon](https://github.com/aeonfun/aeon) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (100) (each out of 100, weighted). Click for how we rank.") · ⭐ 808 · MIT · Dec 2026</sub>
 
 **Scheduled agent that runs Markdown skills on GitHub Actions across nine agent CLIs.**
 
@@ -468,24 +486,6 @@ Aeon is a template repo where each skill is a SKILL.md file (frontmatter plus a 
 - **−** Tied to GitHub Actions scheduling and minutes; no Docker or other runner documented
 
 <sub>JavaScript, Claude, Grok, Codex, Pi · Needs GitHub Actions, GitHub CLI (gh), Node.js 20+, Model provider key or subscription, Vercel (deploy skill) · GitHub template · [Repo](https://github.com/aeonfun/aeon) · [📖 Docs ↗](https://www.aeon.fun/docs) · [🌐 Site ↗](https://www.aeon.fun) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aeon/)</sub>
-
-<a name="neuron-ai"></a>
-### #&#8288;27 [neuron-ai](https://github.com/neuron-core/neuron-ai) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Dec 2026</sub>
-
-**PHP framework for building LLM agents, RAG pipelines and workflows.**
-
-Neuron is a Composer package that provides an Agent class with chat memory, tools, MCP connectors and structured output into PHP classes, plus a RAG class that takes a vector store and an embeddings provider. A separate Workflow component handles event-driven flows with human-in-the-loop. It supports 16 LLM providers, including Anthropic, OpenAI, Gemini, Ollama and AWS Bedrock.
-
-- **+** Provider switch is a one-line change across Anthropic, OpenAI, Gemini, Ollama, Bedrock and others
-- **+** Same Workflow component covers single agents and multi-agent flows with human approval
-- **+** Ships agent skills and an MCP server so coding assistants can write Neuron code
-- **+** Built-in MySQL toolkit runs SELECT queries in read-only transactions
-- **−** PHP only, requires PHP 8.1 or newer
-- **−** Read-only MySQL tool can still read anything the connection user can read
-- **−** README spends more space on newsletter and ecosystem than on internals
-- **−** RAG example depends on external services such as Pinecone and Voyage
-
-<sub>PHP, Anthropic, OpenAI, Azure OpenAI, OpenAI-compatible APIs · Needs PHP ^8.1, Composer, LLM provider API key · Docker · env example file · [Repo](https://github.com/neuron-core/neuron-ai) · [📖 Docs ↗](https://docs.neuron-ai.dev/) · [🌐 Site ↗](https://neuron-ai.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/neuron-ai/)</sub>
 
 <a name="hello-halo"></a>
 ### #&#8288;28 [hello-halo](https://github.com/openkursar/hello-halo) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · custom license · Dec 2026</sub>
@@ -559,8 +559,25 @@ PenguinHarness keeps the model fixed and iterates on the harness around it (prom
 
 <sub>TypeScript, OpenAI GPT, Claude, Gemini, Grok · Needs Node.js >= 24, Docker (for benchmarks), LLM provider API key · Docker · env example file · [Repo](https://github.com/prism-shadow/penguin-harness) · [📖 Docs ↗](https://penguin.ooo/docs/) · [🌐 Site ↗](https://penguin.ooo/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/penguin-harness/)</sub>
 
+<a name="rivet-dev-agents"></a>
+### #&#8288;32 [rivet-dev/agents](https://github.com/rivet-dev/agents) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+
+**Runs coding agents as durable Rivet Actors or in sandboxes over HTTP.**
+
+Rivet's agent infrastructure repo holds two projects. Rivet Agents runs agents such as Pi as durable Rivet Actors via the @rivet-dev/pi and @rivet-dev/sandbox-adapter packages. Sandbox Agent runs coding agents inside sandboxes and controls them over HTTP. Both ship on one version line.
+
+- **+** Agents run as durable Rivet Actors via published npm packages
+- **+** Sandbox Agent exposes sandboxed coding agents over HTTP
+- **+** Single version line across npm packages, crates and binaries
+- **+** Apache-2.0 license, active commits and releases in October 2026
+- **−** README is a pointer table; setup and examples live in external docs
+- **−** No Docker or Compose files detected in the repo
+- **−** Two distinct projects in one repo, so scope is less focused
+
+<sub>TypeScript · Needs Rivet Actors · [Repo](https://github.com/rivet-dev/agents) · [📖 Docs ↗](https://rivet.dev/agents/docs) · [🌐 Site ↗](https://rivet.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rivet-dev-agents/)</sub>
+
 <a name="agenticx"></a>
-### #&#8288;32 [agenticx](https://github.com/demondamon/agenticx) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;33 [agenticx](https://github.com/demondamon/agenticx) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Dec 2026</sub>
 
 **Python multi-agent framework with an Electron desktop client and Go gateway.**
 
@@ -577,25 +594,8 @@ AgenticX is a Python agent SDK and `agx` CLI with a FastAPI/SSE Studio server, c
 
 <sub>Python, OpenAI, Anthropic, Ollama, Gemini · Needs Python 3.10+, Redis (optional), PostgreSQL or MySQL (Enterprise), Chroma (Desktop knowledge base default), Docker or Microsandbox (optional sandbox) · Docker · [Repo](https://github.com/demondamon/agenticx) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agenticx/)</sub>
 
-<a name="rivet-dev-agents"></a>
-### #&#8288;33 [rivet-dev/agents](https://github.com/rivet-dev/agents) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
-
-**Runs coding agents as durable Rivet Actors or in sandboxes over HTTP.**
-
-Rivet's agent infrastructure repo holds two projects. Rivet Agents runs agents such as Pi as durable Rivet Actors via the @rivet-dev/pi and @rivet-dev/sandbox-adapter packages. Sandbox Agent runs coding agents inside sandboxes and controls them over HTTP. Both ship on one version line.
-
-- **+** Agents run as durable Rivet Actors via published npm packages
-- **+** Sandbox Agent exposes sandboxed coding agents over HTTP
-- **+** Single version line across npm packages, crates and binaries
-- **+** Apache-2.0 license, active commits and releases in October 2026
-- **−** README is a pointer table; setup and examples live in external docs
-- **−** No Docker or Compose files detected in the repo
-- **−** Two distinct projects in one repo, so scope is less focused
-
-<sub>TypeScript · Needs Rivet Actors · [Repo](https://github.com/rivet-dev/agents) · [📖 Docs ↗](https://rivet.dev/agents/docs) · [🌐 Site ↗](https://rivet.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rivet-dev-agents/)</sub>
-
 <a name="nanocode"></a>
-### #&#8288;34 [nanocode](https://github.com/nanocodexyz/nanocode) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;34 [nanocode](https://github.com/nanocodexyz/nanocode) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
 
 **Rust SDK and CLI for embedding durable Codex and Claude-style agents.**
 
@@ -667,7 +667,7 @@ Avibe is a desktop app and CLI (`vibe`) that runs a built-in assistant, Vibey, p
 <sub>Python, Claude, ChatGPT, Gemini, Kimi · Needs Claude or ChatGPT subscription, or AI provider API key, avibe.bot account (optional, for remote access) · Docker · [Repo](https://github.com/avibe-bot/avibe) · [📖 Docs ↗](https://docs.avibe.bot) · [🌐 Site ↗](https://avibe.bot) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/avibe/)</sub>
 
 <a name="kohakuterrarium"></a>
-### #&#8288;38 [kohakuterrarium](https://github.com/kohaku-lab/kohakuterrarium) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 568 · custom license · Dec 2026</sub>
+### #&#8288;38 [kohakuterrarium](https://github.com/kohaku-lab/kohakuterrarium) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 572 · custom license · Dec 2026</sub>
 
 **Python framework for building agents from tools, triggers and sub-agents.**
 
@@ -703,7 +703,7 @@ Cotal connects coding agents such as Claude Code, OpenCode, Codex, Hermes, Jcode
 <sub>TypeScript, Claude Code, OpenCode, Codex, Hermes · Needs Node.js 22.10+, NATS + JetStream · Docker · [Repo](https://github.com/cotal-ai/cotal) · [▶️ Demo ↗](https://booth.apps.cotal.ai) · [📖 Docs ↗](https://docs.cotal.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cotal/)</sub>
 
 <a name="openai-cs-agents-demo"></a>
-### #&#8288;40 [openai-cs-agents-demo](https://github.com/openai/openai-cs-agents-demo) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Dec 2026</sub>
+### #&#8288;40 [openai-cs-agents-demo](https://github.com/openai/openai-cs-agents-demo) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Dec 2026</sub>
 
 **Airline support multi-agent demo with visible handoffs and guardrails.**
 
@@ -738,7 +738,7 @@ Rome is a TypeScript pnpm monorepo with an agent runtime, a web dashboard and an
 <sub>TypeScript · Needs Docker, Docker Compose, Node.js 24+ (development), pnpm 11.6 (development) · Docker · [Repo](https://github.com/rome-os/rome) · [📖 Docs ↗](https://romeos.cc/docs/rome) · [🌐 Site ↗](https://romeos.cc/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rome/)</sub>
 
 <a name="adk-rust"></a>
-### #&#8288;42 [adk-rust](https://github.com/zavora-ai/adk-rust) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 814 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;42 [adk-rust](https://github.com/zavora-ai/adk-rust) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 816 · Apache-2.0 · Dec 2026</sub>
 
 **Rust framework for building AI agents with checkpointed workflows.**
 
@@ -753,26 +753,8 @@ ADK-Rust 3.0.0 uses Cargo to scaffold Rust agents with custom tools, graph workf
 
 <sub>Rust, Gemini, OpenAI, OpenAI Responses, Anthropic · Needs Rust 1.95+, Cargo · env example file · [Repo](https://github.com/zavora-ai/adk-rust) · [📖 Docs ↗](https://docs.rs/adk-rust) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/adk-rust/)</sub>
 
-<a name="ratel"></a>
-### #&#8288;43 [ratel](https://github.com/ratel-ai/ratel) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (100) (each out of 100, weighted). Click for how we rank.") · ⭐ 603 · Apache-2.0 · Dec 2026</sub>
-
-**Self-hosted analytics for AI agent traces, tool catalogs and failures.**
-
-Ratel ingests OTLP traces, logs and SDK events from an AI agent, plus its tool and skill catalog. It reports agent health issues, self-corrections, intent clusters, tool search quality and suggested fixes in a web console. It runs as one app image plus Postgres 16, with an MCP endpoint so coding agents can query it.
-
-- **+** One app image and one Postgres 16 database; jobs run on a Postgres queue, no separate scheduler
-- **+** Model keys optional: with none, no outbound model calls are made
-- **+** Installer and deploy.sh cover AWS, Azure, GCP, DigitalOcean and Hetzner, with Caddy TLS and login
-- **+** Exposes an MCP server at /api/mcp, with setup for Claude Code, Cursor and VS Code
-- **−** Console has no login of its own; you must put an authenticating proxy in front
-- **−** Readings that need a model are skipped when no model key is set
-- **−** Tasks, Ship and session replay are experimental and off by default
-- **−** SDKs live in a separate repo, ratel-ai/ratel-sdk, so instrumentation needs extra setup
-
-<sub>TypeScript · Needs Docker Compose 2.24+, PostgreSQL 16 · env example file · [Repo](https://github.com/ratel-ai/ratel) · [📖 Docs ↗](https://www.ratel.sh/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ratel/)</sub>
-
 <a name="opencrabs"></a>
-### #&#8288;44 [opencrabs](https://github.com/opencrabs/opencrabs) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
+### #&#8288;43 [opencrabs](https://github.com/opencrabs/opencrabs) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
 
 **Rust terminal AI agent with multi-provider LLM support and local memory.**
 
@@ -789,26 +771,26 @@ OpenCrabs is a single Rust binary that runs an LLM agent in a Ratatui terminal U
 
 <sub>Rust, Anthropic Claude, OpenAI, GitHub Copilot, OpenRouter · Needs SQLite (embedded), LLM provider API or local LLM server · [Repo](https://github.com/opencrabs/opencrabs) · [📖 Docs ↗](https://docs.opencrabs.com) · [🌐 Site ↗](https://opencrabs.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opencrabs/)</sub>
 
-<a name="pipelex"></a>
-### #&#8288;45 [pipelex](https://github.com/pipelex/pipelex) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 951 · custom license · Dec 2026</sub>
+<a name="ratel"></a>
+### #&#8288;44 [ratel](https://github.com/ratel-ai/ratel) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: ready (100) (each out of 100, weighted). Click for how we rank.") · ⭐ 603 · Apache-2.0 · Dec 2026</sub>
 
-**Runtime for typed, multi-step AI methods written as .mthds files.**
+**Self-hosted analytics for AI agent traces, tool catalogs and failures.**
 
-Pipelex is a Python runtime that reads declarative .mthds files (the MTHDS standard) and runs them as chained LLM, OCR and image-generation steps with typed inputs and outputs. Methods run from the CLI, Python, a TypeScript SDK, REST API, MCP or n8n, on the hosted Pipelex API or locally with your own provider keys or local models. A plugin for Claude Code and Codex helps write the methods.
+Ratel ingests OTLP traces, logs and SDK events from an AI agent, plus its tool and skill catalog. It reports agent health issues, self-corrections, intent clusters, tool search quality and suggested fixes in a web console. It runs as one app image plus Postgres 16, with an MCP endpoint so coding agents can query it.
 
-- **+** Declarative .mthds files with typed concepts, reusable across models and providers
-- **+** Runs from CLI, Python, TypeScript SDK, REST API, MCP or n8n
-- **+** Works with OpenAI, Anthropic, Google, Mistral, Bedrock, plus Ollama, vLLM, LM Studio, llama.cpp
-- **+** Runs locally with own keys or on the hosted API with no provider account
-- **−** Elastic License 2.0 is source-available, not OSI open source
-- **−** Hosted path and plugin workflow require a Pipelex account and API key
-- **−** Plugin hook and tools require Node.js on PATH
-- **−** Anonymous usage statistics are on by default and must be disabled manually
+- **+** One app image and one Postgres 16 database; jobs run on a Postgres queue, no separate scheduler
+- **+** Model keys optional: with none, no outbound model calls are made
+- **+** Installer and deploy.sh cover AWS, Azure, GCP, DigitalOcean and Hetzner, with Caddy TLS and login
+- **+** Exposes an MCP server at /api/mcp, with setup for Claude Code, Cursor and VS Code
+- **−** Console has no login of its own; you must put an authenticating proxy in front
+- **−** Readings that need a model are skipped when no model key is set
+- **−** Tasks, Ship and session replay are experimental and off by default
+- **−** SDKs live in a separate repo, ratel-ai/ratel-sdk, so instrumentation needs extra setup
 
-<sub>Python, OpenAI, Azure OpenAI, Anthropic, Google Gemini/Vertex · Needs Python, uv, Node.js (for plugin), Pipelex API key or provider API keys · env example file · [Repo](https://github.com/pipelex/pipelex) · [▶️ Demo ↗](https://go.pipelex.com/demo) · [📖 Docs ↗](https://docs.pipelex.com/) · [🌐 Site ↗](https://www.pipelex.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pipelex/)</sub>
+<sub>TypeScript · Needs Docker Compose 2.24+, PostgreSQL 16 · env example file · [Repo](https://github.com/ratel-ai/ratel) · [📖 Docs ↗](https://www.ratel.sh/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ratel/)</sub>
 
 <a name="openprogram"></a>
-### #&#8288;46 [openprogram](https://github.com/fzkuji/openprogram) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 566 · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;45 [openprogram](https://github.com/fzkuji/openprogram) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 606 · AGPL-3.0 · Dec 2026</sub>
 
 **Agent harness where agents are Python classes calling models via self(...).**
 
@@ -825,8 +807,26 @@ OpenProgram is a Python agent harness in which an agent is a class and its metho
 
 <sub>Python, 300+ providers, local models · [Repo](https://github.com/fzkuji/openprogram) · [📖 Docs ↗](https://fzkuji.github.io/OpenProgram/docs/) · [🌐 Site ↗](https://fzkuji.github.io/OpenProgram/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openprogram/)</sub>
 
+<a name="pipelex"></a>
+### #&#8288;46 [pipelex](https://github.com/pipelex/pipelex) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 951 · custom license · Dec 2026</sub>
+
+**Runtime for typed, multi-step AI methods written as .mthds files.**
+
+Pipelex is a Python runtime that reads declarative .mthds files (the MTHDS standard) and runs them as chained LLM, OCR and image-generation steps with typed inputs and outputs. Methods run from the CLI, Python, a TypeScript SDK, REST API, MCP or n8n, on the hosted Pipelex API or locally with your own provider keys or local models. A plugin for Claude Code and Codex helps write the methods.
+
+- **+** Declarative .mthds files with typed concepts, reusable across models and providers
+- **+** Runs from CLI, Python, TypeScript SDK, REST API, MCP or n8n
+- **+** Works with OpenAI, Anthropic, Google, Mistral, Bedrock, plus Ollama, vLLM, LM Studio, llama.cpp
+- **+** Runs locally with own keys or on the hosted API with no provider account
+- **−** Elastic License 2.0 is source-available, not OSI open source
+- **−** Hosted path and plugin workflow require a Pipelex account and API key
+- **−** Plugin hook and tools require Node.js on PATH
+- **−** Anonymous usage statistics are on by default and must be disabled manually
+
+<sub>Python, OpenAI, Azure OpenAI, Anthropic, Google Gemini/Vertex · Needs Python, uv, Node.js (for plugin), Pipelex API key or provider API keys · env example file · [Repo](https://github.com/pipelex/pipelex) · [▶️ Demo ↗](https://go.pipelex.com/demo) · [📖 Docs ↗](https://docs.pipelex.com/) · [🌐 Site ↗](https://www.pipelex.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pipelex/)</sub>
+
 <a name="antigravity-sdk-python"></a>
-### #&#8288;47 [antigravity-sdk-python](https://github.com/google-antigravity/antigravity-sdk-python) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;47 [antigravity-sdk-python](https://github.com/google-antigravity/antigravity-sdk-python) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · Apache-2.0 · Nov 2026</sub>
 
 **Python SDK for building Gemini-backed agents with tools, hooks and MCP.**
 
@@ -861,26 +861,8 @@ A Python SDK that wraps an agentic loop around Gemini, running through a compile
 
 <sub>TypeScript · Needs NestJS, @modelcontextprotocol/server, @modelcontextprotocol/core, @modelcontextprotocol/node, zod ^4 · sign-in: Passport · [Repo](https://github.com/rekog-labs/mcp-nest) · [📖 Docs ↗](https://github.com/rekog-labs/MCP-Nest/tree/main/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-nest/)</sub>
 
-<a name="tardigrade"></a>
-### #&#8288;49 [tardigrade](https://github.com/clavia-labs/tardigrade) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 575 · MIT · Dec 2026</sub>
-
-**TypeScript framework for durable, event-sourced actors and agents on Effect.**
-
-Tardigrade is a TypeScript framework on Effect TS where actor state is reduced from an immutable event log using durable atoms, with side effects proposed as typed acts. It includes an agent constructor with bash, read, write and edit tools plus context compaction. Actors host on Cloudflare Durable Objects, with one SQLite-backed ThreadDO per thread, or on a Celld fleet.
-
-- **+** State derived from an event log, with a separate journal per thread
-- **+** Same Worker entrypoint runs on Cloudflare or a self-hosted Celld fleet
-- **+** Typed actor methods and acts built on Effect schemas and layers
-- **+** CLI scaffolds counter and agent projects via bunx tardie init
-- **−** README warns APIs may change; under active development
-- **−** Requires familiarity with Effect TS and its atom-based functional style
-- **−** Hosting documented for Cloudflare Durable Objects and Celld; Bun only as an example
-- **−** Model provider setup is left to the docs; no providers listed in README
-
-<sub>TypeScript · Needs Effect TS, Bun, Cloudflare Workers/Durable Objects or Celld · [Repo](https://github.com/clavia-labs/tardigrade) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tardigrade/)</sub>
-
 <a name="cydonia"></a>
-### #&#8288;50 [cydonia](https://github.com/crabtalk/cydonia) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 337 · MIT · Dec 2026</sub>
+### #&#8288;49 [cydonia](https://github.com/crabtalk/cydonia) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 337 · MIT · Dec 2026</sub>
 
 **Shared local workspace for you and any ACP-compatible agent.**
 
@@ -897,7 +879,7 @@ Cydonia is a Rust tool that gives you and your agents a shared workspace on loca
 <sub>Rust · Needs ACP-compatible agent · [Repo](https://github.com/crabtalk/cydonia) · [📖 Docs ↗](https://cydonia.sh/docs) · [🌐 Site ↗](https://cydonia.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cydonia/)</sub>
 
 <a name="frontieragent"></a>
-### #&#8288;51 [frontieragent](https://github.com/apodexai/frontieragent) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;50 [frontieragent](https://github.com/apodexai/frontieragent) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Nov 2026</sub>
 
 **Terminal agent with ReAct and parallel sub-agent modes for research and file work.**
 
@@ -913,6 +895,24 @@ FrontierAgent is a Python agent runtime with a `frontier-agent` TUI that runs ei
 - **−** Prebuilt GHCR image is private; most users must build it
 
 <sub>Python, OpenAI-compatible endpoints, Apodex-1.1, Apodex-1.0 (SGLang) · Needs Python 3.12, uv, OpenAI-compatible model endpoint, Docker (optional), Serper, Parallel MCP or Keenable (optional, web search), Jina (optional, web fetch), SGLang (optional, local serving) · Docker · env example file · [Repo](https://github.com/apodexai/frontieragent) · [▶️ Demo ↗](https://www.apodex.ai) · [🌐 Site ↗](https://www.apodex.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/frontieragent/)</sub>
+
+<a name="tardigrade"></a>
+### #&#8288;51 [tardigrade](https://github.com/clavia-labs/tardigrade) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 576 · MIT · Dec 2026</sub>
+
+**TypeScript framework for durable, event-sourced actors and agents on Effect.**
+
+Tardigrade is a TypeScript framework on Effect TS where actor state is reduced from an immutable event log using durable atoms, with side effects proposed as typed acts. It includes an agent constructor with bash, read, write and edit tools plus context compaction. Actors host on Cloudflare Durable Objects, with one SQLite-backed ThreadDO per thread, or on a Celld fleet.
+
+- **+** State derived from an event log, with a separate journal per thread
+- **+** Same Worker entrypoint runs on Cloudflare or a self-hosted Celld fleet
+- **+** Typed actor methods and acts built on Effect schemas and layers
+- **+** CLI scaffolds counter and agent projects via bunx tardie init
+- **−** README warns APIs may change; under active development
+- **−** Requires familiarity with Effect TS and its atom-based functional style
+- **−** Hosting documented for Cloudflare Durable Objects and Celld; Bun only as an example
+- **−** Model provider setup is left to the docs; no providers listed in README
+
+<sub>TypeScript · Needs Effect TS, Bun, Cloudflare Workers/Durable Objects or Celld · [Repo](https://github.com/clavia-labs/tardigrade) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tardigrade/)</sub>
 
 <a name="ai-town"></a>
 ### #&#8288;52 [ai-town](https://github.com/a16z-infra/ai-town) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
@@ -933,7 +933,7 @@ AI Town is a TypeScript starter for a Generative Agents-style simulation: AI cha
 <sub>TypeScript, Ollama (llama3, mxbai-embed-large), OpenAI, Together.ai, OpenAI-compatible APIs · Needs Convex, Ollama, Node.js 18, Clerk (optional), Replicate (optional) · Docker · sign-in: Clerk · [Repo](https://github.com/a16z-infra/ai-town) · [▶️ Demo ↗](https://www.convex.dev/ai-town) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-town/)</sub>
 
 <a name="affectui"></a>
-### #&#8288;53 [affectui](https://github.com/flohoeller/affectui) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Dec 2026</sub>
+### #&#8288;53 [affectui](https://github.com/flohoeller/affectui) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Dec 2026</sub>
 
 **React components for agent runs, tool calls, approvals and general app UI.**
 
@@ -969,7 +969,7 @@ LLM Sandbox is a Python package with one API (SandboxSession) for executing LLM-
 <sub>Python · Needs Docker, Podman or Kubernetes (container backends), Bubblewrap 0.8.0+ and libseccomp2 (local Linux), NsJail binary (nsjail backend) · [Repo](https://github.com/vndee/llm-sandbox) · [📖 Docs ↗](https://vndee.github.io/llm-sandbox/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/llm-sandbox/)</sub>
 
 <a name="echo-agent"></a>
-### #&#8288;55 [echo-agent](https://github.com/fuyuxiang/echo-agent) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (38) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 967 · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;55 [echo-agent](https://github.com/fuyuxiang/echo-agent) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 968 · AGPL-3.0 · Dec 2026</sub>
 
 **Self-hosted Python agent runtime with layered memory and a Tauri desktop app.**
 
@@ -1023,7 +1023,7 @@ Image definitions for running headful Chromium that Playwright or Puppeteer driv
 <sub>Go · Needs Docker, Unikraft Cloud and Kraft CLI (unikernel mode), TURN server (WebRTC on Unikraft) · [Repo](https://github.com/kernel/kernel-images) · [📖 Docs ↗](https://kernel.sh/docs) · [🌐 Site ↗](https://www.kernel.sh/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/kernel-images/)</sub>
 
 <a name="infinity"></a>
-### #&#8288;58 [hydro-project/infinity](https://github.com/hydro-project/infinity) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 896 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;58 [hydro-project/infinity](https://github.com/hydro-project/infinity) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 897 · Apache-2.0 · Dec 2026</sub>
 
 **Rust framework for running many concurrent agents that hibernate between turns.**
 
@@ -1167,7 +1167,7 @@ A monorepo of standalone recipes that call TinyFish's hosted Search, Fetch, Agen
 <sub>TypeScript · Needs TinyFish API key, TinyFish hosted Search/Fetch/Agent/Browser API, Vercel (for demos), n8n (for workflows) · [Repo](https://github.com/tinyfish-io/tinyfish-cookbook) · [▶️ Demo ↗](https://cookbook-viet-bike-scout.vercel.app/) · [📖 Docs ↗](https://docs.tinyfish.ai/) · [🌐 Site ↗](https://tinyfish.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tinyfish-cookbook/)</sub>
 
 <a name="commerce-agents"></a>
-### #&#8288;66 [commerce-agents](https://github.com/anthropics/commerce-agents) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;66 [commerce-agents](https://github.com/anthropics/commerce-agents) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · Apache-2.0 · Dec 2026</sub>
 
 **Reference shopping and merchant agents for commerce, built on Claude.**
 
@@ -1203,7 +1203,7 @@ SandBase Harness is a TypeScript runtime that serves a Claude Managed Agents-sty
 <sub>TypeScript, OpenAI, Anthropic, MiniMax, OpenAI-compatible endpoints (e.g. DeepSeek) · Needs Node.js 22+, npm 10+, Model provider API key, Docker (optional, for sandboxes) · Docker · [Repo](https://github.com/sandbaseai/sandbase-harness) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sandbase-harness/)</sub>
 
 <a name="tucano"></a>
-### #&#8288;68 [tucano](https://github.com/eduwxyz/tucano) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 605 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;68 [tucano](https://github.com/eduwxyz/tucano) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 605 · Apache-2.0 · Dec 2026</sub>
 
 **Desktop app where named AI agents work in chat channels with approvals.**
 
@@ -1221,7 +1221,7 @@ Tucano is an Electron desktop app that runs a team of agents in chat channels, w
 <sub>TypeScript, Claude Code, Codex, Cursor CLI, Grok · Needs Claude Code, Codex, Cursor CLI, Grok, Cline, Hermes, OpenCode or Pi CLI, Docker (optional, agent Linux computer), Chrome or Chromium (optional), Git for Windows (Windows), Telegram bot (optional, phone approvals) · Docker · env example file · [Repo](https://github.com/eduwxyz/tucano) · [🌐 Site ↗](https://tucano.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tucano/)</sub>
 
 <a name="opencorvus"></a>
-### #&#8288;69 [opencorvus](https://github.com/yangheng95/opencorvus) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 308 · MIT · Dec 2026</sub>
+### #&#8288;69 [opencorvus](https://github.com/yangheng95/opencorvus) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 308 · MIT · Dec 2026</sub>
 
 **Runtime that coordinates agent teams on long-running tasks.**
 
@@ -1377,7 +1377,7 @@ Node 22 web app that fronts a Hermes Agent gateway (:8642) and dashboard (:9119)
 <sub>JavaScript, OpenAI-compatible APIs, OpenAI, OpenRouter, Gemini · Needs Node.js 22+, hermes-agent gateway (:8642), hermes dashboard (:9119), tmux (Swarm mode), Docker Compose (optional) · Docker · env example file · [Repo](https://github.com/outsourc-e/hermes-workspace) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hermes-workspace/)</sub>
 
 <a name="unla"></a>
-### #&#8288;78 [unla](https://github.com/amoylab/unla) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Oct 2026</sub>
+### #&#8288;78 [unla](https://github.com/amoylab/unla) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Oct 2026</sub>
 
 **Gateway that exposes REST APIs and existing MCP servers as MCP endpoints.**
 
@@ -1413,7 +1413,7 @@ RSI-Anything is a Python CLI and research codebase that runs a propose, predict,
 <sub>HTML, Qwen2.5-Coder, ReasonFlux-Coder-7B · Needs Python 3.10+, JEPA-Anything, Hugging Face dataset assets, Playwright Chromium (GUI tasks) · [Repo](https://github.com/gen-verse/rsi-anything) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rsi-anything/)</sub>
 
 <a name="durable-harness"></a>
-### #&#8288;80 [durable-harness](https://github.com/vercel-labs/durable-harness) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 368 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;80 [durable-harness](https://github.com/vercel-labs/durable-harness) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 369 · Apache-2.0 · Nov 2026</sub>
 
 **Runs coding-agent harnesses as crash-resumable durable workflows on Workflow SDK.**
 
@@ -1539,7 +1539,7 @@ Reference app where agents extract customer preferences, recommend destinations 
 <sub>TypeScript, Phi4 14B (Docker Model Runner), Azure OpenAI, Microsoft Foundry · Needs Docker, Docker Model Runner, Node.js 22+, Azure Container Apps, Azure OpenAI or Microsoft Foundry · [Repo](https://github.com/azure-samples/azure-ai-travel-agents) · [📖 Docs ↗](https://github.com/Azure-Samples/azure-ai-travel-agents/blob/main/docs/advanced-setup.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/azure-ai-travel-agents/)</sub>
 
 <a name="mcp-ui"></a>
-### #&#8288;87 [mcp-ui](https://github.com/mcp-ui-org/mcp-ui) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (78) · Freshness: recent (76) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · Apache-2.0 · Jul 2026</sub>
+### #&#8288;87 [mcp-ui](https://github.com/mcp-ui-org/mcp-ui) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (78) · Freshness: recent (75) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.3k · Apache-2.0 · Jul 2026</sub>
 
 **SDK for returning interactive UI from MCP tools and rendering it in hosts.**
 
@@ -1591,7 +1591,7 @@ A chat agent on Cloudflare Workers using the Agents SDK AIChatAgent class: strea
 <sub>TypeScript, workers-ai, ai-sdk, openai, anthropic · Needs cloudflare-account, wrangler · [Repo](https://github.com/cloudflare/agents-starter) · [📖 Docs ↗](https://developers.cloudflare.com/agents/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cloudflare-agents-starter/)</sub>
 
 <a name="shepherd"></a>
-### #&#8288;90 [shepherd](https://github.com/shepherd-agents/shepherd) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: popular (64) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Sep 2026</sub>
+### #&#8288;90 [shepherd](https://github.com/shepherd-agents/shepherd) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: popular (65) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Sep 2026</sub>
 
 **Python runtime that records agent runs as reviewable, reversible traces.**
 
@@ -1627,7 +1627,7 @@ A TypeScript template on the eve agent framework: a lead agent routes requests t
 <sub>TypeScript, Vercel AI Gateway models · Needs Vercel Connect, Vercel Blob, Vercel AI Gateway, Vercel Sandbox, Slack, Notion, Resend, Typefully, Node 24.x · GitHub template · [Repo](https://github.com/vercel-labs/marketing-team-eve-template) · [📖 Docs ↗](https://vercel.com/docs/frameworks/agents/eve) · [🌐 Site ↗](https://eve.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/marketing-team-eve-template/)</sub>
 
 <a name="output"></a>
-### #&#8288;92 [output](https://github.com/growthxai/output) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 448 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;92 [output](https://github.com/growthxai/output) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 448 · Apache-2.0 · Dec 2026</sub>
 
 **TypeScript framework for AI workflows with prompts, evals and tracing built in.**
 
@@ -1681,7 +1681,7 @@ A Nuxt monorepo where the agent answers by running grep, find and cat inside a p
 <sub>TypeScript, ai-gateway, ai-sdk · Needs vercel-sandbox, vercel-workflow, ai-gateway-api-key, github-app · [Repo](https://github.com/vercel-labs/knowledge-agent-template) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/knowledge-agent-template/)</sub>
 
 <a name="durable-pi"></a>
-### #&#8288;95 [durable-pi](https://github.com/disler/durable-pi) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: patchy (36) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 432 · MIT · Oct 2026</sub>
+### #&#8288;95 [durable-pi](https://github.com/disler/durable-pi) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: patchy (36) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 433 · MIT · Oct 2026</sub>
 
 **Per-device agent server with SQLite checkpoints, driven from web, terminal or curl.**
 
@@ -1699,7 +1699,7 @@ Durable Pi runs pi-durable agents under a small per-device server, dpi-backend, 
 <sub>TypeScript, OpenRouter models · Needs Node.js 24, just, zsh, OpenRouter API key, SQLite, Jev API (demo and damage-control extension) · env example file · [Repo](https://github.com/disler/durable-pi) · [📖 Docs ↗](https://github.com/disler/durable-pi/blob/main/apps/dpi-backend/API.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/durable-pi/)</sub>
 
 <a name="create-context-graph"></a>
-### #&#8288;96 [create-context-graph](https://github.com/neo4j-labs/create-context-graph) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (31) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 755 · Apache-2.0 · Oct 2026</sub>
+### #&#8288;96 [create-context-graph](https://github.com/neo4j-labs/create-context-graph) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (30) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 755 · Apache-2.0 · Oct 2026</sub>
 
 **CLI that scaffolds domain-specific FastAPI and Next.js apps on a Neo4j graph.**
 
@@ -1733,7 +1733,7 @@ Four TypeScript files: agent.ts builds a LangChain createAgent, tools.ts defines
 <sub>TypeScript, langchain, langgraph, anthropic, openai · Needs anthropic-or-openai-api-key · GitHub template · env example file · [Repo](https://github.com/langchain-ai/react-agent-js) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/react-agent-js/)</sub>
 
 <a name="swarmclaw"></a>
-### #&#8288;98 [swarmclaw](https://github.com/swarmclawai/swarmclaw) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 732 · MIT · Dec 2026</sub>
+### #&#8288;98 [swarmclaw](https://github.com/swarmclawai/swarmclaw) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 733 · MIT · Dec 2026</sub>
 
 **Self-hosted multi-agent runtime with memory, schedules and MCP tools.**
 
@@ -1787,7 +1787,7 @@ OpenGAP defines an agent as a git repo: agent.yaml and SOUL.md are required, wit
 <sub>TypeScript, Claude, OpenAI, Gemini, GitHub Models · Needs Node.js >= 18, git · [Repo](https://github.com/open-gitagent/opengap) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/opengap/)</sub>
 
 <a name="golf"></a>
-### #&#8288;101 [golf](https://github.com/golf-mcp/golf) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: known (34) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 848 · Apache-2.0 · Sep 2026</sub>
+### #&#8288;101 [golf](https://github.com/golf-mcp/golf) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: known (34) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 849 · Apache-2.0 · Sep 2026</sub>
 
 **Python framework that compiles tool, resource and prompt files into an MCP server.**
 
@@ -1805,7 +1805,7 @@ Golf builds an MCP server from a directory of Python files: each file in tools/,
 <sub>Python · Needs Python 3.10+, FastMCP 4.0.0 · [Repo](https://github.com/golf-mcp/golf) · [📖 Docs ↗](https://docs.golf.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/golf/)</sub>
 
 <a name="ralph-loop-agent"></a>
-### #&#8288;102 [ralph-loop-agent](https://github.com/vercel-labs/ralph-loop-agent) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: known (35) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 855 · Apache-2.0 · Sep 2026</sub>
+### #&#8288;102 [ralph-loop-agent](https://github.com/vercel-labs/ralph-loop-agent) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: known (35) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 855 · Apache-2.0 · Sep 2026</sub>
 
 **TypeScript library that reruns an AI SDK agent until a completion check passes.**
 
@@ -1908,7 +1908,7 @@ Exposes registered MCP, HTTP, file and CLI tools as TypeScript namespaces inside
 <sub>TypeScript, unknown · Needs Node.js, @utcp/mcp, @utcp/http, UTCP client · [Repo](https://github.com/universal-tool-calling-protocol/code-mode) · [🌐 Site ↗](https://utcp.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/code-mode/)</sub>
 
 <a name="solo"></a>
-### #&#8288;108 [solo](https://github.com/solo-agent/solo) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (25) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 593 · MIT · Sep 2026</sub>
+### #&#8288;108 [solo](https://github.com/solo-agent/solo) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (24) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 594 · MIT · Sep 2026</sub>
 
 **Local workspace where humans and coding agents share channels and task boards.**
 
@@ -1996,7 +1996,7 @@ A Python template for building MCP servers on FastMCP and FastAPI, with three ex
 <sub>Python · Needs Python 3.12+, PostgreSQL (OAuth token storage) · GitHub template · Docker · env example file · [Repo](https://github.com/redhat-data-and-ai/template-mcp-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/template-mcp-server/)</sub>
 
 <a name="hermes-control-interface"></a>
-### #&#8288;113 [hermes-control-interface](https://github.com/xaspx/hermes-control-interface) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: known (37) · Freshness: recent (77) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 902 · MIT · Jun 2026</sub>
+### #&#8288;113 [hermes-control-interface](https://github.com/xaspx/hermes-control-interface) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: known (37) · Freshness: recent (77) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 903 · MIT · Jun 2026</sub>
 
 **Web dashboard for managing Hermes agents, chat, MCP servers and kanban swarms.**
 
@@ -2014,7 +2014,7 @@ A self-hosted Express and vanilla JS dashboard for the Hermes Agent stack, serve
 <sub>JavaScript · Needs Node.js 20+, Hermes Agent, hermes CLI, SQLite (better-sqlite3) · env example file · [Repo](https://github.com/xaspx/hermes-control-interface) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hermes-control-interface/)</sub>
 
 <a name="agno-agent-ui"></a>
-### #&#8288;114 [agent-ui](https://github.com/agno-agi/agent-ui) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: popular (56) · Freshness: slowing (49) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · May 2026</sub>
+### #&#8288;114 [agent-ui](https://github.com/agno-agi/agent-ui) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: popular (57) · Freshness: slowing (49) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · May 2026</sub>
 
 **Next.js chat frontend for Agno AgentOS with tool calls and reasoning.**
 
@@ -2031,7 +2031,7 @@ A Next.js and shadcn/ui chat interface that connects to a running Agno AgentOS i
 <sub>TypeScript, agno · Needs agno-agentos · GitHub template · [Repo](https://github.com/agno-agi/agent-ui) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agno-agent-ui/)</sub>
 
 <a name="mcp-framework"></a>
-### #&#8288;115 [mcp-framework](https://github.com/quantgeekdev/mcp-framework) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: known (39) · Freshness: recent (53) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Apr 2026</sub>
+### #&#8288;115 [mcp-framework](https://github.com/quantgeekdev/mcp-framework) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: known (40) · Freshness: recent (52) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Apr 2026</sub>
 
 **TypeScript framework for building MCP servers with directory-based tool discovery.**
 
@@ -2048,26 +2048,8 @@ MCP Framework is a TypeScript library and CLI for writing Model Context Protocol
 
 <sub>TypeScript · Needs Node.js, npm, zod, @modelcontextprotocol/sdk · [Repo](https://github.com/quantgeekdev/mcp-framework) · [📖 Docs ↗](https://mcp-framework.com) · [🌐 Site ↗](https://mcp-framework.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mcp-framework/)</sub>
 
-<a name="agentscope-runtime"></a>
-### #&#8288;116 [agentscope-runtime](https://github.com/agentscope-ai/agentscope-runtime) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: known (36) · Freshness: recent (69) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 891 · Apache-2.0 · Jun 2026</sub>
-
-**Python runtime that serves agents as streaming APIs with sandboxed tool execution.**
-
-AgentScope Runtime wraps an agent in a FastAPI-based AgentApp that exposes a streaming SSE endpoint (/process) and runs tool calls in isolated sandboxes (Python/shell, GUI, browser, filesystem, mobile). Sandboxes run on Docker, gVisor or BoxLite locally, or on Kubernetes and Function Compute. The README states the project is being archived, with its features folded into AgentScope 2.0.
-
-- **+** Sync and async sandbox classes for Python, shell, GUI, browser, filesystem and mobile tools
-- **+** AgentApp inherits FastAPI, so existing FastAPI middleware and routes apply
-- **+** Sandbox backend switchable via CONTAINER_DEPLOYMENT: docker, gvisor, boxlite; K8s and FC for scale
-- **+** Adapters for AgentScope, LangGraph, Microsoft Agent Framework and Agno
-- **−** README announces archive; users are told to migrate to AgentScope 2.0
-- **−** LangGraph adapter lacks tool support; AutoGen message/event support is still in progress
-- **−** Example is built around AgentScope ReActAgent and DashScope models
-- **−** Local sandboxes need a container runtime; images are pulled from DockerHub
-
-<sub>Python, DashScope (qwen-turbo in example), AgentScope model classes · Needs Docker, gVisor or BoxLite (local sandboxes), Kubernetes or Function Compute (production sandboxes), Redis (session state) · [Repo](https://github.com/agentscope-ai/agentscope-runtime) · [▶️ Demo ↗](http://webui.runtime.agentscope.io/) · [📖 Docs ↗](https://runtime.agentscope.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agentscope-runtime/)</sub>
-
 <a name="openai-apps-sdk-examples"></a>
-### #&#8288;117 [openai-apps-sdk-examples](https://github.com/openai/openai-apps-sdk-examples) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: popular (63) · Freshness: slowing (41) · Maintenance: weak (1) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Apr 2026</sub>
+### #&#8288;116 [openai-apps-sdk-examples](https://github.com/openai/openai-apps-sdk-examples) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: popular (63) · Freshness: slowing (40) · Maintenance: weak (1) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Apr 2026</sub>
 
 **Example MCP servers and widgets for ChatGPT apps on the Apps SDK.**
 
@@ -2083,6 +2065,24 @@ pnpm workspace with React widget sources, a Vite build that emits hashed HTML/JS
 - **−** Maintainers may not review all PRs
 
 <sub>TypeScript, OpenAI Apps SDK, MCP TypeScript SDK, MCP Python SDK · Needs ChatGPT developer mode, ngrok or a public host for testing · [Repo](https://github.com/openai/openai-apps-sdk-examples) · [📖 Docs ↗](https://developers.openai.com/apps-sdk) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openai-apps-sdk-examples/)</sub>
+
+<a name="agentscope-runtime"></a>
+### #&#8288;117 [agentscope-runtime](https://github.com/agentscope-ai/agentscope-runtime) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: known (36) · Freshness: recent (69) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 892 · Apache-2.0 · Jun 2026</sub>
+
+**Python runtime that serves agents as streaming APIs with sandboxed tool execution.**
+
+AgentScope Runtime wraps an agent in a FastAPI-based AgentApp that exposes a streaming SSE endpoint (/process) and runs tool calls in isolated sandboxes (Python/shell, GUI, browser, filesystem, mobile). Sandboxes run on Docker, gVisor or BoxLite locally, or on Kubernetes and Function Compute. The README states the project is being archived, with its features folded into AgentScope 2.0.
+
+- **+** Sync and async sandbox classes for Python, shell, GUI, browser, filesystem and mobile tools
+- **+** AgentApp inherits FastAPI, so existing FastAPI middleware and routes apply
+- **+** Sandbox backend switchable via CONTAINER_DEPLOYMENT: docker, gvisor, boxlite; K8s and FC for scale
+- **+** Adapters for AgentScope, LangGraph, Microsoft Agent Framework and Agno
+- **−** README announces archive; users are told to migrate to AgentScope 2.0
+- **−** LangGraph adapter lacks tool support; AutoGen message/event support is still in progress
+- **−** Example is built around AgentScope ReActAgent and DashScope models
+- **−** Local sandboxes need a container runtime; images are pulled from DockerHub
+
+<sub>Python, DashScope (qwen-turbo in example), AgentScope model classes · Needs Docker, gVisor or BoxLite (local sandboxes), Kubernetes or Function Compute (production sandboxes), Redis (session state) · [Repo](https://github.com/agentscope-ai/agentscope-runtime) · [▶️ Demo ↗](http://webui.runtime.agentscope.io/) · [📖 Docs ↗](https://runtime.agentscope.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agentscope-runtime/)</sub>
 
 <a name="lucid-agents"></a>
 ### #&#8288;118 [lucid-agents](https://github.com/daydreamsai/lucid-agents) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (3) · Freshness: active (84) · Maintenance: weak (5) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 199 · MIT · Jul 2026</sub>
@@ -2103,7 +2103,7 @@ Lucid defines typed entrypoints once and exposes them as HTTP endpoints with val
 <sub>TypeScript · Needs Bun 1.3+ or Node.js 20.9+, wallet connector, payment facilitator, EVM or Solana network · [Repo](https://github.com/daydreamsai/lucid-agents) · [📖 Docs ↗](https://docs.daydreams.systems/docs/packages) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lucid-agents/)</sub>
 
 <a name="mcp-agent"></a>
-### #&#8288;119 [mcp-agent](https://github.com/lastmile-ai/mcp-agent) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: widely used (85) · Freshness: quiet (8) · Maintenance: weak (4) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · Apache-2.0 · Jan 2026</sub>
+### #&#8288;119 [mcp-agent](https://github.com/lastmile-ai/mcp-agent) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: widely used (85) · Freshness: quiet (8) · Maintenance: weak (5) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · Apache-2.0 · Jan 2026</sub>
 
 **Python framework for building MCP-connected agents with composable workflow patterns.**
 
@@ -2139,7 +2139,7 @@ Zypher Agent is a TypeScript library, published on JSR for Deno, that runs a rea
 <sub>TypeScript, Anthropic Claude, OpenAI GPT · Needs Deno, Anthropic or OpenAI API key · env example file · [Repo](https://github.com/corespeed-io/zypher-agent) · [📖 Docs ↗](https://zypher.corespeed.io/docs) · [🌐 Site ↗](https://corespeed.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/zypher-agent/)</sub>
 
 <a name="kimi-agent-sdk"></a>
-### #&#8288;121 [kimi-agent-sdk](https://github.com/moonshotai/kimi-agent-sdk) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (24) · Freshness: recent (57) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 587 · Apache-2.0 · May 2026</sub>
+### #&#8288;121 [kimi-agent-sdk](https://github.com/moonshotai/kimi-agent-sdk) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (24) · Freshness: recent (56) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 587 · Apache-2.0 · May 2026</sub>
 
 **Go, Node.js and Python clients that drive the Kimi CLI agent runtime.**
 
@@ -2175,7 +2175,7 @@ rho is a background agent built on the pi coding agent. It runs a heartbeat daem
 <sub>TypeScript, Any provider configured through pi (rho login) · Needs Node.js 18+, tmux, git, pi coding agent · [Repo](https://github.com/mikeyobrien/rho) · [📖 Docs ↗](https://github.com/mikeyobrien/rho/blob/main/docs/configuration.md) · [🌐 Site ↗](https://rhobot.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rho/)</sub>
 
 <a name="poirot"></a>
-### #&#8288;123 [poirot](https://github.com/hezaohezao/poirot) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: niche (4) · Freshness: recent (79) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 263 · MIT · Jul 2026</sub>
+### #&#8288;123 [poirot](https://github.com/hezaohezao/poirot) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: niche (4) · Freshness: recent (78) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 263 · MIT · Jul 2026</sub>
 
 **LangGraph research agent with five-layer long-term memory and self-evolving skills.**
 
@@ -2229,7 +2229,7 @@ A Cloudflare Workers control plane that receives Claude Managed Agents webhooks 
 <sub>TypeScript, Claude (Anthropic) · Needs Cloudflare Workers Paid plan, Cloudflare D1, Cloudflare KV, Cloudflare R2, Durable Objects, Anthropic API, Docker (terminal deploy) · Docker · [Repo](https://github.com/cloudflare/claude-managed-agents) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-managed-agents/)</sub>
 
 <a name="nanoagent"></a>
-### #&#8288;126 [nanoagent](https://github.com/sanbuphy/nanoagent) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: known (31) · Freshness: quiet (29) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 799 · MIT · Mar 2026</sub>
+### #&#8288;126 [nanoagent](https://github.com/sanbuphy/nanoagent) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: known (31) · Freshness: quiet (28) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 799 · MIT · Mar 2026</sub>
 
 **Single-file Python agent loop with bash, read and write tools.**
 
@@ -2247,7 +2247,7 @@ nanoAgent is a roughly 100-line Python script that runs an OpenAI function-calli
 <sub>Python, OpenAI function-calling models (default example gpt-4o-mini) · Needs OpenAI-compatible API key · [Repo](https://github.com/sanbuphy/nanoagent) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nanoagent/)</sub>
 
 <a name="stockbot-on-groq"></a>
-### #&#8288;127 [stockbot-on-groq](https://github.com/bklieger-groq/stockbot-on-groq) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: popular (51) · Freshness: quiet (2) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Dec 2025</sub>
+### #&#8288;127 [stockbot-on-groq](https://github.com/bklieger-groq/stockbot-on-groq) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: popular (52) · Freshness: quiet (1) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Dec 2025</sub>
 
 **Groq chatbot answering with TradingView widgets via AI SDK generative UI.**
 
