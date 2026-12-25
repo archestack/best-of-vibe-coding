@@ -324,7 +324,7 @@ MockServer mocks, proxies and records HTTP(S) dependencies on a single port, aut
 <sub>no GPU · Docker · Needs Java 17+ (bundled in Docker image) · Models: OpenAI, Anthropic, Gemini, Bedrock, Azure OpenAI · port 1080 · [Repo](https://github.com/mock-server/mockserver-monorepo) · [📖 Docs ↗](https://www.mock-server.com/) · [🌐 Site ↗](https://www.mock-server.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mockserver-monorepo/)</sub>
 
 <a name="ginkgo"></a>
-### #&#8288;19 [ginkgo](https://github.com/onsi/ginkgo) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.1k · MIT · Dec 2026</sub>
+### #&#8288;19 [ginkgo](https://github.com/onsi/ginkgo) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.1k · MIT · Dec 2026</sub>
 
 **BDD-style testing framework for Go with a spec DSL and CLI.**
 
@@ -449,8 +449,26 @@ DeepAudit runs Orchestrator, Recon, Analysis and Verification agents against an 
 
 <sub>GPU optional · Docker + Compose · Needs Docker, PostgreSQL, LLM provider or Ollama · Models: Ollama (Llama3, DeepSeek), cloud LLM APIs · [Repo](https://github.com/lintsinghua/deepaudit) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/deepaudit/)</sub>
 
+<a name="tflint"></a>
+### #&#8288;26 [tflint](https://github.com/terraform-linters/tflint) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · MPL-2.0 · Dec 2026</sub>
+
+**Pluggable linter for Terraform configurations.**
+
+TFLint is a Go command-line linter for Terraform code. The core is a plugin framework, and rules come from rulesets: one for the Terraform language is bundled, and AWS, Azure and Google Cloud rulesets install with `tflint --init`. It catches things like invalid instance types, deprecated syntax and unused declarations, and outputs default, JSON, checkstyle, JUnit, compact or SARIF.
+
+- **+** Plugin rulesets for AWS, Azure and GCP catch provider-specific errors such as invalid instance types
+- **+** Custom rules via your own plugin or Rego policies through the OPA ruleset
+- **+** Output formats include JSON, SARIF, JUnit and checkstyle for CI; a setup-tflint GitHub Action exists
+- **+** Has --fix for automatic fixes, --recursive for multi-directory runs, and a language server mode
+- **−** Cloud provider checks need separate plugins installed through tflint --init
+- **−** Release binaries fall under both MPL 2.0 and BUSL 1.1 because of some terraform package files
+- **−** Cosign signature verification is deprecated in favor of GitHub attestations
+- **−** Not AI-based; rule-driven static checks only, so coverage depends on available rulesets
+
+<sub>no GPU · Docker · Needs GitHub (plugin download via tflint --init) · [Repo](https://github.com/terraform-linters/tflint) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tflint/)</sub>
+
 <a name="testsprite-cli"></a>
-### #&#8288;26 [testsprite-cli](https://github.com/testsprite/testsprite-cli) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;27 [testsprite-cli](https://github.com/testsprite/testsprite-cli) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · Apache-2.0 · Dec 2026</sub>
 
 **CLI that runs cloud end-to-end tests on your app and feeds failures to coding agents.**
 
@@ -468,7 +486,7 @@ Official CLI for the TestSprite testing service. You write test plans as JSON in
 <sub>no GPU · Needs TestSprite cloud account and API key, Node.js 20.19+, 22.13+ or 24+ · [Repo](https://github.com/testsprite/testsprite-cli) · [🌐 Site ↗](https://www.testsprite.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/testsprite-cli/)</sub>
 
 <a name="pr-lens"></a>
-### #&#8288;27 [pr-lens](https://github.com/coldteadotai/pr-lens) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Dec 2026</sub>
+### #&#8288;28 [pr-lens](https://github.com/coldteadotai/pr-lens) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Dec 2026</sub>
 
 **Architecture and data-flow maps for pull requests, posted as a PR comment.**
 
@@ -484,24 +502,6 @@ PR Lens reads a pull request diff and draws the touched components and the calls
 - **−** Map names come from a model and may need pr-lens.yml corrections
 
 <sub>no GPU · Needs GitHub App, GitHub Actions, GitLab CI or Bitbucket Pipelines, LLM provider API key (Action, GitLab, CLI), Node.js / npx · Models: Gemini (default), OpenAI, OpenAI-compatible /chat/completions endpoints · [Repo](https://github.com/coldteadotai/pr-lens) · [▶️ Demo ↗](https://prlens.dev/gallery) · [🌐 Site ↗](https://prlens.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pr-lens/)</sub>
-
-<a name="tflint"></a>
-### #&#8288;28 [tflint](https://github.com/terraform-linters/tflint) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · MPL-2.0 · Dec 2026</sub>
-
-**Pluggable linter for Terraform configurations.**
-
-TFLint is a Go command-line linter for Terraform code. The core is a plugin framework, and rules come from rulesets: one for the Terraform language is bundled, and AWS, Azure and Google Cloud rulesets install with `tflint --init`. It catches things like invalid instance types, deprecated syntax and unused declarations, and outputs default, JSON, checkstyle, JUnit, compact or SARIF.
-
-- **+** Plugin rulesets for AWS, Azure and GCP catch provider-specific errors such as invalid instance types
-- **+** Custom rules via your own plugin or Rego policies through the OPA ruleset
-- **+** Output formats include JSON, SARIF, JUnit and checkstyle for CI; a setup-tflint GitHub Action exists
-- **+** Has --fix for automatic fixes, --recursive for multi-directory runs, and a language server mode
-- **−** Cloud provider checks need separate plugins installed through tflint --init
-- **−** Release binaries fall under both MPL 2.0 and BUSL 1.1 because of some terraform package files
-- **−** Cosign signature verification is deprecated in favor of GitHub attestations
-- **−** Not AI-based; rule-driven static checks only, so coverage depends on available rulesets
-
-<sub>no GPU · Docker · Needs GitHub (plugin download via tflint --init) · [Repo](https://github.com/terraform-linters/tflint) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tflint/)</sub>
 
 <a name="testkube"></a>
 ### #&#8288;29 [testkube](https://github.com/kubeshop/testkube) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · custom license · Dec 2026</sub>
@@ -737,8 +737,26 @@ memlab runs a Puppeteer scenario against a web page, compares V8 heap snapshots 
 
 <sub>no GPU · Needs Node.js 16+, Puppeteer · [Repo](https://github.com/meta/memlab) · [📖 Docs ↗](https://meta.github.io/memlab/docs/intro) · [🌐 Site ↗](https://meta.github.io/memlab) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/memlab/)</sub>
 
+<a name="revdiff"></a>
+### #&#8288;42 [revdiff](https://github.com/umputun/revdiff) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (30) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Dec 2026</sub>
+
+**Terminal diff reviewer that outputs line annotations for AI coding agents.**
+
+revdiff is a Go TUI that shows a file tree and a syntax-highlighted diff for git, Mercurial or Jujutsu repos. You annotate lines or files, and on quit it prints the annotations to stdout. It ships plugins for Claude Code, Codex and pi that open it in a terminal overlay and feed the annotations back to the agent.
+
+- **+** Supports git, Mercurial and Jujutsu, translating HEAD-style refs to hg and jj revsets
+- **+** Also reviews arbitrary files and piped text via --only, --all-files and --stdin
+- **+** Plugins launch it from tmux, Zellij, kitty, wezterm, iTerm2 and others, then return annotations
+- **+** Auto-saves annotations to ~/.config/revdiff/history/ on quit; keybindings and colors are configurable
+- **−** Reviews are manual; it does not generate AI review comments itself
+- **−** Agent plugin overlay requires one of the listed terminals or multiplexers
+- **−** Ghostty and iTerm2 launchers need a Claude Code sandbox exclusion for osascript
+- **−** Blame gutter and commit info popup need Jujutsu 0.27 or newer
+
+<sub>no GPU · Needs git, hg or jj (optional with --only or --stdin) · [Repo](https://github.com/umputun/revdiff) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/revdiff/)</sub>
+
 <a name="alumnium"></a>
-### #&#8288;42 [alumnium](https://github.com/alumnium-hq/alumnium) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Dec 2026</sub>
+### #&#8288;43 [alumnium](https://github.com/alumnium-hq/alumnium) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Dec 2026</sub>
 
 **AI-driven end-to-end test library and MCP server for web and mobile apps.**
 
@@ -755,7 +773,7 @@ Alumnium wraps Selenium, Playwright, Appium or Maestro so tests can be written a
 <sub>Docker · Needs LLM provider API key (OpenAI in examples), Selenium, Playwright, Appium or Maestro · Models: OpenAI · [Repo](https://github.com/alumnium-hq/alumnium) · [📖 Docs ↗](https://alumnium.ai/docs/) · [🌐 Site ↗](https://alumnium.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/alumnium/)</sub>
 
 <a name="anything-analyzer"></a>
-### #&#8288;43 [anything-analyzer](https://github.com/mouseww/anything-analyzer) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;44 [anything-analyzer](https://github.com/mouseww/anything-analyzer) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · Apache-2.0 · Dec 2026</sub>
 
 **Desktop app that captures HTTP traffic and has an LLM reverse-engineer the API.**
 
@@ -771,24 +789,6 @@ Electron app that captures requests from an embedded Chrome browser (CDP) and fr
 - **−** Desktop GUI only; no Docker image or headless server mode is documented
 
 <sub>Needs LLM API key (OpenAI, Anthropic or compatible), Node.js >= 18 and pnpm (source build only) · Models: OpenAI, Anthropic, Custom OpenAI-compatible APIs · [Repo](https://github.com/mouseww/anything-analyzer) · [📖 Docs ↗](https://github.com/Mouseww/anything-analyzer/blob/main/USAGE.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/anything-analyzer/)</sub>
-
-<a name="revdiff"></a>
-### #&#8288;44 [revdiff](https://github.com/umputun/revdiff) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Dec 2026</sub>
-
-**Terminal diff reviewer that outputs line annotations for AI coding agents.**
-
-revdiff is a Go TUI that shows a file tree and a syntax-highlighted diff for git, Mercurial or Jujutsu repos. You annotate lines or files, and on quit it prints the annotations to stdout. It ships plugins for Claude Code, Codex and pi that open it in a terminal overlay and feed the annotations back to the agent.
-
-- **+** Supports git, Mercurial and Jujutsu, translating HEAD-style refs to hg and jj revsets
-- **+** Also reviews arbitrary files and piped text via --only, --all-files and --stdin
-- **+** Plugins launch it from tmux, Zellij, kitty, wezterm, iTerm2 and others, then return annotations
-- **+** Auto-saves annotations to ~/.config/revdiff/history/ on quit; keybindings and colors are configurable
-- **−** Reviews are manual; it does not generate AI review comments itself
-- **−** Agent plugin overlay requires one of the listed terminals or multiplexers
-- **−** Ghostty and iTerm2 launchers need a Claude Code sandbox exclusion for osascript
-- **−** Blame gutter and commit info popup need Jujutsu 0.27 or newer
-
-<sub>no GPU · Needs git, hg or jj (optional with --only or --stdin) · [Repo](https://github.com/umputun/revdiff) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/revdiff/)</sub>
 
 <a name="pinact"></a>
 ### #&#8288;45 [pinact](https://github.com/suzuki-shunsuke/pinact) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (34) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
@@ -1112,7 +1112,7 @@ Sourcery is a GitHub App that reviews pull requests and posts a change summary, 
 <sub>no GPU · Needs GitHub App, OpenAI API, Anthropic API · Models: OpenAI, Anthropic · [Repo](https://github.com/sourcery-ai/sourcery) · [📖 Docs ↗](https://docs.sourcery.ai/) · [🌐 Site ↗](https://sourcery.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sourcery/)</sub>
 
 <a name="mira"></a>
-### #&#8288;63 [mira](https://github.com/miracodeai/mira) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 492 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;63 [mira](https://github.com/miracodeai/mira) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 493 · Apache-2.0 · Dec 2026</sub>
 
 **Self-hosted AI pull request reviewer with a dashboard and codebase index.**
 
