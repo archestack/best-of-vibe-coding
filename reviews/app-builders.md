@@ -358,26 +358,8 @@ MonkeyAI (百智办公) is a self-hostable workbench where team members describe
 
 <sub>TypeScript, Team-configured model services, MCP connectors · Needs External LLM provider, MCP connectors (optional) · [Repo](https://github.com/chaitin/monkeycode) · [▶️ Demo ↗](https://demo.work.baizhi.cloud/) · [📖 Docs ↗](https://work.docs.baizhi.cloud/) · [🌐 Site ↗](https://work.baizhi.cloud/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/monkeycode/)</sub>
 
-<a name="grasp"></a>
-### #&#8288;21 [grasp](https://github.com/cocofhu/grasp) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 359 · MIT · Dec 2026</sub>
-
-**Self-hosted workspace running coding agent CLIs in sandboxes with approval gates.**
-
-Grasp runs coding-agent CLIs (Cursor, Claude Code, Codex, CodeBuddy, Trae, OpenCode, DeepSeek Harness, Kimi Code) in Docker, Kubernetes or E2B sandboxes. Tasks run either as a finite-state-machine workflow on a Vue Flow canvas (clarify, implement, test, human gate, PR) or as a single Solo session. Specs, plans and test results are versioned artifacts, and a Go server with SQLite tracks runs and token cost.
-
-- **+** Workflows are explicit FSM graphs with success, failure and rollback edges and attempt caps
-- **+** Human gates pause runs; reviewers without an account can use one-time share links
-- **+** Wraps eight agent CLIs and three sandbox backends instead of tying to one vendor
-- **+** Tracks token and cost by workflow and model, with versioned artifacts per run
-- **−** Quick start needs a Linux host because services use host networking
-- **−** Requires your own API key or login for the chosen coding tool
-- **−** Release notes require empty databases and volumes, so upgrades may not migrate data
-- **−** Full setup spans several services: server, gateway and sandbox runtime
-
-<sub>Go, Cursor, Claude Code, Codex, CodeBuddy · Needs Docker, Docker Compose, Git, Coding agent CLI credential, Kubernetes or E2B (optional) · Docker · env example file · [Repo](https://github.com/cocofhu/grasp) · [📖 Docs ↗](https://github.com/cocofhu/grasp/blob/main/docs/content/en/guide/quick-start.md) · [🌐 Site ↗](https://www.approving-ai.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/grasp/)</sub>
-
 <a name="open-agents"></a>
-### #&#8288;22 [open-agents](https://github.com/vercel-labs/open-agents) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · MIT · Dec 2026</sub>
+### #&#8288;21 [open-agents](https://github.com/vercel-labs/open-agents) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · MIT · Dec 2026</sub>
 
 **Migration notice and website source for Vercel's former cloud coding agent.**
 
@@ -395,7 +377,7 @@ Open Agents was a Vercel Labs project for running background coding agents in th
 <sub>TypeScript · [Repo](https://github.com/vercel-labs/open-agents) · [▶️ Demo ↗](https://open-agents.dev/) · [📖 Docs ↗](https://eve.dev/docs/getting-started) · [🌐 Site ↗](https://open-agents.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-agents/)</sub>
 
 <a name="open-lovable"></a>
-### #&#8288;23 [open-lovable](https://github.com/firecrawl/open-lovable) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: weak (14) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · MIT · Oct 2026</sub>
+### #&#8288;22 [open-lovable](https://github.com/firecrawl/open-lovable) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · MIT · Oct 2026</sub>
 
 **Chat-driven React app builder that clones sites via Firecrawl and runs code in sandboxes.**
 
@@ -411,6 +393,24 @@ Next.js app where you describe a React app in chat and an LLM generates and edit
 - **−** No Dockerfile or compose file, and no tagged releases
 
 <sub>TypeScript, Gemini, Anthropic, OpenAI, Groq · Needs Firecrawl API, Vercel Sandbox or E2B, Morph (optional) · env example file · [Repo](https://github.com/firecrawl/open-lovable) · [🌐 Site ↗](https://firecrawl.dev/?ref=open-lovable-github) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-lovable/)</sub>
+
+<a name="grasp"></a>
+### #&#8288;23 [grasp](https://github.com/cocofhu/grasp) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 359 · MIT · Dec 2026</sub>
+
+**Self-hosted workspace running coding agent CLIs in sandboxes with approval gates.**
+
+Grasp runs coding-agent CLIs (Cursor, Claude Code, Codex, CodeBuddy, Trae, OpenCode, DeepSeek Harness, Kimi Code) in Docker, Kubernetes or E2B sandboxes. Tasks run either as a finite-state-machine workflow on a Vue Flow canvas (clarify, implement, test, human gate, PR) or as a single Solo session. Specs, plans and test results are versioned artifacts, and a Go server with SQLite tracks runs and token cost.
+
+- **+** Workflows are explicit FSM graphs with success, failure and rollback edges and attempt caps
+- **+** Human gates pause runs; reviewers without an account can use one-time share links
+- **+** Wraps eight agent CLIs and three sandbox backends instead of tying to one vendor
+- **+** Tracks token and cost by workflow and model, with versioned artifacts per run
+- **−** Quick start needs a Linux host because services use host networking
+- **−** Requires your own API key or login for the chosen coding tool
+- **−** Release notes require empty databases and volumes, so upgrades may not migrate data
+- **−** Full setup spans several services: server, gateway and sandbox runtime
+
+<sub>Go, Cursor, Claude Code, Codex, CodeBuddy · Needs Docker, Docker Compose, Git, Coding agent CLI credential, Kubernetes or E2B (optional) · Docker · env example file · [Repo](https://github.com/cocofhu/grasp) · [📖 Docs ↗](https://github.com/cocofhu/grasp/blob/main/docs/content/en/guide/quick-start.md) · [🌐 Site ↗](https://www.approving-ai.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/grasp/)</sub>
 
 <a name="vibesdk"></a>
 ### #&#8288;24 [vibesdk](https://github.com/cloudflare/vibesdk) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (63) · Freshness: active (88) · Maintenance: weak (26) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · MIT · Oct 2026</sub>
@@ -535,7 +535,7 @@ The web client of CodeSandbox, an online IDE for creating, running and sharing w
 <sub>JavaScript · Needs Phoenix API server, Nginx · Docker · ⚠️ .env file committed · [Repo](https://github.com/codesandbox/codesandbox-client) · [📖 Docs ↗](https://codesandbox.io/docs/learn/introduction/overview) · [🌐 Site ↗](https://codesandbox.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codesandbox-client/)</sub>
 
 <a name="lealone"></a>
-### #&#8288;31 [lealone](https://github.com/lealone/lealone) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (47) · Freshness: recent (70) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · custom license · Oct 2026</sub>
+### #&#8288;31 [lealone](https://github.com/lealone/lealone) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (46) · Freshness: recent (70) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · custom license · Oct 2026</sub>
 
 **Java database and service runtime with a built-in LLM agent for prompt-to-app.**
 
@@ -638,7 +638,7 @@ Writer Framework lets you build a web UI in a browser-based visual editor and wr
 <sub>Python · [Repo](https://github.com/writer/writer-framework) · [📖 Docs ↗](https://dev.writer.com/framework/quickstart) · [🌐 Site ↗](https://www.writer.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/writer-framework/)</sub>
 
 <a name="chef"></a>
-### #&#8288;37 [chef](https://github.com/convex/chef) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: popular (59) · Freshness: quiet (26) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Mar 2026</sub>
+### #&#8288;37 [chef](https://github.com/convex/chef) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: popular (59) · Freshness: quiet (25) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Mar 2026</sub>
 
 **Prompt-to-app builder that generates full-stack web apps on a Convex backend.**
 
@@ -656,7 +656,7 @@ Chef is a fork of the bolt.diy stable branch that generates web apps backed by C
 <sub>TypeScript, Anthropic, Google, OpenAI, xAI · Needs Convex (hosted control plane), Convex OAuth application, WorkOS client ID, Node.js via nvm, pnpm · sign-in: WorkOS · [Repo](https://github.com/convex/chef) · [▶️ Demo ↗](https://chef.convex.dev) · [📖 Docs ↗](https://docs.convex.dev/chef) · [🌐 Site ↗](https://chef.convex.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chef/)</sub>
 
 <a name="coding-agent-template"></a>
-### #&#8288;38 [coding-agent-template](https://github.com/vercel-labs/coding-agent-template) <sub>score [20](../README.md#-how-we-rank "Score 20/100. Adoption: known (40) · Freshness: quiet (18) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Feb 2026</sub>
+### #&#8288;38 [coding-agent-template](https://github.com/vercel-labs/coding-agent-template) <sub>score [20](../README.md#-how-we-rank "Score 20/100. Adoption: known (40) · Freshness: quiet (17) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Feb 2026</sub>
 
 **Run Claude Code, Codex and other coding CLIs in Vercel Sandbox.**
 
