@@ -40,7 +40,7 @@ A Next.js 16 template that ships a portable `/clone-website` agent skill. Given 
 <sub>TypeScript, Claude Code (Opus 5.5 recommended), Codex CLI, Cursor, OpenCode · Needs Node.js 24+, AI coding agent with browser access · GitHub template · Docker · [Repo](https://github.com/jcodesmore/ai-website-cloner-template) · [▶️ Demo ↗](https://youtu.be/O669pVZ_qr0) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-website-cloner-template/)</sub>
 
 <a name="wasmer"></a>
-### 🥉 [wasmer](https://github.com/wasmerio/wasmer) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · MIT · Dec 2026</sub>
+### 🥉 [wasmer](https://github.com/wasmerio/wasmer) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · MIT · Dec 2026</sub>
 
 **WebAssembly runtime and CLI for running code in sandboxes.**
 
@@ -57,26 +57,8 @@ Wasmer is a Rust WebAssembly runtime with a CLI that downloads packages from a r
 
 <sub>Rust · [Repo](https://github.com/wasmerio/wasmer) · [▶️ Demo ↗](https://wasmer.sh) · [📖 Docs ↗](https://docs.wasmer.io) · [🌐 Site ↗](https://wasmer.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wasmer/)</sub>
 
-<a name="e2b"></a>
-### #&#8288;4 [e2b](https://github.com/e2b-dev/e2b) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
-
-**SDKs for running AI-generated code in isolated cloud sandboxes.**
-
-E2B provides JavaScript and Python SDKs that start isolated cloud sandboxes and run shell commands inside them. Companion packages add a Code Interpreter (runCode/run_code) and a Desktop SDK for mouse, keyboard and screenshot control. The runtime can be self-hosted with Terraform on AWS, GCP, Azure or a generic Linux machine; the hosted service needs an API key.
-
-- **+** Official JavaScript/TypeScript and Python SDKs with a matching sandbox API
-- **+** Separate Code Interpreter and Desktop SDKs cover code execution and computer use
-- **+** Self-hosting supported on AWS, GCP, Azure and generic Linux via Terraform
-- **+** Apache-2.0 license; cookbook repo has examples for several LLMs and frameworks
-- **−** Hosted use requires an E2B account and API key
-- **−** Self-hosted runtime lives in a separate repo, e2b-dev/runtime
-- **−** README gives no resource requirements, pricing or sandbox limits
-- **−** Provides sandboxes only; agent logic and LLM integration are left to you
-
-<sub>Python · Needs E2B API key (hosted), Terraform (self-hosting) · Docker · [Repo](https://github.com/e2b-dev/e2b) · [📖 Docs ↗](https://e2b.dev/docs) · [🌐 Site ↗](https://e2b.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/e2b/)</sub>
-
 <a name="raea"></a>
-### #&#8288;5 [raea](https://github.com/shinyobjectz/raea) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · custom license · Dec 2026</sub>
+### #&#8288;4 [raea](https://github.com/shinyobjectz/raea) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · custom license · Dec 2026</sub>
 
 **Render video, 3D and games from React and TypeScript on a local GPU.**
 
@@ -92,6 +74,24 @@ raea is a Rust engine with a TypeScript SDK that renders videos, motion graphics
 - **−** Cloud storage, cross-computer search and publishing require paid Pro or Team plans
 
 <sub>TypeScript, Claude, ChatGPT, Kimi, local models · Needs Rust, bun, CMake, Vulkan or DirectX 12 GPU driver, ONNX Runtime · [Repo](https://github.com/shinyobjectz/raea) · [📖 Docs ↗](https://raea.io/learn/) · [🌐 Site ↗](https://raea.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/raea/)</sub>
+
+<a name="e2b"></a>
+### #&#8288;5 [e2b](https://github.com/e2b-dev/e2b) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
+
+**SDKs for running AI-generated code in isolated cloud sandboxes.**
+
+E2B provides JavaScript and Python SDKs that start isolated cloud sandboxes and run shell commands inside them. Companion packages add a Code Interpreter (runCode/run_code) and a Desktop SDK for mouse, keyboard and screenshot control. The runtime can be self-hosted with Terraform on AWS, GCP, Azure or a generic Linux machine; the hosted service needs an API key.
+
+- **+** Official JavaScript/TypeScript and Python SDKs with a matching sandbox API
+- **+** Separate Code Interpreter and Desktop SDKs cover code execution and computer use
+- **+** Self-hosting supported on AWS, GCP, Azure and generic Linux via Terraform
+- **+** Apache-2.0 license; cookbook repo has examples for several LLMs and frameworks
+- **−** Hosted use requires an E2B account and API key
+- **−** Self-hosted runtime lives in a separate repo, e2b-dev/runtime
+- **−** README gives no resource requirements, pricing or sandbox limits
+- **−** Provides sandboxes only; agent logic and LLM integration are left to you
+
+<sub>Python · Needs E2B API key (hosted), Terraform (self-hosting) · Docker · [Repo](https://github.com/e2b-dev/e2b) · [📖 Docs ↗](https://e2b.dev/docs) · [🌐 Site ↗](https://e2b.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/e2b/)</sub>
 
 <a name="open-slide"></a>
 ### #&#8288;6 [open-slide](https://github.com/open-slide/open-slide) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Dec 2026</sub>
@@ -183,7 +183,7 @@ Lowdefy builds web apps from YAML config instead of hand-written React. Pages ar
 <sub>JavaScript · Needs Node.js · [Repo](https://github.com/lowdefy/lowdefy) · [📖 Docs ↗](https://docs.lowdefy.com) · [🌐 Site ↗](https://lowdefy.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lowdefy/)</sub>
 
 <a name="loopforge"></a>
-### #&#8288;11 [loopforge](https://github.com/tencent/loopforge) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · custom license · Dec 2026</sub>
+### #&#8288;11 [loopforge](https://github.com/tencent/loopforge) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · custom license · Dec 2026</sub>
 
 **Runs coding-agent CLIs in sandboxes with repeatable SOP workflows and approvals.**
 
@@ -376,26 +376,8 @@ Open Agents was a Vercel Labs project for running background coding agents in th
 
 <sub>TypeScript · [Repo](https://github.com/vercel-labs/open-agents) · [▶️ Demo ↗](https://open-agents.dev/) · [📖 Docs ↗](https://eve.dev/docs/getting-started) · [🌐 Site ↗](https://open-agents.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-agents/)</sub>
 
-<a name="open-lovable"></a>
-### #&#8288;22 [open-lovable](https://github.com/firecrawl/open-lovable) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · MIT · Oct 2026</sub>
-
-**Chat-driven React app builder that clones sites via Firecrawl and runs code in sandboxes.**
-
-Next.js app where you describe a React app in chat and an LLM generates and edits the code inside a remote sandbox (Vercel Sandbox by default, or E2B). It uses the Firecrawl API to scrape existing sites as reference material. The LLM can be Gemini, Anthropic, OpenAI or Groq, with optional Morph for faster edit application.
-
-- **+** Supports four LLM providers: Gemini, Anthropic, OpenAI and Groq, chosen via env keys
-- **+** Sandbox backend is switchable between Vercel Sandbox and E2B with one variable
-- **+** Setup is clone, install, set .env.local, run pnpm dev on port 3000
-- **+** MIT licensed
-- **−** Requires a Firecrawl API key; it is listed as required
-- **−** Needs a Vercel or E2B account for sandboxes; no local sandbox option documented
-- **−** Described as an example app; no docs on deployment, auth or persistence
-- **−** No Dockerfile or compose file, and no tagged releases
-
-<sub>TypeScript, Gemini, Anthropic, OpenAI, Groq · Needs Firecrawl API, Vercel Sandbox or E2B, Morph (optional) · env example file · [Repo](https://github.com/firecrawl/open-lovable) · [🌐 Site ↗](https://firecrawl.dev/?ref=open-lovable-github) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-lovable/)</sub>
-
 <a name="grasp"></a>
-### #&#8288;23 [grasp](https://github.com/cocofhu/grasp) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 359 · MIT · Dec 2026</sub>
+### #&#8288;22 [grasp](https://github.com/cocofhu/grasp) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 359 · MIT · Dec 2026</sub>
 
 **Self-hosted workspace running coding agent CLIs in sandboxes with approval gates.**
 
@@ -411,6 +393,24 @@ Grasp runs coding-agent CLIs (Cursor, Claude Code, Codex, CodeBuddy, Trae, OpenC
 - **−** Full setup spans several services: server, gateway and sandbox runtime
 
 <sub>Go, Cursor, Claude Code, Codex, CodeBuddy · Needs Docker, Docker Compose, Git, Coding agent CLI credential, Kubernetes or E2B (optional) · Docker · env example file · [Repo](https://github.com/cocofhu/grasp) · [📖 Docs ↗](https://github.com/cocofhu/grasp/blob/main/docs/content/en/guide/quick-start.md) · [🌐 Site ↗](https://www.approving-ai.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/grasp/)</sub>
+
+<a name="open-lovable"></a>
+### #&#8288;23 [open-lovable](https://github.com/firecrawl/open-lovable) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · MIT · Oct 2026</sub>
+
+**Chat-driven React app builder that clones sites via Firecrawl and runs code in sandboxes.**
+
+Next.js app where you describe a React app in chat and an LLM generates and edits the code inside a remote sandbox (Vercel Sandbox by default, or E2B). It uses the Firecrawl API to scrape existing sites as reference material. The LLM can be Gemini, Anthropic, OpenAI or Groq, with optional Morph for faster edit application.
+
+- **+** Supports four LLM providers: Gemini, Anthropic, OpenAI and Groq, chosen via env keys
+- **+** Sandbox backend is switchable between Vercel Sandbox and E2B with one variable
+- **+** Setup is clone, install, set .env.local, run pnpm dev on port 3000
+- **+** MIT licensed
+- **−** Requires a Firecrawl API key; it is listed as required
+- **−** Needs a Vercel or E2B account for sandboxes; no local sandbox option documented
+- **−** Described as an example app; no docs on deployment, auth or persistence
+- **−** No Dockerfile or compose file, and no tagged releases
+
+<sub>TypeScript, Gemini, Anthropic, OpenAI, Groq · Needs Firecrawl API, Vercel Sandbox or E2B, Morph (optional) · env example file · [Repo](https://github.com/firecrawl/open-lovable) · [🌐 Site ↗](https://firecrawl.dev/?ref=open-lovable-github) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-lovable/)</sub>
 
 <a name="vibesdk"></a>
 ### #&#8288;24 [vibesdk](https://github.com/cloudflare/vibesdk) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (63) · Freshness: active (88) · Maintenance: weak (26) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · MIT · Oct 2026</sub>
@@ -431,7 +431,7 @@ Bun and Vite project that runs a coding agent (Cloudflare Think) in a Durable Ob
 <sub>TypeScript, Cloudflare AI Gateway (configured providers) · Needs Cloudflare account with Workers Paid plan, Cloudflare AI Gateway, D1, model provider API key, custom domain with wildcard DNS · [Repo](https://github.com/cloudflare/vibesdk) · [▶️ Demo ↗](https://build.cloudflare.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vibesdk/)</sub>
 
 <a name="runtm"></a>
-### #&#8288;25 [runtm](https://github.com/runtm-ai/runtm) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 307 · custom license · Dec 2026</sub>
+### #&#8288;25 [runtm](https://github.com/runtm-ai/runtm) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 308 · custom license · Dec 2026</sub>
 
 **Local sandboxes for coding agents that deploy to HTTPS.**
 
@@ -535,7 +535,7 @@ The web client of CodeSandbox, an online IDE for creating, running and sharing w
 <sub>JavaScript · Needs Phoenix API server, Nginx · Docker · ⚠️ .env file committed · [Repo](https://github.com/codesandbox/codesandbox-client) · [📖 Docs ↗](https://codesandbox.io/docs/learn/introduction/overview) · [🌐 Site ↗](https://codesandbox.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codesandbox-client/)</sub>
 
 <a name="lealone"></a>
-### #&#8288;31 [lealone](https://github.com/lealone/lealone) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (46) · Freshness: recent (70) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · custom license · Oct 2026</sub>
+### #&#8288;31 [lealone](https://github.com/lealone/lealone) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (46) · Freshness: recent (70) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · custom license · Oct 2026</sub>
 
 **Java database and service runtime with a built-in LLM agent for prompt-to-app.**
 
