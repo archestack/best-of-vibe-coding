@@ -233,26 +233,8 @@ Andesine is a team content workspace with a real-time Markdown editor, structure
 
 <sub>TypeScript · env example file · [Repo](https://github.com/vriteio/andesine) · [📖 Docs ↗](https://andesine.app/docs) · [🌐 Site ↗](https://andesine.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/andesine/)</sub>
 
-<a name="form-builder"></a>
-### #&#8288;14 [form-builder](https://github.com/shadcn-labs/form-builder) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Dec 2026</sub>
-
-**Visual playground that generates shadcn form code with Zod validation.**
-
-Next.js app where you assemble a form from field types and get generated React Hook Form or TanStack Form code with Zod validation. It also publishes extra form components (phone input, multi select, credit card, signature pad) and templates as a shadcn registry, installable with `npx shadcn@latest add`. The README does not describe any AI features.
-
-- **+** Generates code for either React Hook Form or TanStack Form
-- **+** Components install through the shadcn CLI into Radix and Base UI projects
-- **+** Field types are one module each, so adding a new one is contained
-- **+** Registry dependencies are checked against imports by a test
-- **−** No AI functionality described, so it is a loose fit for this list
-- **−** Tied to React, Next.js, Tailwind and shadcn/ui
-- **−** No tagged releases
-- **−** Submission example posts to /api/form-submit, with no backend described
-
-<sub>TypeScript · Needs Node.js, pnpm, Next.js, Zod, Tailwind CSS, shadcn/ui · [Repo](https://github.com/shadcn-labs/form-builder) · [▶️ Demo ↗](https://www.shadcn-form.com/) · [📖 Docs ↗](https://www.shadcn-form.com/components) · [🌐 Site ↗](https://www.shadcn-form.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/form-builder/)</sub>
-
 <a name="livecodes"></a>
-### #&#8288;15 [livecodes](https://github.com/live-codes/livecodes) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (42) · Freshness: active (96) · Maintenance: fair (58) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Nov 2026</sub>
+### #&#8288;14 [livecodes](https://github.com/live-codes/livecodes) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (42) · Freshness: active (96) · Maintenance: fair (58) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Nov 2026</sub>
 
 **Browser-based code playground supporting 90+ languages, embeddable via an SDK.**
 
@@ -270,7 +252,7 @@ LiveCodes is a client-side code playground that compiles and runs React, Vue, Sv
 <sub>TypeScript · Needs static file server · Docker · [Repo](https://github.com/live-codes/livecodes) · [▶️ Demo ↗](https://livecodes.io) · [📖 Docs ↗](https://livecodes.io/docs) · [🌐 Site ↗](https://livecodes.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/livecodes/)</sub>
 
 <a name="giselle"></a>
-### #&#8288;16 [giselle](https://github.com/giselles-ai/giselle) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (18) · Freshness: active (95) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 565 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;15 [giselle](https://github.com/giselles-ai/giselle) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (18) · Freshness: active (95) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 565 · Apache-2.0 · Dec 2026</sub>
 
 **Drag-and-drop canvas for chaining OpenAI, Anthropic and Google models into workflows.**
 
@@ -286,6 +268,24 @@ Giselle is a TypeScript app with a visual node editor for building AI agents tha
 - **−** Requires at least one paid provider API key; no local model support listed
 
 <sub>TypeScript, OpenAI, Anthropic, Google AI · Needs Node.js, pnpm, OpenAI, Anthropic or Google AI API key · [Repo](https://github.com/giselles-ai/giselle) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/giselle/)</sub>
+
+<a name="form-builder"></a>
+### #&#8288;16 [form-builder](https://github.com/shadcn-labs/form-builder) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Dec 2026</sub>
+
+**Visual playground that generates shadcn form code with Zod validation.**
+
+Next.js app where you assemble a form from field types and get generated React Hook Form or TanStack Form code with Zod validation. It also publishes extra form components (phone input, multi select, credit card, signature pad) and templates as a shadcn registry, installable with `npx shadcn@latest add`. The README does not describe any AI features.
+
+- **+** Generates code for either React Hook Form or TanStack Form
+- **+** Components install through the shadcn CLI into Radix and Base UI projects
+- **+** Field types are one module each, so adding a new one is contained
+- **+** Registry dependencies are checked against imports by a test
+- **−** No AI functionality described, so it is a loose fit for this list
+- **−** Tied to React, Next.js, Tailwind and shadcn/ui
+- **−** No tagged releases
+- **−** Submission example posts to /api/form-submit, with no backend described
+
+<sub>TypeScript · Needs Node.js, pnpm, Next.js, Zod, Tailwind CSS, shadcn/ui · [Repo](https://github.com/shadcn-labs/form-builder) · [▶️ Demo ↗](https://www.shadcn-form.com/) · [📖 Docs ↗](https://www.shadcn-form.com/components) · [🌐 Site ↗](https://www.shadcn-form.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/form-builder/)</sub>
 
 <a name="plate-playground-template"></a>
 ### #&#8288;17 [plate-playground-template](https://github.com/udecode/plate-playground-template) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 244 · MIT · Dec 2026</sub>
