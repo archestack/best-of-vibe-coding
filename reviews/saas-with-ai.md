@@ -41,7 +41,7 @@ Twenty is a CRM built on NestJS, React, PostgreSQL and Redis (BullMQ for jobs). 
 <sub>TypeScript · Needs PostgreSQL, Redis · [Repo](https://github.com/twentyhq/twenty) · [📖 Docs ↗](https://docs.twenty.com) · [🌐 Site ↗](https://twenty.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/twenty/)</sub>
 
 <a name="astryx"></a>
-### 🥉 [astryx](https://github.com/meta/astryx) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 37k · MIT · Dec 2026</sub>
+### 🥉 [astryx](https://github.com/meta/astryx) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 38k · MIT · Dec 2026</sub>
 
 **React 19 design system with 150+ components, themes and a CLI for agents.**
 
@@ -202,8 +202,25 @@ Next.js is a React framework for building full-stack web applications, extending
 
 <sub>JavaScript · Needs React · [Repo](https://github.com/vercel/next.js) · [📖 Docs ↗](https://nextjs.org/docs) · [🌐 Site ↗](https://nextjs.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/next-js/)</sub>
 
+<a name="wails"></a>
+### #&#8288;12 [wails](https://github.com/wailsapp/wails) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 37k · MIT · Dec 2026</sub>
+
+**Framework for building desktop apps with a Go backend and web frontend.**
+
+Wails packages Go code and an HTML/JS/CSS frontend into a single desktop binary, using the operating system's native webview instead of an embedded browser. A CLI handles project creation, compilation and bundling, and Go methods can be called from JavaScript with generated TypeScript definitions. It has no AI features; it is a general desktop app framework and fits this list only loosely.
+
+- **+** Uses native rendering engines, so no bundled browser as in Electron
+- **+** Auto-generated TypeScript definitions for Go structs and methods
+- **+** Works with any frontend stack, with pre-built project templates
+- **+** Native dialogs, menus, dark/light mode and window translucency effects
+- **−** No AI, model or agent functionality; off-topic for this list
+- **−** Backend must be written in Go
+- **−** Two active versions (v2 and v3) with separate install paths and docs
+
+<sub>Go · Needs Go toolchain · [Repo](https://github.com/wailsapp/wails) · [📖 Docs ↗](https://v2.wails.io/) · [🌐 Site ↗](https://wails.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wails/)</sub>
+
 <a name="sink"></a>
-### #&#8288;12 [sink](https://github.com/miantiao-me/sink) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;13 [sink](https://github.com/miantiao-me/sink) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · AGPL-3.0 · Dec 2026</sub>
 
 **Link shortener with analytics that runs on Cloudflare Workers.**
 
@@ -221,7 +238,7 @@ Sink is a Nuxt 4 link shortener deployed to Cloudflare Workers. Links live in D1
 <sub>TypeScript, Cloudflare Workers AI (optional) · Needs Cloudflare Workers, Cloudflare D1, Cloudflare Workers KV, Cloudflare Workers Analytics Engine, Cloudflare R2 (optional), Cloudflare Workers AI (optional) · env example file · [Repo](https://github.com/miantiao-me/sink) · [▶️ Demo ↗](https://sink.cool/dashboard) · [📖 Docs ↗](https://docs.sink.cool) · [🌐 Site ↗](https://sink.cool) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sink/)</sub>
 
 <a name="dotnet-starter-kit"></a>
-### #&#8288;13 [dotnet-starter-kit](https://github.com/fullstackhero/dotnet-starter-kit) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · MIT · Dec 2026</sub>
+### #&#8288;14 [dotnet-starter-kit](https://github.com/fullstackhero/dotnet-starter-kit) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · MIT · Dec 2026</sub>
 
 **.NET 10 multi-tenant SaaS starter with two React 19 front-ends.**
 
@@ -238,25 +255,8 @@ A modular .NET 10 monolith using vertical slices, Minimal APIs, Mediator CQRS an
 
 <sub>C# · Needs PostgreSQL, Valkey, RustFS (S3-compatible), Docker, .NET 10 SDK, Node.js · GitHub template · [Repo](https://github.com/fullstackhero/dotnet-starter-kit) · [📖 Docs ↗](https://fullstackhero.net/docs/getting-started/introduction/) · [🌐 Site ↗](https://fullstackhero.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dotnet-starter-kit/)</sub>
 
-<a name="wails"></a>
-### #&#8288;14 [wails](https://github.com/wailsapp/wails) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 37k · MIT · Dec 2026</sub>
-
-**Framework for building desktop apps with a Go backend and web frontend.**
-
-Wails packages Go code and an HTML/JS/CSS frontend into a single desktop binary, using the operating system's native webview instead of an embedded browser. A CLI handles project creation, compilation and bundling, and Go methods can be called from JavaScript with generated TypeScript definitions. It has no AI features; it is a general desktop app framework and fits this list only loosely.
-
-- **+** Uses native rendering engines, so no bundled browser as in Electron
-- **+** Auto-generated TypeScript definitions for Go structs and methods
-- **+** Works with any frontend stack, with pre-built project templates
-- **+** Native dialogs, menus, dark/light mode and window translucency effects
-- **−** No AI, model or agent functionality; off-topic for this list
-- **−** Backend must be written in Go
-- **−** Two active versions (v2 and v3) with separate install paths and docs
-
-<sub>Go · Needs Go toolchain · [Repo](https://github.com/wailsapp/wails) · [📖 Docs ↗](https://v2.wails.io/) · [🌐 Site ↗](https://wails.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wails/)</sub>
-
 <a name="react-admin"></a>
-### #&#8288;15 [react-admin](https://github.com/marmelab/react-admin) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · MIT · Dec 2026</sub>
+### #&#8288;15 [react-admin](https://github.com/marmelab/react-admin) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · MIT · Dec 2026</sub>
 
 **React framework for CRUD admin apps on top of REST or GraphQL APIs.**
 
@@ -594,7 +594,7 @@ Hackathon Starter is an Express and MongoDB web app template with local, passkey
 <sub>JavaScript, LangChain, Groq, Hugging Face, GPT-OSS · Needs MongoDB, Node.js LTS 24, SMTP provider · env example file · sign-in: Passport · [Repo](https://github.com/sahat/hackathon-starter) · [▶️ Demo ↗](https://hackathon-starter-1.ydftech.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hackathon-starter/)</sub>
 
 <a name="laravel-starter"></a>
-### #&#8288;34 [laravel-starter](https://github.com/nasirkhan/laravel-starter) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · GPL-3.0 · Nov 2026</sub>
+### #&#8288;34 [laravel-starter](https://github.com/nasirkhan/laravel-starter) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · GPL-3.0 · Dec 2026</sub>
 
 **Modular Laravel 13 starter with auth, roles, admin backend and posts module.**
 
@@ -665,7 +665,7 @@ Static admin dashboard template on CoreUI's Bootstrap 5 component library, with 
 <sub>HTML · Needs Node.js, npm · [Repo](https://github.com/coreui/coreui-free-bootstrap-admin-template) · [📖 Docs ↗](https://coreui.io/bootstrap/docs/templates/installation/) · [🌐 Site ↗](https://coreui.io/product/free-bootstrap-admin-template/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/coreui-free-bootstrap-admin-template/)</sub>
 
 <a name="exact"></a>
-### #&#8288;38 [exact](https://github.com/expo/exact) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Dec 2026</sub>
+### #&#8288;38 [exact](https://github.com/expo/exact) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Dec 2026</sub>
 
 **Cross-platform app runtime with a declarative UI language and agent test driver.**
 
@@ -881,7 +881,7 @@ Front-end admin console built on Vite, Vue 3, Ant Design Vue 4 and TypeScript. I
 <sub>TypeScript · Needs nest-admin backend API · Docker · ⚠️ .env file committed · [Repo](https://github.com/buqiyuan/vue3-antdv-admin) · [▶️ Demo ↗](https://vue3-antdv-admin.pages.dev/) · [📖 Docs ↗](https://buqiyuan.github.io/vue3-antdv-admin-docs/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vue3-antdv-admin/)</sub>
 
 <a name="fastapiadmin"></a>
-### #&#8288;50 [fastapiadmin](https://github.com/fastapiadmin/fastapiadmin) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Dec 2026</sub>
+### #&#8288;50 [fastapiadmin](https://github.com/fastapiadmin/fastapiadmin) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Dec 2026</sub>
 
 **Admin backend and web/mobile frontend on FastAPI and Vue 3 with RBAC and code generator.**
 
@@ -1077,7 +1077,7 @@ Scaffold-ETH 2 is a CLI (npx create-eth@latest) that generates a dapp project wi
 <sub>TypeScript · Needs Node >= 22.13.0, Yarn, Git, Foundry or Hardhat · GitHub template · [Repo](https://github.com/scaffold-eth/scaffold-eth-2) · [📖 Docs ↗](https://docs.scaffoldeth.io) · [🌐 Site ↗](https://scaffoldeth.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/scaffold-eth-2/)</sub>
 
 <a name="shadcn-dashboard-landing-template"></a>
-### #&#8288;61 [shadcn-dashboard-landing-template](https://github.com/shadcnstore/shadcn-dashboard-landing-template) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
+### #&#8288;61 [shadcn-dashboard-landing-template](https://github.com/shadcnstore/shadcn-dashboard-landing-template) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
 
 **Admin dashboard and landing page template in Vite and Next.js with shadcn/ui.**
 
@@ -1293,7 +1293,7 @@ A GitHub template for SaaS apps split into three Cloudflare Workers (Astro marke
 <sub>TypeScript · Needs Cloudflare Workers, Neon PostgreSQL, Bun, Resend, Stripe (optional), Terraform · GitHub template · ⚠️ .env file committed · [Repo](https://github.com/kriasoft/react-starter-kit) · [📖 Docs ↗](https://reactstarter.com/getting-started/) · [🌐 Site ↗](https://reactstarter.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/react-starter-kit/)</sub>
 
 <a name="vue-admin-better"></a>
-### #&#8288;73 [vue-admin-better](https://github.com/zxwk1998/vue-admin-better) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Dec 2026</sub>
+### #&#8288;73 [vue-admin-better](https://github.com/zxwk1998/vue-admin-better) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Dec 2026</sub>
 
 **Vue 2 and Element UI admin dashboard template with RBAC and JWT.**
 
@@ -1311,7 +1311,7 @@ Front-end admin template built on Vue 2 and Element UI, with 40+ example pages, 
 <sub>Vue · Needs Node.js, pnpm · [Repo](https://github.com/zxwk1998/vue-admin-better) · [▶️ Demo ↗](https://zxwk1998.github.io/vue-admin-better/) · [🌐 Site ↗](https://vuejs-core.cn/vue-admin-better) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vue-admin-better/)</sub>
 
 <a name="semi-design"></a>
-### #&#8288;74 [semi-design](https://github.com/douyinfe/semi-design) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (83) · Freshness: active (82) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · custom license · Dec 2026</sub>
+### #&#8288;74 [semi-design](https://github.com/douyinfe/semi-design) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (83) · Freshness: active (81) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · custom license · Dec 2026</sub>
 
 **React UI component library with Figma design-to-code and theming tokens.**
 
@@ -1525,7 +1525,7 @@ Template for new React Native apps on Expo SDK 58, React 19.3 and React Native 0
 <sub>TypeScript · Needs Node 24+, npm 11+, Expo CLI, EAS CLI, Expo account, Maestro CLI (E2E), Xcode or Android Studio (E2E) · GitHub template · [Repo](https://github.com/wataru-maeda/react-native-boilerplate) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/react-native-boilerplate/)</sub>
 
 <a name="fastapi-react-admin"></a>
-### #&#8288;86 [fastapi-react-admin](https://github.com/yile2020/fastapi-react-admin) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 246 · MIT · Dec 2026</sub>
+### #&#8288;86 [fastapi-react-admin](https://github.com/yile2020/fastapi-react-admin) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 246 · MIT · Dec 2026</sub>
 
 **Admin console starter with row-level permissions, approvals and an AI assistant.**
 
@@ -1614,7 +1614,7 @@ Pagoda is a Go starter kit, not a framework, for server-rendered web apps. It co
 <sub>Go · Needs Go, SQLite, Tailwind CSS CLI (optional), Air (optional) · GitHub template · [Repo](https://github.com/mikestefanello/pagoda) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pagoda/)</sub>
 
 <a name="cove"></a>
-### #&#8288;91 [cove](https://github.com/mugnavo/cove) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (42) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Unlicense · Dec 2026</sub>
+### #&#8288;91 [cove](https://github.com/mugnavo/cove) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (42) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Unlicense · Dec 2026</sub>
 
 **TanStack Start starter with Drizzle, Postgres and Better Auth.**
 
@@ -1952,7 +1952,7 @@ Desktop app starter that wires Electron, React 19, Vite, Tailwind and shadcn/ui 
 <sub>TypeScript · Needs electron-conveyor, Node.js · [Repo](https://github.com/guasam/electron-react-app) · [📖 Docs ↗](https://github.com/guasam/electron-conveyor) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/electron-react-app/)</sub>
 
 <a name="shadcndashboard"></a>
-### #&#8288;110 [shadcndashboard](https://github.com/shadcndashboard/shadcndashboard) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 570 · MIT · Dec 2026</sub>
+### #&#8288;110 [shadcndashboard](https://github.com/shadcndashboard/shadcndashboard) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 571 · MIT · Dec 2026</sub>
 
 **React and Vite admin dashboard template using Shadcn UI and Tailwind v4.**
 
@@ -1970,7 +1970,7 @@ A front-end admin dashboard template built with React 19, Vite, TypeScript, Shad
 <sub>TypeScript · Needs Node.js 18, 20 or 22+, npm · Docker · [Repo](https://github.com/shadcndashboard/shadcndashboard) · [▶️ Demo ↗](https://shadcndashboard-demo.vercel.app) · [📖 Docs ↗](https://shadcndashboard.dev/docs) · [🌐 Site ↗](https://shadcndashboard.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shadcndashboard/)</sub>
 
 <a name="refine"></a>
-### #&#8288;111 [refine](https://github.com/refinedev/refine) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: widely used (95) · Freshness: active (89) · Maintenance: weak (12) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 36k · MIT · Sep 2026</sub>
+### #&#8288;111 [refine](https://github.com/refinedev/refine) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: widely used (95) · Freshness: active (88) · Maintenance: weak (12) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 36k · MIT · Sep 2026</sub>
 
 **Headless React framework for admin panels, dashboards and internal tools.**
 
@@ -1988,7 +1988,7 @@ Refine Core is a React meta-framework that supplies hooks and components for the
 <sub>TypeScript · Needs Node.js, React, a backend API (REST, GraphQL, Supabase, etc.) · [Repo](https://github.com/refinedev/refine) · [▶️ Demo ↗](https://refine.dev/core/?playground=true) · [📖 Docs ↗](https://refine.dev/core/docs/) · [🌐 Site ↗](https://refine.dev/core/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/refine/)</sub>
 
 <a name="shadcn-admin"></a>
-### #&#8288;112 [shadcn-admin](https://github.com/satnaing/shadcn-admin) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: widely used (88) · Freshness: active (81) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Dec 2026</sub>
+### #&#8288;112 [shadcn-admin](https://github.com/satnaing/shadcn-admin) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: widely used (88) · Freshness: active (80) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Dec 2026</sub>
 
 **Vite and shadcn/ui admin dashboard with 10+ pages and RTL support.**
 
@@ -2400,26 +2400,8 @@ AutoForm is a TypeScript library that takes an existing validation schema and re
 
 <sub>TypeScript · Needs React, react-hook-form or @tanstack/react-form, zod, yup or joi · [Repo](https://github.com/vantezzen/autoform) · [📖 Docs ↗](https://autoform.vantezzen.io/docs) · [🌐 Site ↗](https://autoform.vantezzen.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/autoform/)</sub>
 
-<a name="authkit"></a>
-### #&#8288;135 [authkit](https://github.com/workos/authkit) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (61) · Freshness: active (94) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Sep 2026</sub>
-
-**Example Next.js app for WorkOS AuthKit, with hosted and custom sign-in UI.**
-
-Example Next.js app showing two ways to add WorkOS User Management authentication: redirecting to AuthKit's hosted, themeable UI, or building your own sign-in screens against the headless APIs. The custom UI examples cover Google, Microsoft and GitHub OAuth plus SSO callbacks. It requires a WorkOS account and API credentials to run.
-
-- **+** Covers both hosted UI and headless custom UI approaches in one repo
-- **+** Includes OAuth callbacks for Google, Microsoft and GitHub, plus SSO
-- **+** Hosted UI can move to a custom domain such as auth.yourapp.com
-- **+** MIT licensed, runs locally with npm install and npm run dev
-- **−** Requires a WorkOS account; auth is handled by a proprietary hosted service
-- **−** Example code only, with no billing, database or AI features
-- **−** Redirect URLs must be added manually in the WorkOS dashboard
-- **−** No tagged releases
-
-<sub>TypeScript · Needs WorkOS account, WorkOS Client ID and API key, Node.js and npm · env example file · sign-in: WorkOS · [Repo](https://github.com/workos/authkit) · [📖 Docs ↗](https://workos.com/docs/user-management) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/authkit/)</sub>
-
 <a name="square-ui"></a>
-### #&#8288;136 [square-ui](https://github.com/zerostaticthemes/square-ui) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (74) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · custom license · Sep 2026</sub>
+### #&#8288;135 [square-ui](https://github.com/zerostaticthemes/square-ui) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (74) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · custom license · Sep 2026</sub>
 
 **Next.js and shadcn/ui admin dashboard templates in Radix and Base UI variants.**
 
@@ -2436,8 +2418,44 @@ Square UI is a collection of free admin templates built with Next.js, TypeScript
 
 <sub>TypeScript · Needs Next.js, Tailwind CSS, shadcn/ui · [Repo](https://github.com/zerostaticthemes/square-ui) · [▶️ Demo ↗](https://square-ui-chat.vercel.app) · [🌐 Site ↗](https://square.lndevui.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/square-ui/)</sub>
 
+<a name="authkit"></a>
+### #&#8288;136 [authkit](https://github.com/workos/authkit) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (61) · Freshness: active (94) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Sep 2026</sub>
+
+**Example Next.js app for WorkOS AuthKit, with hosted and custom sign-in UI.**
+
+Example Next.js app showing two ways to add WorkOS User Management authentication: redirecting to AuthKit's hosted, themeable UI, or building your own sign-in screens against the headless APIs. The custom UI examples cover Google, Microsoft and GitHub OAuth plus SSO callbacks. It requires a WorkOS account and API credentials to run.
+
+- **+** Covers both hosted UI and headless custom UI approaches in one repo
+- **+** Includes OAuth callbacks for Google, Microsoft and GitHub, plus SSO
+- **+** Hosted UI can move to a custom domain such as auth.yourapp.com
+- **+** MIT licensed, runs locally with npm install and npm run dev
+- **−** Requires a WorkOS account; auth is handled by a proprietary hosted service
+- **−** Example code only, with no billing, database or AI features
+- **−** Redirect URLs must be added manually in the WorkOS dashboard
+- **−** No tagged releases
+
+<sub>TypeScript · Needs WorkOS account, WorkOS Client ID and API key, Node.js and npm · env example file · sign-in: WorkOS · [Repo](https://github.com/workos/authkit) · [📖 Docs ↗](https://workos.com/docs/user-management) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/authkit/)</sub>
+
+<a name="b2b-saaskit"></a>
+### #&#8288;137 [b2b-saaskit](https://github.com/fogbender/b2b-saaskit) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 684 · MIT · Dec 2026</sub>
+
+**Astro and React starter for B2B SaaS with organizations, auth and Postgres.**
+
+A TypeScript starter for SaaS products where the customer is a team. It ships a working example app, Prompts with Friends, built on Astro, React, Tailwind, tRPC and Drizzle ORM. Auth, database and secrets rely on PropelAuth, Supabase Postgres and Doppler, with Stripe, PostHog, Fogbender and Vercel optional.
+
+- **+** Full example app with organizations and team invites, not an empty scaffold
+- **+** Typed stack: tRPC, Zod, TanStack Query and Drizzle migrations
+- **+** Per-route choice of SSG or SSR through Astro prerender setting
+- **+** Third-party services all have free starter plans, per the README
+- **−** Requires PropelAuth, Supabase and Doppler accounts; no self-hosted path described
+- **−** Deployment guide targets Vercel only
+- **−** No Docker or compose files
+- **−** AI is only the example app's GPT prompt sharing, no model integration provided
+
+<sub>TypeScript · Needs Doppler, Supabase (Postgres), PropelAuth, Stripe (optional), Vercel (optional), Fogbender (optional), PostHog (optional) · ⚠️ .env file committed · [Repo](https://github.com/fogbender/b2b-saaskit) · [▶️ Demo ↗](https://PromptsWithFriends.com) · [📖 Docs ↗](http://promptswithfriends.com/setup) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/b2b-saaskit/)</sub>
+
 <a name="startup-nextjs"></a>
-### #&#8288;137 [startup-nextjs](https://github.com/nextjstemplates/startup-nextjs) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (45) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Dec 2026</sub>
+### #&#8288;138 [startup-nextjs](https://github.com/nextjstemplates/startup-nextjs) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (45) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Dec 2026</sub>
 
 **Next.js and Tailwind landing page template for startup and SaaS sites.**
 
@@ -2455,7 +2473,7 @@ A free Next.js 16 and Tailwind CSS v4 website template in TypeScript, with stand
 <sub>TypeScript · GitHub template · [Repo](https://github.com/nextjstemplates/startup-nextjs) · [▶️ Demo ↗](https://startup.nextjstemplates.com/) · [📖 Docs ↗](https://nextjstemplates.com/docs) · [🌐 Site ↗](https://nextjstemplates.com/templates/startup) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/startup-nextjs/)</sub>
 
 <a name="nextarter-chakra"></a>
-### #&#8288;138 [nextarter-chakra](https://github.com/agustinusnathaniel/nextarter-chakra) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (31) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 836 · MIT · Dec 2026</sub>
+### #&#8288;139 [nextarter-chakra](https://github.com/agustinusnathaniel/nextarter-chakra) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (31) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 836 · MIT · Dec 2026</sub>
 
 **Next.js 16 starter with Chakra UI v3, TypeScript, Biome and Playwright.**
 
@@ -2473,7 +2491,7 @@ A Next.js App Router template with Chakra UI v3, Emotion, next-themes and TypeSc
 <sub>TypeScript · GitHub template · [Repo](https://github.com/agustinusnathaniel/nextarter-chakra) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nextarter-chakra/)</sub>
 
 <a name="claude-directory"></a>
-### #&#8288;139 [claude-directory](https://github.com/pulkitxm/claude-directory) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 704 · custom license · Nov 2026</sub>
+### #&#8288;140 [claude-directory](https://github.com/pulkitxm/claude-directory) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 704 · custom license · Nov 2026</sub>
 
 **145 front-end UI experiments: landing pages, heroes, shaders, design systems.**
 
@@ -2491,7 +2509,7 @@ A repository of 145 standalone UI experiments grouped into nine folders: landing
 <sub>CSS · [Repo](https://github.com/pulkitxm/claude-directory) · [▶️ Demo ↗](https://claude-directory.pulkitxm.com/) · [🌐 Site ↗](https://pulkit.page/claude-directory/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-directory/)</sub>
 
 <a name="skyve"></a>
-### #&#8288;140 [skyve](https://github.com/skyvers/skyve) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 501 · LGPL-2.1 · Dec 2026</sub>
+### #&#8288;141 [skyve](https://github.com/skyvers/skyve) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 501 · LGPL-2.1 · Dec 2026</sub>
 
 **Java low-code framework that builds enterprise apps from XML metadata.**
 
@@ -2509,7 +2527,7 @@ Skyve is a Java framework where applications are declared as XML metadata (modul
 <sub>Java · Needs Java 11+ JDK, Maven, WildFly 20+, MySQL, MariaDB, PostgreSQL, SQL Server or H2 · [Repo](https://github.com/skyvers/skyve) · [📖 Docs ↗](https://github.com/skyvers/skyve-dev-guide) · [🌐 Site ↗](https://skyve.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/skyve/)</sub>
 
 <a name="orange"></a>
-### #&#8288;141 [orange](https://github.com/yluiop123/orange) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 495 · MIT · Nov 2026</sub>
+### #&#8288;142 [orange](https://github.com/yluiop123/orange) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 495 · MIT · Nov 2026</sub>
 
 **Admin console reference with React, Vue, Angular frontends and six backends.**
 
@@ -2527,7 +2545,7 @@ Orange is a permission-first admin console implemented three times on the fronte
 <sub>TypeScript · Needs PostgreSQL, MySQL, MariaDB, SQLite, Node.js, pnpm · [Repo](https://github.com/yluiop123/orange) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/orange/)</sub>
 
 <a name="papermark"></a>
-### #&#8288;142 [papermark](https://github.com/papermark/papermark) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: widely used (81) · Freshness: recent (76) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.6k · custom license · Aug 2026</sub>
+### #&#8288;143 [papermark](https://github.com/papermark/papermark) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: widely used (81) · Freshness: recent (75) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.6k · custom license · Aug 2026</sub>
 
 **Document sharing with tracked links, custom domains and analytics, like DocSend.**
 
@@ -2545,7 +2563,7 @@ Papermark is a Next.js and TypeScript app for sharing documents through custom l
 <sub>TypeScript · Needs Node.js >= 18.17.0, PostgreSQL, AWS S3 or Vercel Blob, Resend, Tinybird, Stripe · env example file · sign-in: Auth.js · [Repo](https://github.com/papermark/papermark) · [🌐 Site ↗](https://www.papermark.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/papermark/)</sub>
 
 <a name="ai-fullstack-saas-boilerplate"></a>
-### #&#8288;143 [AI-Fullstack-SaaS-Boilerplate](https://github.com/alan345/ai-fullstack-saas-boilerplate) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (43) · Freshness: recent (70) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Dec 2026</sub>
+### #&#8288;144 [AI-Fullstack-SaaS-Boilerplate](https://github.com/alan345/ai-fullstack-saas-boilerplate) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (43) · Freshness: recent (70) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Dec 2026</sub>
 
 **Fastify, tRPC and React SaaS base with Better Auth and SSE chat.**
 
@@ -2563,7 +2581,7 @@ A pnpm monorepo: a Fastify server with tRPC routers on port 2022, Drizzle over P
 <sub>TypeScript, openai · Needs postgres, openai-api-key · env example file · [Repo](https://github.com/alan345/ai-fullstack-saas-boilerplate) · [▶️ Demo ↗](https://fsb-client.onrender.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ai-fullstack-saas-boilerplate/)</sub>
 
 <a name="typescript-nextjs-starter"></a>
-### #&#8288;144 [typescript-nextjs-starter](https://github.com/jpedroschmitz/typescript-nextjs-starter) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (42) · Freshness: active (87) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Dec 2026</sub>
+### #&#8288;145 [typescript-nextjs-starter](https://github.com/jpedroschmitz/typescript-nextjs-starter) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (42) · Freshness: active (87) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Dec 2026</sub>
 
 **Next.js 16 and TypeScript starter with linting, commit hooks and typed env vars.**
 
@@ -2581,7 +2599,7 @@ A project template for Next.js 16 (App Router) with React 19 and TypeScript, ins
 <sub>TypeScript · Needs Node.js >= 24, pnpm 10 · GitHub template · [Repo](https://github.com/jpedroschmitz/typescript-nextjs-starter) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/typescript-nextjs-starter/)</sub>
 
 <a name="elements"></a>
-### #&#8288;145 [elements](https://github.com/crafter-station/elements) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 569 · MIT · Dec 2026</sub>
+### #&#8288;146 [elements](https://github.com/crafter-station/elements) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 569 · MIT · Dec 2026</sub>
 
 **shadcn/ui registry of Next.js blocks for auth, payments, AI chat and uploads.**
 
@@ -2599,7 +2617,7 @@ Elements is a shadcn registry that installs component blocks into a Next.js and 
 <sub>TypeScript · Needs Next.js, shadcn/ui, Vercel AI SDK, Clerk, Polar, UploadThing, Upstash · env example file · sign-in: Clerk · [Repo](https://github.com/crafter-station/elements) · [🌐 Site ↗](https://tryelements.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/elements/)</sub>
 
 <a name="remix-saas"></a>
-### #&#8288;146 [remix-saas](https://github.com/dev-xo/remix-saas) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: known (43) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Nov 2026</sub>
+### #&#8288;147 [remix-saas](https://github.com/dev-xo/remix-saas) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: known (43) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Nov 2026</sub>
 
 **Remix SaaS starter with auth, billing and SQLite.**
 
@@ -2616,44 +2634,8 @@ Remix SaaS is a TypeScript Remix template for subscription apps, installed with 
 
 <sub>TypeScript · Needs Node 24 LTS, npm, SQLite · Docker · env example file · [Repo](https://github.com/dev-xo/remix-saas) · [📖 Docs ↗](https://github.com/dev-xo/remix-saas/tree/main/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/remix-saas/)</sub>
 
-<a name="b2b-saaskit"></a>
-### #&#8288;147 [b2b-saaskit](https://github.com/fogbender/b2b-saaskit) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 684 · MIT · Sep 2026</sub>
-
-**Astro and React starter for B2B SaaS with organizations, auth and Postgres.**
-
-A TypeScript starter for SaaS products where the customer is a team. It ships a working example app, Prompts with Friends, built on Astro, React, Tailwind, tRPC and Drizzle ORM. Auth, database and secrets rely on PropelAuth, Supabase Postgres and Doppler, with Stripe, PostHog, Fogbender and Vercel optional.
-
-- **+** Full example app with organizations and team invites, not an empty scaffold
-- **+** Typed stack: tRPC, Zod, TanStack Query and Drizzle migrations
-- **+** Per-route choice of SSG or SSR through Astro prerender setting
-- **+** Third-party services all have free starter plans, per the README
-- **−** Requires PropelAuth, Supabase and Doppler accounts; no self-hosted path described
-- **−** Deployment guide targets Vercel only
-- **−** No Docker or compose files
-- **−** AI is only the example app's GPT prompt sharing, no model integration provided
-
-<sub>TypeScript · Needs Doppler, Supabase (Postgres), PropelAuth, Stripe (optional), Vercel (optional), Fogbender (optional), PostHog (optional) · ⚠️ .env file committed · [Repo](https://github.com/fogbender/b2b-saaskit) · [▶️ Demo ↗](https://PromptsWithFriends.com) · [📖 Docs ↗](http://promptswithfriends.com/setup) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/b2b-saaskit/)</sub>
-
-<a name="flutter-responsive-admin-panel-or-dashboard"></a>
-### #&#8288;148 [flutter-responsive-admin-panel-or-dashboard](https://github.com/abuanwar072/flutter-responsive-admin-panel-or-dashboard) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: popular (77) · Freshness: recent (78) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · MIT · Jul 2026</sub>
-
-**Flutter admin dashboard UI with charts, tables and info cards.**
-
-A responsive admin panel template written in Dart with Flutter. It lays out charts, tables and info cards, and targets web, macOS, tablets, Android and iOS from one codebase. It depends on flutter_svg, google_fonts and provider, uses the Poppins font, and has a YouTube build tutorial.
-
-- **+** One Flutter codebase for web, macOS, tablet, Android and iOS
-- **+** Small dependency set: flutter_svg, google_fonts, provider
-- **+** Live web preview and a step-by-step video tutorial
-- **+** MIT license
-- **−** UI only: no auth, billing, database or backend included
-- **−** No AI features despite the list it appears on
-- **−** No tagged releases
-- **−** README has no setup, customization or API documentation
-
-<sub>Dart · Needs flutter_svg, google_fonts, provider · [Repo](https://github.com/abuanwar072/flutter-responsive-admin-panel-or-dashboard) · [▶️ Demo ↗](https://abuanwar072.github.io/Flutter-Responsive-Admin-Panel-or-Dashboard/#/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/flutter-responsive-admin-panel-or-dashboard/)</sub>
-
 <a name="vitesse-nuxt"></a>
-### #&#8288;149 [vitesse-nuxt](https://github.com/antfu/vitesse-nuxt) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (48) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
+### #&#8288;148 [vitesse-nuxt](https://github.com/antfu/vitesse-nuxt) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (48) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
 
 **Nuxt 4 starter template with UnoCSS, Pinia, and PWA support.**
 
@@ -2671,7 +2653,7 @@ Vitesse for Nuxt 4 is an opinionated TypeScript starter for Vue apps with file-b
 <sub>Vue · Needs Node.js, pnpm · GitHub template · Docker · [Repo](https://github.com/antfu/vitesse-nuxt) · [▶️ Demo ↗](https://vitesse-nuxt3.netlify.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vitesse-nuxt/)</sub>
 
 <a name="next-starter"></a>
-### #&#8288;150 [next-starter](https://github.com/skolaczk/next-starter) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (35) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Nov 2026</sub>
+### #&#8288;149 [next-starter](https://github.com/skolaczk/next-starter) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (35) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Nov 2026</sub>
 
 **Next.js 16 starter with auth, Stripe, Drizzle and Neon Postgres.**
 
@@ -2689,7 +2671,7 @@ A TypeScript template for Next.js 16 (App Router, React 19, Tailwind 4, shadcn/u
 <sub>TypeScript · Needs Node.js 22+, Neon Postgres, Stripe, GitHub OAuth (next-auth) · GitHub template · env example file · sign-in: Auth.js · [Repo](https://github.com/skolaczk/next-starter) · [▶️ Demo ↗](https://next-starter-skolaczk.vercel.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/next-starter/)</sub>
 
 <a name="saas"></a>
-### #&#8288;151 [saas](https://github.com/nuxt-ui-templates/saas) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 572 · MIT · Dec 2026</sub>
+### #&#8288;150 [saas](https://github.com/nuxt-ui-templates/saas) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 572 · MIT · Dec 2026</sub>
 
 **Nuxt UI template with landing, pricing, docs and blog pages.**
 
@@ -2707,7 +2689,7 @@ A Nuxt template built on Nuxt UI components that provides a marketing site: land
 <sub>Vue · Needs Node.js, pnpm, Nuxt UI, Nuxt Content · GitHub template · env example file · [Repo](https://github.com/nuxt-ui-templates/saas) · [▶️ Demo ↗](https://saas-template.nuxt.dev/) · [📖 Docs ↗](https://ui.nuxt.com/docs/getting-started/installation/nuxt) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/saas/)</sub>
 
 <a name="zango"></a>
-### #&#8288;152 [zango](https://github.com/healthlane-technologies/zango) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 351 · custom license · Dec 2026</sub>
+### #&#8288;151 [zango](https://github.com/healthlane-technologies/zango) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 351 · custom license · Dec 2026</sub>
 
 **Multi-tenant Django framework with built-in agents for business applications.**
 
@@ -2723,6 +2705,24 @@ Zango is a Django-based platform that bundles a backend, a React frontend shell 
 - **−** Detected license is NOASSERTION while the README badge says Apache 2.0
 
 <sub>Python, OpenAI, Anthropic · Needs Django, Celery, OpenAI or Anthropic API key · Docker · [Repo](https://github.com/healthlane-technologies/zango) · [📖 Docs ↗](https://zango.dev/docs) · [🌐 Site ↗](https://www.zango.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/zango/)</sub>
+
+<a name="flutter-responsive-admin-panel-or-dashboard"></a>
+### #&#8288;152 [flutter-responsive-admin-panel-or-dashboard](https://github.com/abuanwar072/flutter-responsive-admin-panel-or-dashboard) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (77) · Freshness: recent (78) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · MIT · Jul 2026</sub>
+
+**Flutter admin dashboard UI with charts, tables and info cards.**
+
+A responsive admin panel template written in Dart with Flutter. It lays out charts, tables and info cards, and targets web, macOS, tablets, Android and iOS from one codebase. It depends on flutter_svg, google_fonts and provider, uses the Poppins font, and has a YouTube build tutorial.
+
+- **+** One Flutter codebase for web, macOS, tablet, Android and iOS
+- **+** Small dependency set: flutter_svg, google_fonts, provider
+- **+** Live web preview and a step-by-step video tutorial
+- **+** MIT license
+- **−** UI only: no auth, billing, database or backend included
+- **−** No AI features despite the list it appears on
+- **−** No tagged releases
+- **−** README has no setup, customization or API documentation
+
+<sub>Dart · Needs flutter_svg, google_fonts, provider · [Repo](https://github.com/abuanwar072/flutter-responsive-admin-panel-or-dashboard) · [▶️ Demo ↗](https://abuanwar072.github.io/Flutter-Responsive-Admin-Panel-or-Dashboard/#/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/flutter-responsive-admin-panel-or-dashboard/)</sub>
 
 <a name="tauri-solid-ts-tailwind-vite"></a>
 ### #&#8288;153 [tauri-solid-ts-tailwind-vite](https://github.com/ar10dev/tauri-solid-ts-tailwind-vite) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 304 · MIT · Dec 2026</sub>
@@ -2794,7 +2794,7 @@ Fulling is a Next.js and TypeScript app that is being rebuilt around persistent 
 <sub>TypeScript · Needs Node.js 24, PostgreSQL, GitHub OAuth App, Kubernetes cluster · Docker · env example file · sign-in: Better Auth · [Repo](https://github.com/fullagent/fulling) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fulling/)</sub>
 
 <a name="oinone-pamirs"></a>
-### #&#8288;157 [oinone-pamirs](https://github.com/oinone/oinone-pamirs) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (52) · Freshness: active (92) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · AGPL-3.0 · Sep 2026</sub>
+### #&#8288;157 [oinone-pamirs](https://github.com/oinone/oinone-pamirs) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (52) · Freshness: active (91) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · AGPL-3.0 · Sep 2026</sub>
 
 **Java back-end framework for metadata-driven low-code enterprise apps.**
 
@@ -2937,26 +2937,8 @@ Creative Tim UI is a component registry built on shadcn/ui. Its CLI (`npx @creat
 
 <sub>TypeScript · Needs Node.js 18+, Next.js, shadcn/ui, Tailwind CSS · [Repo](https://github.com/creativetimofficial/ui) · [📖 Docs ↗](https://creative-tim.com/ui/docs/components) · [🌐 Site ↗](https://creative-tim.com/ui) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ui/)</sub>
 
-<a name="art-design-pro"></a>
-### #&#8288;165 [art-design-pro](https://github.com/daymychen/art-design-pro) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: popular (74) · Freshness: recent (61) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Jun 2026</sub>
-
-**Vue 3 admin dashboard template built on Element Plus and Tailwind CSS.**
-
-Front-end admin template written in Vue 3, TypeScript and Vite, with Element Plus components, Tailwind CSS styling, and light and dark themes. It ships helpers such as useTable and ArtForm, and a `pnpm clean:dev` script that strips the demo data. It has no AI features according to the README, so it fits this list only loosely as an app starter.
-
-- **+** Includes useTable and ArtForm helpers for typical table and form pages
-- **+** `pnpm clean:dev` removes demo data to leave a base project
-- **+** Lint and commit tooling preconfigured: ESLint, Prettier, Stylelint, Husky, lint-staged, cz-git
-- **+** MIT license with live demo and documentation site
-- **−** No AI or model integration described; unrelated to this list's main theme
-- **−** Front end only; README mentions no backend, auth service or database
-- **−** No Docker or compose files provided
-- **−** Support channel is a QQ group; docs and README partly Chinese-oriented
-
-<sub>Vue · Needs pnpm · ⚠️ .env file committed · [Repo](https://github.com/daymychen/art-design-pro) · [▶️ Demo ↗](https://www.artd.pro) · [📖 Docs ↗](https://www.artd.pro/docs) · [🌐 Site ↗](https://www.artd.pro) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/art-design-pro/)</sub>
-
 <a name="vuesion"></a>
-### #&#8288;166 [vuesion](https://github.com/vuesion/vuesion) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: popular (57) · Freshness: recent (70) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Oct 2026</sub>
+### #&#8288;165 [vuesion](https://github.com/vuesion/vuesion) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: popular (57) · Freshness: recent (70) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Oct 2026</sub>
 
 **Archived Vue and Nuxt boilerplate with design system, auth and test setup.**
 
@@ -2974,7 +2956,7 @@ Vuesion 5 is a Vue and Nuxt boilerplate with a 35+ component design system, Nuxt
 <sub>Vue · Needs Nuxt, Storybook, Cypress, Vitest · Docker · sign-in: Auth.js · [Repo](https://github.com/vuesion/vuesion) · [📖 Docs ↗](https://www.vuesion.dev/docs) · [🌐 Site ↗](https://www.vuesion.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vuesion/)</sub>
 
 <a name="laravel-nuxt"></a>
-### #&#8288;167 [laravel-nuxt](https://github.com/k2so-dev/laravel-nuxt) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 346 · MIT · Oct 2026</sub>
+### #&#8288;166 [laravel-nuxt](https://github.com/k2so-dev/laravel-nuxt) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 346 · MIT · Oct 2026</sub>
 
 **Laravel 13 and Nuxt 4 monorepo with auth, roles and image uploads.**
 
@@ -2990,6 +2972,24 @@ Monorepo template pairing a Laravel 13 API (apps/api, served by Octane) with a N
 - **−** imgproxy does not cache results, so production needs a CDN or caching proxy
 
 <sub>PHP · Needs PHP 8.4+, Node 20+ or Bun, Redis, imgproxy, just (Docker setup), Docker (optional) · GitHub template · env example file · [Repo](https://github.com/k2so-dev/laravel-nuxt) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/laravel-nuxt/)</sub>
+
+<a name="art-design-pro"></a>
+### #&#8288;167 [art-design-pro](https://github.com/daymychen/art-design-pro) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: popular (74) · Freshness: recent (61) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Jun 2026</sub>
+
+**Vue 3 admin dashboard template built on Element Plus and Tailwind CSS.**
+
+Front-end admin template written in Vue 3, TypeScript and Vite, with Element Plus components, Tailwind CSS styling, and light and dark themes. It ships helpers such as useTable and ArtForm, and a `pnpm clean:dev` script that strips the demo data. It has no AI features according to the README, so it fits this list only loosely as an app starter.
+
+- **+** Includes useTable and ArtForm helpers for typical table and form pages
+- **+** `pnpm clean:dev` removes demo data to leave a base project
+- **+** Lint and commit tooling preconfigured: ESLint, Prettier, Stylelint, Husky, lint-staged, cz-git
+- **+** MIT license with live demo and documentation site
+- **−** No AI or model integration described; unrelated to this list's main theme
+- **−** Front end only; README mentions no backend, auth service or database
+- **−** No Docker or compose files provided
+- **−** Support channel is a QQ group; docs and README partly Chinese-oriented
+
+<sub>Vue · Needs pnpm · ⚠️ .env file committed · [Repo](https://github.com/daymychen/art-design-pro) · [▶️ Demo ↗](https://www.artd.pro) · [📖 Docs ↗](https://www.artd.pro/docs) · [🌐 Site ↗](https://www.artd.pro) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/art-design-pro/)</sub>
 
 <a name="cool-admin-midway"></a>
 ### #&#8288;168 [cool-admin-midway](https://github.com/cool-team-official/cool-admin-midway) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: popular (60) · Freshness: recent (74) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · custom license · Jul 2026</sub>
@@ -3242,7 +3242,7 @@ PaoPao is a social micro-community system: a Go backend (Gin, GORM) with a Vue 3
 <sub>Go · Needs MySQL, Redis, Meilisearch · Docker · [Repo](https://github.com/rocboss/paopao-ce) · [▶️ Demo ↗](https://paopao-demo.vercel.app/) · [📖 Docs ↗](https://www.yuque.com/rocs/paopao/about) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/paopao-ce/)</sub>
 
 <a name="extensive-react-boilerplate"></a>
-### #&#8288;182 [extensive-react-boilerplate](https://github.com/brocoders/extensive-react-boilerplate) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (19) · Freshness: active (83) · Maintenance: weak (0) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 512 · MIT · Aug 2026</sub>
+### #&#8288;182 [extensive-react-boilerplate](https://github.com/brocoders/extensive-react-boilerplate) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (19) · Freshness: active (82) · Maintenance: weak (0) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 512 · MIT · Aug 2026</sub>
 
 **Next.js admin starter with auth, user CRUD, i18n and shadcn/ui.**
 
@@ -3260,7 +3260,7 @@ A Next.js and TypeScript frontend boilerplate with sign in, sign up, password re
 <sub>TypeScript · Needs brocoders/nestjs-boilerplate backend · GitHub template · [Repo](https://github.com/brocoders/extensive-react-boilerplate) · [▶️ Demo ↗](https://react-boilerplate-coral.vercel.app) · [📖 Docs ↗](https://github.com/brocoders/extensive-react-boilerplate/blob/main/docs/README.md) · [🌐 Site ↗](https://bcboilerplates.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/extensive-react-boilerplate/)</sub>
 
 <a name="flarestarter"></a>
-### #&#8288;183 [flarestarter](https://github.com/flarestarter/flarestarter) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (16) · Freshness: active (82) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 477 · Apache-2.0 · Aug 2026</sub>
+### #&#8288;183 [flarestarter](https://github.com/flarestarter/flarestarter) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (16) · Freshness: active (81) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 477 · Apache-2.0 · Aug 2026</sub>
 
 **TanStack Start SaaS starter for Cloudflare Workers with auth, Stripe and admin.**
 
@@ -3314,7 +3314,7 @@ LastSaaS is a SaaS starter with a Go backend, a React + TypeScript frontend and 
 <sub>Go · Needs MongoDB, Stripe, Resend · Docker · env example file · [Repo](https://github.com/metavert-io/lastsaas) · [🌐 Site ↗](https://metavert.io/lastsaas) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lastsaas/)</sub>
 
 <a name="main"></a>
-### #&#8288;186 [main](https://github.com/fireact-dev/main) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (21) · Freshness: active (95) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 562 · MIT · Sep 2026</sub>
+### #&#8288;186 [main](https://github.com/fireact-dev/main) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (21) · Freshness: active (94) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 562 · MIT · Sep 2026</sub>
 
 **React and Firebase SaaS framework with Stripe subscriptions and team roles.**
 
@@ -3367,26 +3367,8 @@ A monorepo template for desktop apps on Electron, with separate packages for the
 
 <sub>TypeScript · Needs Node.js, npm, Electron, electron-builder, Vite, Playwright, GitHub Actions · GitHub template · [Repo](https://github.com/cawa-93/vite-electron-builder) · [▶️ Demo ↗](https://github.com/cawa-93/vite-electron-builder/deployments) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vite-electron-builder/)</sub>
 
-<a name="ant-design-pro-blazor"></a>
-### #&#8288;189 [ant-design-pro-blazor](https://github.com/ant-design-blazor/ant-design-pro-blazor) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: known (31) · Freshness: slowing (48) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 833 · Apache-2.0 · Jun 2026</sub>
-
-**Ant Design Pro admin UI as a Blazor dotnet project template.**
-
-A `dotnet new` template that scaffolds a Blazor enterprise admin app based on Ant Design Pro, with prebuilt pages for dashboards, forms, lists, profiles, account, result, exception and login/register. It can target webapp, wasm or server hosting and use plain CSS or Less for themes. It has no AI features, so it fits this list only as a generic app starter.
-
-- **+** Installs via `dotnet new install AntDesign.Templates`; no manual cloning needed
-- **+** Supports webapp, wasm and server hosting models via `--host`
-- **+** Ships many prebuilt pages: dashboards, step forms, lists, profiles, login, error pages
-- **+** Optional Less theme compilation via `--styles less`
-- **−** No AI functionality; unrelated to model or LLM workflows
-- **−** README mentions no auth backend, billing or database wiring
-- **−** Last release is 2025-05-13, older than the latest commits
-- **−** Full page set requires the `--full` flag; default output is smaller
-
-<sub>HTML · Needs .NET SDK, NodeJS (only for Less styles) · GitHub template · [Repo](https://github.com/ant-design-blazor/ant-design-pro-blazor) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ant-design-pro-blazor/)</sub>
-
 <a name="electron-vite-vue"></a>
-### #&#8288;190 [electron-vite-vue](https://github.com/electron-vite/electron-vite-vue) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: popular (69) · Freshness: slowing (41) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Jun 2026</sub>
+### #&#8288;189 [electron-vite-vue](https://github.com/electron-vite/electron-vite-vue) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: popular (69) · Freshness: slowing (40) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Jun 2026</sub>
 
 **Electron, Vue 3 and Vite desktop app boilerplate in TypeScript.**
 
@@ -3402,6 +3384,24 @@ Minimal Electron starter built on the official Vite template-vue-ts, with separa
 - **−** Vue only; React users need the separate electron-vite-react template
 
 <sub>TypeScript · Needs Node.js, npm · GitHub template · [Repo](https://github.com/electron-vite/electron-vite-vue) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/electron-vite-vue/)</sub>
+
+<a name="ant-design-pro-blazor"></a>
+### #&#8288;190 [ant-design-pro-blazor](https://github.com/ant-design-blazor/ant-design-pro-blazor) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: known (31) · Freshness: slowing (47) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 833 · Apache-2.0 · Jun 2026</sub>
+
+**Ant Design Pro admin UI as a Blazor dotnet project template.**
+
+A `dotnet new` template that scaffolds a Blazor enterprise admin app based on Ant Design Pro, with prebuilt pages for dashboards, forms, lists, profiles, account, result, exception and login/register. It can target webapp, wasm or server hosting and use plain CSS or Less for themes. It has no AI features, so it fits this list only as a generic app starter.
+
+- **+** Installs via `dotnet new install AntDesign.Templates`; no manual cloning needed
+- **+** Supports webapp, wasm and server hosting models via `--host`
+- **+** Ships many prebuilt pages: dashboards, step forms, lists, profiles, login, error pages
+- **+** Optional Less theme compilation via `--styles less`
+- **−** No AI functionality; unrelated to model or LLM workflows
+- **−** README mentions no auth backend, billing or database wiring
+- **−** Last release is 2025-05-13, older than the latest commits
+- **−** Full page set requires the `--full` flag; default output is smaller
+
+<sub>HTML · Needs .NET SDK, NodeJS (only for Less styles) · GitHub template · [Repo](https://github.com/ant-design-blazor/ant-design-pro-blazor) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ant-design-pro-blazor/)</sub>
 
 <a name="nextjs-starter"></a>
 ### #&#8288;191 [nextjs-starter](https://github.com/once-ui-system/nextjs-starter) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: known (31) · Freshness: recent (70) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 831 · MIT · Oct 2026</sub>
@@ -3422,7 +3422,7 @@ Starter template that wires the Once UI Core package into a Next.js app, with a 
 <sub>TypeScript · Needs Once UI Core · GitHub template · env example file · [Repo](https://github.com/once-ui-system/nextjs-starter) · [▶️ Demo ↗](https://demo.once-ui.com) · [📖 Docs ↗](https://docs.once-ui.com/quick-start) · [🌐 Site ↗](https://once-ui.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nextjs-starter/)</sub>
 
 <a name="mkdirs"></a>
-### #&#8288;192 [mkdirs](https://github.com/mkthingshq/mkdirs) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: niche (3) · Freshness: active (83) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 306 · Apache-2.0 · Aug 2026</sub>
+### #&#8288;192 [mkdirs](https://github.com/mkthingshq/mkdirs) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: niche (3) · Freshness: active (82) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 306 · Apache-2.0 · Aug 2026</sub>
 
 **Next.js starter for directories with AI-assisted submissions.**
 
@@ -3492,7 +3492,7 @@ Next.js and TypeScript boilerplate for multi-tenant SaaS apps, using Prisma on P
 <sub>TypeScript · Needs PostgreSQL, Node.js >=18, SMTP provider, Svix, Retraced, Stripe, BoxyHQ SAML Jackson · env example file · sign-in: Auth.js · [Repo](https://github.com/boxyhq/saas-starter-kit) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/saas-starter-kit/)</sub>
 
 <a name="nextacular"></a>
-### #&#8288;196 [nextacular](https://github.com/nextacular/nextacular) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: known (42) · Freshness: slowing (40) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · May 2026</sub>
+### #&#8288;196 [nextacular](https://github.com/nextacular/nextacular) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: known (41) · Freshness: slowing (39) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · May 2026</sub>
 
 **Next.js starter for multi-tenant SaaS with workspaces, teams and billing.**
 
@@ -3564,7 +3564,7 @@ A Vue starter built on Nuxt 4 with PrimeVue 4 (Aura theme) and the FormKit-Prime
 <sub>Vue · Needs Node.js 20, pnpm · [Repo](https://github.com/sfxcode/nuxt-primevue-starter) · [▶️ Demo ↗](https://vite-primevue-starter.netlify.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nuxt-primevue-starter/)</sub>
 
 <a name="unibest"></a>
-### #&#8288;200 [codercup/unibest](https://github.com/codercup/unibest) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (57) · Freshness: slowing (34) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Mar 2026</sub>
+### #&#8288;200 [codercup/unibest](https://github.com/codercup/unibest) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (57) · Freshness: slowing (33) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Mar 2026</sub>
 
 **uniapp starter template with Vue 3, TypeScript, Vite and UnoCSS, scaffolded by CLI.**
 
@@ -3581,26 +3581,8 @@ unibest is a uniapp project template built on Vue 3, TypeScript, Vite 5, UnoCSS,
 
 <sub>TypeScript · Needs Node >=18, pnpm >=9, HBuilderX (App builds), WeChat DevTools (mini-program) · GitHub template · [Repo](https://github.com/codercup/unibest) · [▶️ Demo ↗](https://unibest-tech.github.io/hello-unibest) · [📖 Docs ↗](https://unibest.tech/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/unibest/)</sub>
 
-<a name="django-react-boilerplate"></a>
-### #&#8288;201 [django-react-boilerplate](https://github.com/vintasoftware/django-react-boilerplate) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (51) · Freshness: slowing (47) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · May 2026</sub>
-
-**Django REST and React TypeScript project template with Celery and Render deploy config.**
-
-A Django project template, installed with `django-admin startproject --template`, that pairs a DRF backend with a React, TypeScript, Tailwind and Webpack frontend. It generates a TypeScript API client from the drf-spectacular OpenAPI schema and includes Celery, Sentry, Postgres, a GitHub Actions CI file and a Render blueprint. The README describes no AI features.
-
-- **+** Typed frontend client generated from the DRF OpenAPI schema via openapi-ts
-- **+** Docker Compose setup with make targets, plus a non-Docker path using SQLite or Postgres
-- **+** Ships Celery, Sentry, django-csp, django-defender and WhiteNoise preconfigured
-- **+** Includes render.yaml, a build script and a CI workflow file for deployment
-- **−** No AI or LLM integration; it is a general Django and React starter
-- **−** Media storage on S3 or similar is not supported
-- **−** Celery worker is commented out in render.yaml because Render workers cost money
-- **−** Schema and client must be regenerated manually after any view change unless pre-commit is enabled
-
-<sub>Python · Needs PostgreSQL, Redis, Celery, Mailhog, Sentry, SendGrid, Render.com · [Repo](https://github.com/vintasoftware/django-react-boilerplate) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/django-react-boilerplate/)</sub>
-
 <a name="yas"></a>
-### #&#8288;202 [yas](https://github.com/nashtech-garage/yas) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: known (49) · Freshness: slowing (43) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Jun 2026</sub>
+### #&#8288;201 [yas](https://github.com/nashtech-garage/yas) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: known (49) · Freshness: slowing (43) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Jun 2026</sub>
 
 **Java microservice e-commerce sample with Spring Boot, Keycloak, Kafka and Next.js.**
 
@@ -3618,7 +3600,7 @@ YAS (Yet Another Shop) is a pet project for practicing a microservice e-commerce
 <sub>Java · Needs Docker Compose, PostgreSQL, Keycloak, Kafka, Elasticsearch, Grafana, Loki, Prometheus, Tempo · Docker · ⚠️ .env file committed · [Repo](https://github.com/nashtech-garage/yas) · [📖 Docs ↗](https://github.com/nashtech-garage/yas/tree/main/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yas/)</sub>
 
 <a name="extro"></a>
-### #&#8288;203 [extro](https://github.com/turbostarter/extro) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (12) · Freshness: active (87) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 413 · MIT · Aug 2026</sub>
+### #&#8288;202 [extro](https://github.com/turbostarter/extro) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (12) · Freshness: active (87) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 413 · MIT · Aug 2026</sub>
 
 **WXT and React browser extension starter with Supabase auth and AI.**
 
@@ -3635,26 +3617,26 @@ Bun-based WXT project for Chrome (MV3) and Firefox (MV2) with every entrypoint (
 
 <sub>TypeScript, Vercel AI SDK, browser built-in AI (experimental) · Needs Supabase project, OpenPanel (analytics, optional) · GitHub template · env example file · [Repo](https://github.com/turbostarter/extro) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/extro/)</sub>
 
-<a name="cmsaasstarter"></a>
-### #&#8288;204 [cmsaasstarter](https://github.com/scosman/cmsaasstarter) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: popular (53) · Freshness: slowing (31) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Mar 2026</sub>
+<a name="django-react-boilerplate"></a>
+### #&#8288;203 [django-react-boilerplate](https://github.com/vintasoftware/django-react-boilerplate) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: popular (51) · Freshness: slowing (47) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · May 2026</sub>
 
-**SvelteKit SaaS template with Supabase auth and Stripe subscriptions.**
+**Django REST and React TypeScript project template with Celery and Render deploy config.**
 
-A SvelteKit boilerplate for SaaS products covering a marketing site, blog, pricing page, user dashboard, Supabase auth and Stripe Checkout billing with a self-serve portal. Styling uses Tailwind and DaisyUI, data lives in Supabase Postgres, and the documented deployment target is Cloudflare Pages. It has no built-in AI features; it is a general SaaS base.
+A Django project template, installed with `django-admin startproject --template`, that pairs a DRF backend with a React, TypeScript, Tailwind and Webpack frontend. It generates a TypeScript API client from the drf-spectacular OpenAPI schema and includes Celery, Sentry, Postgres, a GitHub Actions CI file and a Render blueprint. The README describes no AI features.
 
-- **+** Auth, Stripe billing, pricing page, onboarding and settings are already wired together
-- **+** Marketing, pricing and blog pages are pre-rendered; README reports 100/100 PageSpeed
-- **+** Step-by-step setup docs from clone to Cloudflare deployment, plus a live demo
-- **+** CI workflows for build, formatting, linting and spell checking are included
-- **−** No AI functionality included; LLM features must be added yourself
-- **−** Tied to Supabase for auth and database, and Stripe for payments
-- **−** Manual setup of Supabase schema, auth callbacks and Stripe portal required
-- **−** No Docker or compose files; self-hosting the backend means using Supabase
+- **+** Typed frontend client generated from the DRF OpenAPI schema via openapi-ts
+- **+** Docker Compose setup with make targets, plus a non-Docker path using SQLite or Postgres
+- **+** Ships Celery, Sentry, django-csp, django-defender and WhiteNoise preconfigured
+- **+** Includes render.yaml, a build script and a CI workflow file for deployment
+- **−** No AI or LLM integration; it is a general Django and React starter
+- **−** Media storage on S3 or similar is not supported
+- **−** Celery worker is commented out in render.yaml because Render workers cost money
+- **−** Schema and client must be regenerated manually after any view change unless pre-commit is enabled
 
-<sub>Svelte · Needs Supabase (Auth, Postgres), Stripe, Cloudflare Pages (suggested), Node.js / npm · GitHub template · env example file · sign-in: Supabase Auth · [Repo](https://github.com/scosman/cmsaasstarter) · [▶️ Demo ↗](https://saasstarter.work) · [📖 Docs ↗](https://github.com/CriticalMoments/CMSaasStarter#quick-start) · [🌐 Site ↗](https://saasstarter.work) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cmsaasstarter/)</sub>
+<sub>Python · Needs PostgreSQL, Redis, Celery, Mailhog, Sentry, SendGrid, Render.com · [Repo](https://github.com/vintasoftware/django-react-boilerplate) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/django-react-boilerplate/)</sub>
 
 <a name="ship"></a>
-### #&#8288;205 [ship](https://github.com/paralect/ship) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (14) · Freshness: recent (59) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 437 · MIT · Jun 2026</sub>
+### #&#8288;204 [ship](https://github.com/paralect/ship) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (14) · Freshness: recent (59) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 437 · MIT · Jun 2026</sub>
 
 **Full-stack TypeScript SaaS monorepo scaffold with opt-in plugins.**
 
@@ -3672,7 +3654,7 @@ Ship is a CLI (npx @paralect/ship init) that scaffolds a Turborepo and pnpm mono
 <sub>TypeScript · Needs PostgreSQL, S3-compatible storage (Garage locally, Wasabi/AWS), Resend, Google OAuth · [Repo](https://github.com/paralect/ship) · [📖 Docs ↗](https://ship.paralect.com/docs/introduction) · [🌐 Site ↗](https://ship.paralect.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ship/)</sub>
 
 <a name="electron-vite-react"></a>
-### #&#8288;206 [electron-vite-react](https://github.com/electron-vite/electron-vite-react) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: popular (53) · Freshness: slowing (41) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Jun 2026</sub>
+### #&#8288;205 [electron-vite-react](https://github.com/electron-vite/electron-vite-react) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: popular (53) · Freshness: slowing (40) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Jun 2026</sub>
 
 **Electron desktop app starter with Vite, React and TypeScript.**
 
@@ -3689,8 +3671,26 @@ A clone-and-run template for Electron desktop apps, built on the official Vite r
 
 <sub>TypeScript · Needs Node.js >= 20.19.0 or >= 22.12.0, pnpm · GitHub template · [Repo](https://github.com/electron-vite/electron-vite-react) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/electron-vite-react/)</sub>
 
+<a name="cmsaasstarter"></a>
+### #&#8288;206 [cmsaasstarter](https://github.com/scosman/cmsaasstarter) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: popular (53) · Freshness: slowing (31) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Mar 2026</sub>
+
+**SvelteKit SaaS template with Supabase auth and Stripe subscriptions.**
+
+A SvelteKit boilerplate for SaaS products covering a marketing site, blog, pricing page, user dashboard, Supabase auth and Stripe Checkout billing with a self-serve portal. Styling uses Tailwind and DaisyUI, data lives in Supabase Postgres, and the documented deployment target is Cloudflare Pages. It has no built-in AI features; it is a general SaaS base.
+
+- **+** Auth, Stripe billing, pricing page, onboarding and settings are already wired together
+- **+** Marketing, pricing and blog pages are pre-rendered; README reports 100/100 PageSpeed
+- **+** Step-by-step setup docs from clone to Cloudflare deployment, plus a live demo
+- **+** CI workflows for build, formatting, linting and spell checking are included
+- **−** No AI functionality included; LLM features must be added yourself
+- **−** Tied to Supabase for auth and database, and Stripe for payments
+- **−** Manual setup of Supabase schema, auth callbacks and Stripe portal required
+- **−** No Docker or compose files; self-hosting the backend means using Supabase
+
+<sub>Svelte · Needs Supabase (Auth, Postgres), Stripe, Cloudflare Pages (suggested), Node.js / npm · GitHub template · env example file · sign-in: Supabase Auth · [Repo](https://github.com/scosman/cmsaasstarter) · [▶️ Demo ↗](https://saasstarter.work) · [📖 Docs ↗](https://github.com/CriticalMoments/CMSaasStarter#quick-start) · [🌐 Site ↗](https://saasstarter.work) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cmsaasstarter/)</sub>
+
 <a name="tauri2-svelte5-shadcn"></a>
-### #&#8288;207 [tauri2-svelte5-shadcn](https://github.com/alysonhower/tauri2-svelte5-shadcn) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (10) · Freshness: active (85) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 384 · MIT · Jul 2026</sub>
+### #&#8288;207 [tauri2-svelte5-shadcn](https://github.com/alysonhower/tauri2-svelte5-shadcn) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (10) · Freshness: active (84) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 384 · MIT · Jul 2026</sub>
 
 **Tauri 2 desktop app template with Svelte 5 and shadcn-svelte.**
 
@@ -3744,7 +3744,7 @@ A minimal Next.js starter with a landing page, a pricing page wired to Stripe Ch
 <sub>TypeScript · Needs Postgres, Stripe, Stripe CLI, pnpm · env example file · [Repo](https://github.com/nextjs/saas-starter) · [▶️ Demo ↗](https://next-saas-start.vercel.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/saas-starter/)</sub>
 
 <a name="create-next-stack"></a>
-### #&#8288;210 [create-next-stack](https://github.com/akd-io/create-next-stack) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (21) · Freshness: quiet (27) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 569 · MIT · Mar 2026</sub>
+### #&#8288;210 [create-next-stack](https://github.com/akd-io/create-next-stack) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (21) · Freshness: quiet (26) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 569 · MIT · Mar 2026</sub>
 
 **CLI and website that scaffolds Next.js apps with a chosen set of libraries.**
 
@@ -3762,7 +3762,7 @@ Create Next Stack is a CLI and companion website that generates a new Next.js pr
 <sub>TypeScript · Needs Node.js, pnpm, yarn or npm · [Repo](https://github.com/akd-io/create-next-stack) · [🌐 Site ↗](https://www.create-next-stack.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/create-next-stack/)</sub>
 
 <a name="mern-authentication"></a>
-### #&#8288;211 [mern-authentication](https://github.com/flaviuse/mern-authentication) <sub>score [23](../README.md#-how-we-rank "Score 23/100. Adoption: niche (18) · Freshness: recent (57) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 505 · MIT · May 2026</sub>
+### #&#8288;211 [mern-authentication](https://github.com/flaviuse/mern-authentication) <sub>score [22](../README.md#-how-we-rank "Score 22/100. Adoption: niche (18) · Freshness: recent (57) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 505 · MIT · May 2026</sub>
 
 **MERN authentication boilerplate with email verification and server-side sessions.**
 
@@ -3851,7 +3851,7 @@ Next.js 16 App Router boilerplate using Better Auth for email/password login wit
 <sub>TypeScript · Needs PostgreSQL, Resend, Node.js 18+, pnpm · GitHub template · env example file · sign-in: Better Auth · [Repo](https://github.com/zexahq/better-auth-starter) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/better-auth-starter/)</sub>
 
 <a name="convex-saas"></a>
-### #&#8288;216 [convex-saas](https://github.com/convex/convex-saas) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: niche (10) · Freshness: slowing (47) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 381 · MIT · May 2026</sub>
+### #&#8288;216 [convex-saas](https://github.com/convex/convex-saas) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: niche (10) · Freshness: slowing (46) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 381 · MIT · May 2026</sub>
 
 **Convex and Vite SaaS template with Stripe subscriptions and email auth.**
 
@@ -3887,7 +3887,7 @@ Frontend for the cool-admin permission-management system, built with Vue 3, Type
 <sub>Vue · Needs cool-admin-midway backend, Node.js, pnpm · Docker · ⚠️ .env file committed · [Repo](https://github.com/cool-team-official/cool-admin-vue) · [▶️ Demo ↗](https://show.cool-admin.com) · [📖 Docs ↗](https://cool-js.com) · [🌐 Site ↗](https://cool-js.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cool-admin-vue/)</sub>
 
 <a name="sizzle-starter"></a>
-### #&#8288;218 [sizzle_starter](https://github.com/hawkkiller/sizzle_starter) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: niche (15) · Freshness: quiet (25) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 460 · Apache-2.0 · Apr 2026</sub>
+### #&#8288;218 [sizzle_starter](https://github.com/hawkkiller/sizzle_starter) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: niche (15) · Freshness: quiet (24) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 460 · Apache-2.0 · Apr 2026</sub>
 
 **Layered Flutter app template with logging, error reporting, analytics and database.**
 
@@ -3921,7 +3921,7 @@ ChadNext is a Next.js starter template with simple authentication, a Prisma-back
 <sub>TypeScript · Needs Prisma, GitHub OAuth, Resend, UploadThing, Vercel, pnpm · GitHub template · env example file · [Repo](https://github.com/moinulmoin/chadnext) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chadnext/)</sub>
 
 <a name="turborepo-shadcn-ui"></a>
-### #&#8288;220 [turborepo-shadcn-ui](https://github.com/dan5py/turborepo-shadcn-ui) <sub>score [12](../README.md#-how-we-rank "Score 12/100. Adoption: niche (26) · Freshness: quiet (14) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 660 · MIT · Dec 2025</sub>
+### #&#8288;220 [turborepo-shadcn-ui](https://github.com/dan5py/turborepo-shadcn-ui) <sub>score [12](../README.md#-how-we-rank "Score 12/100. Adoption: niche (26) · Freshness: quiet (13) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 660 · MIT · Dec 2025</sub>
 
 **Turborepo monorepo starter with a shared shadcn/ui package and a Next.js app.**
 
@@ -3939,7 +3939,7 @@ A pnpm-based Turborepo with a Next.js app (`docs`) and a shared `@repo/ui` React
 <sub>CSS · Needs pnpm, Node.js, Vercel account (optional, remote caching) · [Repo](https://github.com/dan5py/turborepo-shadcn-ui) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/turborepo-shadcn-ui/)</sub>
 
 <a name="better-saas"></a>
-### #&#8288;221 [better-saas](https://github.com/justnode/better-saas) <sub>score [12](../README.md#-how-we-rank "Score 12/100. Adoption: niche (5) · Freshness: slowing (33) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 319 · MIT · Apr 2026</sub>
+### #&#8288;221 [better-saas](https://github.com/justnode/better-saas) <sub>score [11](../README.md#-how-we-rank "Score 11/100. Adoption: niche (5) · Freshness: slowing (33) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 319 · MIT · Apr 2026</sub>
 
 **Next.js SaaS starter with authentication and Stripe billing.**
 
@@ -3973,7 +3973,7 @@ Shadboard is an admin dashboard template built on Next.js 15, React 19, Tailwind
 <sub>TypeScript · [Repo](https://github.com/qualiora/shadboard) · [▶️ Demo ↗](https://shadboard.vercel.app/) · [📖 Docs ↗](https://shadboard.vercel.app/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/shadboard/)</sub>
 
 <a name="qingwave-weave"></a>
-### #&#8288;223 [qingwave/weave](https://github.com/qingwave/weave) <sub>score [9](../README.md#-how-we-rank "Score 9/100. Adoption: niche (24) · Freshness: quiet (8) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 602 · Apache-2.0 · Jan 2026</sub>
+### #&#8288;223 [qingwave/weave](https://github.com/qingwave/weave) <sub>score [9](../README.md#-how-we-rank "Score 9/100. Adoption: niche (24) · Freshness: quiet (7) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 602 · Apache-2.0 · Jan 2026</sub>
 
 **Go and Vue3 full-stack starter with JWT auth, RBAC and container management.**
 
