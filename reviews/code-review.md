@@ -22,7 +22,7 @@ Nx is a monorepo tool for TypeScript and polyglot codebases, with a core written
 <sub>no GPU · Needs Node.js, Nx Cloud (optional, for remote cache and self-healing CI) · [Repo](https://github.com/nrwl/nx) · [📖 Docs ↗](https://nx.dev/docs) · [🌐 Site ↗](https://nx.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nx/)</sub>
 
 <a name="playwright"></a>
-### 🥈 [playwright](https://github.com/microsoft/playwright) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 103k · Apache-2.0 · Dec 2026</sub>
+### 🥈 [playwright](https://github.com/microsoft/playwright) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 104k · Apache-2.0 · Dec 2026</sub>
 
 **Cross-browser automation and end-to-end test framework for Chromium, Firefox and WebKit.**
 
@@ -129,7 +129,7 @@ PHPStan checks PHP code for type and logic errors before execution, using PHPDoc
 <sub>no GPU · Docker · [Repo](https://github.com/phpstan/phpstan) · [▶️ Demo ↗](https://phpstan.org/try) · [📖 Docs ↗](https://phpstan.org/user-guide/getting-started) · [🌐 Site ↗](https://phpstan.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/phpstan/)</sub>
 
 <a name="bend"></a>
-### #&#8288;8 [bend](https://github.com/bendlang/bend) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;8 [bend](https://github.com/bendlang/bend) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · Apache-2.0 · Dec 2026</sub>
 
 **Dependent-typed language where AI-written code must prove rules in LAWS.bend.**
 
@@ -953,7 +953,7 @@ renderlint opens your app in a real browser at phone, tablet and desktop widths,
 <sub>no GPU · Needs Node.js >= 18.17, headless browser · [Repo](https://github.com/ngocanhnckh/renderlint) · [📖 Docs ↗](https://renderlint.yitec.net/get-started/) · [🌐 Site ↗](https://renderlint.yitec.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/renderlint/)</sub>
 
 <a name="ai-review"></a>
-### #&#8288;54 [ai-review](https://github.com/nikita-filonov/ai-review) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 623 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;54 [ai-review](https://github.com/nikita-filonov/ai-review) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 624 · Apache-2.0 · Nov 2026</sub>
 
 **CI tool that posts LLM review comments on pull and merge requests.**
 
@@ -1129,26 +1129,8 @@ Mira reviews pull requests and merge requests on GitHub, GitLab, Forgejo and Bit
 
 <sub>no GPU · Docker · Needs OpenRouter or other LLM endpoint, SQLite or Postgres, GitHub App, GitLab, Forgejo or Bitbucket token, OSV.dev · Models: Anthropic via OpenRouter, OpenAI, Google, DeepSeek, Llama · port 8000 · [Repo](https://github.com/miracodeai/mira) · [📖 Docs ↗](https://docs.miracode.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mira/)</sub>
 
-<a name="gritql"></a>
-### #&#8288;64 [gritql](https://github.com/biomejs/gritql) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (63) · Freshness: active (92) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Nov 2026</sub>
-
-**Query language for searching and rewriting source code with tree-sitter.**
-
-GritQL is a declarative query language and Rust CLI (`grit`) for searching and rewriting code. Any code snippet in backticks is a valid query, with `$metavariables` as holes, `=>` for rewrites and `where` clauses for conditions. Patterns can be saved in `.grit/grit.yaml` and enforced as custom lints with `grit check`. It has no AI model features, so it fits this list only loosely.
-
-- **+** Any code snippet is a valid query, so no AST knowledge is needed to start
-- **+** One query language targets JavaScript/TypeScript, Python, Java, Go, Rust, Terraform, SQL and more
-- **+** Rust implementation; README claims it scales to 10M+ line repositories
-- **+** Reusable patterns, 200+ in the standard library, and `grit check` for CI lints
-- **−** Complex rewrites need a custom query language beyond the snippet basics
-- **−** No LLM features, so it does not match the AI focus of this list
-- **−** README documents install only as a `curl | bash` script
-- **−** README links point to the getgrit org, not the biomejs repository
-
-<sub>no GPU · [Repo](https://github.com/biomejs/gritql) · [▶️ Demo ↗](https://app.grit.io/studio) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gritql/)</sub>
-
 <a name="claude-code-security-review"></a>
-### #&#8288;65 [claude-code-security-review](https://github.com/anthropics/claude-code-security-review) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: weak (18) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · MIT · Dec 2026</sub>
+### #&#8288;64 [claude-code-security-review](https://github.com/anthropics/claude-code-security-review) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: weak (18) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · MIT · Dec 2026</sub>
 
 **GitHub Action that has Claude review pull request diffs for security issues.**
 
@@ -1164,6 +1146,24 @@ A Python-based GitHub Action that sends pull request diffs to Claude Code and po
 - **−** Default filter excludes DoS, rate-limiting and open-redirect findings
 
 <sub>no GPU · Needs GitHub Actions, Anthropic Claude API key · Models: claude-opus-4-1-20250805 (default), Other Claude models via claude-model input · [Repo](https://github.com/anthropics/claude-code-security-review) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claude-code-security-review/)</sub>
+
+<a name="gritql"></a>
+### #&#8288;65 [gritql](https://github.com/biomejs/gritql) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (63) · Freshness: active (92) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Nov 2026</sub>
+
+**Query language for searching and rewriting source code with tree-sitter.**
+
+GritQL is a declarative query language and Rust CLI (`grit`) for searching and rewriting code. Any code snippet in backticks is a valid query, with `$metavariables` as holes, `=>` for rewrites and `where` clauses for conditions. Patterns can be saved in `.grit/grit.yaml` and enforced as custom lints with `grit check`. It has no AI model features, so it fits this list only loosely.
+
+- **+** Any code snippet is a valid query, so no AST knowledge is needed to start
+- **+** One query language targets JavaScript/TypeScript, Python, Java, Go, Rust, Terraform, SQL and more
+- **+** Rust implementation; README claims it scales to 10M+ line repositories
+- **+** Reusable patterns, 200+ in the standard library, and `grit check` for CI lints
+- **−** Complex rewrites need a custom query language beyond the snippet basics
+- **−** No LLM features, so it does not match the AI focus of this list
+- **−** README documents install only as a `curl | bash` script
+- **−** README links point to the getgrit org, not the biomejs repository
+
+<sub>no GPU · [Repo](https://github.com/biomejs/gritql) · [▶️ Demo ↗](https://app.grit.io/studio) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gritql/)</sub>
 
 <a name="run-gemini-cli"></a>
 ### #&#8288;66 [run-gemini-cli](https://github.com/google-github-actions/run-gemini-cli) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (49) · Freshness: active (95) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Dec 2026</sub>
@@ -1218,7 +1218,7 @@ An ESLint plugin that adds React and JSX rules, such as jsx-key, display-name, b
 <sub>no GPU · Needs eslint, npm · [Repo](https://github.com/jsx-eslint/eslint-plugin-react) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/eslint-plugin-react/)</sub>
 
 <a name="gito"></a>
-### #&#8288;69 [gito](https://github.com/nayjest/gito) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 494 · MIT · Dec 2026</sub>
+### #&#8288;69 [gito](https://github.com/nayjest/gito) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 495 · MIT · Dec 2026</sub>
 
 **AI code reviewer for GitHub and GitLab pull requests and local diffs.**
 
@@ -1524,7 +1524,7 @@ Vet snapshots a git repo and its diff, optionally takes a goal and an agent conv
 <sub>no GPU · Needs Python, git, LLM provider API key (Anthropic by default) · Models: Anthropic, OpenAI, Gemini, OpenAI-compatible endpoints, Claude Code, Codex, OpenCode via --agentic · [Repo](https://github.com/imbue-ai/vet) · [🌐 Site ↗](https://imbue.com/product/vet/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vet/)</sub>
 
 <a name="genai-code-review"></a>
-### #&#8288;86 [genai-code-review](https://github.com/cirolini/genai-code-review) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: niche (8) · Freshness: active (98) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 373 · MIT · Sep 2026</sub>
+### #&#8288;86 [genai-code-review](https://github.com/cirolini/genai-code-review) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: niche (7) · Freshness: active (98) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 373 · MIT · Sep 2026</sub>
 
 **GitHub Action that posts a capped number of LLM review comments on pull requests.**
 
