@@ -164,7 +164,7 @@ Source for the five editors behind MR Office, published as React packages on npm
 <sub>TypeScript · Needs Node.js and npm, MR Office hosted embed (for docx/xlsx/pptx), MR Office account (for AI and MCP) · [Repo](https://github.com/xinatian/mroffice) · [▶️ Demo ↗](https://mroffice.ai/en/developers/embed/demo) · [📖 Docs ↗](https://mroffice.ai/en/developers) · [🌐 Site ↗](https://mroffice.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mroffice/)</sub>
 
 <a name="ui-components"></a>
-### #&#8288;10 [ui-components](https://github.com/starc007/ui-components) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Dec 2026</sub>
+### #&#8288;10 [ui-components](https://github.com/starc007/ui-components) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (51) · Freshness: active (99) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Dec 2026</sub>
 
 **Animated React and Next.js components installed via the shadcn registry.**
 
@@ -359,7 +359,7 @@ Slickflow is a .NET 8 workflow engine with an HTML5 BPMN designer, human approva
 <sub>C#, OpenAI API, QianWen · Needs PostgreSQL, MySQL, SQL Server or Oracle, OpenAI API or QianWen (for AI nodes) · [Repo](https://github.com/besley/slickflow) · [▶️ Demo ↗](http://www.slickflow.com/demo/index) · [📖 Docs ↗](http://doc.slickflow.net) · [🌐 Site ↗](http://www.slickflow.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/slickflow/)</sub>
 
 <a name="tersa"></a>
-### #&#8288;21 [tersa](https://github.com/vercel-labs/tersa) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: known (30) · Freshness: slowing (34) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Feb 2026</sub>
+### #&#8288;21 [tersa](https://github.com/vercel-labs/tersa) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: known (30) · Freshness: slowing (33) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Feb 2026</sub>
 
 **Node canvas for chaining text, image and video models via AI Gateway.**
 
