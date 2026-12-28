@@ -58,7 +58,7 @@ Wasmer is a Rust WebAssembly runtime with a CLI that downloads packages from a r
 <sub>Rust · [Repo](https://github.com/wasmerio/wasmer) · [▶️ Demo ↗](https://wasmer.sh) · [📖 Docs ↗](https://docs.wasmer.io) · [🌐 Site ↗](https://wasmer.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wasmer/)</sub>
 
 <a name="raea"></a>
-### #&#8288;4 [raea](https://github.com/shinyobjectz/raea) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · custom license · Dec 2026</sub>
+### #&#8288;4 [raea](https://github.com/shinyobjectz/raea) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · custom license · Dec 2026</sub>
 
 **Render video, 3D and games from React and TypeScript on a local GPU.**
 
@@ -94,7 +94,7 @@ E2B provides JavaScript and Python SDKs that start isolated cloud sandboxes and 
 <sub>Python · Needs E2B API key (hosted), Terraform (self-hosting) · Docker · [Repo](https://github.com/e2b-dev/e2b) · [📖 Docs ↗](https://e2b.dev/docs) · [🌐 Site ↗](https://e2b.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/e2b/)</sub>
 
 <a name="open-slide"></a>
-### #&#8288;6 [open-slide](https://github.com/open-slide/open-slide) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Dec 2026</sub>
+### #&#8288;6 [open-slide](https://github.com/open-slide/open-slide) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
 
 **React slide deck framework that coding agents write and edit.**
 
@@ -112,7 +112,7 @@ open-slide is a TypeScript framework where each slide is a React component on a 
 <sub>TypeScript, Claude Code, Codex · Needs Node.js, Claude Code or Codex CLI (for agent panel) · [Repo](https://github.com/open-slide/open-slide) · [📖 Docs ↗](https://open-slide.dev/docs) · [🌐 Site ↗](https://open-slide.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-slide/)</sub>
 
 <a name="jeecgboot"></a>
-### #&#8288;7 [jeecgboot](https://github.com/jeecgboot/jeecgboot) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 49k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;7 [jeecgboot](https://github.com/jeecgboot/jeecgboot) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 49k · Apache-2.0 · Dec 2026</sub>
 
 **Java and Vue3 low-code platform with built-in AI apps and knowledge base.**
 
@@ -164,26 +164,8 @@ Appsmith is a low-code platform for building internal tools such as dashboards, 
 
 <sub>TypeScript · Docker · env example file · [Repo](https://github.com/appsmithorg/appsmith) · [📖 Docs ↗](https://docs.appsmith.com) · [🌐 Site ↗](https://www.appsmith.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/appsmith/)</sub>
 
-<a name="lowdefy"></a>
-### #&#8288;10 [lowdefy](https://github.com/lowdefy/lowdefy) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Dec 2026</sub>
-
-**YAML-config framework for building internal web apps and admin tools.**
-
-Lowdefy builds web apps from YAML config instead of hand-written React. Pages are composed from 70+ UI blocks and 50+ logic operators, with connectors for MongoDB, PostgreSQL, MySQL, REST, Google Sheets, S3, Elasticsearch and Stripe. The runtime is built on Hono, Vite and Auth.js and extends through npm plugins. The README pitches the config as a reviewable target for AI-generated apps.
-
-- **+** Schema-validated config is interpreted, not executed, so there are no arbitrary code paths
-- **+** Ships 70+ UI blocks and 10+ data connectors including MongoDB, PostgreSQL and Stripe
-- **+** Auth.js integration with 75+ auth providers, role-based access control and private pages
-- **+** Plugin system for blocks, connections, operators, actions and auth providers via npm
-- **−** No built-in LLM features; the AI role is only generating config for you
-- **−** Logic lives in YAML operators, which gets awkward for complex behavior
-- **−** Custom UI beyond the provided blocks requires writing npm plugins
-- **−** README promotes the maintainer's paid app-building service alongside the project
-
-<sub>JavaScript · Needs Node.js · [Repo](https://github.com/lowdefy/lowdefy) · [📖 Docs ↗](https://docs.lowdefy.com) · [🌐 Site ↗](https://lowdefy.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lowdefy/)</sub>
-
 <a name="loopforge"></a>
-### #&#8288;11 [loopforge](https://github.com/tencent/loopforge) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · custom license · Dec 2026</sub>
+### #&#8288;10 [loopforge](https://github.com/tencent/loopforge) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · custom license · Dec 2026</sub>
 
 **Runs coding-agent CLIs in sandboxes with repeatable SOP workflows and approvals.**
 
@@ -201,7 +183,7 @@ LoopForge is a self-hosted Go service where a chat bot (Main Bot) opens a Docker
 <sub>Go, CodeBuddy, Codex, Claude Code, OpenCode · Needs Docker, Docker Compose, MySQL, Git, Python 3, curl · Docker · env example file · [Repo](https://github.com/tencent/loopforge) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/loopforge/)</sub>
 
 <a name="claudable"></a>
-### #&#8288;12 [claudable](https://github.com/anymorph-ai/claudable) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Dec 2026</sub>
+### #&#8288;11 [claudable](https://github.com/anymorph-ai/claudable) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Dec 2026</sub>
 
 **Next.js app builder that drives local coding CLI agents with live preview.**
 
@@ -217,6 +199,24 @@ Claudable is a web workspace that wraps locally installed coding CLIs (Claude Co
 - **−** MCP management UI and multi-agent workflows are still roadmap items
 
 <sub>Swift, Claude Code, Codex CLI, Gemini (Antigravity CLI), OpenCode · Needs Node.js 20+, Git, Claude Code, Codex CLI, Antigravity CLI or OpenCode, GitHub, Vercel, Supabase (optional) · [Repo](https://github.com/anymorph-ai/claudable) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/claudable/)</sub>
+
+<a name="lowdefy"></a>
+### #&#8288;12 [lowdefy](https://github.com/lowdefy/lowdefy) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Dec 2026</sub>
+
+**YAML-config framework for building internal web apps and admin tools.**
+
+Lowdefy builds web apps from YAML config instead of hand-written React. Pages are composed from 70+ UI blocks and 50+ logic operators, with connectors for MongoDB, PostgreSQL, MySQL, REST, Google Sheets, S3, Elasticsearch and Stripe. The runtime is built on Hono, Vite and Auth.js and extends through npm plugins. The README pitches the config as a reviewable target for AI-generated apps.
+
+- **+** Schema-validated config is interpreted, not executed, so there are no arbitrary code paths
+- **+** Ships 70+ UI blocks and 10+ data connectors including MongoDB, PostgreSQL and Stripe
+- **+** Auth.js integration with 75+ auth providers, role-based access control and private pages
+- **+** Plugin system for blocks, connections, operators, actions and auth providers via npm
+- **−** No built-in LLM features; the AI role is only generating config for you
+- **−** Logic lives in YAML operators, which gets awkward for complex behavior
+- **−** Custom UI beyond the provided blocks requires writing npm plugins
+- **−** README promotes the maintainer's paid app-building service alongside the project
+
+<sub>JavaScript · Needs Node.js · [Repo](https://github.com/lowdefy/lowdefy) · [📖 Docs ↗](https://docs.lowdefy.com) · [🌐 Site ↗](https://lowdefy.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lowdefy/)</sub>
 
 <a name="magic"></a>
 ### #&#8288;13 [magic](https://github.com/polterguy/magic) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
@@ -255,7 +255,7 @@ Tkinter Designer is a Python CLI, installed with `pip install tkdesigner`, that 
 <sub>Python · Needs Python 3.9+, Figma API token, Figma · Docker · [Repo](https://github.com/parthjadhav/tkinter-designer) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tkinter-designer/)</sub>
 
 <a name="opengame"></a>
-### #&#8288;15 [opengame](https://github.com/nexu-io/opengame) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: patchy (36) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.8k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;15 [opengame](https://github.com/nexu-io/opengame) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: patchy (36) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.9k · Apache-2.0 · Dec 2026</sub>
 
 **Prompt-driven game studio for building and remixing browser games.**
 
@@ -305,8 +305,26 @@ Go backend behind E2B Cloud: a REST API, a per-node orchestrator that drives Fir
 
 <sub>Go · Needs Linux with KVM, Firecracker, PostgreSQL, Redis, ClickHouse, Object storage, Docker Compose (Embed) · [Repo](https://github.com/e2b-dev/runtime) · [📖 Docs ↗](https://docs.e2b.dev/) · [🌐 Site ↗](https://e2b.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/runtime/)</sub>
 
+<a name="open-agents"></a>
+### #&#8288;18 [open-agents](https://github.com/vercel-labs/open-agents) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · MIT · Dec 2026</sub>
+
+**Migration notice and website source for Vercel's former cloud coding agent.**
+
+Open Agents was a Vercel Labs project for running background coding agents in the cloud. The README now says it has moved to the eve framework, and this repository holds only the site served at open-agents.dev (apps/web). The legacy agent code is reachable only through an older commit, cf865e94.
+
+- **+** README maps each Open Agents feature to its eve Coding Agent equivalent
+- **+** Legacy implementation stays available at a pinned commit, cf865e94
+- **+** Points to eve templates for Slack and GitHub coding agents
+- **+** MIT licensed, TypeScript
+- **−** Agent code is no longer in the default branch; only the website remains
+- **−** Successor eve templates run on Vercel Sandbox, Workflows and AI Gateway
+- **−** No release published
+- **−** Legacy version is not maintained here, per the migration notice
+
+<sub>TypeScript · [Repo](https://github.com/vercel-labs/open-agents) · [▶️ Demo ↗](https://open-agents.dev/) · [📖 Docs ↗](https://eve.dev/docs/getting-started) · [🌐 Site ↗](https://open-agents.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-agents/)</sub>
+
 <a name="warren"></a>
-### #&#8288;18 [warren](https://github.com/jayminwest/warren) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 524 · MIT · Nov 2026</sub>
+### #&#8288;19 [warren](https://github.com/jayminwest/warren) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 524 · MIT · Nov 2026</sub>
 
 **Runs coding agents as sandboxed, monitored jobs that push Git branches.**
 
@@ -324,7 +342,7 @@ Warren dispatches coding-agent harnesses (Pi and Claude Code adapters) against a
 <sub>TypeScript, Pi harness, Claude Code harness · Needs Bun, GitHub (App or token), bwrap or sandbox-exec, Docker, or Kubernetes, Model credentials (subscription or API key) · Docker · env example file · [Repo](https://github.com/jayminwest/warren) · [▶️ Demo ↗](https://app.warren.run) · [🌐 Site ↗](https://warren.run) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/warren/)</sub>
 
 <a name="llamacoder"></a>
-### #&#8288;19 [llamacoder](https://github.com/nutlope/llamacoder) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Oct 2026</sub>
+### #&#8288;20 [llamacoder](https://github.com/nutlope/llamacoder) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Oct 2026</sub>
 
 **Next.js app that turns one prompt into a small React app.**
 
@@ -341,7 +359,7 @@ Llama Coder sends a text prompt to Llama 3.1 405B through Together AI and render
 <sub>TypeScript, Llama 3.1 405B · Needs Together AI API, PostgreSQL (Neon), Prisma, S3 bucket (screenshot uploads), Braintrust (optional), esm.sh · [Repo](https://github.com/nutlope/llamacoder) · [▶️ Demo ↗](https://www.llamacoder.io) · [🌐 Site ↗](https://www.llamacoder.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/llamacoder/)</sub>
 
 <a name="monkeycode"></a>
-### #&#8288;20 [monkeycode](https://github.com/chaitin/monkeycode) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;21 [monkeycode](https://github.com/chaitin/monkeycode) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · AGPL-3.0 · Dec 2026</sub>
 
 **Team AI workbench for office, coding and design tasks with admin controls.**
 
@@ -358,26 +376,8 @@ MonkeyAI (百智办公) is a self-hostable workbench where team members describe
 
 <sub>TypeScript, Team-configured model services, MCP connectors · Needs External LLM provider, MCP connectors (optional) · [Repo](https://github.com/chaitin/monkeycode) · [▶️ Demo ↗](https://demo.work.baizhi.cloud/) · [📖 Docs ↗](https://work.docs.baizhi.cloud/) · [🌐 Site ↗](https://work.baizhi.cloud/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/monkeycode/)</sub>
 
-<a name="open-agents"></a>
-### #&#8288;21 [open-agents](https://github.com/vercel-labs/open-agents) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · MIT · Dec 2026</sub>
-
-**Migration notice and website source for Vercel's former cloud coding agent.**
-
-Open Agents was a Vercel Labs project for running background coding agents in the cloud. The README now says it has moved to the eve framework, and this repository holds only the site served at open-agents.dev (apps/web). The legacy agent code is reachable only through an older commit, cf865e94.
-
-- **+** README maps each Open Agents feature to its eve Coding Agent equivalent
-- **+** Legacy implementation stays available at a pinned commit, cf865e94
-- **+** Points to eve templates for Slack and GitHub coding agents
-- **+** MIT licensed, TypeScript
-- **−** Agent code is no longer in the default branch; only the website remains
-- **−** Successor eve templates run on Vercel Sandbox, Workflows and AI Gateway
-- **−** No release published
-- **−** Legacy version is not maintained here, per the migration notice
-
-<sub>TypeScript · [Repo](https://github.com/vercel-labs/open-agents) · [▶️ Demo ↗](https://open-agents.dev/) · [📖 Docs ↗](https://eve.dev/docs/getting-started) · [🌐 Site ↗](https://open-agents.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/open-agents/)</sub>
-
 <a name="grasp"></a>
-### #&#8288;22 [grasp](https://github.com/cocofhu/grasp) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 359 · MIT · Dec 2026</sub>
+### #&#8288;22 [grasp](https://github.com/cocofhu/grasp) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 359 · MIT · Dec 2026</sub>
 
 **Self-hosted workspace running coding agent CLIs in sandboxes with approval gates.**
 
@@ -446,7 +446,7 @@ Runtm runs Claude Code, Cursor, Codex, and Gemini CLI in persistent local worksp
 <sub>Python · Needs bubblewrap (Linux), Seatbelt (macOS) · env example file · [Repo](https://github.com/runtm-ai/runtm) · [▶️ Demo ↗](https://github.com/user-attachments/assets/8d6d5ab8-a5c4-4a3d-8ef1-5d20b67ed3ee) · [📖 Docs ↗](https://docs.runtm.com) · [🌐 Site ↗](https://runtm.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/runtm/)</sub>
 
 <a name="fragments"></a>
-### #&#8288;26 [fragments](https://github.com/e2b-dev/fragments) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;26 [fragments](https://github.com/e2b-dev/fragments) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · Apache-2.0 · Oct 2026</sub>
 
 **Open-source Claude Artifacts alternative that runs AI-generated apps in sandboxes.**
 
@@ -464,7 +464,7 @@ Next.js 14 app that takes a chat prompt, has an LLM generate code, and runs it i
 <sub>TypeScript, OpenAI, Anthropic, Google AI, Google Vertex · Needs E2B API key, LLM provider API key, Supabase (optional, auth), Vercel/Upstash KV (optional), PostHog (optional), Morph API key (optional) · env example file · [Repo](https://github.com/e2b-dev/fragments) · [▶️ Demo ↗](https://fragments.e2b.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fragments/)</sub>
 
 <a name="tiny-engine"></a>
-### #&#8288;27 [tiny-engine](https://github.com/opentiny/tiny-engine) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (49) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Nov 2026</sub>
+### #&#8288;27 [tiny-engine](https://github.com/opentiny/tiny-engine) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (48) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Nov 2026</sub>
 
 **Low-code platform builder with a Vue designer, CLI scaffolding and plugin extensions.**
 
@@ -482,7 +482,7 @@ TinyEngine is a framework for building customized low-code platforms. A CLI (@op
 <sub>Vue · Needs Node.js 18+, pnpm 9+, tiny-engine-backend-java (optional, for full backend) · Docker · [Repo](https://github.com/opentiny/tiny-engine) · [▶️ Demo ↗](https://opentiny.design/tiny-engine#/tiny-engine-editor) · [📖 Docs ↗](https://docs.opentiny.design/tiny-engine) · [🌐 Site ↗](https://opentiny.design/tiny-engine) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tiny-engine/)</sub>
 
 <a name="heyputer-builder"></a>
-### #&#8288;28 [heyputer/builder](https://github.com/heyputer/builder) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 404 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;28 [heyputer/builder](https://github.com/heyputer/builder) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 415 · Apache-2.0 · Dec 2026</sub>
 
 **Browser-based prompt-to-website and app builder on Puter.js.**
 
@@ -518,7 +518,7 @@ OpenUI is a prompt-to-UI generator from Weights & Biases. You describe a compone
 <sub>TypeScript, OpenAI, Groq, Anthropic, Gemini · Needs Docker, uv, LiteLLM, Ollama (optional) · ⚠️ .env file committed · [Repo](https://github.com/wandb/openui) · [▶️ Demo ↗](https://openui.fly.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openui/)</sub>
 
 <a name="codesandbox-client"></a>
-### #&#8288;30 [codesandbox-client](https://github.com/codesandbox/codesandbox-client) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: widely used (82) · Freshness: recent (65) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · custom license · Sep 2026</sub>
+### #&#8288;30 [codesandbox-client](https://github.com/codesandbox/codesandbox-client) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: widely used (82) · Freshness: recent (64) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · custom license · Sep 2026</sub>
 
 **Browser-based online IDE client for web development and prototyping.**
 
@@ -552,7 +552,7 @@ Lealone is a Java project that runs from a single jar and exposes an agent mode.
 <sub>Java, doubao, deepseek · Needs JDK 21+, Maven (to build), Doubao or DeepSeek API key · [Repo](https://github.com/lealone/lealone) · [🌐 Site ↗](https://lealone-plugins.github.io/lealone.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lealone/)</sub>
 
 <a name="tinykit"></a>
-### #&#8288;32 [tinykit](https://github.com/tinykit-studio/tinykit) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (18) · Freshness: active (85) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 541 · MIT · Nov 2026</sub>
+### #&#8288;32 [tinykit](https://github.com/tinykit-studio/tinykit) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (18) · Freshness: active (85) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 542 · MIT · Nov 2026</sub>
 
 **Self-hosted agentic app builder serving many apps from one PocketBase server.**
 
@@ -586,7 +586,7 @@ Micracode streams generated code into a workspace where you can iterate by chat,
 <sub>TypeScript, OpenAI, Google Gemini, Anthropic · Needs API key for OpenAI, Google Gemini, or Anthropic, Node.js 22.18.0 and Bun >= 1.1.0 for source development, temp.md for optional public static previews · env example file · [Repo](https://github.com/jamessdevops/micracode) · [📖 Docs ↗](https://github.com/jamessdevops/micracode/blob/3a163645706a32b6679228cd3ecc7fbd0645006b/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/micracode/)</sub>
 
 <a name="adorable"></a>
-### #&#8288;34 [adorable](https://github.com/freestyle-sh/adorable) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: niche (26) · Freshness: active (88) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 845 · MIT · Aug 2026</sub>
+### #&#8288;34 [adorable](https://github.com/freestyle-sh/adorable) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: niche (26) · Freshness: active (87) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 845 · MIT · Aug 2026</sub>
 
 **Prompt-to-app builder running agents in persistent Freestyle VMs.**
 
@@ -604,7 +604,7 @@ Adorable is a Next.js app where a chat agent writes and runs code inside a Frees
 <sub>TypeScript, OpenAI, Anthropic · Needs Freestyle VMs (API key), OpenAI or Anthropic API key · [Repo](https://github.com/freestyle-sh/adorable) · [🌐 Site ↗](https://freestyle.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/adorable/)</sub>
 
 <a name="formcms"></a>
-### #&#8288;35 [formcms](https://github.com/formcms/formcms) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: niche (1) · Freshness: active (96) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 269 · MIT · Dec 2026</sub>
+### #&#8288;35 [formcms](https://github.com/formcms/formcms) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: niche (1) · Freshness: active (95) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 269 · MIT · Dec 2026</sub>
 
 **.NET CMS that generates schemas, APIs and pages from prompts, with a built-in MCP server.**
 
@@ -621,7 +621,7 @@ FormCMS is a .NET content platform with a Node.js (Fastify) admin UI called Form
 <sub>C# · Needs PostgreSQL (optional), SQL Server (optional), MySQL (optional) · GitHub template · [Repo](https://github.com/formcms/formcms) · [▶️ Demo ↗](https://demo.formcms.com/mate) · [📖 Docs ↗](https://github.com/formcms/formcms/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/formcms/)</sub>
 
 <a name="writer-framework"></a>
-### #&#8288;36 [writer-framework](https://github.com/writer/writer-framework) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: known (36) · Freshness: recent (69) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;36 [writer-framework](https://github.com/writer/writer-framework) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: known (36) · Freshness: recent (68) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Sep 2026</sub>
 
 **Python framework with a drag-and-drop visual editor for AI apps.**
 
