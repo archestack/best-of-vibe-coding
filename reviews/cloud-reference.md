@@ -5,7 +5,7 @@ Backend service templates (FastAPI, Express, Hono) that expose models or agents 
 <sub>🌐 Also on the web: [Backend and cloud templates on archestack.com](https://archestack.com/best-of-vibe-coding/cloud-reference/), each project on its own page.</sub>
 
 <a name="generator-jhipster"></a>
-### 🥇 [generator-jhipster](https://github.com/jhipster/generator-jhipster) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · Apache-2.0 · Dec 2026</sub>
+### 🥇 [generator-jhipster](https://github.com/jhipster/generator-jhipster) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · Apache-2.0 · Dec 2026</sub>
 
 **Code generator for Java apps with Angular, React or Vue frontends.**
 
@@ -77,7 +77,7 @@ FastAPI is a Python framework for building HTTP APIs from standard type hints. I
 <sub>Python · Needs Starlette, Pydantic, Uvicorn · [Repo](https://github.com/fastapi/fastapi) · [📖 Docs ↗](https://fastapi.tiangolo.com/tutorial/) · [🌐 Site ↗](https://fastapi.tiangolo.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fastapi/)</sub>
 
 <a name="echo"></a>
-### #&#8288;5 [echo](https://github.com/labstack/echo) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 33k · MIT · Dec 2026</sub>
+### #&#8288;5 [echo](https://github.com/labstack/echo) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 33k · MIT · Dec 2026</sub>
 
 **Minimalist Go web framework with a radix-tree router and middleware.**
 
@@ -131,7 +131,7 @@ FastAPI service that fetches posts, authors, comments, sounds, hashtags, live ro
 <sub>Python, FunASR ONNX (Paraformer, FSMN-VAD, CT-Transformer) · Needs PostgreSQL, Redis, CloakBrowser (headless, container), FunASR ONNX models (optional) · Docker · env example file · [Repo](https://github.com/evil0ctal/douyin_tiktok_download_api) · [▶️ Demo ↗](https://demo.douyin.wtf) · [📖 Docs ↗](https://douyin.wtf) · [🌐 Site ↗](https://douyin.wtf) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/douyin-tiktok-download-api/)</sub>
 
 <a name="go-clean-template"></a>
-### #&#8288;8 [go-clean-template](https://github.com/evrone/go-clean-template) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.7k · MIT · Dec 2026</sub>
+### #&#8288;8 [go-clean-template](https://github.com/evrone/go-clean-template) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.7k · MIT · Dec 2026</sub>
 
 **Clean Architecture Go microservice template with REST, gRPC, RabbitMQ and NATS.**
 
@@ -327,26 +327,8 @@ oapi-codegen is a Go command-line tool and library that reads OpenAPI 3.0 and 3.
 
 <sub>Go · Needs Go 1.26+ · [Repo](https://github.com/oapi-codegen/oapi-codegen) · [📖 Docs ↗](https://pkg.go.dev/github.com/oapi-codegen/oapi-codegen/v2/pkg) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/oapi-codegen/)</sub>
 
-<a name="podinfo"></a>
-### #&#8288;19 [podinfo](https://github.com/stefanprodan/podinfo) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · Apache-2.0 · Dec 2026</sub>
-
-**Go microservice for testing Kubernetes deployments, probes, and fault handling.**
-
-Podinfo is a small Go web service that exposes HTTP and gRPC endpoints for health probes, Prometheus metrics, JWT issuing, Redis caching, fault injection, and echo or delay responses. CNCF projects such as Flux and Flagger use it for end-to-end tests and workshops. It installs with Timoni, Helm, Kustomize, or a plain Docker run on port 9898. It contains no AI or model features.
-
-- **+** Fault injection, configurable delay, panic and status-code endpoints for testing circuit breakers and rollouts
-- **+** Readiness and liveness probes, graceful shutdown, Prometheus and OpenTelemetry instrumentation built in
-- **+** Installs via Timoni, Helm, Kustomize or docker run; multi-arch image signed with cosign
-- **+** Optional SPIFFE mTLS with X.509 SVIDs from the Workload API
-- **−** Not an AI project; no model, agent, or LLM functionality
-- **−** A test and demo workload, not a starter for real application logic
-- **−** Cache endpoints need a separate Redis instance
-- **−** Needs Kubernetes v1.23 or newer for the documented installs
-
-<sub>Go · Needs Kubernetes v1.23+ (for Helm, Kustomize, Timoni installs), Redis (optional, for /cache endpoints), SPIRE agent (optional, for SPIFFE mTLS) · Docker · [Repo](https://github.com/stefanprodan/podinfo) · [📖 Docs ↗](https://fluxcd.io/flux/get-started/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/podinfo/)</sub>
-
 <a name="gin"></a>
-### #&#8288;20 [gin](https://github.com/gin-gonic/gin) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 90k · MIT · Dec 2026</sub>
+### #&#8288;19 [gin](https://github.com/gin-gonic/gin) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 90k · MIT · Dec 2026</sub>
 
 **Go HTTP web framework with a zero-allocation router and middleware.**
 
@@ -364,7 +346,7 @@ Gin is a Go HTTP framework built on a customized httprouter. It provides route g
 <sub>Go · Needs Go 1.26+ · [Repo](https://github.com/gin-gonic/gin) · [📖 Docs ↗](https://gin-gonic.com/en/docs/) · [🌐 Site ↗](https://gin-gonic.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gin/)</sub>
 
 <a name="go-zero"></a>
-### #&#8288;21 [go-zero](https://github.com/zeromicro/go-zero) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 33k · MIT · Dec 2026</sub>
+### #&#8288;20 [go-zero](https://github.com/zeromicro/go-zero) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 33k · MIT · Dec 2026</sub>
 
 **Go web and RPC microservice framework with goctl code generation.**
 
@@ -380,6 +362,24 @@ go-zero is a Go framework for HTTP and RPC services. Its goctl tool generates se
 - **−** Benchmark results are given only as an image, no numbers in the README
 
 <sub>Go · Needs Go, goctl · [Repo](https://github.com/zeromicro/go-zero) · [📖 Docs ↗](https://go-zero.dev/) · [🌐 Site ↗](https://go-zero.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/go-zero/)</sub>
+
+<a name="podinfo"></a>
+### #&#8288;21 [podinfo](https://github.com/stefanprodan/podinfo) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · Apache-2.0 · Dec 2026</sub>
+
+**Go microservice for testing Kubernetes deployments, probes, and fault handling.**
+
+Podinfo is a small Go web service that exposes HTTP and gRPC endpoints for health probes, Prometheus metrics, JWT issuing, Redis caching, fault injection, and echo or delay responses. CNCF projects such as Flux and Flagger use it for end-to-end tests and workshops. It installs with Timoni, Helm, Kustomize, or a plain Docker run on port 9898. It contains no AI or model features.
+
+- **+** Fault injection, configurable delay, panic and status-code endpoints for testing circuit breakers and rollouts
+- **+** Readiness and liveness probes, graceful shutdown, Prometheus and OpenTelemetry instrumentation built in
+- **+** Installs via Timoni, Helm, Kustomize or docker run; multi-arch image signed with cosign
+- **+** Optional SPIFFE mTLS with X.509 SVIDs from the Workload API
+- **−** Not an AI project; no model, agent, or LLM functionality
+- **−** A test and demo workload, not a starter for real application logic
+- **−** Cache endpoints need a separate Redis instance
+- **−** Needs Kubernetes v1.23 or newer for the documented installs
+
+<sub>Go · Needs Kubernetes v1.23+ (for Helm, Kustomize, Timoni installs), Redis (optional, for /cache endpoints), SPIRE agent (optional, for SPIFFE mTLS) · Docker · [Repo](https://github.com/stefanprodan/podinfo) · [📖 Docs ↗](https://fluxcd.io/flux/get-started/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/podinfo/)</sub>
 
 <a name="amber"></a>
 ### #&#8288;22 [amber](https://github.com/amberframework/amber) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Dec 2026</sub>
@@ -472,7 +472,7 @@ Play is a JVM web framework for building REST-style web and mobile backends in J
 <sub>Scala · Needs JVM, Java or Scala build tool · [Repo](https://github.com/playframework/playframework) · [📖 Docs ↗](https://www.playframework.com/documentation/latest/Installing) · [🌐 Site ↗](https://www.playframework.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/playframework/)</sub>
 
 <a name="powertools-lambda-python"></a>
-### #&#8288;27 [powertools-lambda-python](https://github.com/aws-powertools/powertools-lambda-python) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT-0 · Dec 2026</sub>
+### #&#8288;27 [powertools-lambda-python](https://github.com/aws-powertools/powertools-lambda-python) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT-0 · Dec 2026</sub>
 
 **Python toolkit for AWS Lambda: logging, tracing, metrics, event handlers, idempotency.**
 
@@ -1115,26 +1115,8 @@ A NestJS, Prisma and PostgreSQL API, using a Todo app as the domain, that is tak
 
 <sub>TypeScript · Needs PostgreSQL, Redis, Docker Compose, Prometheus, Grafana, Loki, Tempo, Sentry, AWS ECS · Docker · [Repo](https://github.com/prod-forge/backend) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/backend/)</sub>
 
-<a name="deepkit"></a>
-### #&#8288;63 [deepkit](https://github.com/marcj/deepkit) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Nov 2026</sub>
-
-**TypeScript framework with runtime types for validation, ORM, HTTP and RPC.**
-
-Deepkit preserves TypeScript types at runtime through a compiler plugin, so one type definition drives validation, serialization, database mapping, HTTP routing, RPC and dependency injection. It ships as 40+ npm packages, including an ORM for PostgreSQL, MySQL, SQLite and MongoDB, and a binary RPC over WebSocket/TCP. It is a general backend framework with no AI features.
-
-- **+** One type definition serves validation, serialization, ORM, HTTP and DI, with no schema duplication
-- **+** Modular: 40+ independent packages, so the HTTP router or injector can be used alone
-- **+** ORM supports PostgreSQL, MySQL, SQLite and MongoDB
-- **+** Quick start via npm init @deepkit/app@latest
-- **−** Depends on a type-compiler transformer; contributors must run a postinstall step to build it
-- **−** No AI or LLM features; it is a general backend framework, not an AI starter
-- **−** Some integrations (OpenAPI, GraphQL, Remix, Stripe) are community packages outside this repo
-- **−** Bundlers like Webpack and Nx need separate setups to apply the type compiler
-
-<sub>TypeScript · Needs Node.js, PostgreSQL, MySQL, SQLite or MongoDB (optional) · Docker · [Repo](https://github.com/marcj/deepkit) · [📖 Docs ↗](https://deepkit.io/documentation/introduction) · [🌐 Site ↗](https://deepkit.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/deepkit/)</sub>
-
 <a name="connexion"></a>
-### #&#8288;64 [connexion](https://github.com/spec-first/connexion) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;63 [connexion](https://github.com/spec-first/connexion) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Dec 2026</sub>
 
 **Python framework that builds REST APIs from an OpenAPI specification.**
 
@@ -1150,6 +1132,24 @@ Connexion is a Python web framework where the OpenAPI (or Swagger) spec drives t
 - **−** Connexion 3 changed the app model, so upgrading from 2.x takes work
 
 <sub>Python · Needs Python, OpenAPI specification, uvicorn (optional), Flask (optional) · [Repo](https://github.com/spec-first/connexion) · [📖 Docs ↗](https://connexion.readthedocs.io/en/stable/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/connexion/)</sub>
+
+<a name="deepkit"></a>
+### #&#8288;64 [deepkit](https://github.com/marcj/deepkit) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Nov 2026</sub>
+
+**TypeScript framework with runtime types for validation, ORM, HTTP and RPC.**
+
+Deepkit preserves TypeScript types at runtime through a compiler plugin, so one type definition drives validation, serialization, database mapping, HTTP routing, RPC and dependency injection. It ships as 40+ npm packages, including an ORM for PostgreSQL, MySQL, SQLite and MongoDB, and a binary RPC over WebSocket/TCP. It is a general backend framework with no AI features.
+
+- **+** One type definition serves validation, serialization, ORM, HTTP and DI, with no schema duplication
+- **+** Modular: 40+ independent packages, so the HTTP router or injector can be used alone
+- **+** ORM supports PostgreSQL, MySQL, SQLite and MongoDB
+- **+** Quick start via npm init @deepkit/app@latest
+- **−** Depends on a type-compiler transformer; contributors must run a postinstall step to build it
+- **−** No AI or LLM features; it is a general backend framework, not an AI starter
+- **−** Some integrations (OpenAPI, GraphQL, Remix, Stripe) are community packages outside this repo
+- **−** Bundlers like Webpack and Nx need separate setups to apply the type compiler
+
+<sub>TypeScript · Needs Node.js, PostgreSQL, MySQL, SQLite or MongoDB (optional) · Docker · [Repo](https://github.com/marcj/deepkit) · [📖 Docs ↗](https://deepkit.io/documentation/introduction) · [🌐 Site ↗](https://deepkit.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/deepkit/)</sub>
 
 <a name="chalice"></a>
 ### #&#8288;65 [chalice](https://github.com/aws/chalice) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Oct 2026</sub>
@@ -1223,7 +1223,7 @@ A Python backend template that wires a stateful LangGraph agent into FastAPI wit
 <sub>Python, OpenAI, Anthropic, Ollama, Google GenAI · Needs PostgreSQL, pgvector, Langfuse (optional), Valkey/Redis (optional), Prometheus and Grafana (optional) · Docker · env example file · [Repo](https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fastapi-langgraph-agent-production-ready-template/)</sub>
 
 <a name="adnc"></a>
-### #&#8288;69 [adnc](https://github.com/alphayu/adnc) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (38) · Freshness: active (95) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
+### #&#8288;69 [adnc](https://github.com/alphayu/adnc) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (37) · Freshness: active (95) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
 
 **.NET 8 framework and demo for evolving modular monoliths into microservices.**
 
@@ -1259,7 +1259,7 @@ BookWorm is a demo online bookstore built as .NET microservices on Aspire, using
 <sub>C#, Microsoft Foundry · Needs Docker, mise, Azure, Microsoft Foundry, Microsoft Entra ID, Confluent Cloud, SendGrid, Qdrant Cloud · [Repo](https://github.com/foxminchan/bookworm) · [📖 Docs ↗](https://foxminchan.github.io/BookWorm/) · [🌐 Site ↗](https://foxminchan.github.io/BookWorm/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bookworm/)</sub>
 
 <a name="taotao-cloud-project"></a>
-### #&#8288;71 [taotao-cloud-project](https://github.com/shuigedeng/taotao-cloud-project) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 376 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;71 [taotao-cloud-project](https://github.com/shuigedeng/taotao-cloud-project) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 376 · Apache-2.0 · Nov 2026</sub>
 
 **Spring Cloud Alibaba microservice scaffold with a B2B2C mall and big-data modules.**
 
