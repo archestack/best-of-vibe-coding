@@ -452,7 +452,7 @@ A Next.js demo on the OpenAI Responses API with two chat views, one for the cust
 <sub>TypeScript, openai · Needs openai-api-key · env example file · [Repo](https://github.com/openai/openai-support-agent-demo) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openai-support-agent-demo/)</sub>
 
 <a name="serverless-chat-langchainjs"></a>
-### #&#8288;26 [serverless-chat-langchainjs](https://github.com/azure-samples/serverless-chat-langchainjs) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (31) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 869 · MIT · Dec 2026</sub>
+### #&#8288;26 [serverless-chat-langchainjs](https://github.com/azure-samples/serverless-chat-langchainjs) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (31) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 868 · MIT · Dec 2026</sub>
 
 **RAG chatbot sample on Azure Functions, Cosmos DB and LangChain.js.**
 
