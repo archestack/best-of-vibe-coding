@@ -41,7 +41,7 @@ Next.js app that talks to the OpenAI Realtime API over WebRTC via the OpenAI Age
 <sub>TypeScript, OpenAI Realtime API, OpenAI Agents SDK (JS) · Needs OpenAI API key · env example file · [Repo](https://github.com/openai/openai-realtime-agents) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openai-realtime-agents/)</sub>
 
 <a name="openai-fm"></a>
-### 🥉 [openai-fm](https://github.com/openai/openai-fm) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (73) · Momentum: surging (83) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Dec 2026</sub>
+### 🥉 [openai-fm](https://github.com/openai/openai-fm) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (73) · Momentum: surging (83) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Dec 2026</sub>
 
 **Next.js demo app for trying OpenAI text-to-speech models.**
 
@@ -183,7 +183,7 @@ Sample app where the browser captures microphone audio and sends it to a Python 
 <sub>Python, gpt-4o-realtime-preview, text-embedding-3-large · Needs Azure OpenAI, Azure AI Search, Azure Container Apps, Azure Blob Storage, Azure Developer CLI, Node.js, Python 3.11+ · [Repo](https://github.com/azure-samples/aisearch-openai-rag-audio) · [🌐 Site ↗](https://aka.ms/voicerag) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aisearch-openai-rag-audio/)</sub>
 
 <a name="openai-realtime-meeting-assistant"></a>
-### #&#8288;11 [openai-realtime-meeting-assistant](https://github.com/openai/openai-realtime-meeting-assistant) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (18) · Momentum: rising (50) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 282 · MIT · Dec 2026</sub>
+### #&#8288;11 [openai-realtime-meeting-assistant](https://github.com/openai/openai-realtime-meeting-assistant) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (18) · Momentum: rising (50) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 282 · MIT · Dec 2026</sub>
 
 **Voice-operated shared Kanban board using the OpenAI Realtime API.**
 
