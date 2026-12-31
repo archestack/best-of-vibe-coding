@@ -308,8 +308,26 @@ Ragbits is a set of Python packages for building GenAI apps: typed prompts and L
 
 <sub>Python, 100+ LLMs via LiteLLM, local models, OpenAI · Needs LiteLLM, Qdrant, PgVector, Ray, Docling, Unstructured, OpenTelemetry, promptfoo · [Repo](https://github.com/deepsense-ai/ragbits) · [📖 Docs ↗](https://ragbits.deepsense.ai) · [🌐 Site ↗](https://deepsense.ai/rd-hub/ragbits/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ragbits/)</sub>
 
+<a name="lightningrag"></a>
+### #&#8288;18 [lightningrag](https://github.com/lightningrag/lightningrag) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 457 · Apache-2.0 · Dec 2026</sub>
+
+**Go and Vue RAG platform with knowledge bases, agent canvas and admin UI.**
+
+LightningRAG is a Gin (Go) and Vue full-stack app that parses, chunks and embeds documents into pgvector or Elasticsearch, then serves chat and SSE streaming APIs with optional references. It adds a canvas for agent flows (Begin, Retrieval, LLM, Message, Agent nodes) and webhook connectors for Feishu, DingTalk, Slack and others. The admin layer provides JWT, Casbin, dynamic menus and code generation.
+
+- **+** Retrievers include vector, keyword and PageIndex, with optional reranking per request
+- **+** Webhook connectors bind published agents to Feishu, DingTalk, Slack, Teams, Telegram and more
+- **+** Web UI can be embedded into a single Go binary via go:embed
+- **+** Admin features included: JWT, Casbin roles, dynamic menus, Swagger docs
+- **−** Needs MySQL, Redis and a vector store, so setup involves several services
+- **−** No public demo; the README's demo link is struck out as not deployed
+- **−** Much of the README covers generic admin-framework features unrelated to RAG
+- **−** Removing copyright notices requires a separate license despite Apache-2.0
+
+<sub>Go, Pluggable LLM, embedding, rerank, speech, TTS, OCR providers (list in server/rag/README.md) · Needs MySQL > 5.7, Redis, PostgreSQL with pgvector or Elasticsearch, Node > 18.16, Go >= 1.22 · Docker · [Repo](https://github.com/lightningrag/lightningrag) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lightningrag/)</sub>
+
 <a name="rag-api"></a>
-### #&#8288;18 [rag-api](https://github.com/librechat-ai/rag-api) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 938 · MIT · Dec 2026</sub>
+### #&#8288;19 [rag-api](https://github.com/librechat-ai/rag-api) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 938 · MIT · Dec 2026</sub>
 
 **FastAPI service for per-file document embedding and retrieval on pgvector.**
 
@@ -325,24 +343,6 @@ Async FastAPI and Langchain service that ingests documents, embeds them under a 
 - **−** Omitting JWT_SECRET disables authentication and stamps all chunks as public
 
 <sub>Python, OpenAI, Azure OpenAI, AWS Bedrock, Google GenAI · Needs PostgreSQL with pgvector (or Atlas MongoDB), Embedding provider API (OpenAI by default) · Docker · [Repo](https://github.com/librechat-ai/rag-api) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rag-api/)</sub>
-
-<a name="chat-with-your-data-solution-accelerator"></a>
-### #&#8288;19 [chat-with-your-data-solution-accelerator](https://github.com/azure-samples/chat-with-your-data-solution-accelerator) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (40) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
-
-**Azure RAG chat app that answers from your documents with citations.**
-
-Deploys a React frontend, a FastAPI backend and an Azure Functions ingestion worker to Azure Container Apps with `azd up`. Uploaded files and web pages are parsed, chunked and embedded, then answered with streamed responses and inline citations. Retrieval and chat history use either Azure AI Search with Cosmos DB or PostgreSQL with pgvector, chosen at deploy time.
-
-- **+** Choice of Azure AI Search + Cosmos DB or PostgreSQL + pgvector at deploy time
-- **+** Managed identity and RBAC for all calls; no Key Vault or app secrets
-- **+** Admin UI for ingesting documents and editing prompts without code changes
-- **+** Two selectable orchestrators: Agent Framework or LangGraph
-- **−** Azure-only; requires Foundry, Document Intelligence, Storage, and Container Apps
-- **−** Needs Contributor and RBAC rights on the subscription, plus model quota
-- **−** README calls it a starting point, not production-ready
-- **−** No Docker or compose files detected in the repo; local setup is in docs
-
-<sub>Python, Azure AI Foundry chat and embedding models · Needs Azure AI Foundry, Azure AI Search, Azure Cosmos DB, Azure Database for PostgreSQL, Azure Document Intelligence, Azure Storage, Azure Container Apps, Azure Functions, Azure Content Safety, Azure AI Speech · Docker · env example file · [Repo](https://github.com/azure-samples/chat-with-your-data-solution-accelerator) · [📖 Docs ↗](https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator/blob/main/docs/DeploymentGuide.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chat-with-your-data-solution-accelerator/)</sub>
 
 <a name="launchstack"></a>
 ### #&#8288;20 [launchstack](https://github.com/deodat-lawson/launchstack) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (34) · Freshness: active (94) · Maintenance: patchy (38) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 901 · Apache-2.0 · Dec 2026</sub>
@@ -362,8 +362,26 @@ Launchstack is a pnpm monorepo of TypeScript packages for ingestion, OCR, chunki
 
 <sub>TypeScript, Gemini, Azure OpenAI, OpenAI-compatible chat endpoints, OpenAI-compatible embeddings · Needs Postgres with pgvector, S3-compatible storage, Neo4j (optional), Docling (optional OCR), Inngest (optional) · env example file · [Repo](https://github.com/deodat-lawson/launchstack) · [🌐 Site ↗](https://launchstack.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/launchstack/)</sub>
 
+<a name="chat-with-your-data-solution-accelerator"></a>
+### #&#8288;21 [chat-with-your-data-solution-accelerator](https://github.com/azure-samples/chat-with-your-data-solution-accelerator) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (40) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
+
+**Azure RAG chat app that answers from your documents with citations.**
+
+Deploys a React frontend, a FastAPI backend and an Azure Functions ingestion worker to Azure Container Apps with `azd up`. Uploaded files and web pages are parsed, chunked and embedded, then answered with streamed responses and inline citations. Retrieval and chat history use either Azure AI Search with Cosmos DB or PostgreSQL with pgvector, chosen at deploy time.
+
+- **+** Choice of Azure AI Search + Cosmos DB or PostgreSQL + pgvector at deploy time
+- **+** Managed identity and RBAC for all calls; no Key Vault or app secrets
+- **+** Admin UI for ingesting documents and editing prompts without code changes
+- **+** Two selectable orchestrators: Agent Framework or LangGraph
+- **−** Azure-only; requires Foundry, Document Intelligence, Storage, and Container Apps
+- **−** Needs Contributor and RBAC rights on the subscription, plus model quota
+- **−** README calls it a starting point, not production-ready
+- **−** No Docker or compose files detected in the repo; local setup is in docs
+
+<sub>Python, Azure AI Foundry chat and embedding models · Needs Azure AI Foundry, Azure AI Search, Azure Cosmos DB, Azure Database for PostgreSQL, Azure Document Intelligence, Azure Storage, Azure Container Apps, Azure Functions, Azure Content Safety, Azure AI Speech · Docker · env example file · [Repo](https://github.com/azure-samples/chat-with-your-data-solution-accelerator) · [📖 Docs ↗](https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator/blob/main/docs/DeploymentGuide.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chat-with-your-data-solution-accelerator/)</sub>
+
 <a name="langchainrb"></a>
-### #&#8288;21 [langchainrb](https://github.com/patterns-ai-core/langchainrb) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (50) · Freshness: recent (70) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Nov 2026</sub>
+### #&#8288;22 [langchainrb](https://github.com/patterns-ai-core/langchainrb) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (50) · Freshness: recent (70) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Nov 2026</sub>
 
 **Ruby library for LLM calls, RAG, vector search and tool-using assistants.**
 
@@ -381,7 +399,7 @@ Langchain.rb is a Ruby gem that wraps LLM providers behind one interface for emb
 <sub>Ruby, Anthropic, AWS Bedrock, Azure OpenAI, Cohere · Needs Ruby, LLM provider API key or Ollama, vector database client gem (optional) · env example file · [Repo](https://github.com/patterns-ai-core/langchainrb) · [📖 Docs ↗](http://rubydoc.info/gems/langchainrb) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/langchainrb/)</sub>
 
 <a name="llm-apps-java-spring-ai"></a>
-### #&#8288;22 [llm-apps-java-spring-ai](https://github.com/thomasvitale/llm-apps-java-spring-ai) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 792 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;23 [llm-apps-java-spring-ai](https://github.com/thomasvitale/llm-apps-java-spring-ai) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 792 · Apache-2.0 · Dec 2026</sub>
 
 **Spring AI sample projects for chat, RAG, tool calling and observability in Java.**
 
@@ -399,7 +417,7 @@ A collection of small Java 25 sample applications built on Spring AI. Each folde
 <sub>Java, Ollama, OpenAI, Mistral AI, ONNX Transformers · Needs Java 25, Podman or Docker, Ollama, PGVector · [Repo](https://github.com/thomasvitale/llm-apps-java-spring-ai) · [📖 Docs ↗](https://docs.spring.io/spring-ai/reference/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/llm-apps-java-spring-ai/)</sub>
 
 <a name="rag-postgres-openai-python"></a>
-### #&#8288;23 [rag-postgres-openai-python](https://github.com/azure-samples/rag-postgres-openai-python) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 516 · MIT · Oct 2026</sub>
+### #&#8288;24 [rag-postgres-openai-python](https://github.com/azure-samples/rag-postgres-openai-python) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 516 · MIT · Oct 2026</sub>
 
 **RAG over Postgres table rows with hybrid search and SQL filters.**
 
@@ -415,24 +433,6 @@ A FastAPI backend and React frontend that answer chat questions about rows in a 
 - **−** No auth in the app itself
 
 <sub>Python, azure-openai, openai, ollama · Needs postgres-pgvector, azure-openai-or-openai-or-ollama, azd · GitHub template · env example file · [Repo](https://github.com/azure-samples/rag-postgres-openai-python) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/rag-postgres-openai-python/)</sub>
-
-<a name="lightningrag"></a>
-### #&#8288;24 [lightningrag](https://github.com/lightningrag/lightningrag) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 457 · Apache-2.0 · Dec 2026</sub>
-
-**Go and Vue RAG platform with knowledge bases, agent canvas and admin UI.**
-
-LightningRAG is a Gin (Go) and Vue full-stack app that parses, chunks and embeds documents into pgvector or Elasticsearch, then serves chat and SSE streaming APIs with optional references. It adds a canvas for agent flows (Begin, Retrieval, LLM, Message, Agent nodes) and webhook connectors for Feishu, DingTalk, Slack and others. The admin layer provides JWT, Casbin, dynamic menus and code generation.
-
-- **+** Retrievers include vector, keyword and PageIndex, with optional reranking per request
-- **+** Webhook connectors bind published agents to Feishu, DingTalk, Slack, Teams, Telegram and more
-- **+** Web UI can be embedded into a single Go binary via go:embed
-- **+** Admin features included: JWT, Casbin roles, dynamic menus, Swagger docs
-- **−** Needs MySQL, Redis and a vector store, so setup involves several services
-- **−** No public demo; the README's demo link is struck out as not deployed
-- **−** Much of the README covers generic admin-framework features unrelated to RAG
-- **−** Removing copyright notices requires a separate license despite Apache-2.0
-
-<sub>Go, Pluggable LLM, embedding, rerank, speech, TTS, OCR providers (list in server/rag/README.md) · Needs MySQL > 5.7, Redis, PostgreSQL with pgvector or Elasticsearch, Node > 18.16, Go >= 1.22 · Docker · [Repo](https://github.com/lightningrag/lightningrag) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/lightningrag/)</sub>
 
 <a name="openai-support-agent-demo"></a>
 ### #&#8288;25 [openai-support-agent-demo](https://github.com/openai/openai-support-agent-demo) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 214 · MIT · Dec 2026</sub>
