@@ -77,7 +77,7 @@ FastAPI is a Python framework for building HTTP APIs from standard type hints. I
 <sub>Python · Needs Starlette, Pydantic, Uvicorn · [Repo](https://github.com/fastapi/fastapi) · [📖 Docs ↗](https://fastapi.tiangolo.com/tutorial/) · [🌐 Site ↗](https://fastapi.tiangolo.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fastapi/)</sub>
 
 <a name="echo"></a>
-### #&#8288;5 [echo](https://github.com/labstack/echo) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 33k · MIT · Dec 2026</sub>
+### #&#8288;5 [echo](https://github.com/labstack/echo) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 33k · MIT · Dec 2026</sub>
 
 **Minimalist Go web framework with a radix-tree router and middleware.**
 
@@ -166,26 +166,8 @@ GoFrame is a general-purpose Go framework that can be used as a full application
 
 <sub>Go · Needs Go 1.25+ · [Repo](https://github.com/gogf/gf) · [📖 Docs ↗](https://goframe.org/en) · [🌐 Site ↗](https://goframe.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gf/)</sub>
 
-<a name="goa"></a>
-### #&#8288;10 [goa](https://github.com/goadesign/goa) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Dec 2026</sub>
-
-**Design-first Go framework that generates HTTP, gRPC and JSON-RPC services.**
-
-Goa takes a service contract written in a Go DSL and generates server and client code, request validation, CLI clients, OpenAPI specs and protobuf definitions for HTTP, gRPC and JSON-RPC. You implement the generated service interface in plain Go. The repo also ships a coding-agent skill, and a companion project, Goa-AI, covers agents and MCP servers.
-
-- **+** One design generates HTTP, gRPC and JSON-RPC transports plus Go clients and a CLI
-- **+** Emits OpenAPI and Protocol Buffer definitions from the same contract
-- **+** Supports streaming over WebSocket, SSE and gRPC streams
-- **+** Generated interfaces let the Go compiler flag code needing updates after a design change
-- **−** Requires Go 1.27.3 or later as of v3.35.0
-- **−** gRPC output needs protoc and Go protobuf generators installed
-- **−** Upgrading from v3.30.x involves intentional source and transport changes
-- **−** Go only; the contract is written in a Go DSL
-
-<sub>Go · Needs Go 1.27.3+, protoc (for gRPC and JSON-RPC example) · [Repo](https://github.com/goadesign/goa) · [📖 Docs ↗](https://goa.design/docs/1-goa/) · [🌐 Site ↗](https://goa.design) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/goa/)</sub>
-
 <a name="aws-cdk"></a>
-### #&#8288;11 [aws-cdk](https://github.com/aws/aws-cdk) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;10 [aws-cdk](https://github.com/aws/aws-cdk) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Dec 2026</sub>
 
 **Define AWS infrastructure in code and deploy it through CloudFormation.**
 
@@ -201,6 +183,24 @@ AWS CDK is a framework for defining AWS resources as constructs in TypeScript, J
 - **−** Collects anonymous telemetry; opt-out is documented separately
 
 <sub>TypeScript · Needs AWS account, AWS CloudFormation, Node.js >= 20 · [Repo](https://github.com/aws/aws-cdk) · [📖 Docs ↗](https://docs.aws.amazon.com/cdk/latest/guide) · [🌐 Site ↗](https://constructs.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aws-cdk/)</sub>
+
+<a name="goa"></a>
+### #&#8288;11 [goa](https://github.com/goadesign/goa) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Dec 2026</sub>
+
+**Design-first Go framework that generates HTTP, gRPC and JSON-RPC services.**
+
+Goa takes a service contract written in a Go DSL and generates server and client code, request validation, CLI clients, OpenAPI specs and protobuf definitions for HTTP, gRPC and JSON-RPC. You implement the generated service interface in plain Go. The repo also ships a coding-agent skill, and a companion project, Goa-AI, covers agents and MCP servers.
+
+- **+** One design generates HTTP, gRPC and JSON-RPC transports plus Go clients and a CLI
+- **+** Emits OpenAPI and Protocol Buffer definitions from the same contract
+- **+** Supports streaming over WebSocket, SSE and gRPC streams
+- **+** Generated interfaces let the Go compiler flag code needing updates after a design change
+- **−** Requires Go 1.27.3 or later as of v3.35.0
+- **−** gRPC output needs protoc and Go protobuf generators installed
+- **−** Upgrading from v3.30.x involves intentional source and transport changes
+- **−** Go only; the contract is written in a Go DSL
+
+<sub>Go · Needs Go 1.27.3+, protoc (for gRPC and JSON-RPC example) · [Repo](https://github.com/goadesign/goa) · [📖 Docs ↗](https://goa.design/docs/1-goa/) · [🌐 Site ↗](https://goa.design) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/goa/)</sub>
 
 <a name="django-rest-framework"></a>
 ### #&#8288;12 [django-rest-framework](https://github.com/encode/django-rest-framework) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · custom license · Dec 2026</sub>
@@ -454,7 +454,7 @@ Elysia is a TypeScript HTTP server framework built for the Bun runtime. It focus
 <sub>TypeScript · Needs Bun · [Repo](https://github.com/elysiajs/elysia) · [📖 Docs ↗](https://elysiajs.com) · [🌐 Site ↗](https://elysiajs.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/elysia/)</sub>
 
 <a name="gqlgen"></a>
-### #&#8288;26 [gqlgen](https://github.com/99designs/gqlgen) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
+### #&#8288;26 [gqlgen](https://github.com/99designs/gqlgen) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
 
 **Schema-first GraphQL server generator for Go with typed resolvers.**
 
@@ -526,7 +526,7 @@ Hyperf is a PHP 8.1+ CLI framework that runs on Swoole 5.0+ or Swow 1.4+ corouti
 <sub>PHP · Needs PHP 8.1+, Swoole 5.0+ or Swow 1.4+ · [Repo](https://github.com/hyperf/hyperf) · [📖 Docs ↗](https://hyperf.wiki) · [🌐 Site ↗](https://hyperf.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/hyperf/)</sub>
 
 <a name="express"></a>
-### #&#8288;30 [express](https://github.com/expressjs/express) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 70k · MIT · Dec 2026</sub>
+### #&#8288;30 [express](https://github.com/expressjs/express) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 70k · MIT · Dec 2026</sub>
 
 **Minimal HTTP routing and middleware framework for Node.js servers and APIs.**
 
@@ -544,7 +544,7 @@ Express is a Node.js web framework that provides routing, HTTP helpers (redirect
 <sub>JavaScript · Needs Node.js 18+, npm · [Repo](https://github.com/expressjs/express) · [📖 Docs ↗](https://expressjs.com/en/starter/installing.html) · [🌐 Site ↗](https://expressjs.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/express/)</sub>
 
 <a name="chi"></a>
-### #&#8288;31 [chi](https://github.com/go-chi/chi) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Dec 2026</sub>
+### #&#8288;31 [chi](https://github.com/go-chi/chi) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Dec 2026</sub>
 
 **Composable HTTP router for Go REST services, built on net/http.**
 
@@ -847,26 +847,8 @@ Ultimo is a Rust web framework built on Hyper and Tokio that serves REST routes 
 
 <sub>Rust · Needs Rust 1.86+, Redis (optional), PostgreSQL/MySQL/SQLite (optional) · [Repo](https://github.com/ultimo-rs/ultimo) · [▶️ Demo ↗](https://basic-example-v4wi.onrender.com/) · [📖 Docs ↗](https://docs.ultimo.dev) · [🌐 Site ↗](https://ultimo.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ultimo/)</sub>
 
-<a name="flask"></a>
-### #&#8288;48 [flask](https://github.com/pallets/flask) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: widely used (98) · Freshness: active (89) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 74k · BSD-3-Clause · Oct 2026</sub>
-
-**Minimal Python WSGI web framework built on Werkzeug and Jinja.**
-
-Flask is a Python web framework that runs on WSGI and wraps Werkzeug for routing and Jinja for templating. It does not enforce dependencies or project layout, so you pick your own database, auth and AI libraries, with community extensions for more. It has no AI features of its own and is only a base for an API or web backend.
-
-- **+** Small core with no enforced dependencies or project layout
-- **+** Built on Werkzeug and Jinja, with a large community extension set
-- **+** A working app is one decorated function; `flask run` serves it locally
-- **+** BSD-3-Clause license with an active release and commit history
-- **−** No built-in AI, model, or agent integration; you wire in every library
-- **−** WSGI only per the README, so async and streaming need extra setup
-- **−** No bundled auth, database layer or billing; each needs an extension
-- **−** No Docker or compose files in the repo
-
-<sub>Python · Needs Werkzeug, Jinja · [Repo](https://github.com/pallets/flask) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/flask/)</sub>
-
 <a name="dropwizard"></a>
-### #&#8288;49 [dropwizard](https://github.com/dropwizard/dropwizard) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;48 [dropwizard](https://github.com/dropwizard/dropwizard) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · Apache-2.0 · Dec 2026</sub>
 
 **Java framework bundling Jetty, Jersey and Jackson for REST services.**
 
@@ -884,7 +866,7 @@ Dropwizard is a Java library that wires Jetty, Jersey, Jackson, Logback, Hiberna
 <sub>Java · Needs Java · [Repo](https://github.com/dropwizard/dropwizard) · [📖 Docs ↗](https://www.dropwizard.io/en/stable/) · [🌐 Site ↗](http://www.dropwizard.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/dropwizard/)</sub>
 
 <a name="workers-rs"></a>
-### #&#8288;50 [workers-rs](https://github.com/cloudflare/workers-rs) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;49 [workers-rs](https://github.com/cloudflare/workers-rs) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Dec 2026</sub>
 
 **Rust bindings for building Cloudflare Workers.**
 
@@ -901,7 +883,7 @@ The worker crate lets Rust code handle HTTP requests on Cloudflare Workers and a
 <sub>Rust · Needs Wrangler · [Repo](https://github.com/cloudflare/workers-rs) · [📖 Docs ↗](https://docs.rs/worker) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/workers-rs/)</sub>
 
 <a name="typescript-express-starter"></a>
-### #&#8288;51 [typescript-express-starter](https://github.com/ljlm0402/typescript-express-starter) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Oct 2026</sub>
+### #&#8288;50 [typescript-express-starter](https://github.com/ljlm0402/typescript-express-starter) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Oct 2026</sub>
 
 **CLI that generates TypeScript Express REST API projects with selectable tooling.**
 
@@ -917,6 +899,24 @@ An npm CLI that scaffolds a TypeScript Express REST API from three templates: ba
 - **−** Swagger, CI workflows, husky and pm2 options are still unfinished
 
 <sub>TypeScript · Needs Node.js 22.12.0+, npm 9.11.0+, PostgreSQL (Drizzle template only), Docker with Compose (optional) · [Repo](https://github.com/ljlm0402/typescript-express-starter) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/typescript-express-starter/)</sub>
+
+<a name="flask"></a>
+### #&#8288;51 [flask](https://github.com/pallets/flask) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: widely used (98) · Freshness: active (89) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 74k · BSD-3-Clause · Oct 2026</sub>
+
+**Minimal Python WSGI web framework built on Werkzeug and Jinja.**
+
+Flask is a Python web framework that runs on WSGI and wraps Werkzeug for routing and Jinja for templating. It does not enforce dependencies or project layout, so you pick your own database, auth and AI libraries, with community extensions for more. It has no AI features of its own and is only a base for an API or web backend.
+
+- **+** Small core with no enforced dependencies or project layout
+- **+** Built on Werkzeug and Jinja, with a large community extension set
+- **+** A working app is one decorated function; `flask run` serves it locally
+- **+** BSD-3-Clause license with an active release and commit history
+- **−** No built-in AI, model, or agent integration; you wire in every library
+- **−** WSGI only per the README, so async and streaming need extra setup
+- **−** No bundled auth, database layer or billing; each needs an extension
+- **−** No Docker or compose files in the repo
+
+<sub>Python · Needs Werkzeug, Jinja · [Repo](https://github.com/pallets/flask) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/flask/)</sub>
 
 <a name="agent-service-toolkit"></a>
 ### #&#8288;52 [agent-service-toolkit](https://github.com/joshuac215/agent-service-toolkit) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Dec 2026</sub>
@@ -1583,7 +1583,7 @@ Fork-and-deploy starter that ships a React/TypeScript frontend on Amplify Hostin
 <sub>Python, Strands, LangGraph · Needs AWS account, Amazon Bedrock AgentCore, AWS Cognito, AWS Amplify Hosting, AWS Lambda, AWS CDK or Terraform, Node.js · Docker · [Repo](https://github.com/awslabs/fullstack-solution-template-for-agentcore) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fullstack-solution-template-for-agentcore/)</sub>
 
 <a name="springcloud"></a>
-### #&#8288;89 [springcloud](https://github.com/zhoutaoo/springcloud) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (77) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.9k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;89 [springcloud](https://github.com/zhoutaoo/springcloud) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (77) · Freshness: active (95) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.9k · Apache-2.0 · Sep 2026</sub>
 
 **Spring Cloud microservice scaffold with RBAC, OAuth2 gateway and Nacos config.**
 
@@ -1691,7 +1691,7 @@ Wisp is a web framework library for Gleam, published on Hex. A handler is a func
 <sub>Gleam · [Repo](https://github.com/gleam-wisp/wisp) · [📖 Docs ↗](https://hexdocs.pm/wisp/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wisp/)</sub>
 
 <a name="go-zero-looklook"></a>
-### #&#8288;95 [go-zero-looklook](https://github.com/mikaelemmmm/go-zero-looklook) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: popular (66) · Freshness: recent (67) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · MIT · Sep 2026</sub>
+### #&#8288;95 [go-zero-looklook](https://github.com/mikaelemmmm/go-zero-looklook) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: popular (66) · Freshness: recent (66) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · MIT · Sep 2026</sub>
 
 **go-zero microservice example app with Kafka, asynq, tracing and CI/CD.**
 
@@ -1745,7 +1745,7 @@ A command-line generator, like the classic express-generator, that creates an Ex
 <sub>TypeScript · Needs Node.js 22.18+ · [Repo](https://github.com/seanpmaxwell/express-generator-typescript) · [🌐 Site ↗](https://www.npmjs.com/package/express-generator-typescript) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/express-generator-typescript/)</sub>
 
 <a name="get-started-with-ai-agents"></a>
-### #&#8288;98 [get-started-with-ai-agents](https://github.com/azure-samples/get-started-with-ai-agents) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 392 · MIT · Oct 2026</sub>
+### #&#8288;98 [get-started-with-ai-agents](https://github.com/azure-samples/get-started-with-ai-agents) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 392 · MIT · Oct 2026</sub>
 
 **Azure azd template for a Foundry agent chat app with file search.**
 
@@ -1798,26 +1798,8 @@ Reference app for a fictional airline, Cymbal Air, where an LLM agent answers fl
 
 <sub>Python · Needs MCP Toolbox, Google Cloud database, Google Cloud Run (optional) · Docker · [Repo](https://github.com/googlecloudplatform/cymbal-air-toolbox-demo) · [📖 Docs ↗](https://mcp-toolbox.dev/documentation/introduction/) · [🌐 Site ↗](https://mcp-toolbox.dev/documentation/introduction/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/cymbal-air-toolbox-demo/)</sub>
 
-<a name="wild-workouts-go-ddd-example"></a>
-### #&#8288;101 [wild-workouts-go-ddd-example](https://github.com/threedotslabs/wild-workouts-go-ddd-example) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (70) · Freshness: recent (61) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Aug 2026</sub>
-
-**Go example app showing DDD, CQRS and Clean Architecture via refactoring.**
-
-Wild Workouts is a training-scheduling web app written in Go, built as a companion to a series of threedots.tech articles. It is split into services that talk over gRPC and deploy to Google Cloud Run with Firebase auth, with a Vue frontend. Tagged releases map to articles and show refactoring toward DDD Lite, the repository pattern, CQRS and Clean Architecture.
-
-- **+** Tagged releases (v1.0 to v2.7) match articles, so refactoring steps can be diffed
-- **+** Covers repository pattern, CQRS, database integration tests and microservice test architecture
-- **+** Terraform setup provisions the Google Cloud project, Cloud Run and Firebase
-- **+** Live demo and local docker-compose run are provided
-- **−** Not an AI project; the README mentions no model or LLM integration
-- **−** Last tagged release is 2021-04-01; README says the article series is still in progress
-- **−** Cloud deployment needs a Google Cloud billing account and Firebase
-- **−** Reference example to read, not a reusable template or library
-
-<sub>Go · Needs Google Cloud Run, Firebase, Terraform, Docker Compose · Docker · ⚠️ .env file committed · [Repo](https://github.com/threedotslabs/wild-workouts-go-ddd-example) · [▶️ Demo ↗](https://threedotslabs-wildworkouts.web.app/) · [🌐 Site ↗](https://threedots.tech) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wild-workouts-go-ddd-example/)</sub>
-
 <a name="openai-chat-app-quickstart"></a>
-### #&#8288;102 [openai-chat-app-quickstart](https://github.com/azure-samples/openai-chat-app-quickstart) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 254 · MIT · Oct 2026</sub>
+### #&#8288;101 [openai-chat-app-quickstart](https://github.com/azure-samples/openai-chat-app-quickstart) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 254 · MIT · Oct 2026</sub>
 
 **Minimal Quart chat app on Azure OpenAI with managed identity.**
 
@@ -1835,7 +1817,7 @@ Python Quart backend using the openai package with a plain HTML/JS frontend that
 <sub>Bicep, Azure OpenAI (openai package) · Needs Azure subscription with Azure OpenAI access, azd CLI · GitHub template · env example file · [Repo](https://github.com/azure-samples/openai-chat-app-quickstart) · [📖 Docs ↗](https://learn.microsoft.com/azure/developer/ai/get-started-securing-your-ai-app?tabs=github-codespaces) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openai-chat-app-quickstart/)</sub>
 
 <a name="serverless-samples"></a>
-### #&#8288;103 [serverless-samples](https://github.com/aws-samples/serverless-samples) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 355 · MIT-0 · Dec 2026</sub>
+### #&#8288;102 [serverless-samples](https://github.com/aws-samples/serverless-samples) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 355 · MIT-0 · Dec 2026</sub>
 
 **AWS sample collection for serverless APIs, plus a Claude Code config sync example.**
 
@@ -1853,7 +1835,7 @@ A monorepo of AWS sample projects, mostly Amazon API Gateway patterns: REST, Gra
 <sub>Python, Amazon Bedrock · Needs AWS account, Amazon API Gateway, AWS Lambda, Amazon Bedrock, AWS SAM, Terraform · [Repo](https://github.com/aws-samples/serverless-samples) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/serverless-samples/)</sub>
 
 <a name="aws-nestjs-starter"></a>
-### #&#8288;104 [aws-nestjs-starter](https://github.com/hardyscc/aws-nestjs-starter) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 345 · Unlicense · Dec 2026</sub>
+### #&#8288;103 [aws-nestjs-starter](https://github.com/hardyscc/aws-nestjs-starter) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 345 · Unlicense · Dec 2026</sub>
 
 **NestJS GraphQL and REST API starter for AWS Lambda and DynamoDB.**
 
@@ -1871,7 +1853,7 @@ Starter that deploys a NestJS app to AWS Lambda through the Serverless Framework
 <sub>TypeScript · Needs AWS account, AWS Lambda, DynamoDB, Serverless Framework, AWS CLI · ⚠️ .env file committed · [Repo](https://github.com/hardyscc/aws-nestjs-starter) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aws-nestjs-starter/)</sub>
 
 <a name="fn"></a>
-### #&#8288;105 [fn](https://github.com/fnproject/fn) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: popular (68) · Freshness: recent (68) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;104 [fn](https://github.com/fnproject/fn) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: popular (68) · Freshness: recent (68) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · Apache-2.0 · Sep 2026</sub>
 
 **Event-driven functions-as-a-service platform where each function is a container.**
 
@@ -1888,26 +1870,8 @@ Fn is a Go-based FaaS platform where each function is a Docker container, so any
 
 <sub>Go · Needs Docker 17.10.0-ce or later, or Podman 5.7.0 or later, Fn CLI, Docker-compatible registry (remote deploys only) · Docker · [Repo](https://github.com/fnproject/fn) · [📖 Docs ↗](https://github.com/fnproject/docs) · [🌐 Site ↗](https://fnproject.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fn/)</sub>
 
-<a name="jupiter"></a>
-### #&#8288;106 [jupiter](https://github.com/douyu/jupiter) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: popular (62) · Freshness: recent (73) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Sep 2026</sub>
-
-**Go microservice framework with service governance, CLI scaffolding and a console.**
-
-Jupiter is a Go framework for building governed microservices, used in production at Douyu. A CLI toolkit scaffolds projects from the jupiter-layout template and runs them from a TOML config. The separate Juno system provides the governance console, with a hosted demo.
-
-- **+** Used in production at Douyu for years
-- **+** CLI scaffolds a project from jupiter-layout and runs it from a TOML config
-- **+** Companion Juno console for governance, with a public demo login
-- **+** Apache-2.0 licensed, with Go test and codecov badges
-- **−** Not an AI project; no model or LLM features
-- **−** Main documentation is in Chinese
-- **−** Governance console lives in a separate repo (Juno)
-- **−** Quick start needs Docker Compose for the example's dependencies
-
-<sub>Go · Needs Go >= 1.19, Docker · [Repo](https://github.com/douyu/jupiter) · [📖 Docs ↗](http://jupiter.douyu.com/) · [🌐 Site ↗](http://jupiter.douyu.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jupiter/)</sub>
-
 <a name="nunu"></a>
-### #&#8288;107 [nunu](https://github.com/go-nunu/nunu) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: known (49) · Freshness: active (88) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Aug 2026</sub>
+### #&#8288;105 [nunu](https://github.com/go-nunu/nunu) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: known (49) · Freshness: active (88) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Aug 2026</sub>
 
 **Go CLI that scaffolds layered Gin and Gorm projects with Wire injection.**
 
@@ -1924,26 +1888,8 @@ Nunu is a Go CLI that generates a project from a template repo (basic, advanced 
 
 <sub>Go · Needs Go 1.25.8+, Git, MySQL 5.7+ (optional), Redis (optional), Docker (optional) · [Repo](https://github.com/go-nunu/nunu) · [📖 Docs ↗](https://github.com/go-nunu/nunu/blob/main/docs/en/guide.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nunu/)</sub>
 
-<a name="nestjs-project-structure"></a>
-### #&#8288;108 [nestjs-project-structure](https://github.com/catsmiaow/nestjs-project-structure) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: known (35) · Freshness: active (100) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Sep 2026</sub>
-
-**NestJS backend folder structure with TypeORM, Passport auth, and tests.**
-
-A reference NestJS project layout in TypeScript, with working examples of config per environment, JWT and session login via Passport, a role-based guard, and a sample CRUD API on TypeORM. It also includes a global exception filter, Pino logging, a GraphQL folder, Vitest unit and e2e tests, and Compodoc and Swagger docs. It is a structure to copy and adapt, not a product with AI features.
-
-- **+** Covers JWT and session auth with Passport plus a role-based guard
-- **+** Separate default, development, production and test config files under src/config
-- **+** Includes unit and e2e tests with Vitest, and Swagger and Compodoc docs
-- **+** Documents file naming, index exports and circular-import pitfalls
-- **−** No AI or model integration; unrelated to LLM use cases
-- **−** No Dockerfile or compose file in the repository
-- **−** Tied to TypeORM and Express; alternatives are only linked, not implemented here
-- **−** No tagged releases
-
-<sub>TypeScript · Needs Node.js, TypeORM-supported database · GitHub template · env example file · sign-in: Passport · [Repo](https://github.com/catsmiaow/nestjs-project-structure) · [📖 Docs ↗](https://docs.nestjs.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nestjs-project-structure/)</sub>
-
 <a name="moderncppstarter"></a>
-### #&#8288;109 [moderncppstarter](https://github.com/thelartians/moderncppstarter) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: popular (67) · Freshness: recent (66) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · Unlicense · May 2026</sub>
+### #&#8288;106 [moderncppstarter](https://github.com/thelartians/moderncppstarter) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: popular (67) · Freshness: recent (65) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · Unlicense · May 2026</sub>
 
 **CMake template for C++ projects with tests, CI, formatting and docs.**
 
@@ -1960,8 +1906,44 @@ A GitHub template repository for starting a C++ library or executable with a CMa
 
 <sub>CMake · Needs CMake, CPM.cmake, clang-format, cmake-format, Doxygen, codecov · GitHub template · [Repo](https://github.com/thelartians/moderncppstarter) · [📖 Docs ↗](https://thelartians.github.io/ModernCppStarter) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/moderncppstarter/)</sub>
 
+<a name="jupiter"></a>
+### #&#8288;107 [jupiter](https://github.com/douyu/jupiter) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: popular (62) · Freshness: recent (73) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Sep 2026</sub>
+
+**Go microservice framework with service governance, CLI scaffolding and a console.**
+
+Jupiter is a Go framework for building governed microservices, used in production at Douyu. A CLI toolkit scaffolds projects from the jupiter-layout template and runs them from a TOML config. The separate Juno system provides the governance console, with a hosted demo.
+
+- **+** Used in production at Douyu for years
+- **+** CLI scaffolds a project from jupiter-layout and runs it from a TOML config
+- **+** Companion Juno console for governance, with a public demo login
+- **+** Apache-2.0 licensed, with Go test and codecov badges
+- **−** Not an AI project; no model or LLM features
+- **−** Main documentation is in Chinese
+- **−** Governance console lives in a separate repo (Juno)
+- **−** Quick start needs Docker Compose for the example's dependencies
+
+<sub>Go · Needs Go >= 1.19, Docker · [Repo](https://github.com/douyu/jupiter) · [📖 Docs ↗](http://jupiter.douyu.com/) · [🌐 Site ↗](http://jupiter.douyu.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jupiter/)</sub>
+
+<a name="nestjs-project-structure"></a>
+### #&#8288;108 [nestjs-project-structure](https://github.com/catsmiaow/nestjs-project-structure) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (35) · Freshness: active (99) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Sep 2026</sub>
+
+**NestJS backend folder structure with TypeORM, Passport auth, and tests.**
+
+A reference NestJS project layout in TypeScript, with working examples of config per environment, JWT and session login via Passport, a role-based guard, and a sample CRUD API on TypeORM. It also includes a global exception filter, Pino logging, a GraphQL folder, Vitest unit and e2e tests, and Compodoc and Swagger docs. It is a structure to copy and adapt, not a product with AI features.
+
+- **+** Covers JWT and session auth with Passport plus a role-based guard
+- **+** Separate default, development, production and test config files under src/config
+- **+** Includes unit and e2e tests with Vitest, and Swagger and Compodoc docs
+- **+** Documents file naming, index exports and circular-import pitfalls
+- **−** No AI or model integration; unrelated to LLM use cases
+- **−** No Dockerfile or compose file in the repository
+- **−** Tied to TypeORM and Express; alternatives are only linked, not implemented here
+- **−** No tagged releases
+
+<sub>TypeScript · Needs Node.js, TypeORM-supported database · GitHub template · env example file · sign-in: Passport · [Repo](https://github.com/catsmiaow/nestjs-project-structure) · [📖 Docs ↗](https://docs.nestjs.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nestjs-project-structure/)</sub>
+
 <a name="nodejs-getting-started"></a>
-### #&#8288;110 [nodejs-getting-started](https://github.com/heroku/nodejs-getting-started) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (31) · Freshness: recent (70) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Unlicense · Dec 2026</sub>
+### #&#8288;109 [nodejs-getting-started](https://github.com/heroku/nodejs-getting-started) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (31) · Freshness: recent (70) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Unlicense · Dec 2026</sub>
 
 **Minimal Express app used in Heroku's Node.js getting-started tutorials.**
 
@@ -1979,7 +1961,7 @@ A barebones Node.js app built on Express, written to accompany Heroku's Getting 
 <sub>EJS · Needs Node.js, Heroku CLI, Express · GitHub template · ⚠️ .env file committed · [Repo](https://github.com/heroku/nodejs-getting-started) · [📖 Docs ↗](https://devcenter.heroku.com/articles/getting-started-with-nodejs) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nodejs-getting-started/)</sub>
 
 <a name="ack-nestjs-boilerplate"></a>
-### #&#8288;111 [ack-nestjs-boilerplate](https://github.com/andrechristikan/ack-nestjs-boilerplate) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (23) · Freshness: active (97) · Maintenance: weak (8) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 705 · MIT · Sep 2026</sub>
+### #&#8288;110 [ack-nestjs-boilerplate](https://github.com/andrechristikan/ack-nestjs-boilerplate) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (23) · Freshness: active (97) · Maintenance: weak (8) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 705 · MIT · Sep 2026</sub>
 
 **NestJS API boilerplate with JWT, OAuth, 2FA, RBAC and workspaces.**
 
@@ -1997,7 +1979,7 @@ NestJS 12 and TypeScript API starter using Prisma on MongoDB (replica set requir
 <sub>TypeScript · Needs MongoDB 8+ (replica set), Redis 8+, Node.js >= 24.15.0, pnpm, AWS S3, AWS SES, Firebase FCM, Sentry (optional), HashiCorp Vault (optional) · GitHub template · env example file · sign-in: Passport · [Repo](https://github.com/andrechristikan/ack-nestjs-boilerplate) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ack-nestjs-boilerplate/)</sub>
 
 <a name="nodejs-api-boilerplate"></a>
-### #&#8288;112 [nodejs-api-boilerplate](https://github.com/vyancharuk/nodejs-api-boilerplate) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 164 · MIT · Nov 2026</sub>
+### #&#8288;111 [nodejs-api-boilerplate](https://github.com/vyancharuk/nodejs-api-boilerplate) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 164 · MIT · Nov 2026</sub>
 
 **Express TypeScript CRUD API template with an LLM module generator.**
 
@@ -2013,6 +1995,24 @@ Express and TypeScript REST API with vertical-slice modules, Zod validation, Inv
 - **−** Last commit 2026-04
 
 <sub>TypeScript, OpenAI, Anthropic, DeepSeek, OpenRouter · Needs PostgreSQL or SQLite, Redis, AWS S3 (uploads), LLM API key for codegen · GitHub template · Docker · env example file · [Repo](https://github.com/vyancharuk/nodejs-api-boilerplate) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/nodejs-api-boilerplate/)</sub>
+
+<a name="wild-workouts-go-ddd-example"></a>
+### #&#8288;112 [wild-workouts-go-ddd-example](https://github.com/threedotslabs/wild-workouts-go-ddd-example) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (70) · Freshness: recent (61) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Aug 2026</sub>
+
+**Go example app showing DDD, CQRS and Clean Architecture via refactoring.**
+
+Wild Workouts is a training-scheduling web app written in Go, built as a companion to a series of threedots.tech articles. It is split into services that talk over gRPC and deploy to Google Cloud Run with Firebase auth, with a Vue frontend. Tagged releases map to articles and show refactoring toward DDD Lite, the repository pattern, CQRS and Clean Architecture.
+
+- **+** Tagged releases (v1.0 to v2.7) match articles, so refactoring steps can be diffed
+- **+** Covers repository pattern, CQRS, database integration tests and microservice test architecture
+- **+** Terraform setup provisions the Google Cloud project, Cloud Run and Firebase
+- **+** Live demo and local docker-compose run are provided
+- **−** Not an AI project; the README mentions no model or LLM integration
+- **−** Last tagged release is 2021-04-01; README says the article series is still in progress
+- **−** Cloud deployment needs a Google Cloud billing account and Firebase
+- **−** Reference example to read, not a reusable template or library
+
+<sub>Go · Needs Google Cloud Run, Firebase, Terraform, Docker Compose · Docker · ⚠️ .env file committed · [Repo](https://github.com/threedotslabs/wild-workouts-go-ddd-example) · [▶️ Demo ↗](https://threedotslabs-wildworkouts.web.app/) · [🌐 Site ↗](https://threedots.tech) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wild-workouts-go-ddd-example/)</sub>
 
 <a name="fastapi-clean-example"></a>
 ### #&#8288;113 [fastapi-clean-example](https://github.com/ivan-borovets/fastapi-clean-example) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 611 · MIT · Nov 2026</sub>
@@ -2086,26 +2086,8 @@ Clanker is a Go CLI that inspects AWS, GCP, Azure, Cloudflare, Kubernetes and ot
 
 <sub>Go, OpenAI (default gpt-5), Gemini (default gemini-2.5-flash), Cohere (default command-a-03-2025) · Needs Go, OpenAI, Gemini or Cohere API key, Provider CLIs (aws, gcloud, az, kubectl, flyctl) as needed · Docker · [Repo](https://github.com/bgdnvk/clanker) · [📖 Docs ↗](https://docs.clankercloud.ai/) · [🌐 Site ↗](https://clankercloud.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/clanker/)</sub>
 
-<a name="openai-chat-vision-quickstart"></a>
-### #&#8288;117 [openai-chat-vision-quickstart](https://github.com/azure-samples/openai-chat-vision-quickstart) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 225 · MIT · Oct 2026</sub>
-
-**Quart chat app that answers questions about uploaded images via Azure OpenAI.**
-
-A Python Quart backend uses the openai package to send user messages and uploaded images to a GPT-4o deployment on Azure OpenAI. The frontend is plain HTML/JS that streams JSON Lines responses, with browser speech input and output buttons. Bicep files and azd provision Azure OpenAI, Container Apps, Container Registry and Log Analytics, using managed identity by default.
-
-- **+** One azd up provisions Azure OpenAI, Container Apps, registry, logging and RBAC
-- **+** Managed identity by default, so no API key in app config
-- **+** Can point at a local OpenAI-compatible endpoint (Ollama doc) for development
-- **+** Speech input/output uses free built-in browser APIs
-- **−** Deploying needs Azure subscription and role-assignment write permissions
-- **−** Basic HTML/JS frontend with no auth or multi-user features
-- **−** Container Registry has a fixed daily cost even when idle
-- **−** Local dev server still needs Azure credentials or a compatible endpoint
-
-<sub>Jupyter Notebook, GPT-4o (Azure OpenAI), OpenAI-compatible endpoints · Needs Azure OpenAI, Azure Container Apps, Azure Container Registry, Azure Developer CLI · env example file · [Repo](https://github.com/azure-samples/openai-chat-vision-quickstart) · [📖 Docs ↗](https://learn.microsoft.com/azure/developer/ai/get-started-app-chat-vision?tabs=github-codespaces) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openai-chat-vision-quickstart/)</sub>
-
 <a name="graphene-django"></a>
-### #&#8288;118 [graphene-django](https://github.com/graphql-python/graphene-django) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: popular (61) · Freshness: slowing (45) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Jun 2026</sub>
+### #&#8288;117 [graphene-django](https://github.com/graphql-python/graphene-django) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: popular (61) · Freshness: slowing (45) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Jun 2026</sub>
 
 **GraphQL API library that maps Django models to Graphene types.**
 
@@ -2123,7 +2105,7 @@ Graphene-Django is a Python library that exposes Django models as GraphQL types 
 <sub>Python · Needs Django, Graphene · [Repo](https://github.com/graphql-python/graphene-django) · [📖 Docs ↗](http://docs.graphene-python.org/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/graphene-django/)</sub>
 
 <a name="itty-router"></a>
-### #&#8288;119 [itty-router](https://github.com/kwhitley/itty-router) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: known (44) · Freshness: recent (69) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Jun 2026</sub>
+### #&#8288;118 [itty-router](https://github.com/kwhitley/itty-router) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: known (44) · Freshness: recent (68) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Jun 2026</sub>
 
 **Tiny TypeScript HTTP router for Cloudflare Workers and other serverless runtimes.**
 
@@ -2141,7 +2123,7 @@ itty-router is a small API router written in TypeScript, with variants from abou
 <sub>TypeScript · GitHub template · [Repo](https://github.com/kwhitley/itty-router) · [📖 Docs ↗](https://itty.dev/itty-router) · [🌐 Site ↗](https://itty.dev/itty-router) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/itty-router/)</sub>
 
 <a name="node-boilerplate"></a>
-### #&#8288;120 [node-boilerplate](https://github.com/santoshshinde2012/node-boilerplate) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: niche (13) · Freshness: recent (70) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 461 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;119 [node-boilerplate](https://github.com/santoshshinde2012/node-boilerplate) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: niche (13) · Freshness: recent (70) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 461 · Apache-2.0 · Dec 2026</sub>
 
 **Express and TypeScript service skeleton with security middleware and Jest tests.**
 
@@ -2158,8 +2140,26 @@ A Node.js + TypeScript starter for HTTP services built on Express. It wires in H
 
 <sub>TypeScript · Needs Node.js >= 20, npm >= 10 · GitHub template · Docker · env example file · [Repo](https://github.com/santoshshinde2012/node-boilerplate) · [🌐 Site ↗](https://blog.santoshshinde.com/skeleton-for-node-js-apps-written-in-typescript-444fa1695b30) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/node-boilerplate/)</sub>
 
+<a name="openai-chat-vision-quickstart"></a>
+### #&#8288;120 [openai-chat-vision-quickstart](https://github.com/azure-samples/openai-chat-vision-quickstart) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 225 · MIT · Oct 2026</sub>
+
+**Quart chat app that answers questions about uploaded images via Azure OpenAI.**
+
+A Python Quart backend uses the openai package to send user messages and uploaded images to a GPT-4o deployment on Azure OpenAI. The frontend is plain HTML/JS that streams JSON Lines responses, with browser speech input and output buttons. Bicep files and azd provision Azure OpenAI, Container Apps, Container Registry and Log Analytics, using managed identity by default.
+
+- **+** One azd up provisions Azure OpenAI, Container Apps, registry, logging and RBAC
+- **+** Managed identity by default, so no API key in app config
+- **+** Can point at a local OpenAI-compatible endpoint (Ollama doc) for development
+- **+** Speech input/output uses free built-in browser APIs
+- **−** Deploying needs Azure subscription and role-assignment write permissions
+- **−** Basic HTML/JS frontend with no auth or multi-user features
+- **−** Container Registry has a fixed daily cost even when idle
+- **−** Local dev server still needs Azure credentials or a compatible endpoint
+
+<sub>Jupyter Notebook, GPT-4o (Azure OpenAI), OpenAI-compatible endpoints · Needs Azure OpenAI, Azure Container Apps, Azure Container Registry, Azure Developer CLI · env example file · [Repo](https://github.com/azure-samples/openai-chat-vision-quickstart) · [📖 Docs ↗](https://learn.microsoft.com/azure/developer/ai/get-started-app-chat-vision?tabs=github-codespaces) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openai-chat-vision-quickstart/)</sub>
+
 <a name="symfony-7-es-cqrs-boilerplate"></a>
-### #&#8288;121 [symfony-7-es-cqrs-boilerplate](https://github.com/jorge07/symfony-7-es-cqrs-boilerplate) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: known (31) · Freshness: active (81) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Aug 2026</sub>
+### #&#8288;121 [symfony-7-es-cqrs-boilerplate](https://github.com/jorge07/symfony-7-es-cqrs-boilerplate) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: known (31) · Freshness: active (80) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Aug 2026</sub>
 
 **Symfony 7 reference app for DDD, CQRS and event sourcing.**
 
@@ -2177,7 +2177,7 @@ PHP 8.3 and Symfony 7 boilerplate showing domain-driven design, CQRS and event s
 <sub>PHP · Needs MySQL 8.0, Elasticsearch 7.11.0, Kibana 7.11.0, RabbitMQ 3, Docker Compose · GitHub template · env example file · ⚠️ .env file committed · [Repo](https://github.com/jorge07/symfony-7-es-cqrs-boilerplate) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/symfony-7-es-cqrs-boilerplate/)</sub>
 
 <a name="go-gin-example"></a>
-### #&#8288;122 [go-gin-example](https://github.com/eddycjy/go-gin-example) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (73) · Freshness: quiet (27) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Mar 2026</sub>
+### #&#8288;122 [go-gin-example](https://github.com/eddycjy/go-gin-example) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (73) · Freshness: quiet (26) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Mar 2026</sub>
 
 **Go and Gin blog REST API example with JWT, MySQL, Redis and Swagger.**
 
@@ -2195,7 +2195,7 @@ A layered Go REST API for a blog, built on Gin and GORM with MySQL storage and R
 <sub>Go · Needs MySQL 5.6+, Redis · Docker · [Repo](https://github.com/eddycjy/go-gin-example) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/go-gin-example/)</sub>
 
 <a name="flask-restx"></a>
-### #&#8288;123 [flask-restx](https://github.com/python-restx/flask-restx) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: known (46) · Freshness: slowing (33) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · custom license · Apr 2026</sub>
+### #&#8288;123 [flask-restx](https://github.com/python-restx/flask-restx) <sub>score [23](../README.md#-how-we-rank "Score 23/100. Adoption: known (46) · Freshness: slowing (33) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · custom license · Apr 2026</sub>
 
 **Flask extension for building REST APIs with Swagger documentation.**
 
@@ -2213,7 +2213,7 @@ Flask-RESTX is a Flask extension, forked from Flask-RESTPlus, that provides deco
 <sub>Python · Needs Flask, Werkzeug · [Repo](https://github.com/python-restx/flask-restx) · [📖 Docs ↗](http://flask-restx.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/flask-restx/)</sub>
 
 <a name="edwinhern-express-typescript"></a>
-### #&#8288;124 [edwinhern/express-typescript](https://github.com/edwinhern/express-typescript) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: known (33) · Freshness: quiet (22) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Mar 2026</sub>
+### #&#8288;124 [edwinhern/express-typescript](https://github.com/edwinhern/express-typescript) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: known (33) · Freshness: quiet (21) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Mar 2026</sub>
 
 **Express and TypeScript backend starter with Zod validation and Swagger docs.**
 
@@ -2267,7 +2267,7 @@ fastapi-mvc is a Python CLI that scaffolds a FastAPI project in an MVC structure
 <sub>Python · Needs Python, Poetry, Redis, Kubernetes, Helm · Docker · [Repo](https://github.com/fastapi-mvc/fastapi-mvc) · [📖 Docs ↗](https://fastapi-mvc.netlify.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/fastapi-mvc/)</sub>
 
 <a name="express-typescript"></a>
-### #&#8288;127 [geekyants/express-typescript](https://github.com/geekyants/express-typescript) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: known (34) · Freshness: quiet (12) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Jan 2026</sub>
+### #&#8288;127 [geekyants/express-typescript](https://github.com/geekyants/express-typescript) <sub>score [13](../README.md#-how-we-rank "Score 13/100. Adoption: known (34) · Freshness: quiet (11) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Jan 2026</sub>
 
 **Express and TypeScript API boilerplate with MongoDB, Passport and JWT.**
 
@@ -2285,7 +2285,7 @@ Node.js boilerplate built on Express and TypeScript, with Mongoose for MongoDB, 
 <sub>TypeScript · Needs MongoDB, Redis, Node.js · GitHub template · Docker · ⚠️ .env file committed · sign-in: Passport · [Repo](https://github.com/geekyants/express-typescript) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/express-typescript/)</sub>
 
 <a name="genai-api"></a>
-### #&#8288;128 [genai-api](https://github.com/louisbrulenaudet/genai-api) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: niche (0) · Freshness: slowing (35) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 113 · Apache-2.0 · Apr 2026</sub>
+### #&#8288;128 [genai-api](https://github.com/louisbrulenaudet/genai-api) <sub>score [13](../README.md#-how-we-rank "Score 13/100. Adoption: niche (0) · Freshness: slowing (35) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 113 · Apache-2.0 · Apr 2026</sub>
 
 **Hono API on Cloudflare Workers proxying Gemini with bearer auth.**
 
@@ -2337,7 +2337,7 @@ This C# template uses ASP.NET Core 10.0 on .NET 10.0 to build REST APIs with CQR
 <sub>C# · Needs Microsoft SQL Server · GitHub template · Docker · [Repo](https://github.com/ntxinh/aspnetcore-ddd) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aspnetcore-ddd/)</sub>
 
 <a name="claude-code-api"></a>
-### #&#8288;131 [claude-code-api](https://github.com/codingworkflow/claude-code-api) <sub>score [11](../README.md#-how-we-rank "Score 11/100. Adoption: niche (6) · Freshness: quiet (29) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 335 · GPL-3.0 · Mar 2026</sub>
+### #&#8288;131 [claude-code-api](https://github.com/codingworkflow/claude-code-api) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (6) · Freshness: quiet (29) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 335 · GPL-3.0 · Mar 2026</sub>
 
 **OpenAI-compatible HTTP gateway that wraps the Claude Code CLI.**
 
