@@ -59,7 +59,7 @@ OpenAI.fm is the source for the openai.fm demo, a web interface for generating s
 <sub>TypeScript, OpenAI text-to-speech models · Needs OpenAI API, Postgres (optional, sharing only) · env example file · [Repo](https://github.com/openai/openai-fm) · [▶️ Demo ↗](https://openai.fm) · [📖 Docs ↗](https://platform.openai.com/docs/guides/text-to-speech) · [🌐 Site ↗](https://openai.fm) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openai-fm/)</sub>
 
 <a name="pipecat-examples"></a>
-### #&#8288;4 [pipecat-examples](https://github.com/pipecat-ai/pipecat-examples) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (32) · Momentum: rising (78) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 458 · BSD-2-Clause · Dec 2026</sub>
+### #&#8288;4 [pipecat-examples](https://github.com/pipecat-ai/pipecat-examples) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (32) · Momentum: rising (78) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 459 · BSD-2-Clause · Dec 2026</sub>
 
 **Intermediate and advanced example bots built on the Pipecat voice framework.**
 
@@ -182,26 +182,8 @@ Sample app where the browser captures microphone audio and sends it to a Python 
 
 <sub>Python, gpt-4o-realtime-preview, text-embedding-3-large · Needs Azure OpenAI, Azure AI Search, Azure Container Apps, Azure Blob Storage, Azure Developer CLI, Node.js, Python 3.11+ · [Repo](https://github.com/azure-samples/aisearch-openai-rag-audio) · [🌐 Site ↗](https://aka.ms/voicerag) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aisearch-openai-rag-audio/)</sub>
 
-<a name="openai-realtime-meeting-assistant"></a>
-### #&#8288;11 [openai-realtime-meeting-assistant](https://github.com/openai/openai-realtime-meeting-assistant) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (18) · Momentum: steady (39) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 282 · MIT · Dec 2026</sub>
-
-**Voice-operated shared Kanban board using the OpenAI Realtime API.**
-
-A Go server that hosts a WebRTC room (Pion), mixes participant audio, and streams it to an OpenAI Realtime peer. The model uses function calling to create, move, tag, edit and delete Kanban cards, and changes are broadcast to everyone in the room. Instructions, tools and seed cards live in kanban.go.
-
-- **+** Small Go codebase; instructions, tools and seed cards are all in kanban.go
-- **+** Multiple participants share one room and one live board
-- **+** Realtime model overridable via OPENAI_REALTIME_MODEL (default gpt-realtime-2)
-- **+** MIT license
-- **−** No authentication or access control; anyone with the URL can join
-- **−** Requires an OpenAI API key; no local or other model providers
-- **−** Background audio can be misread as board updates; headphones advised
-- **−** No Docker setup; needs Go 1.24+ and the Opus library via pkg-config
-
-<sub>Go, gpt-realtime-2 (default, configurable) · Needs OpenAI Realtime API, Go 1.24+, Opus library, pkg-config · [Repo](https://github.com/openai/openai-realtime-meeting-assistant) · [📖 Docs ↗](https://platform.openai.com/docs/guides/realtime) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openai-realtime-meeting-assistant/)</sub>
-
 <a name="elevenlabs-examples"></a>
-### #&#8288;12 [elevenlabs/examples](https://github.com/elevenlabs/examples) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: known (45) · Momentum: steady (39) · Freshness: recent (70) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 641 · MIT · Dec 2026</sub>
+### #&#8288;11 [elevenlabs/examples](https://github.com/elevenlabs/examples) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (45) · Momentum: rising (50) · Freshness: recent (70) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 642 · MIT · Dec 2026</sub>
 
 **Runnable ElevenLabs SDK examples for speech, music, sound effects and voice agents.**
 
@@ -217,6 +199,24 @@ A collection of small ElevenLabs projects covering text-to-speech, Scribe v2 spe
 - **−** Illustrative samples, not a product or production-ready app base
 
 <sub>TypeScript, ElevenLabs TTS, Scribe v2, ElevenLabs Music, ElevenLabs Agents Platform · Needs ElevenLabs API, pnpm, cursor CLI (for generation) · [Repo](https://github.com/elevenlabs/examples) · [📖 Docs ↗](https://elevenlabs.io/docs/api-reference/getting-started) · [🌐 Site ↗](https://elevenlabs.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/elevenlabs-examples/)</sub>
+
+<a name="openai-realtime-meeting-assistant"></a>
+### #&#8288;12 [openai-realtime-meeting-assistant](https://github.com/openai/openai-realtime-meeting-assistant) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (18) · Momentum: steady (39) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 282 · MIT · Dec 2026</sub>
+
+**Voice-operated shared Kanban board using the OpenAI Realtime API.**
+
+A Go server that hosts a WebRTC room (Pion), mixes participant audio, and streams it to an OpenAI Realtime peer. The model uses function calling to create, move, tag, edit and delete Kanban cards, and changes are broadcast to everyone in the room. Instructions, tools and seed cards live in kanban.go.
+
+- **+** Small Go codebase; instructions, tools and seed cards are all in kanban.go
+- **+** Multiple participants share one room and one live board
+- **+** Realtime model overridable via OPENAI_REALTIME_MODEL (default gpt-realtime-2)
+- **+** MIT license
+- **−** No authentication or access control; anyone with the URL can join
+- **−** Requires an OpenAI API key; no local or other model providers
+- **−** Background audio can be misread as board updates; headphones advised
+- **−** No Docker setup; needs Go 1.24+ and the Opus library via pkg-config
+
+<sub>Go, gpt-realtime-2 (default, configurable) · Needs OpenAI Realtime API, Go 1.24+, Opus library, pkg-config · [Repo](https://github.com/openai/openai-realtime-meeting-assistant) · [📖 Docs ↗](https://platform.openai.com/docs/guides/realtime) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openai-realtime-meeting-assistant/)</sub>
 
 <a name="agent-starter-node"></a>
 ### #&#8288;13 [agent-starter-node](https://github.com/livekit-examples/agent-starter-node) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: niche (14) · Momentum: flat (22) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 121 · MIT · Dec 2026</sub>

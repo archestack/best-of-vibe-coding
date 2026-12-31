@@ -199,8 +199,24 @@ Yank Note is a desktop Markdown editor built on the Monaco kernel, with local Ma
 
 <sub>TypeScript, OpenAI, Ollama, Gemini, Kimi · Needs pandoc (export) · [Repo](https://github.com/purocean/yn) · [▶️ Demo ↗](https://demo.yank-note.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yn/)</sub>
 
+<a name="andesine"></a>
+### #&#8288;12 [andesine](https://github.com/vriteio/andesine) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Dec 2026</sub>
+
+**Collaborative content workspace with structured collections, publishing and an MCP server.**
+
+Andesine is a team content workspace with a real-time Markdown editor, structured collections with schemas and versions, and publishing to hosted documentation sites, an API and SDK, or two-way GitHub sync. It also provides AI search and answers with sources, and an MCP server for Claude, ChatGPT and Cursor. Self-hosting runs through Docker Compose; a managed cloud is also offered.
+
+- **+** Two-way GitHub sync and a TypeScript SDK alongside the hosted docs sites
+- **+** Ships an MCP server and CLI for connecting content to AI apps
+- **+** Schemas, collections and versions give content a defined structure
+- **+** Roles, groups and restricted collections cover team access control
+- **−** Mixed licensing: AGPL-3.0 core, MIT packages, Elastic License 2.0 billing code
+- **−** Self-hosting details live only on the external docs site
+
+<sub>TypeScript · env example file · [Repo](https://github.com/vriteio/andesine) · [📖 Docs ↗](https://andesine.app/docs) · [🌐 Site ↗](https://andesine.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/andesine/)</sub>
+
 <a name="openflowkit"></a>
-### #&#8288;12 [openflowkit](https://github.com/openflowkit/openflowkit) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
+### #&#8288;13 [openflowkit](https://github.com/openflowkit/openflowkit) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
 
 **Architecture diagram editor driven by text, canvas, or an MCP agent.**
 
@@ -216,22 +232,6 @@ Local-first browser diagram editor where a short text DSL and the canvas describ
 - **−** Copy as Mermaid covers only flowchart and sequence diagrams
 
 <sub>TypeScript, Claude, OpenAI, Gemini, Groq · Needs Node 22.22+ (local dev), Node 20.11+ (CLI and MCP server) · Docker · env example file · [Repo](https://github.com/openflowkit/openflowkit) · [▶️ Demo ↗](https://app.openflowkit.com) · [📖 Docs ↗](https://docs.openflowkit.com/) · [🌐 Site ↗](https://app.openflowkit.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openflowkit/)</sub>
-
-<a name="andesine"></a>
-### #&#8288;13 [andesine](https://github.com/vriteio/andesine) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · custom license · Dec 2026</sub>
-
-**Collaborative content workspace with structured collections, publishing and an MCP server.**
-
-Andesine is a team content workspace with a real-time Markdown editor, structured collections with schemas and versions, and publishing to hosted documentation sites, an API and SDK, or two-way GitHub sync. It also provides AI search and answers with sources, and an MCP server for Claude, ChatGPT and Cursor. Self-hosting runs through Docker Compose; a managed cloud is also offered.
-
-- **+** Two-way GitHub sync and a TypeScript SDK alongside the hosted docs sites
-- **+** Ships an MCP server and CLI for connecting content to AI apps
-- **+** Schemas, collections and versions give content a defined structure
-- **+** Roles, groups and restricted collections cover team access control
-- **−** Mixed licensing: AGPL-3.0 core, MIT packages, Elastic License 2.0 billing code
-- **−** Self-hosting details live only on the external docs site
-
-<sub>TypeScript · env example file · [Repo](https://github.com/vriteio/andesine) · [📖 Docs ↗](https://andesine.app/docs) · [🌐 Site ↗](https://andesine.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/andesine/)</sub>
 
 <a name="giselle"></a>
 ### #&#8288;14 [giselle](https://github.com/giselles-ai/giselle) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (17) · Freshness: active (94) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 565 · Apache-2.0 · Dec 2026</sub>
@@ -270,7 +270,7 @@ LiveCodes is a client-side code playground that compiles and runs React, Vue, Sv
 <sub>TypeScript · Needs static file server · Docker · [Repo](https://github.com/live-codes/livecodes) · [▶️ Demo ↗](https://livecodes.io) · [📖 Docs ↗](https://livecodes.io/docs) · [🌐 Site ↗](https://livecodes.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/livecodes/)</sub>
 
 <a name="plate-playground-template"></a>
-### #&#8288;16 [plate-playground-template](https://github.com/udecode/plate-playground-template) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 245 · MIT · Dec 2026</sub>
+### #&#8288;16 [plate-playground-template](https://github.com/udecode/plate-playground-template) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 245 · MIT · Dec 2026</sub>
 
 **Next.js rich-text editor template on Plate with AI commands.**
 
