@@ -128,26 +128,8 @@ Appsmith is a low-code platform for building internal tools such as dashboards, 
 
 <sub>TypeScript · Docker · env example file · [Repo](https://github.com/appsmithorg/appsmith) · [📖 Docs ↗](https://docs.appsmith.com) · [🌐 Site ↗](https://www.appsmith.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/appsmith/)</sub>
 
-<a name="wasmer"></a>
-### #&#8288;8 [wasmer](https://github.com/wasmerio/wasmer) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · MIT · Dec 2026</sub>
-
-**WebAssembly runtime and CLI for running code in sandboxes.**
-
-Wasmer is a Rust WebAssembly runtime with a CLI that downloads packages from a registry (Python, Bash, PHP, SQLite, FFmpeg, PostgreSQL via pglite) and runs them in sandboxes. File, network and environment access are opt-in, for example via --volume and --net. Alpha SDKs for JavaScript, Python, Rust and Swift, kept in a separate repo, embed sandboxes in apps and agents.
-
-- **+** File, network and environment access is denied unless granted with flags such as --volume and --net
-- **+** Runs Python, Bash, PHP, SQLite and FFmpeg from a registry without installing them on the host
-- **+** Same sandbox API across JavaScript, Python, Rust and Swift, including iOS and browser
-- **+** MIT licensed, with a Rust API and C API for lower-level WebAssembly embedding
-- **−** The sandbox SDK is alpha and lives in a separate repository
-- **−** Rust SDK is a source dependency; crates.io publishing is currently disabled
-- **−** Browser execution needs cross-origin isolation headers on the page
-- **−** Not an agent framework or app builder; it provides only the sandbox layer
-
-<sub>Rust · [Repo](https://github.com/wasmerio/wasmer) · [▶️ Demo ↗](https://wasmer.sh) · [📖 Docs ↗](https://docs.wasmer.io) · [🌐 Site ↗](https://wasmer.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wasmer/)</sub>
-
 <a name="raea"></a>
-### #&#8288;9 [raea](https://github.com/shinyobjectz/raea) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.8k · custom license · Dec 2026</sub>
+### #&#8288;8 [raea](https://github.com/shinyobjectz/raea) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.9k · custom license · Dec 2026</sub>
 
 **Render video, 3D and games from React and TypeScript on a local GPU.**
 
@@ -164,8 +146,26 @@ raea is a Rust engine with a TypeScript SDK that renders videos, motion graphics
 
 <sub>TypeScript, Claude, ChatGPT, Kimi, local models · Needs Rust, bun, CMake, Vulkan or DirectX 12 GPU driver, ONNX Runtime · [Repo](https://github.com/shinyobjectz/raea) · [📖 Docs ↗](https://raea.io/learn/) · [🌐 Site ↗](https://raea.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/raea/)</sub>
 
+<a name="wasmer"></a>
+### #&#8288;9 [wasmer](https://github.com/wasmerio/wasmer) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · MIT · Dec 2026</sub>
+
+**WebAssembly runtime and CLI for running code in sandboxes.**
+
+Wasmer is a Rust WebAssembly runtime with a CLI that downloads packages from a registry (Python, Bash, PHP, SQLite, FFmpeg, PostgreSQL via pglite) and runs them in sandboxes. File, network and environment access are opt-in, for example via --volume and --net. Alpha SDKs for JavaScript, Python, Rust and Swift, kept in a separate repo, embed sandboxes in apps and agents.
+
+- **+** File, network and environment access is denied unless granted with flags such as --volume and --net
+- **+** Runs Python, Bash, PHP, SQLite and FFmpeg from a registry without installing them on the host
+- **+** Same sandbox API across JavaScript, Python, Rust and Swift, including iOS and browser
+- **+** MIT licensed, with a Rust API and C API for lower-level WebAssembly embedding
+- **−** The sandbox SDK is alpha and lives in a separate repository
+- **−** Rust SDK is a source dependency; crates.io publishing is currently disabled
+- **−** Browser execution needs cross-origin isolation headers on the page
+- **−** Not an agent framework or app builder; it provides only the sandbox layer
+
+<sub>Rust · [Repo](https://github.com/wasmerio/wasmer) · [▶️ Demo ↗](https://wasmer.sh) · [📖 Docs ↗](https://docs.wasmer.io) · [🌐 Site ↗](https://wasmer.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/wasmer/)</sub>
+
 <a name="loopforge"></a>
-### #&#8288;10 [loopforge](https://github.com/tencent/loopforge) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · custom license · Dec 2026</sub>
+### #&#8288;10 [loopforge](https://github.com/tencent/loopforge) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · custom license · Dec 2026</sub>
 
 **Runs coding-agent CLIs in sandboxes with repeatable SOP workflows and approvals.**
 
@@ -449,7 +449,7 @@ TinyEngine is a framework for building customized low-code platforms. A CLI (@op
 <sub>Vue · Needs Node.js 18+, pnpm 9+, tiny-engine-backend-java (optional, for full backend) · Docker · [Repo](https://github.com/opentiny/tiny-engine) · [▶️ Demo ↗](https://opentiny.design/tiny-engine#/tiny-engine-editor) · [📖 Docs ↗](https://docs.opentiny.design/tiny-engine) · [🌐 Site ↗](https://opentiny.design/tiny-engine) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tiny-engine/)</sub>
 
 <a name="runtm"></a>
-### #&#8288;26 [runtm](https://github.com/runtm-ai/runtm) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 308 · custom license · Dec 2026</sub>
+### #&#8288;26 [runtm](https://github.com/runtm-ai/runtm) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 308 · custom license · Dec 2026</sub>
 
 **Local sandboxes for coding agents that deploy to HTTPS.**
 
@@ -570,7 +570,7 @@ Tinykit is a prompt-to-app builder in the vein of Lovable or v0 that runs on you
 <sub>Svelte, OpenAI, Anthropic, Gemini, DeepSeek · Needs PocketBase, Node.js 22+ · Docker · env example file · [Repo](https://github.com/tinykit-studio/tinykit) · [📖 Docs ↗](https://docs.tinykit.studio) · [🌐 Site ↗](https://tinykit.studio) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/tinykit/)</sub>
 
 <a name="micracode"></a>
-### #&#8288;33 [micracode](https://github.com/jamessdevops/micracode) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 307 · MIT · Nov 2026</sub>
+### #&#8288;33 [micracode](https://github.com/jamessdevops/micracode) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 308 · MIT · Nov 2026</sub>
 
 **Web app builder from natural language prompts.**
 
