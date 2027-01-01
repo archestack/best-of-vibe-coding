@@ -112,7 +112,7 @@ A Next.js app that connects the browser to the OpenAI Realtime API over WebRTC a
 <sub>TypeScript, OpenAI Realtime · Needs OpenAI Realtime API, Spline · env example file · [Repo](https://github.com/openai/openai-realtime-solar-system) · [📖 Docs ↗](https://platform.openai.com/docs/guides/realtime) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openai-realtime-solar-system/)</sub>
 
 <a name="jarvis"></a>
-### #&#8288;7 [ethanplusai/jarvis](https://github.com/ethanplusai/jarvis) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (58) · Momentum: surging (94) · Freshness: active (94) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · custom license · Sep 2026</sub>
+### #&#8288;7 [ethanplusai/jarvis](https://github.com/ethanplusai/jarvis) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (58) · Momentum: surging (94) · Freshness: active (93) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · custom license · Sep 2026</sub>
 
 **Voice interface that brainstorms specs and drives Claude Code sessions on macOS.**
 
@@ -130,7 +130,7 @@ JARVIS is a voice front end for Claude Code on macOS. A long-lived `claude -p` p
 <sub>Python, Claude (Sonnet by default, via Claude Code) · Needs Claude Code CLI 2.1.224+ (logged in), Fish Audio API key, Google Chrome, Python 3.11+, Node.js 18+, Playwright Chromium, OpenSSL (self-signed certs) · env example file · [Repo](https://github.com/ethanplusai/jarvis) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/jarvis/)</sub>
 
 <a name="voice-ui-kit"></a>
-### #&#8288;8 [voice-ui-kit](https://github.com/pipecat-ai/voice-ui-kit) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (29) · Momentum: flat (22) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 423 · BSD-2-Clause · Nov 2026</sub>
+### #&#8288;8 [voice-ui-kit](https://github.com/pipecat-ai/voice-ui-kit) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (29) · Momentum: flat (28) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 423 · BSD-2-Clause · Nov 2026</sub>
 
 **React components and templates for Pipecat voice agent frontends.**
 
@@ -182,26 +182,8 @@ Sample app where the browser captures microphone audio and sends it to a Python 
 
 <sub>Python, gpt-4o-realtime-preview, text-embedding-3-large · Needs Azure OpenAI, Azure AI Search, Azure Container Apps, Azure Blob Storage, Azure Developer CLI, Node.js, Python 3.11+ · [Repo](https://github.com/azure-samples/aisearch-openai-rag-audio) · [🌐 Site ↗](https://aka.ms/voicerag) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/aisearch-openai-rag-audio/)</sub>
 
-<a name="elevenlabs-examples"></a>
-### #&#8288;11 [elevenlabs/examples](https://github.com/elevenlabs/examples) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (45) · Momentum: rising (50) · Freshness: recent (70) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 642 · MIT · Dec 2026</sub>
-
-**Runnable ElevenLabs SDK examples for speech, music, sound effects and voice agents.**
-
-A collection of small ElevenLabs projects covering text-to-speech, Scribe v2 speech-to-text, music, sound effects, voice isolation, dubbing and agents. Each one has a PROMPT.md and setup.sh that scaffold a runnable example/ directory from shared Expo, Next.js, Python or TypeScript templates. Most are quickstarts in TypeScript or Python, plus Next.js browser playgrounds and realtime voice demos.
-
-- **+** Covers TTS, STT, music, sound effects, isolation, dubbing and agents in one repo
-- **+** Quickstarts in both TypeScript and Python for several APIs
-- **+** Includes realtime Next.js demos: live STT with VAD, voice agent, guardrails
-- **+** MIT licensed; each example has its own README with setup steps
-- **−** Requires an ElevenLabs account and API; examples are not usable offline
-- **−** Regenerating examples needs the cursor CLI and pnpm
-- **−** Last release was 2025-01-22; the legacy examples/ folder is being deprecated
-- **−** Illustrative samples, not a product or production-ready app base
-
-<sub>TypeScript, ElevenLabs TTS, Scribe v2, ElevenLabs Music, ElevenLabs Agents Platform · Needs ElevenLabs API, pnpm, cursor CLI (for generation) · [Repo](https://github.com/elevenlabs/examples) · [📖 Docs ↗](https://elevenlabs.io/docs/api-reference/getting-started) · [🌐 Site ↗](https://elevenlabs.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/elevenlabs-examples/)</sub>
-
 <a name="openai-realtime-meeting-assistant"></a>
-### #&#8288;12 [openai-realtime-meeting-assistant](https://github.com/openai/openai-realtime-meeting-assistant) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (18) · Momentum: steady (39) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 282 · MIT · Dec 2026</sub>
+### #&#8288;11 [openai-realtime-meeting-assistant](https://github.com/openai/openai-realtime-meeting-assistant) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (18) · Momentum: steady (39) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 282 · MIT · Dec 2026</sub>
 
 **Voice-operated shared Kanban board using the OpenAI Realtime API.**
 
@@ -218,8 +200,26 @@ A Go server that hosts a WebRTC room (Pion), mixes participant audio, and stream
 
 <sub>Go, gpt-realtime-2 (default, configurable) · Needs OpenAI Realtime API, Go 1.24+, Opus library, pkg-config · [Repo](https://github.com/openai/openai-realtime-meeting-assistant) · [📖 Docs ↗](https://platform.openai.com/docs/guides/realtime) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openai-realtime-meeting-assistant/)</sub>
 
+<a name="elevenlabs-examples"></a>
+### #&#8288;12 [elevenlabs/examples](https://github.com/elevenlabs/examples) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: known (45) · Momentum: steady (39) · Freshness: recent (70) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 642 · MIT · Dec 2026</sub>
+
+**Runnable ElevenLabs SDK examples for speech, music, sound effects and voice agents.**
+
+A collection of small ElevenLabs projects covering text-to-speech, Scribe v2 speech-to-text, music, sound effects, voice isolation, dubbing and agents. Each one has a PROMPT.md and setup.sh that scaffold a runnable example/ directory from shared Expo, Next.js, Python or TypeScript templates. Most are quickstarts in TypeScript or Python, plus Next.js browser playgrounds and realtime voice demos.
+
+- **+** Covers TTS, STT, music, sound effects, isolation, dubbing and agents in one repo
+- **+** Quickstarts in both TypeScript and Python for several APIs
+- **+** Includes realtime Next.js demos: live STT with VAD, voice agent, guardrails
+- **+** MIT licensed; each example has its own README with setup steps
+- **−** Requires an ElevenLabs account and API; examples are not usable offline
+- **−** Regenerating examples needs the cursor CLI and pnpm
+- **−** Last release was 2025-01-22; the legacy examples/ folder is being deprecated
+- **−** Illustrative samples, not a product or production-ready app base
+
+<sub>TypeScript, ElevenLabs TTS, Scribe v2, ElevenLabs Music, ElevenLabs Agents Platform · Needs ElevenLabs API, pnpm, cursor CLI (for generation) · [Repo](https://github.com/elevenlabs/examples) · [📖 Docs ↗](https://elevenlabs.io/docs/api-reference/getting-started) · [🌐 Site ↗](https://elevenlabs.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/elevenlabs-examples/)</sub>
+
 <a name="agent-starter-node"></a>
-### #&#8288;13 [agent-starter-node](https://github.com/livekit-examples/agent-starter-node) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: niche (14) · Momentum: flat (22) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 121 · MIT · Dec 2026</sub>
+### #&#8288;13 [agent-starter-node](https://github.com/livekit-examples/agent-starter-node) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: niche (14) · Momentum: flat (28) · Freshness: active (100) · Maintenance: weak (25) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 121 · MIT · Dec 2026</sub>
 
 **Node.js voice AI agent starter for LiveKit Agents.**
 
@@ -287,7 +287,7 @@ Expo project on the LiveKit React Native SDK and its Expo config plugin, run on 
 <sub>TypeScript · Needs LiveKit Cloud project, a LiveKit agent, token server · GitHub template · [Repo](https://github.com/livekit-examples/agent-starter-react-native) · [📖 Docs ↗](https://docs.livekit.io/agents/overview/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-starter-react-native/)</sub>
 
 <a name="live-api-web-console"></a>
-### #&#8288;17 [live-api-web-console](https://github.com/google-gemini/live-api-web-console) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: popular (70) · Momentum: rising (61) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Oct 2025</sub>
+### #&#8288;17 [live-api-web-console](https://github.com/google-gemini/live-api-web-console) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: popular (70) · Momentum: rising (56) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Oct 2025</sub>
 
 **React console for streaming audio and video to the Gemini Live API.**
 
