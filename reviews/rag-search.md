@@ -23,7 +23,7 @@ Elasticsearch is a distributed search and analytics engine written in Java that 
 <sub>Java · Needs Docker (for start-local), Kibana (optional) · [Repo](https://github.com/elastic/elasticsearch) · [📖 Docs ↗](https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html) · [🌐 Site ↗](https://www.elastic.co/products/elasticsearch) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/elasticsearch/)</sub>
 
 <a name="xerj"></a>
-### 🥈 [xerj](https://github.com/xerj-org/xerj) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · Apache-2.0 · Dec 2026</sub>
+### 🥈 [xerj](https://github.com/xerj-org/xerj) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · Apache-2.0 · Jan 2027</sub>
 
 **Single-binary Rust search engine with Elasticsearch API, MCP server and agent memory.**
 
@@ -184,7 +184,7 @@ Sonic is a Rust search backend that indexes text pushed over its Sonic Channel T
 <sub>Rust · Docker · [Repo](https://github.com/valeriansaliou/sonic) · [▶️ Demo ↗](https://help.crisp.chat/) · [📖 Docs ↗](https://github.com/valeriansaliou/sonic/blob/master/CONFIGURATION.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/sonic/)</sub>
 
 <a name="spiceai"></a>
-### #&#8288;11 [spiceai](https://github.com/spiceai/spiceai) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;11 [spiceai](https://github.com/spiceai/spiceai) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · Apache-2.0 · Jan 2027</sub>
 
 **Rust SQL engine that federates, accelerates and searches data for AI apps.**
 
@@ -256,7 +256,7 @@ Go service that serves about 400,000 Chinese poems (Tang poetry, Song ci, Yuan q
 <sub>Go, bge-m3 · Needs SQLite with FTS5, Ollama or OpenAI-compatible embeddings API (optional, semantic search), Git submodules (dataset) · Docker · env example file · [Repo](https://github.com/palemoky/chinese-poetry-api) · [▶️ Demo ↗](https://poetry.palemoky.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chinese-poetry-api/)</sub>
 
 <a name="antfly"></a>
-### #&#8288;15 [antfly](https://github.com/antflydb/antfly) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 548 · Apache-2.0 · Jan 2027</sub>
+### #&#8288;15 [antfly](https://github.com/antflydb/antfly) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 548 · Apache-2.0 · Jan 2027</sub>
 
 **Search database with BM25, vector and graph indexes plus in-process ML inference.**
 

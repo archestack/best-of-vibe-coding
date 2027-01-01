@@ -23,7 +23,7 @@ LiveKit server is a distributed WebRTC SFU written in Go on Pion. People, device
 <sub>Go · Docker · [Repo](https://github.com/livekit/livekit) · [▶️ Demo ↗](https://meet.livekit.io) · [📖 Docs ↗](https://docs.livekit.io) · [🌐 Site ↗](https://livekit.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/livekit/)</sub>
 
 <a name="openai-realtime-agents"></a>
-### 🥈 [openai-realtime-agents](https://github.com/openai/openai-realtime-agents) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (86) · Momentum: surging (89) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · MIT · Dec 2026</sub>
+### 🥈 [openai-realtime-agents](https://github.com/openai/openai-realtime-agents) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (86) · Momentum: surging (89) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · MIT · Dec 2026</sub>
 
 **Next.js demo of multi-agent voice flows on the OpenAI Realtime API.**
 
