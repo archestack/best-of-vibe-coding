@@ -22,7 +22,7 @@ Playwright drives Chromium, Firefox and WebKit through one API, used for end-to-
 <sub>no GPU · Needs Node.js, Browser binaries via npx playwright install · [Repo](https://github.com/microsoft/playwright) · [📖 Docs ↗](https://playwright.dev/docs/intro) · [🌐 Site ↗](https://playwright.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/playwright/)</sub>
 
 <a name="open-code-review"></a>
-### 🥈 [alibaba/open-code-review](https://github.com/alibaba/open-code-review) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 62k · Apache-2.0 · Jan 2027</sub>
+### 🥈 [alibaba/open-code-review](https://github.com/alibaba/open-code-review) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 63k · Apache-2.0 · Jan 2027</sub>
 
 **Go CLI that reviews Git diffs with an LLM agent and line-level comments.**
 
@@ -272,7 +272,7 @@ no-mistakes adds a `no-mistakes` git remote in front of your real one. Pushing t
 <sub>Needs git, a supported coding agent CLI (claude, codex, opencode, etc.) · Models: claude, codex, grok, rovodev, opencode · [Repo](https://github.com/kunchenguid/no-mistakes) · [📖 Docs ↗](https://kunchenguid.github.io/no-mistakes/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/no-mistakes/)</sub>
 
 <a name="larastan"></a>
-### #&#8288;16 [larastan](https://github.com/larastan/larastan) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Jan 2027</sub>
+### #&#8288;16 [larastan](https://github.com/larastan/larastan) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Jan 2027</sub>
 
 **PHPStan extension that finds type errors and bugs in Laravel code.**
 
@@ -378,7 +378,7 @@ Keploy records API calls, database queries and queue events by capturing traffic
 <sub>no GPU · Docker · [Repo](https://github.com/keploy/keploy) · [📖 Docs ↗](https://keploy.io/docs/) · [🌐 Site ↗](https://keploy.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/keploy/)</sub>
 
 <a name="prek"></a>
-### #&#8288;22 [prek](https://github.com/j178/prek) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.0k · MIT · Jan 2027</sub>
+### #&#8288;22 [prek](https://github.com/j178/prek) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.0k · MIT · Jan 2027</sub>
 
 **Rust reimplementation of pre-commit that runs Git hooks from a single binary.**
 
@@ -486,7 +486,7 @@ Official CLI for the TestSprite testing service. You write test plans as JSON in
 <sub>no GPU · Needs TestSprite cloud account and API key, Node.js 20.19+, 22.13+ or 24+ · [Repo](https://github.com/testsprite/testsprite-cli) · [🌐 Site ↗](https://www.testsprite.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/testsprite-cli/)</sub>
 
 <a name="pr-lens"></a>
-### #&#8288;28 [pr-lens](https://github.com/coldteadotai/pr-lens) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Dec 2026</sub>
+### #&#8288;28 [pr-lens](https://github.com/coldteadotai/pr-lens) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Jan 2027</sub>
 
 **Architecture and data-flow maps for pull requests, posted as a PR comment.**
 
@@ -504,7 +504,7 @@ PR Lens reads a pull request diff and draws the touched components and the calls
 <sub>no GPU · Needs GitHub App, GitHub Actions, GitLab CI or Bitbucket Pipelines, LLM provider API key (Action, GitLab, CLI), Node.js / npx · Models: Gemini (default), OpenAI, OpenAI-compatible /chat/completions endpoints · [Repo](https://github.com/coldteadotai/pr-lens) · [▶️ Demo ↗](https://prlens.dev/gallery) · [🌐 Site ↗](https://prlens.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/pr-lens/)</sub>
 
 <a name="mobile-agent-testers"></a>
-### #&#8288;29 [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · MIT · Jan 2027</sub>
+### #&#8288;29 [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · MIT · Jan 2027</sub>
 
 **Parallel Claude Code agents test mobile apps on emulators in GitHub Actions.**
 
@@ -540,7 +540,7 @@ Testkube runs API, E2E, performance, security and infrastructure tests as TestWo
 <sub>no GPU · Needs Kubernetes, Helm · [Repo](https://github.com/kubeshop/testkube) · [📖 Docs ↗](https://docs.testkube.io/) · [🌐 Site ↗](https://testkube.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/testkube/)</sub>
 
 <a name="0security"></a>
-### #&#8288;31 [0security](https://github.com/0sec-labs/0security) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;31 [0security](https://github.com/0sec-labs/0security) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Jan 2027</sub>
 
 **CLI and web console that scans code for vulnerabilities and opens fix PRs.**
 
@@ -917,7 +917,7 @@ CodeGPT is a Go command-line tool that reads your git diff and generates convent
 <sub>no GPU · Docker · Needs git, API key for an LLM provider, or a local Ollama server · Models: OpenAI (gpt-5, gpt-4o, gpt-4), Azure OpenAI, Gemini, Anthropic, Ollama · [Repo](https://github.com/appleboy/codegpt) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/codegpt/)</sub>
 
 <a name="mantis"></a>
-### #&#8288;52 [mantis](https://github.com/google/mantis) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Jan 2027</sub>
+### #&#8288;52 [mantis](https://github.com/google/mantis) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Jan 2027</sub>
 
 **Agent skills and ADK harness that scan code for vulnerabilities and draft patches.**
 
@@ -1074,7 +1074,7 @@ Agentic Playwright scaffolds a TypeScript test suite with page objects, browser 
 <sub>Needs Node.js 22+, npm 10+, Python 3 available as python3, Playwright ^1.64 · [Repo](https://github.com/idavidov13/agentic-playwright) · [▶️ Demo ↗](https://practicesoftwaretesting.com) · [📖 Docs ↗](https://github.com/idavidov13/agentic-playwright/blob/539d7c0ccd14efca20154d5e25771703282d0eca/AI-WORKFLOWS.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agentic-playwright/)</sub>
 
 <a name="brain0"></a>
-### #&#8288;61 [brain0](https://github.com/brain0-ai/brain0) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 278 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;61 [brain0](https://github.com/brain0-ai/brain0) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 278 · Apache-2.0 · Jan 2027</sub>
 
 **Links git commits to the agent prompts, reads and risk behind them.**
 
@@ -1110,7 +1110,7 @@ GritQL is a declarative query language and Rust CLI (`grit`) for searching and r
 <sub>no GPU · [Repo](https://github.com/biomejs/gritql) · [▶️ Demo ↗](https://app.grit.io/studio) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/gritql/)</sub>
 
 <a name="mira"></a>
-### #&#8288;63 [mira](https://github.com/miracodeai/mira) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 505 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;63 [mira](https://github.com/miracodeai/mira) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 506 · Apache-2.0 · Dec 2026</sub>
 
 **Self-hosted AI pull request reviewer with a dashboard and codebase index.**
 
@@ -1506,7 +1506,7 @@ Vet snapshots a git repo and its diff, optionally takes a goal and an agent conv
 <sub>no GPU · Needs Python, git, LLM provider API key (Anthropic by default) · Models: Anthropic, OpenAI, Gemini, OpenAI-compatible endpoints, Claude Code, Codex, OpenCode via --agentic · [Repo](https://github.com/imbue-ai/vet) · [🌐 Site ↗](https://imbue.com/product/vet/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/vet/)</sub>
 
 <a name="unclecheng-li-deepsec"></a>
-### #&#8288;85 [unclecheng-li/deepsec](https://github.com/unclecheng-li/deepsec) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: niche (16) · Freshness: active (90) · Maintenance: weak (5) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 530 · MIT · Aug 2026</sub>
+### #&#8288;85 [unclecheng-li/deepsec](https://github.com/unclecheng-li/deepsec) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: niche (16) · Freshness: active (90) · Maintenance: weak (6) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 530 · MIT · Aug 2026</sub>
 
 **Code security scanner and scoped pentest engine with CLI, Rust TUI and IDE plugins.**
 

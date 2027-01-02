@@ -5,7 +5,7 @@ Chat interfaces and single-feature text apps you fork as the base of a conversat
 <sub>🌐 Also on the web: [Chat apps on archestack.com](https://archestack.com/best-of-vibe-coding/chat-apps/), each project on its own page.</sub>
 
 <a name="chat-js"></a>
-### 🥇 [chat-js](https://github.com/franciscomoretti/chat-js) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: known (42) · Momentum: rising (70) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
+### 🥇 [chat-js](https://github.com/franciscomoretti/chat-js) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: known (42) · Momentum: rising (70) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Jan 2027</sub>
 
 **Next.js AI chat app scaffold with auth, branching and sharing.**
 
@@ -161,7 +161,7 @@ A TypeScript Telegram bot that forwards messages to LLM providers such as OpenAI
 <sub>TypeScript, OpenAI, Cloudflare AI, Cohere, Anthropic · Needs Telegram bot token, Cloudflare Workers KV · Docker · [Repo](https://github.com/tbxark/chatgpt-telegram-workers) · [📖 Docs ↗](https://github.com/TBXark/ChatGPT-Telegram-Workers/blob/master/doc/en/DEPLOY.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chatgpt-telegram-workers/)</sub>
 
 <a name="twitterbio"></a>
-### #&#8288;10 [twitterbio](https://github.com/nutlope/twitterbio) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (57) · Momentum: rising (55) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Oct 2026</sub>
+### #&#8288;10 [twitterbio](https://github.com/nutlope/twitterbio) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (57) · Momentum: rising (65) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Oct 2026</sub>
 
 **Single-form Next.js text generator streaming from Together AI.**
 
@@ -265,25 +265,8 @@ Bot on Anything connects a chosen model (OpenAI-compatible API, LinkAI, ERNIE Bo
 
 <sub>Python, OpenAI-compatible API, LinkAI, ERNIE Bot, New Bing · Needs Python 3.7.1-3.10, openai<1.0.0, flask, flask_socketio, slack_bolt, pyTelegramBotAPI, werobot, go-cqhttp (QQ channel) · Docker · [Repo](https://github.com/zhayujie/bot-on-anything) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/bot-on-anything/)</sub>
 
-<a name="zola"></a>
-### #&#8288;16 [zola](https://github.com/ibelick/zola) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: popular (50) · Momentum: rising (75) · Freshness: quiet (0) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Dec 2025</sub>
-
-**Multi-provider chat UI on Next.js with Ollama detection and BYOK.**
-
-A Next.js chat interface on the AI SDK that talks to OpenAI, Mistral, Anthropic, Gemini and local Ollama models, with bring-your-own-key through OpenRouter. Supabase handles auth and file storage once you follow INSTALL.md, a docker-compose file pairs it with Ollama, and Zola is a running product (zola.chat) you fork rather than a scaffold. For builders who want a finished multi-model chat UI to brand.
-
-- **+** Runs with one key or with local Ollama only; no database required for that path
-- **+** docker-compose.ollama.yml included; auto-detects local Ollama models
-- **+** Hosted instance at zola.chat shows the exact UI you get
-- **−** Auth and uploads are optional extras behind Supabase setup in INSTALL.md
-- **−** README marks it beta; MCP support is work in progress
-- **−** No tests listed
-- **−** Last commit 2025-12; check activity before forking
-
-<sub>TypeScript, ai-sdk, openai, anthropic, google · Needs supabase, ollama, provider-api-keys · Docker · env example file · sign-in: Supabase Auth · [Repo](https://github.com/ibelick/zola) · [▶️ Demo ↗](https://zola.chat) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/zola/)</sub>
-
 <a name="chatgpt-vue3-light-mvp"></a>
-### #&#8288;17 [chatgpt-vue3-light-mvp](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (18) · Momentum: flat (0) · Freshness: active (83) · Maintenance: weak (0) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 586 · MIT · Jul 2026</sub>
+### #&#8288;16 [chatgpt-vue3-light-mvp](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (18) · Momentum: flat (0) · Freshness: active (83) · Maintenance: weak (0) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 586 · MIT · Jul 2026</sub>
 
 **Vue 3 front-end template for a single-turn streaming LLM chat page.**
 
@@ -299,6 +282,23 @@ A front-end-only Vue 3, Vite 8, TypeScript and Naive UI prototype for a chat pag
 - **−** No auth, database or chat persistence included
 
 <sub>Vue, DeepSeek-V3, DeepSeek-R1, Spark, Moonshot Kimi · Needs Node >= 22.12, pnpm 10, LLM provider API key or local Ollama (localhost:11434) · env example file · [Repo](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) · [▶️ Demo ↗](https://pdsuwwz.github.io/chatgpt-vue3-light-mvp) · [🌐 Site ↗](https://botkit.likemashang.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/chatgpt-vue3-light-mvp/)</sub>
+
+<a name="zola"></a>
+### #&#8288;17 [zola](https://github.com/ibelick/zola) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: popular (50) · Momentum: rising (70) · Freshness: quiet (0) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Dec 2025</sub>
+
+**Multi-provider chat UI on Next.js with Ollama detection and BYOK.**
+
+A Next.js chat interface on the AI SDK that talks to OpenAI, Mistral, Anthropic, Gemini and local Ollama models, with bring-your-own-key through OpenRouter. Supabase handles auth and file storage once you follow INSTALL.md, a docker-compose file pairs it with Ollama, and Zola is a running product (zola.chat) you fork rather than a scaffold. For builders who want a finished multi-model chat UI to brand.
+
+- **+** Runs with one key or with local Ollama only; no database required for that path
+- **+** docker-compose.ollama.yml included; auto-detects local Ollama models
+- **+** Hosted instance at zola.chat shows the exact UI you get
+- **−** Auth and uploads are optional extras behind Supabase setup in INSTALL.md
+- **−** README marks it beta; MCP support is work in progress
+- **−** No tests listed
+- **−** Last commit 2025-12; check activity before forking
+
+<sub>TypeScript, ai-sdk, openai, anthropic, google · Needs supabase, ollama, provider-api-keys · Docker · env example file · sign-in: Supabase Auth · [Repo](https://github.com/ibelick/zola) · [▶️ Demo ↗](https://zola.chat) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/zola/)</sub>
 
 <a name="chatgpt-android"></a>
 ### #&#8288;18 [chatgpt-android](https://github.com/skydoves/chatgpt-android) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: popular (75) · Momentum: rising (50) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Jan 2026</sub>
