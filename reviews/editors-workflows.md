@@ -163,26 +163,8 @@ Source for the five editors behind MR Office, published as React packages on npm
 
 <sub>TypeScript · Needs Node.js and npm, MR Office hosted embed (for docx/xlsx/pptx), MR Office account (for AI and MCP) · [Repo](https://github.com/xinatian/mroffice) · [▶️ Demo ↗](https://mroffice.ai/en/developers/embed/demo) · [📖 Docs ↗](https://mroffice.ai/en/developers) · [🌐 Site ↗](https://mroffice.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/mroffice/)</sub>
 
-<a name="ui-components"></a>
-### #&#8288;10 [ui-components](https://github.com/starc007/ui-components) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (51) · Freshness: active (99) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Jan 2027</sub>
-
-**Animated React and Next.js components installed via the shadcn registry.**
-
-beUI is a library of Framer Motion components for React and Next.js, built with TypeScript and Tailwind CSS. It covers primitives, blocks, AI agent chat UIs, charts and casino games, and installs one component at a time with `npx shadcn@latest add @beui/<name>`. A public MCP server at https://mcp.beui.dev/mcp and a beui skill let coding agents find and retrieve component source.
-
-- **+** Per-component install through the shadcn registry; source is copied into your app
-- **+** Public MCP server and llms.txt let coding agents fetch component source without a key
-- **+** Includes agent UI pieces: chat layouts, prompt inputs, approvals, tool results
-- **+** Accessibility test suite; reduced-motion support where applicable
-- **−** Requires a project already set up for shadcn/ui, Tailwind and Framer Motion
-- **−** Complete pages and full Next.js templates are in the paid beUI Pro
-- **−** Only an accessibility test suite is maintained; no other tests are stated
-- **−** Not a starter app: it supplies UI pieces, with no backend, auth or model wiring
-
-<sub>TypeScript · Needs React, Next.js, Tailwind CSS, Framer Motion, shadcn/ui CLI, Bun (to run the repo locally) · env example file · [Repo](https://github.com/starc007/ui-components) · [📖 Docs ↗](https://beui.dev/docs/ai-agents) · [🌐 Site ↗](https://beui.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ui-components/)</sub>
-
 <a name="yn"></a>
-### #&#8288;11 [yn](https://github.com/purocean/yn) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;10 [yn](https://github.com/purocean/yn) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · AGPL-3.0 · Dec 2026</sub>
 
 **Electron Markdown editor with AI completion and a plugin API.**
 
@@ -200,7 +182,7 @@ Yank Note is a desktop Markdown editor built on the Monaco kernel, with local Ma
 <sub>TypeScript, OpenAI, Ollama, Gemini, Kimi · Needs pandoc (export) · [Repo](https://github.com/purocean/yn) · [▶️ Demo ↗](https://demo.yank-note.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/yn/)</sub>
 
 <a name="andesine"></a>
-### #&#8288;12 [andesine](https://github.com/vriteio/andesine) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Jan 2027</sub>
+### #&#8288;11 [andesine](https://github.com/vriteio/andesine) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Jan 2027</sub>
 
 **Collaborative content workspace with structured collections, publishing and an MCP server.**
 
@@ -214,6 +196,24 @@ Andesine is a team content workspace with a real-time Markdown editor, structure
 - **−** Self-hosting details live only on the external docs site
 
 <sub>TypeScript · env example file · [Repo](https://github.com/vriteio/andesine) · [📖 Docs ↗](https://andesine.app/docs) · [🌐 Site ↗](https://andesine.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/andesine/)</sub>
+
+<a name="ui-components"></a>
+### #&#8288;12 [ui-components](https://github.com/starc007/ui-components) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (51) · Freshness: active (99) · Maintenance: fair (64) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Jan 2027</sub>
+
+**Animated React and Next.js components installed via the shadcn registry.**
+
+beUI is a library of Framer Motion components for React and Next.js, built with TypeScript and Tailwind CSS. It covers primitives, blocks, AI agent chat UIs, charts and casino games, and installs one component at a time with `npx shadcn@latest add @beui/<name>`. A public MCP server at https://mcp.beui.dev/mcp and a beui skill let coding agents find and retrieve component source.
+
+- **+** Per-component install through the shadcn registry; source is copied into your app
+- **+** Public MCP server and llms.txt let coding agents fetch component source without a key
+- **+** Includes agent UI pieces: chat layouts, prompt inputs, approvals, tool results
+- **+** Accessibility test suite; reduced-motion support where applicable
+- **−** Requires a project already set up for shadcn/ui, Tailwind and Framer Motion
+- **−** Complete pages and full Next.js templates are in the paid beUI Pro
+- **−** Only an accessibility test suite is maintained; no other tests are stated
+- **−** Not a starter app: it supplies UI pieces, with no backend, auth or model wiring
+
+<sub>TypeScript · Needs React, Next.js, Tailwind CSS, Framer Motion, shadcn/ui CLI, Bun (to run the repo locally) · env example file · [Repo](https://github.com/starc007/ui-components) · [📖 Docs ↗](https://beui.dev/docs/ai-agents) · [🌐 Site ↗](https://beui.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/ui-components/)</sub>
 
 <a name="openflowkit"></a>
 ### #&#8288;13 [openflowkit](https://github.com/openflowkit/openflowkit) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
@@ -234,7 +234,7 @@ Local-first browser diagram editor where a short text DSL and the canvas describ
 <sub>TypeScript, Claude, OpenAI, Gemini, Groq · Needs Node 22.22+ (local dev), Node 20.11+ (CLI and MCP server) · Docker · env example file · [Repo](https://github.com/openflowkit/openflowkit) · [▶️ Demo ↗](https://app.openflowkit.com) · [📖 Docs ↗](https://docs.openflowkit.com/) · [🌐 Site ↗](https://app.openflowkit.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/openflowkit/)</sub>
 
 <a name="giselle"></a>
-### #&#8288;14 [giselle](https://github.com/giselles-ai/giselle) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (17) · Freshness: active (94) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 565 · Apache-2.0 · Dec 2026</sub>
+### #&#8288;14 [giselle](https://github.com/giselles-ai/giselle) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (17) · Freshness: active (94) · Maintenance: fair (67) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 564 · Apache-2.0 · Dec 2026</sub>
 
 **Drag-and-drop canvas for chaining OpenAI, Anthropic and Google models into workflows.**
 
