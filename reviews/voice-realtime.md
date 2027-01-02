@@ -5,7 +5,7 @@ Voice agents, realtime speech-to-speech apps and their web, phone and native cli
 <sub>🌐 Also on the web: [Voice and realtime on archestack.com](https://archestack.com/best-of-vibe-coding/voice-realtime/), each project on its own page.</sub>
 
 <a name="livekit"></a>
-### 🥇 [livekit](https://github.com/livekit/livekit) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (96) · Momentum: surging (100) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Dec 2026</sub>
+### 🥇 [livekit](https://github.com/livekit/livekit) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (96) · Momentum: surging (100) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Dec 2026</sub>
 
 **WebRTC SFU server for realtime audio, video and AI agent rooms.**
 
@@ -287,7 +287,7 @@ Expo project on the LiveKit React Native SDK and its Expo config plugin, run on 
 <sub>TypeScript · Needs LiveKit Cloud project, a LiveKit agent, token server · GitHub template · [Repo](https://github.com/livekit-examples/agent-starter-react-native) · [📖 Docs ↗](https://docs.livekit.io/agents/overview/) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-starter-react-native/)</sub>
 
 <a name="live-api-web-console"></a>
-### #&#8288;17 [live-api-web-console](https://github.com/google-gemini/live-api-web-console) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: popular (70) · Momentum: rising (56) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Oct 2025</sub>
+### #&#8288;17 [live-api-web-console](https://github.com/google-gemini/live-api-web-console) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: popular (70) · Momentum: rising (61) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Oct 2025</sub>
 
 **React console for streaming audio and video to the Gemini Live API.**
 
@@ -321,7 +321,7 @@ Next.js project that builds an embed-popup.js script and an iframe page so a web
 <sub>TypeScript · Needs LiveKit Cloud project, a LiveKit agent · GitHub template · env example file · [Repo](https://github.com/livekit-examples/agent-starter-embed) · [📖 Docs ↗](https://docs.livekit.io/agents) · [📊 Score breakdown ↗](https://archestack.com/best-of-vibe-coding/projects/agent-starter-embed/)</sub>
 
 <a name="agent-starter-flutter"></a>
-### #&#8288;19 [agent-starter-flutter](https://github.com/livekit-examples/agent-starter-flutter) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (6) · Momentum: flat (0) · Freshness: active (91) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 94 · MIT · Sep 2026</sub>
+### #&#8288;19 [agent-starter-flutter](https://github.com/livekit-examples/agent-starter-flutter) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (6) · Momentum: flat (0) · Freshness: active (90) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 94 · MIT · Sep 2026</sub>
 
 **Flutter voice agent client for iOS, Android, macOS and web.**
 
